@@ -8,6 +8,7 @@ import LegalStrip from "@/components/LegalStrip";
 import PhoneButton from "@/components/PhoneButton";
 import DeferredScripts from "@/components/DeferredScripts";
 import { getLocalBusiness, getWebSite } from "@/data/schema";
+import GoogleAnalytics from "@/components/GoogleAnalytics";
 
 // Manrope: grotesca moderna, legivel em texto e forte em titulo (800).
 // Substitui Anton (condensada, caixa alta) + Inter, que davam cara de jornal.
@@ -157,6 +158,7 @@ export default function RootLayout({
           data-tracking-id="tk_a70ba0c4c182498db0d732bf144b3db3"
           strategy="afterInteractive"
         />
+      <GoogleAnalytics />
       </body>
     </html>
   );
