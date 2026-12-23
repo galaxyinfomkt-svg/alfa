@@ -1,0 +1,55 @@
+{
+  "meta": "Somerville, MA siding: 55% of homes in two- to four-family buildings, 59% built before 1940, mansard roofs, tight lots and condo associations.",
+  "answer": "In Somerville a siding job is usually a multi-family job: 55% of the city's 37,756 homes are in buildings with two, three or four units, and 59% were built before 1940. Only 34% of homes are owner-occupied, so most re-sides involve a landlord, a condo association or both, and a crew working a few feet from the next building.",
+  "sections": [
+    {
+      "heading": "Who signs off when a building has three owners",
+      "paragraphs": [
+        "Census counts put 10,654 Somerville homes in two-unit buildings and 10,189 in three- and four-unit buildings. Once those units are condos, the exterior usually belongs to the association, and the vote, the budget and the color choice have to happen before a contractor can schedule anything. A written estimate broken out by elevation (front, sides, rear) makes that conversation easier, because owners can see what each wall costs and phase the work if the reserve fund will not cover it all at once.",
+        "Ask early how tenants will be told about staging, where the dumpster or bag will sit, and whether rear porches need to be cleared."
+      ]
+    },
+    {
+      "heading": "Staging between buildings",
+      "paragraphs": [
+        "Many lots leave only a few feet between a side wall and the neighbor's. Pump jacks or pipe scaffold often have to stand on the neighbor's side, which means a conversation and sometimes a written access agreement before day one. Sidewalk staging on the street side may need a city permit of its own; ask the inspectional services department what applies on your block.",
+        "Close spacing also matters for material. Side walls that face a neighbor at arm's length rarely see sun, stay damp, and grow mildew, so a drainage gap behind the siding and a rot-resistant trim stock are worth more here than on an open suburban lot."
+      ]
+    },
+    {
+      "heading": "Mansards, bays and Queen Anne fronts",
+      "paragraphs": [
+        "The state inventory lists 1,152 Somerville buildings. Queen Anne leads with 168, then Second Empire with 155 and Italianate with 150, and the city has local historic districts from Bow Street and Dane Street to East Somerville and Chester Street. A Second Empire house puts the top floor inside a steep mansard roof, so the siding stops at the mansard's lower edge, where a drip cap and flashing have to carry water off the roof slope and away from the wall below. Bay windows, stacked porches and decorative shingle bands on Queen Anne fronts multiply the inside corners that a careful installer flashes one by one.",
+        "With most of the housing older than 1940, painted trim almost certainly contains lead, and federal rules require lead-safe methods when it is cut or scraped. If the tear-off exposes asbestos-cement shingles under a later layer, MassDEP rules govern how they come off."
+      ]
+    },
+    {
+      "heading": "Material choices for a city triple-decker",
+      "paragraphs": [
+        "Vinyl remains common on rentals for its price and low upkeep. [Insulated siding](/services/insulated-siding) adds a foam backer that straightens wavy old walls, a real advantage on a tall facade where every bulge shows. Fiber cement suits owners who want a painted clapboard look closer to the original; its cutting dust contains silica, so on a tight lot it should be cut with a vacuum-equipped saw and the dust kept out of neighbors' windows. For local district properties, [clapboard siding](/services/clapboard-siding) in a profile the commission accepts is the safer starting point."
+      ]
+    },
+    {
+      "heading": "Near the coast, mild but windy",
+      "paragraphs": [
+        "Somerville is 8 miles from the ocean at 104 feet, with about 99 frost nights a year and a design wind speed of 119 mph in the state code. Wind matters most at the top floor and on exposed corners, where nailing into studs and locking each course matter more than on a sheltered first story. Alfa Construction comes from Bellingham, 29 miles away, and also covers [Medford](/massachusetts/medford)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can one owner in a Somerville condo side only their part of the building?",
+      "a": "Usually not without the association, since exterior walls are normally common area. Check the master deed and bylaws, then get a bid the whole board can review."
+    },
+    {
+      "q": "What if our neighbor will not allow scaffolding on their side?",
+      "a": "Some walls can be worked from your own lot with ladders or a narrow lift, but it slows the job. Ask the contractor to describe the access plan in the written estimate."
+    },
+    {
+      "q": "Is it worth restoring the shingle bands on a Somerville Queen Anne?",
+      "a": "On the front, usually yes, since those bands define the house. Cedar or fiber cement shingles can recreate the pattern while the plain side walls get lap siding."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25034, B25003, B25024); MACRIS via MassGIS; NOAA 1991-2020; 780 CMR 10th ed.; EPA RRP; 310 CMR 7.15",
+  "derived": {}
+}

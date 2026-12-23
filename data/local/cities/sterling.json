@@ -1,0 +1,52 @@
+{
+  "meta": "Sterling, MA siding for farmhouses, barns and wood-heated homes: board and batten for outbuildings, clapboard for the house, 509 ft winters.",
+  "answer": "Sterling still looks like farm country, and siding jobs here often cover more than one building: the farmhouse, a connected barn or shed, and a garage or workshop. Wood heats 179 Sterling homes and oil 66%, and the town's 34 days a year below freezing at 509 feet shape how and when the work gets done.",
+  "sections": [
+    {
+      "heading": "Barns, sheds and vertical boards",
+      "paragraphs": [
+        "On Sterling's outbuildings, [board-and-batten siding](/services/board-and-batten-siding) is the traditional choice. Wide boards run vertically with narrow battens covering each joint, so rain runs straight down the grain and off the bottom. Because vertical siding has nothing to nail into between studs, the wall needs horizontal blocking or strapping first. The bottom ends should be cut at a slight drip angle and stop well clear of the ground, where barnyard moisture rots wood quickly.",
+        "An unheated barn has no vapor problem to solve, but it does need to breathe. Leaving the wall vented at the top and bottom keeps hay dust and humidity from condensing on the back of the boards. For owners who want the barn look without repainting pine, fiber cement or engineered wood panels with battens hold up longer. This [board and batten new construction job](/projects/board-batten-siding-new-construction-ma) shows the pattern on a new building."
+      ]
+    },
+    {
+      "heading": "Wood stoves, oil vents and what siding should not touch",
+      "paragraphs": [
+        "With 5% of occupied homes heated by wood, a fair number of Sterling walls have stovepipes or chimneys passing through or close by. The stove and chimney makers' listings set the clearance to combustible material, and vinyl softens and warps near heat long before wood would burn. Around a wall thimble or a chimney chase, the area next to the heat source should be trimmed with metal or fiber cement, with the siding stopped back from it.",
+        "Oil systems bring a second issue. Some boilers and water heaters vent sideways through the wall, and hot exhaust can distort vinyl and stain any finish. Keep the manufacturer's clearance around every vent terminal and use a heat-resistant mounting block. Before the old siding comes off, walk the house and mark each vent, pipe and meter so the crew plans around them."
+      ]
+    },
+    {
+      "heading": "The farmhouse and its connected ell",
+      "paragraphs": [
+        "Sterling has 564 buildings on the state's historic inventory, 69 of them dated before 1800, and Greek Revival and Federal lead with 82 and 69 entries. New England farmhouses often grew by adding an ell and then a barn in a line, all under connected roofs. Each joint between those sections is a valley or a step in the roofline where water collects, and the wall flashing at each step has to be replaced, not caulked, when the siding is redone.",
+        "On the main house, horizontal [clapboard siding](/services/clapboard-siding) at the original exposure keeps the farmstead look, with the barn in vertical boards. Most of these houses predate 1978, so painted surfaces are worked lead-safe. The Sterling Center Historic District is on the National Register; the bronze lamb on the town common, dedicated in 1991 for Mary Sawyer, stands on the common at the center of town."
+      ]
+    },
+    {
+      "heading": "Newer homes on wooded parcels",
+      "paragraphs": [
+        "About 30% of Sterling homes went up in the 1980s and 2000s, Colonials and Capes on wooded lots. Their original vinyl is aging on sunny walls while shaded sides stay damp. A thicker vinyl or a foam-backed panel straightens long walls. With 136 frost nights a year, vinyl should be cut rather than snapped in cold weather and given room to expand.",
+        "Power comes from the Sterling Municipal Light Department, and the town follows the state's base energy code. Alfa Construction Inc is 29 miles away in Bellingham and also covers [Lancaster](/massachusetts/lancaster) and [West Boylston](/massachusetts/west-boylston)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What siding should go on an unheated barn in Sterling?",
+      "a": "Vertical board and batten in pine, cedar, engineered wood or fiber cement, over horizontal nailers, with the wall vented and the bottom kept clear of the ground. Painted pine looks traditional but needs the most upkeep."
+    },
+    {
+      "q": "How close can siding come to our wood stove chimney?",
+      "a": "The stove and chimney manufacturers' listings set the clearance to combustibles. Vinyl should stay well back from any heat source; trim the area around the chimney or thimble in noncombustible material."
+    },
+    {
+      "q": "Should our farmhouse and connected barn get the same siding?",
+      "a": "Usually not. Clapboard on the house and vertical boards on the barn is the traditional pattern, and the material can differ too. What matters most is flashing every joint where the roofs and walls meet."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25034, B25040); NOAA 1991-2020; MACRIS via MassGIS; MassGIS utility layers; Mass. DOER",
+  "derived": {
+    "30": "1980s 15% + 2000s 15%"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "meta": "Danvers, MA siding: 34% of homes from the 1950s and 1960s, 153 Greek Revival buildings, base energy code and the Danvers Electric Division.",
+  "answer": "Danvers is old at its core and mid-century in most of its streets. The state inventory counts 153 Greek Revival buildings, 57 dated before 1800 and the Salem Village Historic District where the town began, while 34% of today's homes went up in the 1950s and 1960s. The town is on the state's base energy code and buys power through its own Danvers Electric Division.",
+  "sections": [
+    {
+      "heading": "Ranches and split-levels from the 1950s and 1960s",
+      "paragraphs": [
+        "The 1960s were Danvers' biggest building decade, with 19% of current homes, and the 1950s added 15%. Those decades produced ranches with long, low walls and split-levels that often combine brick or stone veneer on the lower level with siding above. Many have already been covered once, often with aluminum or an early vinyl.",
+        "On a split-level, the joint where siding meets the top of the masonry is the weak spot. It needs a flashing that turns out over the brick so water runs onto the veneer face instead of behind it. Ranches have shallow eaves, so their walls take more rain than a Colonial's, and window heads need real flashing rather than relying on J-channel. [Vinyl siding](/services/vinyl-siding) in a longer panel suits the long walls of a ranch. Engineered wood is worth looking at where an owner wants a wood look at a lower weight than fiber cement."
+      ]
+    },
+    {
+      "heading": "Greek Revival corners, cornices and Salem Village",
+      "paragraphs": [
+        "Greek Revival leads Danvers' inventory by a wide margin, ahead of Italianate with 81. The style is defined by its trim: broad corner pilasters, a wide frieze under the eaves, gable returns and heavy door surrounds. A re-side that keeps those elements, repaired in wood or remade in PVC, and lays new [clapboard siding](/services/clapboard-siding) between them at the original reveal will look like the house it was. Narrow corners and a missing frieze will not.",
+        "Danvers has local historic district protection for Salem Village, Glen Magna Estate and Holten House, and the State Lunatic Hospital at Danvers is on the National Register. The Rebecca Nurse Homestead preserves the property of one of the most notable victims of the 1692 trials. Houses from before 1978 call for lead-safe work on any painted surface the crew disturbs."
+      ]
+    },
+    {
+      "heading": "Base energy code and a town-owned utility",
+      "paragraphs": [
+        "Salem, Peabody and Beverly have all adopted the stretch energy code, but Danvers still follows the base code. Adding foam under siding is therefore a choice made for comfort and fuel, not a box to check. With 49% of homes heating with gas and 32% with oil, a long ranch wall is a good candidate for [insulated siding](/services/insulated-siding) or a layer of rigid foam behind new panels, especially where windows are being replaced at the same time.",
+        "Because the Danvers Electric Division is municipal, its incentive programs are its own; ask about them before the scope is set. The town is 4 miles from the coast with a 118 mph design wind. Danvers is 44 miles from Alfa Construction's Bellingham office, and we also work in neighboring [Peabody](/massachusetts/peabody) and [Beverly](/massachusetts/beverly)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Danvers split-level has brick on the bottom and siding on top. What should the estimate include?",
+      "a": "A flashing at the top of the brick that turns out over the masonry, a starter strip set level above it, and a plan for the window sills that sit near that line. That joint is where most water damage on split-levels begins."
+    },
+    {
+      "q": "Does Danvers require insulation when we re-side?",
+      "a": "Danvers follows the base energy code, so a siding replacement usually does not trigger extra insulation. Confirm with the building department for your scope, and price foam separately if comfort or fuel use is a concern."
+    },
+    {
+      "q": "Can a Greek Revival house in Danvers have new siding and keep its trim?",
+      "a": "Yes. Repair or remake the corner pilasters, frieze and returns first, then fit the clapboard between them at the original exposure. The trim is what makes the style read from the street."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25034, B25040); MACRIS via MassGIS; Mass. DOER adoption list; 780 CMR 10th ed. Table 301.2(2)",
+  "derived": {"34": "15 (1950s) + 19 (1960s)"}
+}

@@ -1,0 +1,43 @@
+{
+  "meta": "Rutland, MA siding at 1,122 feet: 45 days a year below freezing, 48% of homes built 1990-2019, and how to side a house and its barn together.",
+  "answer": "Rutland sits at about 1,122 feet near the geographic center of Massachusetts, and its town center averages 45 days a year that never climb above freezing. Nearly half the homes, 48%, were built between 1990 and 2019, so a typical Rutland re-side is a younger house whose first siding has taken three decades of hill-town winters.",
+  "sections": [
+    {
+      "heading": "Cold, snow and an exposed hill",
+      "paragraphs": [
+        "NOAA's 1991-2020 normals for the town center show about 143 frost nights a year, roughly 7 nights at or below zero and close to 49 inches of precipitation. The state building code assigns Rutland a 50 psf ground snow load and a 116 mph design wind speed. In practice that means deep drifts piled against the lower walls for weeks, ice at the eaves and steady wind on open fields.",
+        "Each of those affects how siding should go on. The bottom course needs to sit well above grade and above any deck or roof it meets, so snowmelt cannot soak the cut ends. Starter strips and the first rows of fasteners take the most abuse from snow pushing on the wall. On windy lots, siding should be fastened to the manufacturer's high-wind schedule, which typically means tighter nail spacing and nailing into studs. Vinyl gets brittle in deep cold, so winter installations call for cutting panels rather than snapping them and setting end gaps for the temperature that day."
+      ]
+    },
+    {
+      "heading": "The 1990s and 2000s houses",
+      "paragraphs": [
+        "According to the Census, 18% of Rutland homes date from the 1990s, 17% from the 2000s and 13% from the 2010s. Many of the older ones in that group still wear their original builder vinyl. After roughly thirty winters at this elevation, that siding commonly shows faded south walls, cracked panels near entries and loose sections where wind worked the locks open.",
+        "Replacing it is a chance to fix what builders skipped. Pull the old panels, check the sheathing at window corners and below the gutters, add a properly lapped house wrap, and install head flashing over windows and doors. [Insulated siding](/services/insulated-siding) is worth pricing here: 70% of occupied homes heat with oil and Rutland has no gas utility, so heat lost through the framing is paid for at oil or propane rates."
+      ]
+    },
+    {
+      "heading": "Siding the house and the barn as one job",
+      "paragraphs": [
+        "Rutland's rural lots often hold a farmhouse or Cape plus a barn, garage or shed. Siding them together keeps colors and profiles consistent and lets one crew handle both. Outbuildings usually do not need the same wall assembly as the house, so a written estimate should list each building separately: what gets removed, what goes on and whether the barn walls get a weather barrier at all.",
+        "[Board and batten siding](/services/board-and-batten-siding) suits barns and also looks right on a farmhouse with a modern addition. On the main house, it can be paired with lap siding on the original block so the two parts stay distinct but related. The state inventory counts only 23 historic buildings here, the oldest dated 1717, so most owners have room to choose freely. Another 18% of homes date from the 1970s. Where those houses still wear original wood or hardboard siding, it is usually near the end of its paintable life, and on them it pays to check the sill plates and rim joists before new siding goes on."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is vinyl a bad idea at Rutland's elevation?",
+      "a": "No, but choose a thicker panel, follow the high-wind nailing schedule and leave correct expansion gaps. Fiber cement is an option for owners who want a stiffer wall that ignores the cold."
+    },
+    {
+      "q": "Should the barn get the same siding as the house?",
+      "a": "It can, but it is not required. Many Rutland owners use board and batten on the barn and lap siding on the house in matching colors, which keeps the property consistent and the barn budget under control."
+    },
+    {
+      "q": "Is Rutland too far for a Bellingham contractor?",
+      "a": "Rutland is about 32 miles from Alfa Construction's Bellingham office, and nearby [Princeton](/massachusetts/princeton) is served as well. Estimates are free, written and itemized."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25040); NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed. Table 301.2(2); MACRIS via MassGIS",
+  "derived": {"48": "18 + 17 + 13 (1990s, 2000s, 2010s)"}
+}

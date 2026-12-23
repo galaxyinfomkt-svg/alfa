@@ -1,0 +1,49 @@
+{
+  "meta": "Princeton, MA siding: five National Register village districts, Greek Revival farmhouses, 11% of homes heated by wood, and walls exposed below Wachusett.",
+  "answer": "Princeton combines old village houses with exposed hillside lots below Wachusett Mountain. Five National Register historic districts sit inside one small town, 29% of homes were built before 1940, and the town center stands at about 1,142 feet, so siding choices here are shaped by preservation on one side and wind, snow and long freezes on the other.",
+  "sections": [
+    {
+      "heading": "Five villages on the National Register",
+      "paragraphs": [
+        "Princeton's National Register listings cover Princeton Center, East Princeton Village, West Village, Russell Corner and the Four Corners and Goodnow Farm area. Of 285 buildings on the state inventory, Greek Revival is the most recorded style with 43, then Federal and Colonial Revival, with 11 Second Empire houses as well. The oldest dated building is from 1748.",
+        "National Register status alone does not usually block an owner from re-siding, but it is a strong signal about what the house deserves. Greek Revival farmhouses depend on wide corner pilasters, a deep frieze and a gable return; Second Empire houses rely on their mansard and window hoods. Keep those parts, rebuild what is rotten in matching wood or PVC trim, and choose a narrow lap profile. [Cedar clapboard or shingle](/services/cedar-shake-siding) is the closest to original on many of these houses, and fiber cement lap is the low-maintenance alternative when the reveal can be matched. Pre-1978 paint gets lead-safe handling on every job."
+      ]
+    },
+    {
+      "heading": "Wood stoves, chimneys and the wall around them",
+      "paragraphs": [
+        "Wood is the main heat in 11% of Princeton's occupied homes, and oil heats 71%. That puts a lot of chimneys, stovepipes and thimbles through exterior walls. Siding around a chimney chase or a wall pass-through needs the clearances the stove and chimney makers specify, noncombustible material where required, and step and counter flashing where the chimney meets the roof and wall.",
+        "A re-side is a good time to look at these spots. Old chimney flashing behind siding is a common source of rot in the wall below it, and it is hidden until the cladding comes off. Ask that the estimate include inspecting and reflashing chimney intersections, not just covering them."
+      ]
+    },
+    {
+      "heading": "Hillside exposure under the mountain",
+      "paragraphs": [
+        "Wachusett Mountain, with its entrance in Princeton, rises to 2,006 feet. Houses on its slopes and on the open ridges face wind across fields and trees, and the state code gives Princeton a 116 mph design wind and a 50 psf ground snow load. NOAA normals show about 45 days a year that stay below freezing and roughly 50 inches of precipitation.",
+        "Siding on an exposed site should be fastened to the manufacturer's high-wind schedule, with extra attention to the top courses and gable ends. Heavier vinyl with a reinforced nail hem or fiber cement both hold up; thin panels on open hillsides tend to rattle and unlock in storms. Leave clearance above grade for snow, and run a weather barrier lapped over flashing at every window so wind-driven rain has a path out. The [siding services page](/services/siding) explains the options side by side."
+      ]
+    },
+    {
+      "heading": "Newer contemporaries and cabins",
+      "paragraphs": [
+        "The 1970s and 1980s together account for 40% of Princeton homes, and the town's contemporaries and cabins on wooded parcels largely come from those years. Where they were sided with plywood panels, look first at the bottom edges and vertical seams, which is where that siding fails. Board and batten or engineered wood is a natural replacement that keeps the rustic look, and nearby [Rutland](/massachusetts/rutland) has many houses of the same era."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a Princeton house in a National Register district need special approval to re-side?",
+      "a": "Listing on the National Register by itself typically does not require local design review for a private re-side. Check with the town in case other restrictions apply, and still get a building permit."
+    },
+    {
+      "q": "What should change around our wood stove when the siding is replaced?",
+      "a": "Confirm clearances from the stovepipe or chimney to the new siding, use noncombustible trim where needed and reflash the chimney. Fixing hidden leaks there is part of doing the job right."
+    },
+    {
+      "q": "Is vinyl strong enough on an exposed Princeton hillside?",
+      "a": "Heavier panels installed to the high-wind fastening schedule perform well. Thin builder-grade vinyl is the version that tends to blow loose on open ridges."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25040); MACRIS via MassGIS; NOAA 1991-2020; 780 CMR 10th ed. Table 301.2(2)",
+  "derived": {"40": "17 + 23 (1970s, 1980s)"}
+}

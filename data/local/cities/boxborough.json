@@ -1,0 +1,50 @@
+{
+  "meta": "Boxborough, MA siding: a town built mostly after 1970, 1990s vinyl due for replacement, shaded wooded lots, and large multi-unit buildings.",
+  "answer": "Boxborough's housing is young: the typical home was built in 1989, only 1% predate 1940, and 29% went up in the 1990s alone. Siding work here is mostly replacing the first cladding those houses ever had, on Colonials and garrisons set on shaded, wooded lots, and on buildings of five or more units that hold 807 of the town's 2,353 homes.",
+  "sections": [
+    {
+      "heading": "1990s Colonials on their first cladding",
+      "paragraphs": [
+        "Houses from the 1990s were often sided with thin builder-grade vinyl over OSB sheathing. After a few decades of sun, the south and west walls fade and chalk, panels wave between studs, and the J-channel around windows loosens. The bigger question is usually behind the panels. That decade's installs sometimes skipped sill pans under windows or left the house wrap untaped, and the first sign is a soft spot in the OSB below a window corner.",
+        "A full tear-off lets the crew check every window opening, replace swollen sheathing, and tape and flash before the new siding goes on. Owners who want to stay with vinyl usually step up to a thicker panel or a foam-backed one. Those who want a painted look move to fiber cement, like this [whole-home James Hardie plank job in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma), on the same kind of two-story Colonial."
+      ]
+    },
+    {
+      "heading": "Shade, moss and walls that stay damp",
+      "paragraphs": [
+        "Many Boxborough subdivisions were cut into woods, and the trees stayed. North walls and walls facing the canopy may see little direct sun, so they dry slowly after rain and snow. That shows up as green mildew on vinyl, algae on painted trim, and rot at the bottom courses where leaves and mulch pile against the wall.",
+        "Three details help in shade. Keep the bottom of the siding well above soil and mulch. Trim branches back so the wall gets airflow. On fiber cement or wood, consider a rainscreen, a thin ventilated gap behind the siding that lets the back of each board dry. [Hardie plank siding](/services/hardie-plank-siding) with a factory finish resists mildew better than site-painted wood and is not food for insects, which matters on a wall next to the woods."
+      ]
+    },
+    {
+      "heading": "Buildings of five or more units",
+      "paragraphs": [
+        "About a third of Boxborough's homes are in buildings of five or more units, where exterior work is usually decided for the whole building rather than one unit at a time. Re-siding those is closer to a commercial job: one contract with the owner or association, work phased building by building so residents keep parking and entrances, and one color and profile across the whole complex. The written estimate should price each building separately so the owner or board can phase the work over several budget years if needed.",
+        "Our [commercial siding](/services/commercial-siding) page covers the scheduling, staging and documentation larger multi-unit work needs. The permit comes from Boxborough's building department under 780 CMR, and the contractor must hold a state Home Improvement Contractor registration, as Alfa Construction does (HIC #192348)."
+      ]
+    },
+    {
+      "heading": "Electric heat and the Littleton light department",
+      "paragraphs": [
+        "Electric heat warms 31% of occupied Boxborough homes, and oil another 40%. Power comes from the Littleton Electric Light and Water Department, a municipal utility, so ask it directly about any efficiency incentives before counting on one. In either case, air sealing the sheathing and adding [insulated siding](/services/insulated-siding) during a re-side is the simplest moment to cut heat loss through the walls. Boxborough adopted the stretch energy code in July 2020, which applies mainly to additions and new construction.",
+        "For the handful of older houses around the Boxborough Old Town Center, on the National Register, the trim and narrow clapboard deserve to be kept. Alfa Construction Inc is 29 miles away in Bellingham and also covers [Acton](/massachusetts/acton) and [Stow](/massachusetts/stow)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Boxborough Colonial still has its original 1990s vinyl. Is it time to replace it?",
+      "a": "Look for fading, waving panels, loose trim at windows and any soft sheathing under window corners. If the vinyl is only faded, it can wait. If water is getting behind it, replace it and fix the flashing at the same time."
+    },
+    {
+      "q": "Why does the north side of our house turn green every year?",
+      "a": "Shade and slow drying let mildew and algae grow. Washing removes it for a while. Longer term, more airflow, siding kept clear of soil and mulch, and a factory-finished material slow it down."
+    },
+    {
+      "q": "How is a Boxborough complex of several multi-unit buildings re-sided?",
+      "a": "With one contract, one product and color for the whole complex, and a phased schedule by building. Pricing each building separately in the estimate lets the owner or board spread the work out over time."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25034, B25035, B25024, B25040); MassGIS utility layers; Mass. DOER; MACRIS; 780 CMR",
+  "derived": {}
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Burlington, MA siding: 55% of homes date from the 1950s to 1970s, mostly ranches and split-levels. Where those houses leak and what a full re-side should fix.",
+  "answer": "Most Burlington houses are postwar ranches, split-levels and Colonials: 55% of the town's homes were built in the 1950s, 1960s and 1970s, and the typical year built is 1972. Siding on houses of that age is often a second or third layer, so the useful question is what condition the sheathing and window flashing are in underneath.",
+  "sections": [
+    {
+      "heading": "Postwar ranches and split-levels",
+      "paragraphs": [
+        "The Census puts 23% of Burlington homes in the 1950s, 17% in the 1960s and 15% in the 1970s, the same era in which the Burlington Mall opened beside Route 128 in 1968. Houses from that period were often built with wood clapboard or shingles, later covered with aluminum or early vinyl. When a contractor strips those layers, it is common to find original wood siding still nailed on, felt paper that has dried out, and window openings with no flashing at all.",
+        "A full tear-off down to the sheathing costs more labor than siding over the old layer, but it is the only way to find rot, flash windows properly and keep the new siding flat and the trim depth correct. [Insulated vinyl siding](/services/insulated-siding) is a strong fit on these houses: the foam backing straightens wavy older walls, and it adds a continuous layer over the studs that the original builders did not include."
+      ]
+    },
+    {
+      "heading": "Where a split-level lets water in",
+      "paragraphs": [
+        "Split-levels have more roof-to-wall intersections than a simple box. The lower roof over the garage or family room usually runs into the wall of the upper level, and that joint is where water most often ends up behind the siding. Kick-out flashing at the bottom of each roof edge, step flashing tucked under the weather barrier, and siding held above the shingles rather than buried in them should all be on the scope of work.",
+        "The other weak point is the band between levels, where the upper floor cantilevers over the foundation wall. Look for rotten rim joists and sill plates there before new siding goes on, and ask that the band and garage door trim be wrapped and sealed so they shed water instead of channeling it inward. Design wind for Burlington in 780 CMR is 118 mph, so fasteners at these joints also need to follow the high-wind schedule."
+      ]
+    },
+    {
+      "heading": "The few antique houses left",
+      "paragraphs": [
+        "Only 6% of Burlington's homes predate 1940, and the state inventory lists 98 historic buildings, with the oldest dated 1640 and Greek Revival the most recorded style. The inventory also marks 5 buildings as altered beyond recognition. Re-siding that strips corner boards, cornices and window trim is one of the quickest ways a house ends up in that category. On one of these older homes, keep the trim profile and choose [clapboard siding](/services/clapboard-siding) with a narrow exposure. Painted surfaces from before 1978 must be handled with lead-safe methods."
+      ]
+    },
+    {
+      "heading": "Condos, apartments and buildings near Route 128",
+      "paragraphs": [
+        "Burlington has 2,331 homes in buildings with five or more units, plus office and retail buildings along the highway corridor. Those jobs usually need a phased schedule, coordination with a condo board or property manager, and attention to fire-rated assemblies. The [commercial siding](/services/commercial-siding) page covers that work. Neighboring [Woburn](/massachusetts/woburn) and [Lexington](/massachusetts/lexington) are in the same service area."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can new vinyl go over the old aluminum siding on our Burlington ranch?",
+      "a": "It is possible, but it hides problems. Removing the old layers lets the installer check for rot, flash the windows and keep the trim from looking sunk. On a house built around 1972, that inspection is usually worth doing."
+    },
+    {
+      "q": "Why does the wall below our split-level roofline get stained?",
+      "a": "Water from the lower roof is likely running down behind the siding at the roof-to-wall joint. A kick-out flashing and correct step flashing usually solve it once the siding is opened."
+    },
+    {
+      "q": "Do Burlington condo associations need anything special for a re-side?",
+      "a": "Usually a written scope approved by the board, a work schedule per building and a permit from the building department. Alfa Construction is a registered Home Improvement Contractor, HIC #192348."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035, B25024); MACRIS via MassGIS; 780 CMR 10th ed. Table 301.2(2)",
+  "derived": {"55": "23 + 17 + 15 (1950s, 1960s, 1970s)"}
+}

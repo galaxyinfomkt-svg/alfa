@@ -1,0 +1,44 @@
+{
+  "meta": "Lynn, MA siding for triple-deckers and Victorian multi-families 2 miles from the ocean: salt air, a 119 mph design wind and stacked porches.",
+  "answer": "Lynn has 12,326 homes in two-, three- and four-family buildings, a third of its housing, and the city lies 2 miles from open water with a 119 mph design wind in the state code. Only 48% of homes are owner-occupied, so a large share of re-sides here happen on rented triple-deckers and Victorian multi-families that take salt air every day.",
+  "sections": [
+    {
+      "heading": "Triple-deckers in a shore city",
+      "paragraphs": [
+        "A Lynn triple-decker is a tall, narrow box with stacked porches on the front and often on the back, and every elevation is three floors of siding plus a gable. The job is as much about access as material: staging or a lift on a tight lot, protecting the neighbor's driveway, and working around porch roofs, ceilings and railings that are themselves due for repair. Tenants stay in place, so an owner should ask for a sequence by elevation and a plan for keeping exits and stairs open.",
+        "Owners here mostly choose between [James Hardie fiber cement](/services/hardie-plank-siding) and a heavy-gauge [vinyl](/services/vinyl-siding). Fiber cement holds paint and shrugs off the bumps a rental takes. Good vinyl costs less and needs no painting. Within a mile or so of the water, fasteners matter: use the stainless or hot-dipped galvanized nails the manufacturer calls for in coastal exposure, and avoid bare steel flashing that will rust through and stain the face."
+      ]
+    },
+    {
+      "heading": "Salt, wind and a short frost season",
+      "paragraphs": [
+        "Lynn's winters are mild for Massachusetts, with about 96 frost nights and 1 night at or below zero in an average year. Wind is the harder load. On a three-story wall, a vinyl panel that is nailed too tight or too loose, or one with a thin nail hem, is the first to peel off in a nor'easter. Ask what wind rating the panel carries and how the top course is locked under the soffit, where uplift is strongest.",
+        "Salt spray dries on the cladding and draws moisture, and shaded north walls grow mildew. A rainscreen gap behind fiber cement or wood lets the back of the boards dry, and cellular PVC for sills, casings and corner boards removes the trim pieces most likely to rot. Electric heat serves 22% of occupied homes, much of it in older units, so [insulated siding](/services/insulated-siding) and sealed rim joists can make a real difference to a tenant's bill."
+      ]
+    },
+    {
+      "heading": "Queen Anne, Italianate and Second Empire blocks",
+      "paragraphs": [
+        "The state inventory lists 1,237 buildings in Lynn, 664 of them from the 1800s, and 46% of all homes predate 1940. Colonial Revival leads the count with 205, followed by Queen Anne, Italianate, Craftsman, Greek Revival and Second Empire. The Diamond, Lynn Common, Munroe Street and Central Square districts are on the National Register.",
+        "Each style changes the siding plan. Second Empire houses have mansard sidewalls and dormers that need their own flashing where shingles meet siding. Queen Anne gables often carry fish-scale or patterned shingles worth keeping or remaking. Italianate brackets and wide frieze boards should be repaired, not boxed in. Any of these built before 1978 needs lead-safe containment once painted wood is disturbed.",
+        "Lynn is 38 miles from Alfa Construction's Bellingham office. We also work in [Salem](/massachusetts/salem), Saugus and Swampscott."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Lynn three-family be re-sided while tenants live there?",
+      "a": "Yes, with planning. Work one elevation at a time, keep porches and stairs usable, and give tenants notice of the days when staging blocks a door or window."
+    },
+    {
+      "q": "Is vinyl strong enough for an ocean-facing wall in Lynn?",
+      "a": "A heavy panel with a reinforced nail hem, installed with correct nailing, handles it. Ask for the panel's wind rating and check that the top course is secured under the soffit, where wind pulls hardest."
+    },
+    {
+      "q": "Our Lynn Victorian has fish-scale shingles in the gable. Do they have to go?",
+      "a": "No. Sound shingles can be repaired and painted, and damaged ones can be remade in cedar or matched in fiber cement. Keeping them preserves the detail that sets the house apart."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25024, B25003, B25040); NOAA 1991-2020; 780 CMR 10th ed. Table 301.2(2); MACRIS via MassGIS",
+  "derived": {"12326": "5873 two-unit + 6453 three/four-unit"}
+}

@@ -1,0 +1,50 @@
+{
+  "meta": "Watertown, MA siding: about 35% of homes sit in two-unit buildings. Stacked porches, shared decisions, old clapboard and the Arsenal-era streets.",
+  "answer": "Watertown is a two-family town: the Census counts 5,969 of its 17,206 homes in two-unit buildings, about 35%, and 43% of all homes are in buildings with two to four units. Most were built before 1960, so a Watertown re-side usually means a tall wall stacked with porches, two households to coordinate, and clapboard trim worth keeping.",
+  "sections": [
+    {
+      "heading": "Two-story walls and stacked porches",
+      "paragraphs": [
+        "A typical Watertown two-family carries a porch on each floor at the front, sometimes at the back as well, with a bay or a side entry between. Every porch roof, ceiling and ledger touches the wall, and each of those lines is where water gets in on an older building. When the old siding comes off, the porch roofs should be flashed with step and counter flashing tied into the new weather barrier, and the ledger joints checked for rot before anything is covered again.",
+        "Staging is the other half of the job. Upper-floor walls on these houses run well above a single ladder reach, and the work around porch roofs is slow. A written estimate should say which walls get staging, how porches are protected, and whether railings or porch ceilings are part of the scope or excluded."
+      ]
+    },
+    {
+      "heading": "One building, two households",
+      "paragraphs": [
+        "Only 48% of Watertown homes are owner-occupied. That leaves a lot of buildings where one owner lives downstairs and rents the upper unit, or where two condominium owners share the walls and the bill. Either way, the people affected should agree on color, material and access days before staging goes up, because the crew will be working outside both units' windows.",
+        "For rental two-families, [insulated vinyl siding](/services/insulated-siding) is a frequent fit: the foam backer stiffens the panel on long walls and trims some heat loss, and the surface needs little care between tenants. Where owners want a painted wood look that holds up to bikes, grills and moving day, fiber cement lap is the usual alternative."
+      ]
+    },
+    {
+      "heading": "Watertown's older streets",
+      "paragraphs": [
+        "44% of Watertown homes date from before 1940. The state inventory holds 1,375 buildings, led by Colonial Revival, Queen Anne and Craftsman, and the oldest dates to 1642. The Watertown Historic District is a local district, so exterior changes there go through the town's historic commission before the building permit, while the Watertown Arsenal Historic District is on the National Register. The Army opened the Arsenal in 1816 and used it until 1995; its grounds now hold offices, housing and the Arsenal Yards shops.",
+        "On the Victorians and Colonials, the profile is the thing to protect. Measure the clapboard exposure, keep the corner boards and window casings at their original widths, and choose [clapboard siding](/services/clapboard-siding) that sits at the same reveal. Because nearly all of these walls carry old paint, the EPA lead rule applies whenever painted trim is cut or scraped."
+      ]
+    },
+    {
+      "heading": "Riverfront condos and newer construction",
+      "paragraphs": [
+        "Watertown's newer condominium buildings along the river need a different approach from the century-old two-families: fiber cement or vinyl over a fully taped weather barrier, often with a rainscreen gap. The town adopted the specialized energy code effective July 2023, so new buildings and big additions usually have continuous exterior insulation, which changes fastener length and trim depth. [James Hardie plank](/services/hardie-plank-siding) over furring strips is a common way to detail that wall.",
+        "Watertown is 25 miles from Alfa Construction's Bellingham office, and the same crew covers [Belmont](/massachusetts/belmont) and [Waltham](/massachusetts/waltham) next door."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We own the first floor of a Watertown two-family condo. Can we hire the siding contractor on our own?",
+      "a": "Check the master deed and talk to the upstairs owner first. Exterior walls are usually shared, so both owners typically sign off on the scope, the color and how the cost is split."
+    },
+    {
+      "q": "Do tenants have to leave while a Watertown two-family is re-sided?",
+      "a": "No, but they need notice. Expect noise, staging outside windows and some days without porch use. Give tenants the schedule, clear porches and window sills, and plan parking for the dumpster."
+    },
+    {
+      "q": "Our house is in the Watertown Historic District. Is vinyl allowed?",
+      "a": "That is up to the historic commission. Commissions tend to look at whether the profile, exposure and trim match the original. Ask before buying any material, and bring photos and a sample."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024, B25003); MACRIS via MassGIS; Mass. DOER; EPA RRP",
+  "derived": {"35": "5,969 two-unit homes / 17,206 homes"}
+}

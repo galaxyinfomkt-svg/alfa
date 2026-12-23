@@ -1,0 +1,48 @@
+{
+  "meta": "Woburn, MA siding: 841 buildings on the state historic inventory, Italianate and Queen Anne houses, 1950s Capes, and 3,289 homes in two- to four-unit buildings.",
+  "answer": "Woburn sits where I-93 meets Route 128, yet it keeps a large stock of 1800s houses: 841 buildings are on the Massachusetts historic inventory, led by Colonial Revival, Italianate and Queen Anne. Mixed in are postwar Capes and ranches, 19% of homes built in the 1950s alone, and 3,289 homes in two- to four-unit buildings, so the right siding depends heavily on which street the house is on.",
+  "sections": [
+    {
+      "heading": "Italianate brackets and window hoods",
+      "paragraphs": [
+        "Italianate is the second most recorded style in Woburn with 93 entries, and Queen Anne follows with 90. Of all 841 inventoried buildings, 492 date from the 1800s and the oldest to 1642. The Italianate houses are recognizable by wide eaves on carved brackets, tall narrow windows with hooded or pedimented caps, and corner boards built up like pilasters. That woodwork is the house; the clapboard between it is the background.",
+        "When these walls are re-sided, the siding should die into the trim, not cover it. The [clapboard siding](/services/clapboard-siding) profile should be narrow enough to look like the original, and the brackets and hoods should be repaired in wood or replaced with exact copies. Ask how the estimate handles the transition at each window cap, since that is where water collects. Lead paint is a near certainty on houses of this age, so removal has to follow EPA lead-safe practice."
+      ]
+    },
+    {
+      "heading": "Capes and ranches from the 1950s",
+      "paragraphs": [
+        "The 1950s produced 19% of Woburn's homes, the same share as everything built before 1940, and those Capes and small ranches now often carry their second layer of siding. Typical problems: gable-end dormers with poor flashing where the dormer cheek meets the roof, low eaves that let roof runoff splash the bottom courses, and old wood shingles under vinyl or aluminum that hold moisture against the sheathing.",
+        "Taking the old layers off is the safer path. Asbestos-cement shingles turn up on some houses from this era; if they are present, removal falls under MassDEP rules and should be handled before any new work. After that, [vinyl siding](/services/vinyl-siding) or fiber cement over a new weather barrier is the usual route, with the dormer cheeks step-flashed and the siding held clear of the roof surface."
+      ]
+    },
+    {
+      "heading": "Two-families with an owner upstairs",
+      "paragraphs": [
+        "Woburn counts 2,212 homes in two-unit buildings and 1,077 in three- and four-unit buildings, and 56% of all homes are owner-occupied. Many two-families are run by an owner who lives in one unit, which changes the priorities: a durable finish that will not need repainting, porches that stay usable during work and a clear schedule for tenants. Electric heat in 17% of occupied homes makes air sealing and insulated panels worth comparing on these buildings."
+      ]
+    },
+    {
+      "heading": "The Baldwin Homestead district and the canal",
+      "paragraphs": [
+        "Woburn has local historic districts around the Baldwin Homestead, and the Middlesex Canal is on the National Register. Properties inside a local district generally need commission approval for exterior changes before a building permit can be issued, so confirm the address before choosing materials. Outside those areas, Woburn is a standard building-department permit, and neighboring [Burlington](/massachusetts/burlington) and [Winchester](/massachusetts/winchester) follow similar steps."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can an Italianate house in Woburn be re-sided in fiber cement?",
+      "a": "Yes, if the exposure is narrow and the brackets, hoods and corner boards are kept or copied. Fiber cement holds paint well, but it should butt into the trim, never cover it."
+    },
+    {
+      "q": "We found old shingles under the vinyl on our 1950s Woburn Cape. What now?",
+      "a": "If they are cement shingles, have them tested. Asbestos-cement siding is removed under MassDEP rules before the new siding goes on. Wood shingles are simply stripped and the sheathing checked."
+    },
+    {
+      "q": "Is siding a Woburn two-family different from a single-family job?",
+      "a": "The materials are the same, but the work needs a plan for tenants, porch access and parking. Alfa Construction is a registered Home Improvement Contractor, HIC #192348, and provides written, itemized estimates."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25034, B25003, B25040); MACRIS via MassGIS",
+  "derived": {"3289": "2212 two-unit + 1077 three- and four-unit"}
+}

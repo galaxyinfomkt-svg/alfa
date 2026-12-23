@@ -1,0 +1,43 @@
+{
+  "meta": "Reading, MA siding: 51% of homes predate 1960, many postwar Capes may hide asbestos shingles, and RMLD supplies the power. What to check first.",
+  "answer": "Reading's median home was built in 1960 and 51% of its 9,951 homes are older than that, so most re-sides here are on postwar Capes, ranches and Colonials. Houses of that era often carry asbestos-cement shingles under a later layer, and the town also has three local historic districts and its own municipal light department.",
+  "sections": [
+    {
+      "heading": "Postwar Capes and what may be nailed to them",
+      "paragraphs": [
+        "The 1940s and 1950s alone account for 24% of Reading's homes, and the 1960s add 13% more. Builders of that period commonly sided with asbestos-cement shingles, the hard, brittle, slightly textured panels that later owners covered with aluminum or vinyl. Before a tear-off is priced, have a sample tested. MassDEP regulates how that material is removed, wrapped and disposed of under 310 CMR 7.15, and confirmation changes both the sequence and the paperwork of the job.",
+        "Some owners leave intact shingles in place and cover them. That decision affects how the new cladding is fastened, since nails go through the old layer into the studs, and how window and door trim are built out to meet the new face. Whichever route you take, the written estimate should name who handles notification, removal and disposal. On a compact Cape, a narrow reveal in [fiber cement lap siding](/services/hardie-plank-siding) or a thick [vinyl](/services/vinyl-siding) profile keeps the proportions right; wide boards make a small house look squat."
+      ]
+    },
+    {
+      "heading": "Two fuels and a town-owned light department",
+      "paragraphs": [
+        "Reading's occupied homes split almost evenly between gas at 43% and heating oil at 42%, with 10% on electric heat. Power comes from the Reading Municipal Light Department rather than a statewide utility, so any rebate tied to wall insulation runs through RMLD. Check what it offers before choosing between standard cladding and [insulated siding](/services/insulated-siding); on an electrically heated house the comparison is more direct.",
+        "The town is 11 miles from the coast, and 780 CMR lists a 118 mph design wind. Nor'easters drive rain sideways into lap joints and around window heads, so taped window flanges, head flashing tucked under the house wrap above it, and wrap lapped shingle-fashion from the bottom up do more to keep a wall dry than the face material does. Reading adopted the stretch energy code at the start of 2021."
+      ]
+    },
+    {
+      "heading": "Summer Avenue, West Street and Kemp Place",
+      "paragraphs": [
+        "Those are Reading's local historic districts, and the Reading Common and Woburn Street districts are listed on the National Register. Of 419 inventoried buildings, Greek Revival leads with 74, followed by Colonial Revival, Federal, Queen Anne and Craftsman. A Craftsman bungalow and a Queen Anne ask for very different trim work: exposed rafter tails and deep eave brackets on one, patterned shingles in the gables and layered window heads on the other. Copying those details in kind, instead of wrapping them in aluminum coil, is what keeps an older Reading house from looking flattened after new siding.",
+        "Nearly all of these houses predate 1978, so scraping or cutting their painted clapboards brings in the federal RRP rule and lead-safe containment. Reading is 37 miles from Alfa Construction's Bellingham office, and service extends to Wakefield, Stoneham and North Reading."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "There are gray, hard shingles under the vinyl on our Reading Cape. What are they?",
+      "a": "On a house from the 1940s or 1950s they are often asbestos-cement, but only a lab test confirms it. Test before the job is priced, because removal under state rules changes the scope."
+    },
+    {
+      "q": "Does RMLD have anything to do with the siding we choose?",
+      "a": "Not the material, but it decides which efficiency incentives exist for your house. Ask RMLD what it currently offers for wall insulation before comparing insulated and standard siding quotes."
+    },
+    {
+      "q": "Can a Craftsman house in Reading get fiber cement and still look original?",
+      "a": "Yes, if the trim gets the attention. Keep the roof brackets and rafter tails, pick a smooth board in a period reveal, and rebuild window casings at their old widths instead of narrowing them."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25034, B25035, B25040); MACRIS via MassGIS; 780 CMR 10th ed.; MassDEP 310 CMR 7.15; Mass. DOER",
+  "derived": {"24": "9 (1940s) + 15 (1950s)"}
+}

@@ -1,0 +1,44 @@
+{
+  "meta": "Groton, MA siding: 44% of homes date from the 1980s and 1990s, ground snow load is 60 psf, and four local historic districts cover older houses.",
+  "answer": "Groton's housing peaked late: 27% of its 3,818 homes were built in the 1990s and another 17% in the 1980s, so a large share of the town is still wearing its first siding. The state code gives Groton a 60 psf ground snow load, and 591 buildings appear on the state historic inventory, the oldest dated 1660.",
+  "sections": [
+    {
+      "heading": "Late-century Colonials on their original cladding",
+      "paragraphs": [
+        "A Groton Colonial or contemporary from those two decades usually came with builder-grade vinyl or painted wood clapboard nailed over sheathing, often with felt paper or an early house wrap behind it. Age shows up in the same places on house after house: panels that have pulled off the nail hem, faded and chalky faces on the south and west walls, and soft plywood below windows whose only defense was a bead of caulk.",
+        "When a house like that is re-sided, open the wall down to the sheathing instead of covering the old layer. That is the one chance to replace rotted plywood or OSB, run a continuous water-resistive barrier, and re-flash each window with a sill pan and taped flanges. [James Hardie lap siding](/services/hardie-plank-siding) is a frequent upgrade on these homes because it holds paint far longer than the original pine and stays flat in summer sun. [Vinyl siding](/services/vinyl-siding) is still a reasonable answer when cost leads the decision. Our [full re-side with new windows](/projects/siding-window-installation-massachusetts) shows why it pays to replace windows in the same job when they are near the end of their life."
+      ]
+    },
+    {
+      "heading": "Cedar on Groton's antique houses",
+      "paragraphs": [
+        "The older stock is a smaller part of town but it matters. MACRIS lists 66 Groton buildings dated before 1800 and 304 from the 1800s, and the styles counted most are Victorian Eclectic, Federal and Greek Revival. Groton has four local historic districts, three numbered town districts plus the Groton Inn, so a re-side on a house inside one of them should start with a question to the town about what the commission reviews.",
+        "Antique Colonials and estate homes here are often re-sided in cedar shingles or cedar clapboard. [Cedar shake siding](/services/cedar-shake-siding) on an old frame should sit over a drainage mat or furring strips so the back of each shingle dries after rain instead of cupping. Corner boards, casings and the cornice carry most of the period character, and an estimate should state whether those are copied in kind or swapped for stock profiles. Painted trim on a house built before 1978 has to be handled under the EPA's lead-safe renovation rule, which sets how dust is contained and cleaned."
+      ]
+    },
+    {
+      "heading": "Sixty pounds of snow, oil heat and a long frost season",
+      "paragraphs": [
+        "780 CMR assigns Groton a 60 psf ground snow load and a 116 mph design wind. Snow that slides off a roof piles against the lowest courses and sits there for weeks, so the first row of siding needs clearance above grade and above any lower roof, and a kick-out flashing must be in place wherever a roof edge ends against a sidewall. The town averages 144 frost nights and 31 days that stay below freezing, which makes vinyl brittle on install days and slows caulk and paint cures on fiber cement late in the season.",
+        "Heating oil warms 53% of occupied Groton homes and bottled gas another 10%. When fuel is bought by the gallon, air leaking through a wall shows up on every delivery, so [insulated siding](/services/insulated-siding) or a layer of rigid foam under the new cladding is worth a separate line in the quote. Groton moved to the stretch energy code in 2019; ask the building department whether your scope triggers any insulation requirement.",
+        "Groton is 37 miles from Alfa Construction's office at 34 Pearl Street in Bellingham, and Westford, Ayer and Shirley border the town."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our 1990s Groton Colonial still has its original vinyl. Should it be stripped before new siding?",
+      "a": "For a lasting job, yes. Taking it off exposes the sheathing and window flashing, which is where the hidden damage on houses of that age tends to be. Installing over old vinyl buries those problems and thickens every trim line."
+    },
+    {
+      "q": "For an antique house in a Groton historic district, is cedar or fiber cement the better fit?",
+      "a": "Cedar matches original work and can be stained or left to weather; fiber cement holds paint longer. Check with the town before ordering, since a district may expect an in-kind replacement on walls visible from the street."
+    },
+    {
+      "q": "Does Groton's snow load change how siding is installed?",
+      "a": "Mostly at the bottom of the wall and at roof-to-wall joints. Keep the lowest course clear of grade and lower roofs, flash every spot where a roof edge meets a wall, and seal cut ends so meltwater cannot wick in."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25034, B25040); MACRIS via MassGIS; NOAA 1991-2020; 780 CMR 10th ed. Table 301.2(2); Mass. DOER",
+  "derived": {"44": "17 (1980s) + 27 (1990s)"}
+}

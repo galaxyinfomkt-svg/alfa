@@ -1,0 +1,51 @@
+{
+  "meta": "Lancaster, MA siding: 105 inventoried buildings predate 1800, Federal is the leading style, and 2000s subdivisions now need new cladding too.",
+  "answer": "Lancaster's historic record runs unusually early: 105 of the 516 on the state's historic inventory are dated before 1800, and Federal is the most recorded style. A siding contractor in Lancaster works between two kinds of house, the early clapboard homes near the common with narrow board exposure, and the homes built in the 2000s, 19% of the town's housing, whose original vinyl is starting to show its age.",
+  "sections": [
+    {
+      "heading": "Narrow clapboard on Federal and Colonial houses",
+      "paragraphs": [
+        "Early Lancaster houses were clad in hand-split or sawn clapboard laid with a tight reveal, much narrower than the wide boards sold for modern homes. Some carry a graduated exposure, slightly smaller near the sill and wider toward the eaves, which a careful re-side reproduces course by course. Measuring the original reveal is the first step, and the place to do it is a protected wall, behind a shutter or under a porch roof, where the boards have not shrunk or been patched.",
+        "Federal houses read through their thin details: slim corner boards, a molded cornice, flat window casings that stand proud of the siding, and sometimes a fanlight over the door. New [clapboard siding](/services/clapboard-siding), in cedar or in a fiber cement board with a matching profile, should butt against that trim rather than swallowing it. If casings end up flush with or behind the new face, water sits on the head trim and the facade looks flattened."
+      ]
+    },
+    {
+      "heading": "What may be hiding under the last re-side",
+      "paragraphs": [
+        "Many older Lancaster homes have been re-sided at least once. Mid-century jobs often used gray or white asbestos-cement shingles, and those sometimes remain under later vinyl or aluminum. Removing them falls under MassDEP's 310 CMR 7.15 rules, which set out how the material is wetted, kept whole and hauled away, so a written estimate should say whether shingles were found and how they will be handled.",
+        "Paint is the other concern. The inventory dates 400 Lancaster buildings to before 1900, long before 1978, and work on houses that old means lead-safe containment and cleanup whenever painted clapboard or trim is cut or scraped. Those two districts, along with the Shirley Shaker Village and the Lancaster Industrial School for Girls, are on the National Register. Lancaster has no local historic district on the state list, so National Register status alone usually leaves material choices to the owner."
+      ]
+    },
+    {
+      "heading": "The 2000s subdivisions: builder vinyl reaching its limits",
+      "paragraphs": [
+        "Nearly one Lancaster home in five was built in the 2000s. Many went up with thin builder-grade vinyl, and typical complaints now include fading on south and west walls, panels rattling loose at the J-channel around windows, and seams that open in cold weather. Before replacing the panels, check the house wrap and window flashing beneath them: houses of that decade were sometimes wrapped without taped seams, and the windows set without a sill pan.",
+        "A thicker [vinyl siding](/services/vinyl-siding) panel with a foam backer stiffens the wall and resists wind better than the original. Engineered wood suits owners who want a painted lap look on a newer house at less weight than fiber cement. Vinyl moves with temperature, and Lancaster averages about 137 frost nights and 29 days a year that never get above freezing, so each panel is nailed loosely in the center of the slot with a gap left at every end."
+      ]
+    },
+    {
+      "heading": "Oil heat and a drafty wall",
+      "paragraphs": [
+        "Fuel oil heats 59% of occupied Lancaster homes, and bottled gas another 16%. With oil, air leaking through old sheathing turns directly into fuel deliveries. Re-siding is the one time the exterior wall is fully exposed, so it is the moment to seal sheathing gaps, tape the wrap and add an insulated panel where it makes sense. Alfa Construction Inc is 28 miles away in Bellingham and also covers [Sterling](/massachusetts/sterling) and [Clinton](/massachusetts/clinton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can new siding match the narrow clapboard on our Lancaster Federal house?",
+      "a": "Yes. Cedar clapboard can be laid at any reveal, and fiber cement can be installed at a reduced exposure within the manufacturer's limits. Measure the original reveal on a sheltered wall and write it into the estimate so it is not left to the crew on the day."
+    },
+    {
+      "q": "We found gray cement shingles under our old vinyl. What happens next?",
+      "a": "They are likely asbestos-cement and must be removed under MassDEP rules, which require notification and wet, careful removal. Price that step separately and confirm who handles disposal before tear-off begins."
+    },
+    {
+      "q": "Does the Center Village Historic District limit what siding we can use?",
+      "a": "National Register listing on its own generally does not restrict a private owner's materials. It does make the house's original details worth keeping, and it can matter if any state or federal money is involved in the project."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; Census ACS 2020-2024 (B25034, B25040); NOAA 1991-2020; MassDEP 310 CMR 7.15",
+  "derived": {
+    "400": "105 dated before 1800 + 295 dated in the 1800s"
+  }
+}

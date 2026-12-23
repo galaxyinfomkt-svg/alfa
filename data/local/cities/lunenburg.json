@@ -1,0 +1,49 @@
+{
+  "meta": "Lunenburg, MA siding at 570 feet: 34 days below freezing, a quarter of homes built since 2000, and 351 wood-heated houses with chimneys on the wall.",
+  "answer": "At 570 feet, Lunenburg averages 34 days a year that stay below freezing and carries a 60 psf ground snow load in the state code. A quarter of its homes were built between 2000 and 2019, many in newer subdivisions, and 351 households heat mainly with wood, which puts chimneys and stovepipes on a lot of siding walls.",
+  "sections": [
+    {
+      "heading": "Subdivision homes from the 2000s and 2010s",
+      "paragraphs": [
+        "These houses are young enough that the wall behind the cladding is often sound, but the builder-grade vinyl of that period tends to fail early in visible ways: thin panels that ripple on a sunny elevation, J-channel above windows that holds water instead of shedding it, and a starter strip set out of level so every course above it drifts. Repair calls on these homes typically follow a windstorm that peels a run of panels off a gable.",
+        "A newer house does not always need a full tear-off. A careful contractor will pull a few courses and say whether the trouble is the siding or the wall underneath. If the house wrap and window flashing are intact, replacing one damaged elevation may be enough. If the owner wants a new look, [board-and-batten siding](/services/board-and-batten-siding) on the gables or a porch wall fits Lunenburg's rural lots and pairs well with lap siding on the main walls, as in our [board and batten on new construction](/projects/board-batten-siding-new-construction-ma)."
+      ]
+    },
+    {
+      "heading": "Where a chimney or stovepipe meets the wall",
+      "paragraphs": [
+        "Wood is the main heat in 7% of Lunenburg homes and oil in 51%. Both mean exterior chimneys, and wood heat often adds a metal stovepipe through a sidewall. Where siding dies into a brick chimney, it needs step flashing behind the courses and counterflashing cut into the mortar joints; a bead of caulk alone will open up after one winter. Where a pipe passes through, the cladding should stop at a listed thimble or mounting block with the clearance the pipe maker specifies.",
+        "Vinyl that runs too close to a hot flue or a stove's exhaust can sag and discolor. An estimate for a wood-heated house should show what material goes around each penetration and how the flashing is detailed there."
+      ]
+    },
+    {
+      "heading": "Building for a hill-town winter",
+      "paragraphs": [
+        "Lunenburg sees 138 frost nights in an average year, with a range from 118 to 163, and about 6 nights at or below zero. Below freezing, vinyl cracks if it is bent or dropped, so material is kept in a heated space and cut with care. Expansion is the other half of the problem: a panel hung tight in January will bow once summer arrives, which is why nails are left slightly proud in the slots and ends are gapped for the day's temperature. Fiber cement is less fussy in the cold, though its caulks and primers have temperature limits.",
+        "With 60 psf of design ground snow, drifts against the north and east walls stay for weeks. Keep the bottom course several inches above grade and above any deck or lower roof, and seal or prime every cut end near the ground."
+      ]
+    },
+    {
+      "heading": "The older center and the Lunenburg Historic District",
+      "paragraphs": [
+        "Older houses are a minority here: 12% of homes predate 1940. The state inventory lists 133 Lunenburg buildings, the oldest dated 1724, with Greek Revival the leading style, and the Lunenburg Historic District is on the National Register. On those houses a [clapboard](/services/clapboard-siding) re-side should hold the original exposure and corner board widths, and painted surfaces from before 1978 need lead-safe handling. Lunenburg is 38 miles from Bellingham, and neighboring [Fitchburg](/massachusetts/fitchburg) is on the same route."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "One side of our 2010s Lunenburg house has wavy vinyl. Is it the siding or the installation?",
+      "a": "Usually the installation. Panels nailed tight or butted without room to move bow in summer heat. Pulling a few courses shows the nailing and the wall behind before you decide between repair and a full replacement."
+    },
+    {
+      "q": "What siding can go next to a wood stove pipe?",
+      "a": "Start with the clearances in the stove and pipe instructions. Around the penetration use a rated mounting block or a noncombustible panel, and keep vinyl away from any surface that gets hot."
+    },
+    {
+      "q": "Can we mix board-and-batten and lap siding on a Lunenburg Cape?",
+      "a": "Yes. A common layout is lap siding on the eaves walls and vertical board-and-batten in the gables, split by a horizontal trim band. Keep the colors close so the change reads as intentional."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25034, B25040); NOAA 1991-2020; 780 CMR 10th ed. Table 301.2(2); MACRIS via MassGIS",
+  "derived": {"25": "11 (2000s) + 14 (2010s)"}
+}

@@ -1,0 +1,44 @@
+{
+  "meta": "Littleton, MA siding: antique clapboard near the common, plus 36% of homes built 1990 to 2019. What each needs, and what to ask before a re-side.",
+  "answer": "Littleton has two housing stocks that need different siding work: 16% of its homes predate 1940, many of them Federal and Greek Revival houses near the common, while 36% went up between 1990 and 2019. The old houses usually call for a clapboard profile kept true to the trim, and the newer ones are reaching the age when their first vinyl or primed wood starts to fail.",
+  "sections": [
+    {
+      "heading": "Old clapboard around the common",
+      "paragraphs": [
+        "The Massachusetts Historical Commission lists 353 Littleton buildings, with the oldest dated 1676. Colonial Revival, Victorian Eclectic, Greek Revival and Federal are the styles recorded most often, and 43 of the inventoried buildings date from before 1800. On houses like these the siding is only half of the facade. Corner boards, frieze boards under the eaves, window casings and the water table at the bottom all set the proportions, and a re-side that thickens or narrows them changes how the house reads from the street.",
+        "Most owners near the common want to keep the white clapboard look. Two materials do that well. Painted cedar clapboard is the traditional choice and can be cut to match an existing narrow exposure. [Fiber cement clapboard](/services/clapboard-siding) holds paint longer and does not swell, though it comes in fixed exposures, so the installer has to check whether the stock reveal lines up with the window heads and sills before ordering. Where the original trim is sound, it is worth keeping and repairing instead of wrapping it in coil stock.",
+        "Any painted surface on a pre-1978 house should be treated as possible lead paint, so scraping, cutting and demolition need containment and cleanup to EPA lead-safe rules."
+      ]
+    },
+    {
+      "heading": "Subdivision homes from the 1990s and 2000s",
+      "paragraphs": [
+        "The Census puts 11% of Littleton homes in the 1990s, 13% in the 2000s and 12% in the 2010s. The first group is now old enough that original builder-grade vinyl has faded unevenly, south walls show chalking and some panels have cracked from impacts in cold weather. Primed wood or hardboard siding from that era often fails first at the bottom courses and around trim, where water sits.",
+        "Before choosing a replacement, find out what is under the old siding. Many houses from those years were wrapped in a felt or early house wrap that was cut loosely around windows. A full re-side is the moment to strip down to sheathing, repair soft spots, install a continuous weather barrier and flash every window with tape lapped shingle-style, top piece over side pieces over sill pan. [Vinyl siding](/services/vinyl-siding) or James Hardie plank both suit these Colonials and contemporaries; the choice usually comes down to maintenance and how much the owner wants a painted finish."
+      ]
+    },
+    {
+      "heading": "What the town's utility and climate mean for the wall",
+      "paragraphs": [
+        "Littleton is one of the Massachusetts towns with its own municipal light plant, the Littleton Electric Light & Water Department, and it adopted the stretch energy code in 2016. Electric heat covers 10% of occupied homes and oil 31%, with propane at 12%. When a wall is opened, ask whether adding rigid foam or insulated siding makes sense, and check that window and door trim are extended to suit any extra thickness.",
+        "The town averages 139 frost nights a year and about 48 inches of precipitation. Water that gets behind cladding and then freezes is what pushes nails loose and splits wood trim, so kick-out flashing at roof-to-wall joints and a clear gap above the roof line matter more than the siding brand."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can fiber cement match the narrow clapboard on an older Littleton house?",
+      "a": "Often, but not always. Fiber cement lap comes in set widths, so compare the stock exposure with the existing courses and the window trim. When the old reveal is unusually narrow, cedar clapboard cut to size may be the closer match."
+    },
+    {
+      "q": "Our Littleton Colonial was built in the late 1990s. Is the original vinyl due for replacement?",
+      "a": "Check for faded or cracked panels, loose sections after wind, and staining under windows. Those signs, plus any soft sheathing, point to a full re-side with new weather barrier rather than patching."
+    },
+    {
+      "q": "Does a re-side in Littleton need a building permit?",
+      "a": "Yes, residential re-siding is permitted through the Littleton building department, and the contractor should carry a Massachusetts Home Improvement Contractor registration. Alfa Construction works under HIC #192348."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25040); MACRIS via MassGIS; NOAA 1991-2020; MassGIS utilities; DOER code list",
+  "derived": {"36": "11 + 13 + 12 (1990s, 2000s, 2010s)"}
+}

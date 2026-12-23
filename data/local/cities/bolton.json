@@ -1,0 +1,49 @@
+{
+  "meta": "Bolton, MA siding: natural cedar on custom homes built since 1990, rainscreen detailing, antique Capes and Federal houses near Bolton Center.",
+  "answer": "Bolton is a town of owner-occupied houses: 92% of homes are single-family, 95% are owner-occupied, and about 47% were built in the 1990s, 2000s or 2010s, many of them custom homes on scenic lots. Natural cedar is a common siding here, so the core question on a Bolton job is how to make cedar, or a cedar look, last on walls exposed to open weather.",
+  "sections": [
+    {
+      "heading": "Cedar that dries between storms",
+      "paragraphs": [
+        "Cedar usually fails where water stays trapped behind it. Bolton gets around 48 inches of precipitation a year and about 132 frost nights, so a board that stays wet on its back side will cup, split at the nails and lose its finish early. The fix is a ventilated rainscreen: vertical furring strips over the weather barrier create a gap behind the boards, with insect screen at the top and bottom so air moves and water drains.",
+        "Several details decide how long [cedar siding](/services/cedar-shake-siding) holds up. Every board should be primed or stained on all sides, including fresh-cut ends, before it goes up. Fasteners should be stainless steel so tannins in the wood do not react and streak. Boards need a small gap at trim and at butt joints, which are then flashed rather than packed with caulk. And the lowest course should sit well clear of soil and mulch beds.",
+        "Finish is a choice to make early. Bleaching oil or a clear finish lets the wood weather to silver; solid or semi-transparent stain holds a color but needs recoating on a cycle. The south and west walls on an open lot will need attention sooner than a shaded north wall."
+      ]
+    },
+    {
+      "heading": "Antique Capes and the Federal-era center",
+      "paragraphs": [
+        "Bolton's older houses are fewer but significant. The state inventory lists 584 buildings, 53 of them dated before 1800 and the oldest from 1700. Federal is the most recorded style, followed by Greek Revival and Cape, and the Bolton Center, East End and Pan historic districts are on the National Register. The inventory shows no local historic district in town, so the usual approval is the building permit, though owners should still check with the building department.",
+        "On an antique Cape the clapboard exposure is often narrow and the trim simple and flat, with a plain corner board and a small cornice. Replacing it with a wide modern lap changes the house. Cedar clapboard at the original reveal is the traditional answer, and since these houses carry generations of paint, lead-safe work practices apply whenever old trim is scraped or removed."
+      ]
+    },
+    {
+      "heading": "When engineered wood is the better fit",
+      "paragraphs": [
+        "Some Bolton owners want the warmth of wood without the stain schedule. [Engineered wood siding](/services/engineered-wood-siding) comes factory-primed or prefinished, cuts with ordinary tools, and is lighter than fiber cement, which helps on tall gable walls of newer contemporaries. It still needs proper clearance from grade and roof lines, and its cut edges must be sealed. Board and batten in engineered wood also suits barns and outbuildings on farm properties."
+      ]
+    },
+    {
+      "heading": "Distance, heat and what to ask",
+      "paragraphs": [
+        "Bolton is 26 miles from Alfa Construction's Bellingham office, next to [Clinton](/massachusetts/clinton) and [Stow](/massachusetts/stow). With oil heating 65% of occupied homes and propane another 16%, ask the estimate to cover air sealing around penetrations when the old siding is off. The estimate itself is free, written and itemized."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do we really need a rainscreen behind new cedar on our Bolton house?",
+      "a": "It is strongly worth it on cedar. The gap lets the back of each board dry, which keeps finishes on longer and reduces cupping and splitting. It adds furring, screen and trim adjustments, so ask to see it priced as its own line."
+    },
+    {
+      "q": "Our Bolton contemporary has cedar that has turned black in spots. Is it rotten?",
+      "a": "Not always. Dark streaks are often mildew or tannin staining on the surface. Probe the boards near the bottom and around windows; soft wood there means rot and usually a wet wall behind it."
+    },
+    {
+      "q": "Is there a local historic commission review for antique houses in Bolton?",
+      "a": "The state inventory lists National Register districts in Bolton but no local historic district. National Register status alone usually does not add a review for private work, but confirm with the town before starting."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024, B25003, B25040); MACRIS via MassGIS; NOAA 1991-2020; EPA RRP",
+  "derived": {"47": "18 (1990s) + 15 (2000s) + 14 (2010s)"}
+}

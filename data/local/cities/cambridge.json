@@ -1,0 +1,50 @@
+{
+  "meta": "Cambridge, MA siding: 47% of homes predate 1940, only 10% are single-family, and historic and conservation districts review many exteriors.",
+  "answer": "Re-siding in Cambridge starts with paperwork more often than with a ladder: the city has local historic districts and landmarks plus neighborhood conservation districts such as Mid-Cambridge and Avon Hill. The housing itself is old and dense, with 47% of homes built before 1940 and just 10% in single-family detached houses, so most jobs are two- and three-family buildings on tight lots with layers of painted wood underneath.",
+  "sections": [
+    {
+      "heading": "First question: is the address in a district?",
+      "paragraphs": [
+        "The state list of local historic districts in Cambridge includes Old Cambridge, the Cambridge Common, Berkeley Street, Follen Street, Fort Washington and the areas around Harvard Yard, among others. On top of those, conservation districts cover whole neighborhoods. Inside any of them, changes to exterior walls go through the Cambridge Historical Commission, and swapping wood for a synthetic material on a street-facing wall draws the closest attention.",
+        "Before an estimate is final, the commission will want to see the product, the board exposure, and how corners, windows and the cornice will be finished. Rules differ from one district to the next, so it pays to settle the material on paper first. Outside the districts, the building permit is still required, and it should be pulled by a registered Home Improvement Contractor (HIC #192348)."
+      ]
+    },
+    {
+      "heading": "Two-families, triple-deckers and a few feet of side yard",
+      "paragraphs": [
+        "Cambridge has 6,590 homes in two-unit buildings and 9,347 in three- and four-unit buildings, together 29% of its housing, and only a third of homes are owner-occupied. Side yards are often narrow enough that staging for one wall has to stand on the neighbor's driveway. A written access agreement with the abutter, set up before the job starts, avoids a stalled crew halfway up a wall.",
+        "Walls very close to a lot line can also carry fire-separation requirements under the building code, which affects the cladding, the soffit venting and the treatment of any openings on that side. Fiber cement is noncombustible and often the simpler answer on a tight side wall; [Hardie plank siding](/services/hardie-plank-siding) with a painted finish also looks right on a Victorian two-family. Its cutting creates silica dust, so on a small lot the saw needs dust collection and the cut station has to be set away from open windows next door."
+      ]
+    },
+    {
+      "heading": "Mansards, patterned shingles and Greek Revival fronts",
+      "paragraphs": [
+        "Of the 1,325 Cambridge buildings on the state inventory, Colonial Revival leads with 257, followed by Greek Revival at 152, Queen Anne at 123 and Second Empire at 122. Second Empire houses carry a mansard roof, often slate, with dormers punched through it. Where the wall siding meets the mansard at the cornice, the flashing has to tuck under the lowest course of slate, and that joint deserves as much care as the walls below.",
+        "Queen Anne houses mix materials on purpose: lap siding on the lower floors and fish-scale or diamond shingles in the gables. Keep that change of texture. [Cedar shake siding](/services/cedar-shake-siding) cut to the original pattern can replace damaged gable shingles while the lower walls get new clapboard. On Greek Revival fronts, the pilasters and frieze stay, and the siding runs between them."
+      ]
+    },
+    {
+      "heading": "Lead paint, rentals and heat",
+      "paragraphs": [
+        "With nearly half the housing older than 1940, old clapboard in Cambridge almost always carries lead paint somewhere in its layers. Federal lead-safe rules apply when it is cut, scraped or removed, and on a dense block that means sealed containment, daily cleanup and covered debris. Electric heat warms 28% of occupied homes, so in rental units air sealing behind the new siding pays off on the tenant's bill.",
+        "Alfa Construction Inc is based in Bellingham, 28 miles away, and also serves [Somerville](/massachusetts/somerville) and [Watertown](/massachusetts/watertown). The written estimate is free and broken down line by line."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is a Cambridge conservation district the same as a historic district?",
+      "a": "No. Both are reviewed by the Cambridge Historical Commission, but conservation district review is usually focused on changes visible from the street, and the rules differ by district. Read your district's order or call the commission before choosing a material."
+    },
+    {
+      "q": "How can a wall right on the property line be re-sided?",
+      "a": "Usually with staging set on the neighbor's side under a written access agreement, and with a noncombustible cladding where the code calls for fire separation. Settle access before the permit so the job does not stop midway."
+    },
+    {
+      "q": "Can our three-family stay occupied while the siding is replaced?",
+      "a": "Yes, in most cases. Tenants need notice of the lead-safe work, exits and porches kept clear, and windows closed while their wall is being stripped. A written plan for each unit keeps the work moving."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25034, B25024, B25003, B25040); MACRIS via MassGIS; 780 CMR; EPA RRP",
+  "derived": {}
+}

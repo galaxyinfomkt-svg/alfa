@@ -1,0 +1,43 @@
+{
+  "meta": "Winchester, MA siding for Colonial Revival, Garrison and Tudor homes: overhangs, half-timbering, shingle choices and seven National Register districts.",
+  "answer": "Winchester has 1,642 buildings on the state inventory, and 488 of them are Colonial Revival, with Queen Anne, Craftsman and 70 Garrison Colonials behind. These are large, owner-occupied houses, 82% of homes in town, with a median value of $1,215,200. Siding here is judged on proportion and trim as much as on weather resistance.",
+  "sections": [
+    {
+      "heading": "Garrison overhangs and Colonial Revival cornices",
+      "paragraphs": [
+        "A Garrison Colonial projects its second floor a few inches past the first, and that overhang is a classic leak point. The underside needs a soffit or trim board that drains, and the top course of the first-floor siding needs a drip cap or Z-flashing tucked under the overhang so water running down the upper wall does not get behind the lower one. Many older re-sides simply butted the siding into the overhang and caulked it, and the caulk is usually long gone.",
+        "Colonial Revival houses depend on symmetry: evenly spaced windows, a centered entry with pilasters or a pediment, and a crown at the eaves. New siding should keep the reveal consistent from corner to corner, align courses with window heads and sills where possible, and leave the entry trim proud of the wall. [Clapboard siding](/services/clapboard-siding) in smooth fiber cement or cedar is the usual fit, with corner boards wide enough to match the scale of the house."
+      ]
+    },
+    {
+      "heading": "Tudors, shingle walls and the materials that fit",
+      "paragraphs": [
+        "Winchester's Tudor Revivals mix stucco, brick and half-timbering, often with a shingled or clapboard gable or rear wing. On those, only part of the exterior is siding, and the joint where siding meets stucco or brick needs flashing and a clean termination, not a bead of sealant. On Queen Anne and Craftsman houses, where shingles cover whole stories, [cedar shake siding](/services/cedar-shake-siding) or a fiber cement shingle keeps the texture; real cedar wants a back-ventilated or well-drained installation so it dries between storms, which matters on tree-shaded lots.",
+        "Census data shows 39% of homes built before 1940 and 78% before 1980. Paint on these houses is often old enough to contain lead, so any scraping, sanding or tear-off of painted trim should follow lead-safe rules. Gas heats 58% of occupied homes and oil 24%; insulating sheathing under new cladding is an option worth discussing on the older walls."
+      ]
+    },
+    {
+      "heading": "Wedgemere, Firth - Glengarry and permits in town",
+      "paragraphs": [
+        "The state inventory shows no local historic district in Winchester, but seven National Register districts, including Wedgemere, Firth - Glengarry, Everett Avenue - Sheffield Road and Winchester Center. Ask the building department whether any review applies to your address before choosing materials. Winchester adopted the specialized energy code in mid-2025; if a re-side becomes a larger renovation, find out early what that means for your walls. The contractor must hold a Massachusetts Home Improvement Contractor registration on owner-occupied work; Alfa Construction's is HIC #192348.",
+        "Winchester is 22 feet above sea level and 11 miles from the coast, with about 118 frost nights a year. It is 31 miles from the Bellingham office; [Arlington](/massachusetts/arlington) and Medford border it to the south."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Water stains show under the overhang of our Winchester Garrison. Is the siding the cause?",
+      "a": "Often it is the missing flashing where the upper wall meets the overhang. A re-side should include a drip cap or Z-flashing there, and an inspection of the sill and rim behind it."
+    },
+    {
+      "q": "Can fiber cement look right on a Winchester Colonial Revival?",
+      "a": "Yes, in a smooth clapboard with a narrow reveal and wide corner boards. The trim package, especially the entry and cornice, does as much for the look as the siding."
+    },
+    {
+      "q": "Our Winchester Tudor has shingles only on the gables. Should they be replaced in cedar or fiber cement?",
+      "a": "Either can work. Cedar matches the original texture and weathers naturally; fiber cement shingles hold paint longer. The key is clean flashing where the gable meets the stucco or timber below."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; Census ACS 2020-2024 (B25034, B25003, B25040, B25077); NOAA 1991-2020; Mass. DOER; M.G.L. c.142A",
+  "derived": {}
+}

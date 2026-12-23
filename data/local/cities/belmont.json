@@ -1,0 +1,56 @@
+{
+  "meta": "Belmont, MA siding: Craftsman eaves and shingles, Colonial Revival clapboard, two-family houses and three local districts in the Town of Homes.",
+  "answer": "Belmont calls itself the Town of Homes, and the housing backs it up: 57% of its 10,881 homes were built before 1940, and the state inventory is led by Colonial Revival and Craftsman buildings. About 30% of homes are in two-unit buildings, so a Belmont re-side is often a Craftsman or Colonial Revival detail job on a house that two households share.",
+  "sections": [
+    {
+      "heading": "Craftsman eaves, brackets and shingle walls",
+      "paragraphs": [
+        "Massachusetts Historical Commission records list 124 Craftsman buildings in Belmont, second only to Colonial Revival. These houses rely on deep roof overhangs with exposed rafter tails, knee braces in the gables, tapered porch columns and, very often, shingles on the upper story over clapboard below. The overhangs protect the walls well, which is why many original Craftsman shingles last as long as they do; the failures show up at the bottom of the wall, behind gutters that overflowed and at porch roofs.",
+        "When the shingles do need replacing, match the coursing and the exposure on each level and keep the belt board that separates them. [Cedar shingles](/services/cedar-shake-siding) dipped or stained before installation hold their color longer, and stainless nails avoid rust streaks. Rafter tails and brackets stay in place; the siding is fitted around them, not the other way around."
+      ]
+    },
+    {
+      "heading": "Colonial Revival clapboard on Belmont streets",
+      "paragraphs": [
+        "Colonial Revival is the town's most recorded style, with 337 buildings in the inventory, along with 91 English Revival and 84 Queen Anne. On a Colonial Revival house the siding is part of a simple, balanced design: an even clapboard exposure, corner boards, a water table at the base and a crisp cornice. Changing the reveal or burying the trim behind thick J-channel is what makes a re-sided house look altered.",
+        "Smooth-face [James Hardie plank](/services/hardie-plank-siding) at the original exposure, with wide fiber cement or PVC trim, is a common way to keep that look with a painted finish that lasts longer between coats. Cutting fiber cement releases silica dust, so the crew should use shrouded saws on vacuums or shears, with no dry-cutting next to a neighbor's open window."
+      ]
+    },
+    {
+      "heading": "Two-family houses, up-and-down and side-by-side",
+      "paragraphs": [
+        "The Census counts 3,228 Belmont homes in two-unit buildings and 942 in three- and four-unit buildings, so 38% of homes are in two- to four-family structures. With 65% of homes owner-occupied, many of these are owner-plus-tenant houses or two condominium units with a shared exterior.",
+        "On an up-and-down two-family, one color and one material across the full height is what keeps the house reading as a single building. On a side-by-side, the center line invites owners to re-side separately, but a seam down the front of the house rarely looks right and needs its own trim and flashing. Pricing the whole building at once is usually the cleaner plan."
+      ]
+    },
+    {
+      "heading": "Local districts, old paint and the newest code",
+      "paragraphs": [
+        "Belmont's local historic districts are Common Street, Pleasant Street and Richardson Farm, and exterior changes visible from the street there need historic district commission review before a permit. Across town, 87% of homes predate 1980, so painted siding and trim should be treated as lead-bearing under the EPA renovation rule.",
+        "The town adopted the specialized energy code effective January 2025, which shapes new houses and larger additions with continuous exterior insulation and furred-out siding. Electricity comes from the Belmont Municipal Light Department, worth a call if the meter or service mast must be moved during the work."
+      ]
+    },
+    {
+      "heading": "From Bellingham to Belmont",
+      "paragraphs": [
+        "Belmont was incorporated in 1859 from parts of Watertown, Waltham and West Cambridge, now Arlington, and it is 27 miles from Alfa Construction's Bellingham office. The crew also works in [Watertown](/massachusetts/watertown) and Waltham, and estimates are free, itemized and written."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Belmont Craftsman has shingles upstairs and clapboard downstairs. Can we switch the whole house to one material?",
+      "a": "You can, but the mix is part of the design, and the house will look different. Most owners keep both materials and the belt board between them. Inside a local district, the commission would review the change."
+    },
+    {
+      "q": "We share a side-by-side two-family in Belmont. Can we re-side just our half?",
+      "a": "It depends on ownership documents and on your neighbor. If allowed, the joint between old and new needs a trim board and flashing, and colors rarely match perfectly. Doing both halves together avoids that."
+    },
+    {
+      "q": "Is fiber cement accepted on Belmont's older streets?",
+      "a": "Outside the local districts, the building permit is the main approval. Inside Common Street, Pleasant Street or Richardson Farm, ask the commission first and bring a smooth-face sample at the original exposure."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024, B25003); MACRIS via MassGIS; Mass. DOER; MassGIS utilities; EPA RRP",
+  "derived": {"30": "3,228 two-unit homes / 10,881 homes"}
+}

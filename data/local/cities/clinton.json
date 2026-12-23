@@ -1,0 +1,45 @@
+{
+  "meta": "Clinton, MA siding: Italianate and Second Empire mill-era houses, narrow clapboard to match, multi-family buildings and a base energy code town.",
+  "answer": "Clinton grew around its mills and the Wachusett Dam, and its houses still show it: Italianate is the most recorded style in the state inventory, Second Empire is close behind, and 37% of homes predate 1940. Many late-1800s worker houses still carry narrow wood clapboard, so a Clinton re-side is mostly about matching thin reveals and heavy Victorian trim.",
+  "sections": [
+    {
+      "heading": "Brackets, mansards and thin clapboard",
+      "paragraphs": [
+        "The Massachusetts Historical Commission records 349 Clinton buildings, with 57 Italianate, 25 Victorian Eclectic, 24 Colonial Revival and 22 Second Empire. Italianate houses have deep eaves on paired brackets above a wide frieze board, and that frieze is where the siding stops. If new siding is thicker than the old, the frieze and window casings lose their shadow line and the brackets look stuck on. Ask how the trim will be built out so it still projects past the new wall surface.",
+        "Second Empire houses put most of the top floor inside a steep mansard, usually covered in shingles, with dormers punched through it. The dormer cheeks and the joint where the mansard meets the wall below are leak points, and they need step flashing and a drip edge over the top course of siding. Detail the mansard the way a roofer would.",
+        "The narrow exposure of the original clapboard is the other detail people miss. A wide lap board on a Clinton worker cottage makes the house look larger and flatter than it is. Narrow [clapboard siding](/services/clapboard-siding) in fiber cement or a narrow-profile vinyl keeps the proportion, and corner boards and window casings should come back at their original widths."
+      ]
+    },
+    {
+      "heading": "Mill-district multi-families and what is under the siding",
+      "paragraphs": [
+        "Clinton has 1,067 homes in three- and four-unit buildings and 602 in two-unit buildings, so 24% of the housing is in two- to four-family structures, in a town whose Bigelow Carpet and Lancaster Mills complexes are now on the National Register. About 55% of homes are owner-occupied, which means plenty of landlords pricing a re-side as a long-term repair. On those buildings [vinyl siding](/services/vinyl-siding) with an insulated backer is a frequent choice, since it cuts maintenance on tall walls and adds a little insulation.",
+        "Older Clinton houses often hide layers. Under vinyl or aluminum there may be the original clapboard, and on some there is a layer of hard, brittle cement shingles that were popular decades ago. Those can contain asbestos, and Massachusetts rules (MassDEP 310 CMR 7.15) set how asbestos-cement siding is removed and disposed of, so have them identified before tear-off is priced. Any painted layer from before 1978 also calls for lead-safe methods."
+      ]
+    },
+    {
+      "heading": "A base-code town with central Massachusetts winters",
+      "paragraphs": [
+        "Clinton follows the state's base energy code rather than the stretch or specialized versions, according to the DOER adoption list. For a re-side on an existing house that changes little, but it means insulation decisions are largely the owner's. If the walls are empty, a re-side is a good time to price insulated panels or foam board under the siding.",
+        "Weather here is a step colder than the coast: about 136 frost nights a year, 30 days that stay below freezing and around 5 nights at or below zero, with a 50 psf ground snow load in the state code. Leave clearance between the bottom course and the ground, flash every porch roof where it meets the wall, and in cold months ask how vinyl will be gapped and how paint and sealants will be kept above their minimum temperature.",
+        "Clinton is 26 miles from Alfa Construction's Bellingham office, and the crew also works in [Bolton](/massachusetts/bolton), [Berlin](/massachusetts/berlin), Lancaster and Sterling."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Clinton Italianate has big brackets under the roof. Do they have to come off for new siding?",
+      "a": "Usually not. The brackets and frieze stay, and the siding is fitted below the frieze board. What changes is the trim depth: casings and frieze may need a build-out so they still sit proud of the new wall."
+    },
+    {
+      "q": "There are hard gray shingles under the vinyl on our Clinton two-family. What are they?",
+      "a": "Often asbestos-cement shingles. Have a sample tested before demolition. If they contain asbestos, removal and disposal follow MassDEP rules, which affects the scope, the schedule and the estimate."
+    },
+    {
+      "q": "Can a narrow clapboard look be done in vinyl on a Clinton worker cottage?",
+      "a": "Yes, with a narrow-profile panel and wide-face trim, though fiber cement gets closer to the crisp shadow of wood. Compare samples on the wall in daylight before deciding."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024); MACRIS via MassGIS; Mass. DOER; NOAA 1991-2020; MassDEP 310 CMR 7.15",
+  "derived": {}
+}

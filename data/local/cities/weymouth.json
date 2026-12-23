@@ -1,0 +1,51 @@
+{
+  "meta": "Weymouth, MA siding: postwar Capes and split-levels, 180 Greek Revival buildings in the old villages, and salt air 2 miles from the coast.",
+  "answer": "Weymouth's housing is mostly postwar: 41% of its 26,733 homes were built in the 1950s, 1960s and 1970s, the era of the Cape, the ranch and the split-level. The town center sits about 2 miles from salt water, with 52 inches of precipitation a year, so siding work in Weymouth means fixing the leak points those house types are known for and picking materials and fasteners that tolerate salt air.",
+  "sections": [
+    {
+      "heading": "The Cape dormer and the split-level step",
+      "paragraphs": [
+        "On a Weymouth Cape, the trouble usually starts at the dormers. A shed or gable dormer has short side walls, the cheek walls, that meet the roof along a sloped line, and the original step flashing there often relied on caulk rather than proper laps. When the house is re-sided, each piece of step flashing should be replaced, the siding held up off the shingles so it can drain, and a kick-out installed at the bottom of every roof-to-wall line. The [cedar shake dormer re-side in Warren, RI](/projects/cedar-shake-siding-warren-ri) shows the same dormer work on a coastal house.",
+        "Split-levels have their own weak spot: the horizontal line where the upper level steps over the lower, often above a garage. Water that runs down the upper wall needs a flashing at that break that sends it outside the lower siding. Many split-levels also mix brick or stone on the lower half, and the joint where siding meets masonry needs a flashing and a sealant gap, never siding butted tight into mortar."
+      ]
+    },
+    {
+      "heading": "Salt, rain and wind 2 miles from the shore",
+      "paragraphs": [
+        "Salt air does more damage to metal than to cladding. Plain steel nails rust and streak, and cheap aluminum trim coil can pit near the water. Ask for the corrosion-resistant fasteners and flashings the siding maker specifies for coastal exposure. [Vinyl siding](/services/vinyl-siding) with a reinforced nailing hem and fiber cement are both common choices on the South Shore; the state code gives Weymouth a design wind speed of 122 mph, so panel type matters on walls facing the water.",
+        "Rain is steady here, and wind drives it under laps and around trim. The barrier behind the siding has to be taped at the seams and lapped shingle-fashion, upper layer over lower, so any water that gets past the cladding drains out at the bottom of the wall. Leaving the bottom course open with a starter strip, rather than caulked shut, lets that water escape."
+      ]
+    },
+    {
+      "heading": "Greek Revival houses in the old village centers",
+      "paragraphs": [
+        "Weymouth was settled in 1622, and the state inventory lists 1,190 buildings here. Greek Revival is the most recorded style with 180 entries, ahead of Colonial Revival at 132. The National Register lists historic districts at Central Square, Front Street, Sea Street and the Weymouth Meeting House. Weymouth has no local historic district on the state list, so the owner chooses the material, but the trim on these houses carries their look: wide corner pilasters, a deep frieze under the eaves, and cornice returns at the gable.",
+        "On those houses, [clapboard siding](/services/clapboard-siding) at the original exposure between restored trim keeps the facade intact. Any house this old has lead paint in its layers, so disturbed paint gets lead-safe containment and cleanup."
+      ]
+    },
+    {
+      "heading": "Union Point and the rest of the estimate",
+      "paragraphs": [
+        "New homes at Union Point, on the former South Weymouth Naval Air Station, are a different job: they need care in protecting fresh siding during construction rather than repair. For older houses, a full re-side often pairs well with window replacement, as in this [re-side with new windows](/projects/siding-window-installation-massachusetts), because the wall is already open for flashing. Alfa Construction Inc is 28 miles away in Bellingham and also covers [Quincy](/massachusetts/quincy) and [Braintree](/massachusetts/braintree)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does salt air near Weymouth's shore change what fasteners siding needs?",
+      "a": "Yes. Use the corrosion-resistant nails and flashings the siding manufacturer lists for coastal exposure. Plain steel fasteners rust within a few seasons near salt water and leave streaks on light colors."
+    },
+    {
+      "q": "Our split-level has brick on the lower half. Can just the upper siding be replaced?",
+      "a": "Yes. The key detail is the transition: a flashing at the top of the brick that sends water outside the masonry, and a small gap above it so the siding never sits in mortar."
+    },
+    {
+      "q": "Water shows up inside our Cape near the dormer after storms. Is the siding the problem?",
+      "a": "More often it is the step flashing along the dormer's cheek walls or a missing kick-out at the bottom corner. Those get replaced during a re-side, which is the easiest time to fix them."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25034); NOAA 1991-2020; 780 CMR 10th ed. Table 301.2(2); MACRIS via MassGIS",
+  "derived": {
+    "41": "1950s 16% + 1960s 12% + 1970s 13%"
+  }
+}

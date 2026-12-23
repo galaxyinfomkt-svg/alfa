@@ -1,0 +1,49 @@
+{
+  "meta": "Peabody, MA siding: 28% of homes are in buildings of five or more units, West Peabody's matched streets, a 2024 stretch code and the PMLP.",
+  "answer": "More than a quarter of Peabody's homes, 6,526 of 23,081, are in buildings with five or more units, so condominium and apartment re-siding is a big part of the work here. The rest is mostly suburban single-family housing from the 1960s through the 2000s, and Peabody adopted the stretch energy code in 2024, with electricity from the Peabody Municipal Light Plant.",
+  "sections": [
+    {
+      "heading": "Condominium associations and multi-building re-sides",
+      "paragraphs": [
+        "A condo complex is a different job from a house. The board, not one owner, approves color and material; the property manager needs a schedule building by building so residents know when staging goes up; and every building has to match when the work is done, which means ordering enough panels from one production run or confirming the color is consistent across runs. Cleanup and parking around occupied units are part of the scope, not an afterthought.",
+        "On wood-framed condo buildings, [commercial siding](/services/commercial-siding) work usually means fiber cement or heavy vinyl over a new weather barrier, with taped seams at every window and balcony door. Balconies and decks tied into the wall are where rot hides, so the estimate should price an allowance for opening those ledgers. Our [commercial building re-clad](/projects/commercial-siding-windows-massachusetts) shows a full re-clad on a larger commercial building."
+      ]
+    },
+    {
+      "heading": "West Peabody's matched streets",
+      "paragraphs": [
+        "Peabody's single-family stock clusters in a few decades: 18% of homes were built in the 1960s, 13% in the 2000s and 12% in the 1980s. In West Peabody especially, whole streets share the same Colonials, Capes and ranches, so one re-sided house stands out next to its neighbors. That cuts both ways. A well-chosen color and profile lifts the street; a profile far wider or shinier than its neighbors looks out of place.",
+        "Houses from the 2000s often still have their original vinyl, and the usual complaints are fading on sunny walls and loose panels after wind. Houses from the 1960s and 1980s may be on their second layer already. Ask whether the plan is to strip to sheathing or go over, and what happens to window trim either way. For a straight, flat wall on an older ranch, [insulated siding](/services/insulated-siding) hides the waves in old sheathing while adding a layer of foam."
+      ]
+    },
+    {
+      "heading": "A recent stretch code and a city-owned light plant",
+      "paragraphs": [
+        "Peabody moved to the stretch energy code at the start of 2024, long after Salem and Beverly. For a siding job that mostly matters when it is part of a bigger renovation or addition; ask the building department how your scope is treated. The Peabody Municipal Light Plant runs its own efficiency programs, separate from statewide ones, and 20% of homes here heat with electricity, so check with PMLP before deciding on foam.",
+        "Peabody sits 3 miles from the coast with a 119 mph design wind and about 110 frost nights a year."
+      ]
+    },
+    {
+      "heading": "Downtown's older houses",
+      "paragraphs": [
+        "Peabody was South Danvers until 1868 and earned the name Leather City from its tanneries. Today 22% of its homes predate 1940; the inventory lists 334 buildings, led by Greek Revival and Italianate, and the Washington Street Historic District and Peabody Civic Center are on the National Register. Painted wood on those houses is handled with lead-safe methods. Peabody is 45 miles from Alfa Construction's Bellingham office, next to [Danvers](/massachusetts/danvers) and [Salem](/massachusetts/salem)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Peabody condo association wants to re-side in phases. Will the colors match?",
+      "a": "They can if the material is ordered with phasing in mind. Ask the supplier about color consistency between production runs, keep a sample board from phase one, and finish full buildings rather than single walls."
+    },
+    {
+      "q": "Will new siding on our West Peabody Colonial look odd next to the neighbors?",
+      "a": "Not if the profile and reveal stay close to what the street already has. Color is the safer place to change things; a very different board width is what makes a house look out of step."
+    },
+    {
+      "q": "Does the 2024 stretch code affect a re-side in Peabody?",
+      "a": "A siding replacement on its own usually is not treated like new construction, but additions and larger renovations can be. Confirm with the building department before the scope is final."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25024, B25034, B25040); MACRIS via MassGIS; Mass. DOER adoption list; NOAA 1991-2020; 780 CMR 10th ed.",
+  "derived": {"28": "6526 / 23081 homes in 5+ unit buildings"}
+}

@@ -1,0 +1,50 @@
+{
+  "meta": "Charlton, MA siding: 1980s-2000s subdivision homes with tired original siding, 885 ft winters, oil heat, and the Northside historic districts.",
+  "answer": "Charlton is mostly a town of newer houses on rural roads: about 56% of its 5,197 homes were built in the 1980s, 1990s or 2000s, and plenty still wear the siding they were built with. The town center sits at 885 feet with roughly 135 frost nights a year, so a Charlton re-side is planned around long winters as much as around color.",
+  "sections": [
+    {
+      "heading": "The first siding on Charlton's subdivision homes",
+      "paragraphs": [
+        "The Census puts 22% of Charlton homes in the 1980s alone, 15% in the 1990s and 19% in the 2000s. Houses from those years were often clad in builder-grade vinyl, wood clapboard or plywood panel siding, usually over a thin wrap and with window flashing that relied on caulk. After a few decades the complaints are predictable: faded, chalky panels, courses that rattle loose in wind, and soft sheathing under windows where water slipped past the trim.",
+        "A tear-off is the moment to find that damage. With the old cladding gone, the sheathing can be probed and the rotted pieces cut out, then a new house wrap is lapped from the bottom up so every seam sheds water outward. Windows get a sill pan and taped flanges before any J-channel goes around them. On these houses [vinyl siding](/services/vinyl-siding) is still the common choice, and an insulated panel adds a foam backer that straightens long, flat walls.",
+        "That foam is worth pricing here. Oil heats 58% of occupied Charlton homes and bottled gas another 11%, and MassGIS lists no natural gas utility for the town. When fuel arrives by truck, owners feel every draft on the bill. A useful written estimate prices standard and [insulated siding](/services/insulated-siding) side by side and says what air sealing is included at the rim joist, hose bibs, dryer vents and other holes through the wall."
+      ]
+    },
+    {
+      "heading": "What 885 feet does to an installation day",
+      "paragraphs": [
+        "NOAA's 1991-2020 normals give Charlton's center 38 days a year that never rise above freezing and around 5 nights at or below zero. Vinyl turns stiff at those temperatures, so panels are scored and cut instead of snapped, and they hang loose on their nails with end gaps sized for the morning's temperature. A panel locked tight in January has nowhere to go in July and ripples.",
+        "The state code assigns Charlton a 50 psf ground snow load and a 118 mph design wind speed. Drifts sit against the bottom of the wall for weeks, so the lowest course should stay clear of grade and of any roof surface it meets. Where a lower roof dies into a wall, a kick-out flashing steers melt into the gutter. Fiber cement shrugs off the cold, but its caulk and paint have minimum temperatures, and the silica dust from cutting it calls for a shrouded saw with a vacuum on late-season jobs."
+      ]
+    },
+    {
+      "heading": "Farmhouses, Federal houses and the Northside districts",
+      "paragraphs": [
+        "Charlton's older stock is small but real. The state inventory records 171 buildings, 35 of them dated before 1800, the oldest from 1726. Federal is the most recorded style, ahead of Colonial Revival and Greek Revival. Northside has three local historic districts (Central, East and South), and Charlton Center and Northside Village are on the National Register.",
+        "In a local district, visible exterior changes generally need the district commission's approval before a building permit, so confirm that step with the town before choosing material. On a Federal farmhouse, the details that carry the look are the corner boards, the narrow clapboard exposure and the cornice trim, and [clapboard siding](/services/clapboard-siding) in wood or fiber cement can keep all three. Paint applied before 1978 means lead-safe methods under the EPA rule. For barns, additions and new farmhouse-style builds, [board and batten](/services/board-and-batten-siding) suits the rural setting."
+      ]
+    },
+    {
+      "heading": "Getting a Charlton job on the calendar",
+      "paragraphs": [
+        "Charlton is 25 miles from Alfa Construction's office at 34 Pearl Street in Bellingham. Estimates are free, written and itemized, and the crew speaks English and Portuguese. Nearby towns such as [Oxford](/massachusetts/oxford), Dudley, Spencer and Southbridge are in the same service area."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our 1980s Charlton colonial still has its original siding. Should it come off, or can new siding go over it?",
+      "a": "Taking it off is usually the better call. Covering old siding hides the sheathing and the window flashing, which is where houses of that age tend to fail. A tear-off lets rot be repaired and a new weather barrier and window flashing go in before the new cladding."
+    },
+    {
+      "q": "Can siding be installed in Charlton during the winter?",
+      "a": "Much of it can, with adjustments. Vinyl is cut rather than snapped and gapped for the day's temperature, and paint and sealant on fiber cement need days above the maker's minimum. Ask how the estimate handles weather days."
+    },
+    {
+      "q": "Our house is in a Northside historic district. What should we show the commission?",
+      "a": "Photos of the existing walls and trim, the proposed material with its exposure, and sketches of corner boards and window casings. Commissions focus on what is visible from the street, so profile and trim width usually matter more than the brand."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25040); NOAA 1991-2020; 780 CMR Table 301.2(2); MACRIS via MassGIS; MassGIS utilities",
+  "derived": {"56": "22 (1980s) + 15 (1990s) + 19 (2000s)"}
+}

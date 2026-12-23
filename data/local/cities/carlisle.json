@@ -1,0 +1,44 @@
+{
+  "meta": "Carlisle, MA siding: our whole-home James Hardie plank job in town, 60% of homes built 1960-1989 on wooded lots, and the Carlisle Historic District.",
+  "answer": "Alfa Construction has already re-sided a Carlisle house top to bottom in James Hardie plank, and that job reflects the town's typical case: a custom home from the 1960s, 1970s or 1980s on a shaded, wooded lot. Those three decades account for 60% of Carlisle's homes, and nearly all of them are detached single-family houses.",
+  "sections": [
+    {
+      "heading": "The whole-home Hardie plank project in Carlisle",
+      "paragraphs": [
+        "The [whole-home James Hardie plank installation in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma) replaced the cladding on every wall of the house. A job at that scale is mostly about the layers you do not see afterward: stripping to the sheathing, replacing any rotted boards, a continuous water-resistive barrier, taped and flashed window openings and new trim set before the first course of plank goes up.",
+        "Fiber cement is cut with blades and shears that keep silica dust down, and dust control matters on a lot where the house sits close to gardens, wells and wooded edges. Plank is face- or blind-nailed into framing per the manufacturer's instructions, and the butt joints are backed with flashing so water that reaches a seam has a way out. More detail on the material is on the [Hardie plank siding](/services/hardie-plank-siding) page."
+      ]
+    },
+    {
+      "heading": "Why shade and trees change the material choice",
+      "paragraphs": [
+        "Carlisle's housing is concentrated in a narrow window: 19% of homes date from the 1960s, 17% from the 1970s and 24% from the 1980s, and 93% are single-family. Many were built with cedar or redwood clapboard or shingles that have been restained several times. On a heavily treed lot, the north and east walls rarely dry out fully, so mildew, cupped shingles and soft sill plates show up there long before the sunny side looks tired.",
+        "That pattern favors materials that tolerate damp. Fiber cement does not feed mold or rot. If an owner wants to keep real wood, a rainscreen gap behind the cedar lets the back of each shingle dry, and back-priming or a factory finish slows water uptake. Keep shrubs and leaf piles clear of the bottom course and leave the required clearance above soil and decks.",
+        "With 43% of homes heated by oil and 12% by electricity, owners often ask about tightening the envelope at the same time. A re-side allows air sealing at the sill and rim joist and around penetrations, which is simple to do while the wall is open."
+      ]
+    },
+    {
+      "heading": "Antique farmhouses and the historic district",
+      "paragraphs": [
+        "The state inventory lists 428 Carlisle buildings, 60 of them dated before 1800 and the oldest to 1685. Greek Revival, Federal and Cape forms appear alongside postwar houses, and the town has a local historic district, the Carlisle Historic District. Exterior changes to buildings inside a local district normally go to the town's historic commission before the building permit, so check the address first and plan on a profile and trim that match the original. Painted surfaces on these houses must be handled as possible lead paint.",
+        "Carlisle also adopted the specialized energy code effective July 2024. A straight re-side is mostly unaffected, but if the project adds rooms or comes with a larger renovation, ask the building department which code path applies before the drawings are finished."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How did the Carlisle Hardie plank project handle the trim?",
+      "a": "On a whole-home job, the trim is replaced or reset with the siding so corners, casings and the band at the bottom line up with the new courses. The project page shows the finished house."
+    },
+    {
+      "q": "Is cedar shingle still a good idea on a shaded Carlisle lot?",
+      "a": "It can be, if the shingles go over a rainscreen gap, are finished on all sides and stay clear of soil and plants. On walls that never see sun, fiber cement shingles or plank are the lower-maintenance choice."
+    },
+    {
+      "q": "Our house is inside the Carlisle Historic District. What happens before the siding starts?",
+      "a": "Expect a review by the historic district commission first, then the building permit. Bring photos, the proposed material and a trim detail. Ask the contractor to spell out the material and trim detail in the written estimate; Alfa Construction is a registered Home Improvement Contractor, HIC #192348."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024, B25040); MACRIS via MassGIS; Mass. DOER code adoption list",
+  "derived": {"60": "19 + 17 + 24 (1960s, 1970s, 1980s)"}
+}

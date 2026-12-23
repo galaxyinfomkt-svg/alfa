@@ -1,0 +1,50 @@
+{
+  "meta": "Westford, MA siding: a third of homes went up in the 1980s and 90s, many under association rules. Replacing tired builder siding with fiber cement.",
+  "answer": "Westford's median house was built in 1983, and 34% of the town's homes date from the 1980s and 1990s. Many of those Colonials still wear the vinyl or cedar the builder put on, now thirty years old or more, so the typical Westford siding job is a first full replacement on a large two-story house, often inside a development with its own design rules.",
+  "sections": [
+    {
+      "heading": "Signs the original builder siding is finished",
+      "paragraphs": [
+        "Builder-grade vinyl from that period was usually a thin panel hung fast. After decades of sun it fades unevenly, chalks on the south and west walls, and starts to rattle or pull loose at the lock. Walls that looked flat when new develop a wave, because the panels were nailed tight or the sheathing behind them has moved. Original cedar clapboard on the same houses shows cupping, split ends and paint that fails first on the bottom courses and under the windows.",
+        "The more important damage is hidden. Houses of that era were commonly sheathed in OSB or fiberboard, and both swell and soften when water gets behind the siding at a poorly flashed window or a roof-to-wall joint. Before agreeing on a price, ask how soft sheathing will be found and handled, and how replacement boards will be priced if a wall turns out worse than expected."
+      ]
+    },
+    {
+      "heading": "Moving an executive Colonial to fiber cement",
+      "paragraphs": [
+        "Most Westford owners replacing that first layer look at [James Hardie plank siding](/services/hardie-plank-siding) or a premium vinyl. Fiber cement gives the painted-wood look these Colonials were designed for, holds factory color well and does not sag in summer heat. It is also heavy and brittle, so it needs two-person handling on tall gable walls, nails driven into studs, and joint flashing behind every butt seam. Cutting it creates silica dust, and the job should use shears or a saw with dust collection instead of dry-cutting in the driveway.",
+        "A large house makes trim the deciding detail. Frieze boards, corner boards, window casings and the band where the second floor meets the first need to be sized for the new siding's thickness. A full re-side is also the natural moment to replace aging windows, because the flashing can be done right in one pass; Alfa Construction's [full re-side with new windows](/projects/siding-window-installation-massachusetts) shows that combination."
+      ]
+    },
+    {
+      "heading": "Association guidelines before the building permit",
+      "paragraphs": [
+        "Planned developments in Westford often have covenants on material, color and even trim style. Get the association's written approval before signing a contract, and give the contractor a copy so the estimate names a product and color that match it. The building permit comes after, and it should be pulled by a registered Home Improvement Contractor such as Alfa Construction (HIC #192348).",
+        "Owner-occupied houses make up 86% of the town's homes, and 79% are single-family, so most decisions here are one family's call within those rules rather than a landlord's."
+      ]
+    },
+    {
+      "heading": "Cold nights at 394 feet and the old village centers",
+      "paragraphs": [
+        "Westford sits at 394 feet and averages 144 frost nights and 6 nights at or below zero, with a 50 psf ground snow load in the state code. Late fall installations need fasteners and sealants rated for the cold, and vinyl must be cut rather than snapped once it stiffens.",
+        "Older Westford is a different job. The state inventory lists 726 buildings, led by Victorian Eclectic (166) and Colonial Revival (96), and National Register districts cover Westford Center, Forge Village, Graniteville, Parker Village and Brookside. For those houses, [clapboard siding](/services/clapboard-siding) at the original reveal suits better than a wide plank. The town's specialized energy code takes effect on January 1, 2028, which mainly matters for additions and major renovations. Alfa Construction is 35 miles away in Bellingham and also covers [Chelmsford](/massachusetts/chelmsford) and Littleton."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Westford association lists approved colors. Can we still switch from vinyl to fiber cement?",
+      "a": "Usually yes, if the board approves the material. Fiber cement comes in many factory colors, so finding one that matches an approved palette is rarely the problem. Submit the product name and color sample with your request and keep the approval letter."
+    },
+    {
+      "q": "Will fiber cement be too heavy for a 1990s house built for vinyl?",
+      "a": "Standard wood framing carries fiber cement without changes. What matters is fastening into studs and having flat, sound sheathing. Swollen OSB has to be replaced before the new siding goes on."
+    },
+    {
+      "q": "Should we replace windows at the same time as the siding?",
+      "a": "If the windows are near the end of their life, doing both together lets the window flashing tie into the new house wrap in one sequence. Replacing windows later means opening the new siding around each one."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25034, B25003, B25024); MACRIS via MassGIS; Mass. DOER energy code list; NOAA 1991-2020; 780 CMR 10th ed.",
+  "derived": {"34": "15% 1980s + 19% 1990s"}
+}

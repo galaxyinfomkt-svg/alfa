@@ -1,0 +1,49 @@
+{
+  "meta": "Salem, MA siding: 4,251 inventoried buildings, local historic districts reviewed by the Historical Commission, and 38% of homes in 2-4 family buildings.",
+  "answer": "Salem has 4,251 buildings on the state historic inventory, 518 of them Federal style, and exterior changes inside its local historic districts go before the Salem Historical Commission. Outside those districts, 38% of homes are in two- to four-family buildings, so a Salem re-side is either a review-driven restoration or a multi-family job, and sometimes both.",
+  "sections": [
+    {
+      "heading": "Historical Commission review comes before material",
+      "paragraphs": [
+        "Salem's local districts include McIntire, Derby Street, Washington Square, Lafayette Street, Salem Common and the House of the Seven Gables area. For a house inside one of them, the first step is the Commission, and the first question is usually what the original cladding was. Full re-sides in the districts typically use traditional wood clapboard in the existing profile, so the order of work is: document the current siding and trim, apply for review, then order material.",
+        "Bring photos of every elevation, a sample or drawing of the clapboard profile and exposure, and the trim details at corners, eaves and windows. A contractor who measures the existing reveal and casing widths before tearing anything off makes that application far easier. On these houses, [clapboard siding](/services/clapboard-siding) is the service that matters most."
+      ]
+    },
+    {
+      "heading": "Federal houses on and near Chestnut Street",
+      "paragraphs": [
+        "Chestnut Street was laid out in 1796 and lined with Federal merchant homes; it is part of a district listed on the National Register in 1973. Federal houses are tall and plain, so their clapboard and trim are everything. Corner boards are slim, the clapboard exposure is usually consistent from sill to eave, and the cornice and window caps carry fine moldings that wide modern stock cannot copy.",
+        "Repairs on these walls are usually piecework rather than a tear-off: replacing split clapboards with matching ones, splicing rotted corner boards, and remaking window sills in a dense, rot-resistant wood, or in a stable substitute where the Commission allows it. Nearly every one predates 1978 by a long way, so lead-safe containment is part of any scraping or cutting."
+      ]
+    },
+    {
+      "heading": "Two-families and three-deckers outside the districts",
+      "paragraphs": [
+        "The Census counts 3,743 Salem homes in two-unit buildings and 4,417 in three- and four-unit buildings, while only 24% are single-family houses. Half the homes are owner-occupied, so landlords drive much of the demand. On these buildings, [fiber cement lap siding](/services/hardie-plank-siding) or heavy vinyl over a new weather barrier is the usual call, and electric heat in 25% of occupied homes makes [insulated siding](/services/insulated-siding) worth pricing.",
+        "Salem adopted the specialized energy code in 2024, which is aimed mainly at new construction; ask the building department how it applies to your project."
+      ]
+    },
+    {
+      "heading": "Working two miles from the harbor",
+      "paragraphs": [
+        "Salem is 2 miles from open water, at 14 feet of elevation, with a 119 mph design wind. Salt air shortens the life of paint and bare steel, so specify stainless or hot-dipped fasteners and corrosion-resistant flashing. A ventilated gap behind wood clapboard helps paint last on the windward side, and each board should be primed on the back, edges and cut ends before it goes up, so salt fog cannot soak in from behind. Salem is 46 miles from Alfa Construction's Bellingham office, and we also work in [Beverly](/massachusetts/beverly) and [Lynn](/massachusetts/lynn)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We own a house in the McIntire district. Can we use fiber cement?",
+      "a": "That is a decision for the Salem Historical Commission. Wood clapboard in the original profile is the common outcome, so plan for it and ask the Commission before ordering anything."
+    },
+    {
+      "q": "What should we document before applying for review in Salem?",
+      "a": "Photos of every elevation, the clapboard exposure and profile, corner board and casing widths, and the cornice. A short written scope describing what is repaired and what is replaced helps the review move."
+    },
+    {
+      "q": "Is vinyl allowed on a Salem three-decker?",
+      "a": "Outside the local historic districts, generally yes. Check whether your street falls inside one before choosing material, since district boundaries do not always follow what neighbors expect."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; Census ACS 2020-2024 (B25024, B25003, B25040); Mass. DOER adoption list; 780 CMR 10th ed. Table 301.2(2)",
+  "derived": {}
+}

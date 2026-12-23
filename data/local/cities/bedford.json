@@ -1,0 +1,47 @@
+{
+  "meta": "Bedford, MA siding for 1950s ranches and Capes and for the 1990s-2010s Colonials whose first vinyl is wearing out, under a 50 psf snow load.",
+  "answer": "Bedford's housing comes in two waves: 20% of homes were built in the 1950s, mostly ranches and Capes, and 38% between 1990 and 2019, when builders put up Colonials clad in vinyl. The first group is on its second or third siding; the second is reaching the end of its original vinyl. The state code also assigns Bedford a 50 psf ground snow load.",
+  "sections": [
+    {
+      "heading": "Builder-grade vinyl from the 1990s and 2000s",
+      "paragraphs": [
+        "Census data puts 13% of Bedford homes in the 1990s, 13% in the 2000s and 12% in the 2010s. Many of them went up with the thin, standard vinyl common on subdivision houses of that period. After twenty-some summers, that siding shows its age in predictable ways: faded south and west walls, panels that ripple because they were nailed tight instead of hung loose, cracked pieces near the driveway, and J-channel around windows that holds water.",
+        "Replacing it is a good time to look at what is underneath. Builder-era house wrap was sometimes torn, untaped or missing at the window heads, so pulling the old panels lets an installer correct the flashing sequence and replace damaged OSB before new cladding goes on. Heavier vinyl with a foam backing, or [James Hardie plank](/services/hardie-plank-siding) for owners who want a painted look and a stiffer wall, both fix the waviness that thin panels leave behind. Every vinyl panel needs room to move, so fasteners stay snug but not tight and ends stop short of the trim."
+      ]
+    },
+    {
+      "heading": "Ranches and Capes from the 1950s boom",
+      "paragraphs": [
+        "Bedford's 1950s homes, along with the Postwar Traditional houses the state inventory records, are simple, one-story or story-and-a-half buildings with low eaves. On a ranch the walls are short but the runs are long, so straight courses and a level starter strip matter more than on a tall house; a wavy line shows from the street. On Capes, the dormers are where leaks start, at the step flashing along the dormer cheeks and the joint between dormer wall and roof.",
+        "With 54% of homes built before 1980, many of these houses have older paint on trim and sometimes asbestos-cement shingles under a later layer of siding. Lead-safe practices apply to the paint; if cement shingles turn up, Massachusetts rules decide how they are removed and disposed of. Owners of these homes often switch to [vinyl siding](/services/vinyl-siding) or fiber cement; the choice comes down to budget and how much painting they want ahead."
+      ]
+    },
+    {
+      "heading": "Snow at low elevation, Old Bedford Center and nearby",
+      "paragraphs": [
+        "Bedford sits only 134 feet above sea level, yet the building code gives it a 50 psf ground snow load, and NOAA counts 132 frost nights a year. Snow that slides off a roof onto a deck or shrubs drifts back against the siding, so the bottom course should stay clear of grade and the walls below valleys deserve a kick-out flashing.",
+        "Older houses cluster in the Bedford Historic District and the Old Bedford Center, Old Billerica Road and Bedford Depot Park National Register areas. The inventory lists 686 buildings, 41 of them from before 1800 and the oldest dated 1638; exterior work in the local district is reviewed before permit. Bedford is 30 miles from the Bellingham office. Alfa Construction also works in [Lexington](/massachusetts/lexington) and [Carlisle](/massachusetts/carlisle) next door."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "The vinyl on our late-1990s Bedford Colonial is wavy and faded. Can it be fixed or must it all come off?",
+      "a": "Waves caused by tight nailing can sometimes be corrected panel by panel, but fading cannot. If several walls are faded and wavy, a full replacement with a check of the house wrap beneath is usually better value."
+    },
+    {
+      "q": "Can new siding go over the old siding on a Bedford ranch?",
+      "a": "It is sometimes done, but it hides rot and leaves window trim too shallow. A tear-off lets the installer see the sheathing and redo flashing. If the old layer is asbestos-cement, special rules apply to removal."
+    },
+    {
+      "q": "Is fiber cement too heavy for a 1950s Cape in Bedford?",
+      "a": "No, on sound framing it is fine. Fastening must go into studs, and the cut dust contains silica, so it should be cut outdoors with dust control."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25034, B25024, B25040); 780 CMR 10th ed. Table 301.2(2); NOAA 1991-2020; MACRIS via MassGIS",
+  "derived": {
+    "38": "13 + 13 + 12 (1990s, 2000s, 2010s)",
+    "1990": "start of the 1990s decade",
+    "2019": "end of the 2010s decade"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "meta": "Acton, MA siding: 37% of homes date from the 1960s and 1970s, many of them garrisons, plus three village historic districts with their own review.",
+  "answer": "More of Acton's housing went up in the 1960s and 1970s than in any other stretch: 37% of today's 9,575 homes, mostly Colonials and garrisons in subdivisions that still carry their first wood clapboard or an early round of vinyl. Siding work in Acton centers on those houses, especially the garrison overhang, and on a separate set of rules in the town's three village historic districts.",
+  "sections": [
+    {
+      "heading": "The garrison overhang, where Acton jobs usually begin",
+      "paragraphs": [
+        "A garrison's second floor projects a short distance past the first, usually across the front. The underside of that projection is a small soffit, and the top edge of the first-floor wall sits tucked beneath it. When the original job skipped a drip cap or flashing at that step, rain blown against the upper wall runs back along the underside and soaks the band joist. On older garrisons this is often the first rot a crew finds once the clapboard is off.",
+        "Before new siding goes on, the overhang should be opened, the framing probed, and the soffit rebuilt with a vented or solid panel that matches the rest of the house. Flashing then laps over the lower wall's barrier, never behind it. The decorative drops or brackets some garrisons carry at the corners are worth saving; they are the detail that tells a garrison from a plain Colonial."
+      ]
+    },
+    {
+      "heading": "Sixty-year-old clapboard: strip it or cover it",
+      "paragraphs": [
+        "Wood clapboard from the 1960s has usually been painted many times by now. Typical signs of the end are boards cupping away from the wall, paint lifting in sheets on the south side, and nail heads bleeding rust. Covering it with new siding hides those problems rather than solving them, and it moves the windows deeper into the wall. Stripping to the sheathing lets the crew replace soft boards, wrap the house properly and flash each window before the new cladding goes up.",
+        "For an Acton Colonial, [James Hardie plank siding](/services/hardie-plank-siding) keeps the painted lap look of the original clapboard and holds paint longer than bare wood. It is cut outdoors with dust-collecting saws or shears, because fiber cement dust contains silica. A comparable whole-house job is the [James Hardie plank installation in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma), on the same kind of New England two-story."
+      ]
+    },
+    {
+      "heading": "Acton Centre, South Acton and West Acton",
+      "paragraphs": [
+        "Acton has 822 buildings on the state's historic inventory, 73 of them dated before 1800. Colonial Revival, Greek Revival and Italianate appear in nearly equal numbers, at 112, 105 and 100 entries. Many sit in the three local historic districts: Acton Centre, South Acton Village and West Acton Village. Inside those districts, changes to exterior materials go before the town's historic district commission, so material and trim details should be settled with them before an estimate is final.",
+        "Italianate houses rely on deep cornices with paired brackets; Greek Revival houses on flat pilasters and a wide frieze. Either way, the trim sets the character and the siding fills in between. Any of these houses predates 1978, so painted surfaces get lead-safe handling when they are disturbed."
+      ]
+    },
+    {
+      "heading": "Winter, snow and the 2024 energy code",
+      "paragraphs": [
+        "Acton sees about 138 frost nights a year and a ground snow load of 50 psf in the state code. Snow piles high against foundations and decks, so siding should stop above grade and above any roof it meets, with the bottom edges sealed. Acton also adopted the state's specialized energy code in January 2024. A straight re-side of an existing wall is generally treated as repair, but if the job includes an addition or a rebuilt wall, ask the building department which energy rules apply before choosing insulation behind the siding.",
+        "Alfa Construction Inc is 28 miles away in Bellingham and also works in [Maynard](/massachusetts/maynard) and [Boxborough](/massachusetts/boxborough), with a free, itemized written estimate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should the overhang trim on our Acton garrison be wrapped in aluminum?",
+      "a": "Wrapping hides rot rather than fixing it and traps water against the wood. Open the overhang, repair the framing, then rebuild the trim in a rot-resistant material and flash it so water drains outside the lower wall."
+    },
+    {
+      "q": "Can we leave the old clapboard on and side over it?",
+      "a": "It is possible on a sound, flat wall, but on most 1960s and 1970s Acton houses stripping is the safer route. It exposes rot, lets the wall be wrapped and taped, and keeps window trim from ending up recessed."
+    },
+    {
+      "q": "We are in the South Acton Village Historic District. Is fiber cement allowed?",
+      "a": "That is the commission's call, and it can vary by facade. Bring a sample, the planned exposure and trim drawings to them first. Some owners use fiber cement on side and rear walls and wood on the street front."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25034, B25024, B25040); MACRIS via MassGIS; NOAA 1991-2020; 780 CMR 10th ed.; Mass. DOER code adoption list",
+  "derived": {"37": "1960s 18% + 1970s 19%"}
+}

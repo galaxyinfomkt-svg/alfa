@@ -1,0 +1,49 @@
+{
+  "meta": "Harvard, MA siding: half the homes built 1960-1989, oil heat in 55%, a 50 psf snow load, plus Federal farmhouses and the Shaker Village district.",
+  "answer": "Harvard is a town of owner-occupied single-family houses on large rural lots: 86% are single-family and 89% are owner-occupied. About half of its homes went up between 1960 and 1989, oil heats 55% of them, and the state code sets a 50 psf ground snow load. Around those newer homes stand Federal and Greek Revival farmhouses and the Harvard Shaker Village local historic district.",
+  "sections": [
+    {
+      "heading": "The 1960s to 1980s house, ready for its second skin",
+      "paragraphs": [
+        "Census data shows 15% of Harvard homes built in the 1960s, 18% in the 1970s and 16% in the 1980s, with 1975 as the typical year. Houses of that era were commonly clad in cedar or redwood boards, wood shingles or plywood panel siding, often stained rather than painted, and set on wooded lots. Decades of shade, leaf litter and splashback leave the lowest courses gray and soft first, followed by the walls under short eaves.",
+        "On a re-side, the tear-off is the moment to fix what the original builders skipped: a real weather-resistive barrier, window flashing lapped shingle-style from the bottom up, and a kick-out wherever a roof edge dies into a wall. Contemporary and split-level designs from that era often look right in vertical [board and batten](/services/board-and-batten-siding) or a stained engineered wood lap, which keep the natural look without the yearly upkeep of raw cedar."
+      ]
+    },
+    {
+      "heading": "Oil heat and long winters at 405 feet",
+      "paragraphs": [
+        "Oil is the main fuel in 1,132 of Harvard's 2,073 occupied homes, and propane in 207 more. NOAA averages show 133 frost nights a year, 31 days that stay below freezing and about 5 nights at or below zero. In a house heated that way, air leaking through the wall costs money all winter, so sealing sheathing seams and adding rigid foam or [insulated siding](/services/insulated-siding) during a re-side deserves a line on the estimate. Harvard moved to the specialized energy code in January 2025; ask the building department whether your scope is affected.",
+        "The 50 psf ground snow load also shows up at the walls. Snow sliding off a metal or steep roof piles against the siding and stays there; keep the bottom course well above grade and consider a more impact-tolerant product on the walls below the drip line."
+      ]
+    },
+    {
+      "heading": "Federal farmhouses and the Shaker Village",
+      "paragraphs": [
+        "The state inventory records 411 Harvard buildings, 49 of them dated before 1800 and the oldest to 1668. Colonial Revival leads with 87 entries, and Federal and Greek Revival tie at 39 each. Local historic districts cover Harvard Common, the Harvard Shaker Village and the Fort Devens area, so changes to the outside of a house there go to the commission before the building permit.",
+        "On a Federal or Greek Revival farmhouse, narrow-exposure cedar clapboard, corner boards and a proper frieze under the eaves are what make the house read correctly. Preserve original boards where they are sound, patch with matching profiles, and replace whole walls only where rot is general. Lead-safe work practices apply to the painted surfaces on any house built before 1978."
+      ]
+    },
+    {
+      "heading": "Barns, ells and getting there",
+      "paragraphs": [
+        "Farm properties here often carry an attached ell or a barn that has been re-sided less often than the main house. Treating them as one exterior, with the same trim language, keeps the property unified even when the barn gets a simpler material. Harvard is 30 miles from Alfa Construction's Bellingham office, and [Bolton](/massachusetts/bolton) next door is covered as well."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Harvard contemporary has stained cedar boards turning gray and soft at the bottom. What are the options?",
+      "a": "If only the lower courses are gone, those can be replaced and the wall re-stained. If soft spots are spread across the walls, a full re-side over a new weather barrier, in board and batten or engineered wood, is usually the longer-term answer."
+    },
+    {
+      "q": "Do I need approval to re-side a house in the Harvard Shaker Village district?",
+      "a": "Yes, the district commission reviews exterior changes there. Bring material samples and photos; plan the schedule around their meeting before applying for the building permit."
+    },
+    {
+      "q": "Is insulated siding worth it on an oil-heated house in Harvard?",
+      "a": "It is worth pricing. On older walls with little insulation it cuts drafts and heat loss through the studs. Compare it against standard siding with rigid foam beneath, in writing."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25034, B25035, B25003, B25024, B25040); NOAA 1991-2020; 780 CMR 10th ed.; MACRIS via MassGIS; Mass. DOER",
+  "derived": {"1960": "start of the 1960s decade", "1989": "end of the 1980s decade; 15 + 18 + 16 = 49% built in the 1960s-1980s"}
+}

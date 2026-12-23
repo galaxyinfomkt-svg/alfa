@@ -1,0 +1,43 @@
+{
+  "meta": "Arlington, MA siding: 86% of homes built before 1980, seven local historic districts that review exterior work, and thousands of two-family houses.",
+  "answer": "Of Arlington's 20,746 homes, 86% were built before 1980 and 47% before 1940, and the town has seven local historic districts where exterior changes need commission approval. Two-family houses are a big part of the stock too. Siding work here starts with two questions: is the house in a district, and how many owners share the wall?",
+  "sections": [
+    {
+      "heading": "Inside a district: Pleasant Street, Russell Street, Mount Gilboa",
+      "paragraphs": [
+        "Arlington's local districts are Avon Place, Broadway, Central Street, Jason - Gray, Mount Gilboa - Crescent Hill, Pleasant Street and Russell Street. Inside them, a full re-side typically stays with traditional wood clapboard or cedar profiles, and the commission looks at reveal, corner treatment and trim as closely as the material. Bring photos of the existing walls and a sample of the proposed profile to the hearing. The schedule should allow for that step; the application and approval come before the building permit, not after.",
+        "Houses outside those districts, including many in the Arlington Center and Kensington Park National Register areas, have more freedom, and Hardie Plank or vinyl are common there. The state inventory dates the oldest building to 1637, and old paint is the rule rather than the exception on Arlington trim, so lead-safe prep under the EPA rule belongs in any scope that disturbs it."
+      ]
+    },
+    {
+      "heading": "Two-families with a porch stacked on a porch",
+      "paragraphs": [
+        "The Census counts 4,957 Arlington homes in two-unit buildings, close to one in four, and another 1,151 in three- and four-unit buildings. The classic up-and-down two-family has full-width front porches on both floors, a long side wall with a driveway along it, and a rear stair. The weak points are where the porch roofs and ledgers meet the house: if the original flashing there was skipped, the sheathing behind is often soft by the time the siding comes off. A careful bid prices sheathing repair per sheet and calls out new ledger flashing as its own line.",
+        "When two owners share the building, agree on one material and one color for the whole exterior. Splitting the job by unit leaves a visible seam at the corner and two sets of flashing details that never quite meet."
+      ]
+    },
+    {
+      "heading": "Colonial Revival and Craftsman details worth keeping",
+      "paragraphs": [
+        "Colonial Revival is the most recorded style in town, with 307 entries, followed by Queen Anne at 128 and Craftsman at 100. On Craftsman houses the eaves are deep, rafter tails show, and the second floor is often wrapped in shingles while the first floor gets clapboard. Keeping that split matters: a single lap product from sill to roof erases what makes the house a Craftsman. [Cedar shake siding](/services/cedar-shake-siding) on the upper story with fiber cement [clapboard](/services/clapboard-siding) below is one way to keep it and still lower the painting cycle.",
+        "Colonial Revivals reward careful work at the corners and around the cornice return. Wide corner boards, a crisp water table at the bottom and window casings that stand proud of the siding make a re-side look original instead of covered. Arlington is 29 miles from the Bellingham office; neighboring [Lexington](/massachusetts/lexington) and Medford are on the same routes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our house is on Pleasant Street in Arlington. Can we use fiber cement instead of wood?",
+      "a": "That depends on the district commission. Some commissions accept smooth fiber cement clapboard on parts of a house; others want wood on street-facing walls. Ask the commission before signing a contract."
+    },
+    {
+      "q": "We own the upstairs unit of an Arlington two-family. Can we re-side just our half?",
+      "a": "Physically yes, but it rarely looks right and the flashing at the shared corner gets complicated. A single job agreed with the other owner is cleaner and usually easier to permit."
+    },
+    {
+      "q": "What does a Craftsman in Arlington need that a plain Cape does not?",
+      "a": "More trim work. Brackets, exposed rafter tails, shingle bands and wide window casings all need to be preserved or rebuilt, and that labor should appear as its own line in the estimate."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25034, B25024); MACRIS via MassGIS; Town of Arlington local historic districts as listed in MACRIS; EPA RRP",
+  "derived": {}
+}
