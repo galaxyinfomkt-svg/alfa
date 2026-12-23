@@ -136,7 +136,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               </ol>
             </nav>
             <h1 className="font-display text-white text-5xl sm:text-6xl lg:text-[4rem] max-w-4xl">{service.name} in Massachusetts</h1>
-            <p className="mt-5 text-white/85 text-lg md:text-xl max-w-2xl leading-relaxed">{local ? <>Full exterior re-sides by Alfa Construction, MA HIC {company.license}, since {company.foundedYear}.</> : <>{summary} Full exterior re-sides only. Licensed MA HIC {company.license}, insured, in business since {company.foundedYear}.</>}</p>
+            <p className="mt-5 text-white/85 text-lg md:text-xl max-w-2xl leading-relaxed">{local ? <>Full exterior re-sides by Alfa Construction. Licensed MA HIC {company.license}, insured, in business since {company.foundedYear}.</> : <>{summary} Full exterior re-sides only. Licensed MA HIC {company.license}, insured, in business since {company.foundedYear}.</>}</p>
             {/* No celular a bolha flutuante ja liga; aqui o botao so aparece de sm pra cima. */}
             <div className="mt-8 hidden sm:flex gap-3">
               <a href={company.phoneTel} className="hidden sm:inline-flex items-center justify-center rounded-full bg-white/15 backdrop-blur hover:bg-white/25 text-white font-semibold px-7 py-4 text-lg transition-colors">
