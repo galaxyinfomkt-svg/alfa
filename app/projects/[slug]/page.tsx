@@ -53,8 +53,14 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
   const location = project.addressArea || projectLocation(project);
 
   // Sempre 3 (ou nenhum) para a grade de 3 colunas nao ficar com buraco.
-  const related = projects.filter((p) => p.slug !== slug && p.serviceSlug === project.serviceSlug);
-  const relatedProjects = related.length >= 3 ? related.slice(0, 3) : [];
+  // Os 3 seguintes em ordem circular: todo projeto recebe link de outros 3
+  // (antes so aparecia quando havia 3 do mesmo servico e 6 projetos ficavam
+  // com 1 link de entrada).
+  const projectIndex = projects.findIndex((p) => p.slug === slug);
+  const relatedProjects =
+    projects.length >= 4
+      ? [1, 2, 3].map((k) => projects[(projectIndex + k) % projects.length])
+      : [];
 
   // ─── JSON-LD: CreativeWork (Project) + Place (geo) + ImageGallery ──
   const projectSchema = {
