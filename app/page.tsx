@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { localProjects } from "@/lib/localPages.generated";
 import Image from "next/image";
 import { company, breadcrumbSchema } from "@/data/company";
 import { getFaqPage, getOrganizationRating } from "@/data/schema";
@@ -126,7 +127,7 @@ export default function HomePage() {
           <div className="px-4 pb-6 lg:px-0 lg:pr-8 lg:pb-0">
             <h2 className="font-display text-4xl md:text-5xl text-ink mb-5">Stripped to the sheathing, re-sided to spec</h2>
             <p className="text-sm font-semibold text-gold-ink mb-3">{projectLocation(heroProject)} · drag the handle to compare</p>
-            <p className="text-ink-soft leading-relaxed mb-6 line-clamp-[8]">{heroProject.description}</p>
+            <p className="text-ink-soft leading-relaxed mb-6 line-clamp-[8]">{localProjects[heroProject.slug]?.meta ?? heroProject.description}</p>
             <Link href={`/projects/${heroProject.slug}`} className="group inline-flex items-center gap-3 rounded-full bg-ink text-white font-semibold pl-6 pr-1.5 py-1.5 hover:bg-charcoal transition-colors">
               See every step of this job
               <span className="w-9 h-9 rounded-full bg-white/15 grid place-items-center transition-transform duration-500 ease-premium group-hover:translate-x-1" aria-hidden="true">→</span>

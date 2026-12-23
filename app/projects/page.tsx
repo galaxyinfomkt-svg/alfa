@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { localProjects } from "@/lib/localPages.generated";
 import Link from "next/link";
 import Image from "next/image";
 import { projects, projectLocation } from "@/data/projects";
@@ -86,7 +87,7 @@ export default function ProjectsPage() {
                     <div className="lg:col-span-2 p-6 md:p-10 flex flex-col justify-center">
                       <p className="text-sm text-ink-soft mb-3">{projectLocation(project)}</p>
                       <h3 className="text-2xl md:text-3xl font-bold text-ink mb-4 leading-tight">{project.title}</h3>
-                      <p className="text-ink-soft leading-relaxed mb-6 line-clamp-5">{project.description}</p>
+                      <p className="text-ink-soft leading-relaxed mb-6 line-clamp-5">{localProjects[project.slug]?.meta ?? project.description}</p>
                       <Link href={`/projects/${project.slug}`} className="text-gold-ink font-semibold hover:text-gold-ink">View the full project →</Link>
                     </div>
                   </div>

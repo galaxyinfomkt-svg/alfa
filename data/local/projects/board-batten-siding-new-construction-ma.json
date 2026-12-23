@@ -1,0 +1,34 @@
+{
+  "meta": "New construction in Massachusetts mixing light vertical board-and-batten on a projecting bay with gray lap siding and white window trim.",
+  "answer": "On this new Massachusetts building the projecting center bay is clad in light vertical board-and-batten, while the walls on either side carry warm gray horizontal lap siding. White trim frames every window, and a band board splits the bay into an upper and a lower panel of battens.",
+  "sections": [
+    {
+      "heading": "Reading the front elevation",
+      "paragraphs": [
+        "The photo looks up at a tall, flat-roofed front against a deep blue sky. White fascia and soffit cap each roof level. The center bay steps out from the main wall and hangs past the story beneath it, closed along its underside by a skirt board. Its battens run from that skirt to the roof edge, broken only by the band at mid-height. On each side, lap siding runs in long straight courses, and small shed roofs shelter the doors at ground level.",
+        "Window stickers are still on the glass, blue wrap shows beneath the shed roof on the left and beside the door on the right, and two flexible ducts poke out under the bay. The cladding is up; terminations and final trim were still to come."
+      ]
+    },
+    {
+      "heading": "Why the profile changes at the bay",
+      "paragraphs": [
+        "Mixing orientations works when each switch lands on a natural break in the building. Here the vertical boards cover a volume that already reads as separate, so the eye accepts the change. Running battens across half of a flat wall and lap boards across the rest tends to look like a material ran short.",
+        "Vertical boards also need a different nailing base. Lap siding fastens into studs as it climbs; board-and-batten needs horizontal backing behind it, solid blocking or strapping, planned before the wall is closed. The band board is the other working part: it gives the upper battens somewhere to stop and a flashed ledge that throws water past the lower panel instead of into the end grain of the boards below."
+      ]
+    },
+    {
+      "heading": "Loose ends to check on a new build",
+      "paragraphs": [
+        "Those hanging ducts are typical of a wall finished before the mechanical trades return. Each one needs a proper hood on a flashed mounting block, not a hole trimmed loosely around a pipe. Light and outlet boxes deserve the same treatment. On new construction, settle early who owns each penetration and who seals it: the siding crew or the trade that needs the hole."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can board-and-batten and lap siding share one house?",
+      "a": "Yes, and it is common on new construction. Keep each profile to a distinct wall plane or volume, and detail the joint with trim and flashing. The [board-and-batten siding page](/services/board-and-batten-siding) covers backing and end cuts in more depth, and [siding installation](/services/siding) compares the materials."
+    }
+  ],
+  "sources": "Project description and photo; siding manufacturer installation instructions",
+  "derived": {}
+}

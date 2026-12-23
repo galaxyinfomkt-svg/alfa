@@ -9,7 +9,7 @@ menos os de marketing antigo (anos de vida util, dias, cores, garantia)."""
 import sys, os, re, json, glob
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import gera, ficha_pagina  # noqa
+import gera, ficha, ficha_pagina  # noqa
 
 LIM = {"service": dict(sec=(3, 5), faq=(3, 5), words=(600, 950)),
        "project": dict(sec=(2, 4), faq=(0, 3), words=(330, 600))}

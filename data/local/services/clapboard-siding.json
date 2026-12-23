@@ -1,0 +1,54 @@
+{
+  "meta": "Clapboard siding in Massachusetts: laying out the reveal, butt joints and flashing, and picking fiber cement, engineered wood, cedar or vinyl lap for the house.",
+  "answer": "Clapboard is a profile, not a material: horizontal boards lapped over each other, each casting a shadow line. On a Massachusetts Colonial or farmhouse it can be fiber cement (ASTM C1186), engineered wood, cedar or vinyl (ASTM D3679), and what makes it look right is a reveal planned around the windows, flashed butt joints and straight courses from corner to corner.",
+  "sections": [
+    {
+      "heading": "The layout happens before the first board",
+      "paragraphs": [
+        "A good clapboard wall is drawn before it is nailed. The installer measures from the bottom of the wall to the window sills, the window heads and the frieze, then adjusts the exposure slightly so a course lands right at each of those lines. When this step is skipped, you get slivers of siding above a window head, a thin strip under the soffit, and lines that drift a little higher on one side of the house than the other.",
+        "Ask how the reveal will be set and how it will be carried around corners. On a two-story Colonial the courses should meet at every outside corner at the same height, so the shadow lines wrap the house without a jog. A story pole or a marked layout on each elevation is a sign the crew does this on purpose."
+      ]
+    },
+    {
+      "heading": "Joints, ends and the places water looks for",
+      "paragraphs": [
+        "Every clapboard wall has butt joints where two boards meet in a course. Each one needs a flashing piece behind it, joints staggered so they never stack in a column, and the gap the manufacturer specifies for that material. Fiber cement and engineered wood want their cut ends sealed or primed. Vinyl is the opposite: it hangs loose in its nailing slots and laps at the joints so it can grow and shrink with the temperature.",
+        "Water also finds the head of every window and door, the line where a porch roof meets the wall, and the bottom course. Head flashing lapped under the housewrap, kickout flashing at each roof edge and a starter strip that kicks the first board out to the right angle are the details to look for. Corners can be trim boards or mitered; trim boards are easier to keep tight in a climate that swings from frost to summer humidity."
+      ]
+    },
+    {
+      "heading": "Matching the material to the house and the street",
+      "paragraphs": [
+        "Fiber cement lap holds paint and keeps a crisp, thin butt edge close to painted wood; see [James Hardie plank siding](/services/hardie-plank-siding). Engineered wood is lighter and easier to cut, a fit for crews working high on ladders; see [engineered wood siding](/services/engineered-wood-siding). Cedar clapboard is the original and the right call when a historic review asks for real wood. Vinyl lap is the lower-maintenance choice and is covered on the [vinyl siding](/services/vinyl-siding) page.",
+        "Before choosing, check whether the house sits in a local historic district. Some Massachusetts towns review siding changes there, and the commission may care about the exposure and the corner trim as much as the material. Clapboard may also be the wrong fit for a modern addition with tall, plain walls, where [board and batten](/services/board-and-batten-siding) gives a cleaner vertical face."
+      ]
+    },
+    {
+      "heading": "Older clapboard and what may be under it",
+      "paragraphs": [
+        "Many Massachusetts houses carry two or three layers: original wood clapboard, a later round of asbestos-cement shingles, then aluminum or vinyl on top. Asbestos-cement siding cannot simply be ripped off; MassDEP rules under 310 CMR 7.15 set how it is removed and disposed of, and that work belongs in its own line on the estimate. On houses older than 1978, scraping or cutting the painted wood also brings in lead-safe work practices under the EPA rule.",
+        "Once the wall is down to sheathing, the crew can replace soft boards, wrap the house and flash the windows properly. Alfa Construction only does complete re-sides, so a clapboard job starts with the old layers off."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What exposure should my clapboard have?",
+      "a": "It depends on the material and the manufacturer's limits, and then on the house. The installer picks an exposure inside that range that lands courses at the window lines. On older houses, matching the original reveal often looks most natural."
+    },
+    {
+      "q": "Do I need a permit to replace clapboard siding?",
+      "a": "Replacing siding generally needs a building permit from the town, filed under the state building code (780 CMR), and home improvement work on a residence must be done by a contractor registered with the state. Alfa Construction is MA HIC #192348."
+    },
+    {
+      "q": "Why do the joints on my old clapboard open up?",
+      "a": "Usually there is no flashing behind them, the joints were cut tight with no allowance for movement, or the board ends were never sealed. Water gets in, the ends swell and split, and paint fails there first."
+    },
+    {
+      "q": "How is the estimate laid out?",
+      "a": "It is free and in writing, broken out line by line: tear-off, any hazardous layer, sheathing repair, wrap, flashing, trim, the lap material and finish. Ask for one on the [contact page](/contact)."
+    }
+  ],
+  "sources": "ASTM C1186 (fiber cement); ASTM D3679 (vinyl); manufacturer lap siding installation instructions; MassDEP 310 CMR 7.15; 780 CMR; Massachusetts home improvement contractor law; EPA RRP rule",
+  "derived": {}
+}
