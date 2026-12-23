@@ -10,6 +10,8 @@ interface CTASectionProps {
 }
 
 /**
+ * Fase 2 da indexacao (22/12/2026): faixa encurtada para 1 linha (o bloco fixo
+ * repetido em toda pagina pesava na semelhanca entre paginas).
  * Secao de orcamento: o argumento a esquerda, o formulario do GHL a direita,
  * sem moldura nem fundo atras do formulario (ele aparece como vem do GHL).
  */
@@ -17,7 +19,7 @@ export default function CTASection({ title, subtitle, cityName, id = "estimate" 
   const heading = title || (cityName ? `Get a free siding estimate in ${cityName}` : "Get a free siding estimate");
   const sub =
     subtitle ||
-    `Tell us about the house. Fabio calls you back the same day, walks the property and sends an itemized written estimate within 24 hours.`;
+    `Tell us about the house and Fabio will call you back.`;
 
   return (
     <section id={id} className="scroll-mt-28 py-16 md:py-24 bg-mist">
@@ -25,24 +27,6 @@ export default function CTASection({ title, subtitle, cityName, id = "estimate" 
         <div className="lg:sticky lg:top-32">
           <h2 className="font-display text-4xl md:text-5xl text-ink mb-5">{heading}</h2>
           <p className="text-lg text-ink-soft leading-relaxed max-w-lg mb-8">{sub}</p>
-          <dl className="grid grid-cols-2 gap-x-6 gap-y-5 max-w-md mb-8 text-sm">
-            <div>
-              <dt className="text-ink-soft">Estimate</dt>
-              <dd className="font-semibold text-ink">Free, itemized, in writing</dd>
-            </div>
-            <div>
-              <dt className="text-ink-soft">License</dt>
-              <dd className="font-semibold text-ink">MA HIC {company.license}</dd>
-            </div>
-            <div>
-              <dt className="text-ink-soft">Experience</dt>
-              <dd className="font-semibold text-ink">Since {company.foundedYear}</dd>
-            </div>
-            <div>
-              <dt className="text-ink-soft">Languages</dt>
-              <dd className="font-semibold text-ink">English &amp; Portuguese</dd>
-            </div>
-          </dl>
           <p className="text-ink-soft">
             Prefer to talk?{" "}
             <a href={company.phoneTel} className="font-bold text-ink underline underline-offset-4 decoration-alfa-gold decoration-2 hover:decoration-ink">

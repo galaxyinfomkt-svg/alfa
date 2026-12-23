@@ -14,6 +14,8 @@ import { ReviewQuote } from "@/components/ReviewsSSR";
 import CTASection from "@/components/CTASection";
 import FormEmbed from "@/components/FormEmbed";
 import SiteVideo from "@/components/SiteVideo";
+import RichText from "@/components/RichText";
+import { localCities } from "@/lib/localCities.generated";
 
 /* So fotos deitadas com 1600px+ de largura e sem lixo/escada/obra na cena:
    as menores e as em pe ficam borradas em tela cheia. A rotacao e por cidade, entao duas
@@ -50,7 +52,8 @@ export async function generateMetadata({ params }: { params: Promise<{ city: str
   if (!city) return {};
 
   const title = fitTitle(`Siding Contractor in ${city.name}, MA`, [" — Free Estimate", ""]);
-  const description = fitDescription([
+  const local = localCities[city.slug];
+  const description = local ? local.meta : fitDescription([
     `Full-home siding installation & replacement in ${city.name}, MA — Hardie Plank, vinyl, cedar & clapboard. Licensed MA HIC, insured. Free estimate: ${company.phone}.`,
     `Full-home siding in ${city.name}, MA — Hardie Plank, vinyl & cedar. Licensed & insured. Free estimate: ${company.phone}.`,
   ]);
@@ -87,6 +90,137 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
   const faqs = profile?.faqs ?? [
     { q: `Do you install siding in ${city.name}?`, a: `Yes. ${city.name} is ${distance}, and we take complete exterior re-sides there.` },
   ];
+
+  const local = localCities[city.slug];
+  if (local) {
+    const pageFaqs = local.faqs;
+    const faqSchema = {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: pageFaqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1") } })),
+    };
+    return (
+      <>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(citySidingService) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(
+              breadcrumbSchema([
+                { name: "Home", url: "https://alfapaintingcarpentry.com" },
+                { name: "Service Area", url: "https://alfapaintingcarpentry.com/massachusetts" },
+                { name: `${city.name}, MA`, url: `https://alfapaintingcarpentry.com/massachusetts/${city.slug}` },
+              ]),
+            ),
+          }}
+        />
+
+        {/* ===== HERO (texto proprio da cidade) ===== */}
+        <section className="relative min-h-[82dvh] flex flex-col">
+          <Image src={heroImg.src} alt={`${heroImg.alt} — siding contractor serving ${city.name}, MA`} fill sizes="100vw" className="object-cover" priority quality={85} />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent" aria-hidden="true" />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/45 via-black/10 to-transparent" aria-hidden="true" />
+          <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-black/30 to-transparent" aria-hidden="true" />
+          <div className="relative mt-auto px-4 pb-16 md:pb-20 pt-36">
+            <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] gap-10 lg:gap-14 items-end">
+              <div>
+                <nav aria-label="Breadcrumb" className="text-sm text-white/75 mb-5">
+                  <ol className="flex flex-wrap items-center gap-2">
+                    <li><Link href="/" className="hover:text-white underline underline-offset-2">Home</Link></li>
+                    <li aria-hidden="true">/</li>
+                    <li><Link href="/massachusetts" className="hover:text-white underline underline-offset-2">Service Area</Link></li>
+                    <li aria-hidden="true">/</li>
+                    <li aria-current="page" className="text-white">{city.name}, MA</li>
+                  </ol>
+                </nav>
+                <h1 className="font-display text-white text-5xl sm:text-6xl lg:text-[4rem] max-w-4xl">Siding contractor in {city.name}, MA</h1>
+                <p className="mt-5 text-white/85 text-lg md:text-xl max-w-2xl leading-relaxed"><RichText text={local.answer} linkClassName="underline underline-offset-2 text-white" /></p>
+                <div className="mt-8 hidden sm:flex gap-3">
+                  <a href={company.phoneTel} className="hidden sm:inline-flex items-center justify-center rounded-full bg-white/15 backdrop-blur hover:bg-white/25 text-white font-semibold px-7 py-4 text-lg transition-colors">
+                    Call {company.phone}
+                  </a>
+                </div>
+              </div>
+              <div id="hero-form" className="w-full max-w-xl lg:justify-self-end scroll-mt-28">
+                <FormEmbed instance="hero" height={500} eager />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* ===== TEXTO PROPRIO (data/local/cities/<slug>.json) ===== */}
+        <section className="py-16 md:py-24 bg-paper">
+          <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-[1.4fr_1fr] gap-12">
+            <article className="max-w-prose">
+              {local.sections.map((s) => (
+                <div key={s.heading} className="mb-12 last:mb-0">
+                  <h2 className="font-display text-3xl md:text-4xl text-ink mb-5">{s.heading}</h2>
+                  <div className="space-y-4 text-ink-soft leading-relaxed text-lg">
+                    {s.paragraphs.map((p) => (
+                      <p key={p}><RichText text={p} /></p>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </article>
+            {profile && (
+              <figure className="bg-card shadow-soft rounded-[2rem] p-6 md:p-8 self-start lg:sticky lg:top-32">
+                <dl className="grid grid-cols-2 gap-x-6 gap-y-5">
+                  <div><dt className="text-sm text-ink-soft">Median year built</dt><dd className="text-3xl font-bold text-ink tabular-nums">{profile.h.medianYearBuilt}</dd></div>
+                  <div><dt className="text-sm text-ink-soft">Homes</dt><dd className="text-3xl font-bold text-ink tabular-nums">{fmtInt(profile.h.housingUnits)}</dd></div>
+                  <div><dt className="text-sm text-ink-soft">Built before 1980</dt><dd className="text-3xl font-bold text-ink tabular-nums">{profile.h.pctBuiltBefore1980}%</dd></div>
+                  <div><dt className="text-sm text-ink-soft">Owner-occupied</dt><dd className="text-3xl font-bold text-ink tabular-nums">{profile.h.pctOwnerOccupied}%</dd></div>
+                </dl>
+                <figcaption className="mt-6 pt-4 border-t border-line text-xs text-ink-soft">Census ACS 2020-2024</figcaption>
+              </figure>
+            )}
+          </div>
+        </section>
+
+        {localProjects.length > 0 && (
+          <section className="py-16 md:py-24 bg-mist">
+            <div className="max-w-7xl mx-auto px-4">
+              <h2 className="font-display text-4xl md:text-5xl text-ink mb-10">Our work in {city.name}</h2>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                {localProjects.map((p) => (
+                  <Link key={p.slug} href={`/projects/${p.slug}`} className="group block">
+                    <div className="relative aspect-[4/3] rounded-[1.75rem] overflow-hidden bg-line">
+                      <Image src={p.image} alt={p.title} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover transition-transform duration-500 group-hover:scale-[1.03]" quality={60} />
+                    </div>
+                    <h3 className="mt-3 font-bold text-ink leading-snug group-hover:text-gold-ink transition-colors">{p.title}</h3>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
+        {/* ===== FAQ propria ===== */}
+        <section className="py-16 md:py-24 bg-mist">
+          <div className="max-w-3xl mx-auto px-4">
+            <h2 className="font-display text-4xl md:text-5xl text-ink mb-8">Questions from {city.name} homeowners</h2>
+            <div className="space-y-3">
+              {pageFaqs.map((f) => (
+                <details key={f.q} className="group rounded-[1.5rem] bg-card shadow-soft px-6">
+                  <summary className="py-5 font-semibold text-ink text-lg flex justify-between items-center gap-4">
+                    {f.q}
+                    <svg className="w-5 h-5 text-ink-soft group-open:rotate-180 transition-transform shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
+                  </summary>
+                  <p className="pb-6 text-ink-soft leading-relaxed"><RichText text={f.a} /></p>
+                </details>
+              ))}
+            </div>
+            <p className="mt-10 text-xs text-ink-soft">Sources: {local.sources}</p>
+          </div>
+        </section>
+
+        <SiteVideo citySlug={city.slug} placeName={`${city.name}, MA`} />
+
+        <CTASection cityName={city.name} />
+      </>
+    );
+  }
 
   return (
     <>

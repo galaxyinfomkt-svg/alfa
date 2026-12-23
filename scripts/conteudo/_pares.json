@@ -1,0 +1,582 @@
+{
+"/": [
+0.1848,
+"/about"
+],
+"/about": [
+0.1848,
+"/"
+],
+"/blog": [
+0.0603,
+"/blog/hardie-plank-vs-vinyl-siding-new-england"
+],
+"/blog/best-siding-for-new-england-homes": [
+0.0391,
+"/blog/best-siding-materials-new-england-weather"
+],
+"/blog/best-siding-materials-new-england-weather": [
+0.0664,
+"/blog/hardie-plank-vs-vinyl-siding-new-england"
+],
+"/blog/commercial-siding-installation-guide-massachusetts": [
+0.0537,
+"/blog"
+],
+"/blog/hardie-plank-vs-vinyl-siding-new-england": [
+0.0664,
+"/blog/best-siding-materials-new-england-weather"
+],
+"/blog/siding-installation-process-step-by-step": [
+0.0409,
+"/blog"
+],
+"/blog/signs-your-siding-needs-replacement-massachusetts": [
+0.048,
+"/blog"
+],
+"/blog/why-licensed-contractor-massachusetts-matters": [
+0.0593,
+"/blog"
+],
+"/contact": [
+0.041,
+"/massachusetts"
+],
+"/massachusetts": [
+0.041,
+"/contact"
+],
+"/massachusetts/acton": [
+0.4945,
+"/massachusetts/westborough"
+],
+"/massachusetts/arlington": [
+0.6094,
+"/massachusetts/somerville"
+],
+"/massachusetts/ashland": [
+0.5455,
+"/massachusetts/northborough"
+],
+"/massachusetts/auburn": [
+0.5805,
+"/massachusetts/danvers"
+],
+"/massachusetts/ayer": [
+0.5868,
+"/massachusetts/clinton"
+],
+"/massachusetts/bedford": [
+0.5727,
+"/massachusetts/sudbury"
+],
+"/massachusetts/bellingham": [
+0.5196,
+"/massachusetts/stoughton"
+],
+"/massachusetts/belmont": [
+0.5773,
+"/massachusetts/medford"
+],
+"/massachusetts/berlin": [
+0.5366,
+"/massachusetts/shirley"
+],
+"/massachusetts/beverly": [
+0.5837,
+"/massachusetts/malden"
+],
+"/massachusetts/blackstone": [
+0.5927,
+"/massachusetts/leominster"
+],
+"/massachusetts/bolton": [
+0.5414,
+"/massachusetts/rutland"
+],
+"/massachusetts/boxborough": [
+0.5076,
+"/massachusetts/ashland"
+],
+"/massachusetts/boylston": [
+0.598,
+"/massachusetts/paxton"
+],
+"/massachusetts/braintree": [
+0.6026,
+"/massachusetts/weymouth"
+],
+"/massachusetts/brookline": [
+0.5843,
+"/massachusetts/newton"
+],
+"/massachusetts/burlington": [
+0.5447,
+"/massachusetts/needham"
+],
+"/massachusetts/cambridge": [
+0.5995,
+"/massachusetts/somerville"
+],
+"/massachusetts/canton": [
+0.5566,
+"/massachusetts/norfolk"
+],
+"/massachusetts/carlisle": [
+0.5226,
+"/massachusetts/sherborn"
+],
+"/massachusetts/charlton": [
+0.5522,
+"/massachusetts/douglas"
+],
+"/massachusetts/chelmsford": [
+0.5511,
+"/massachusetts/stoughton"
+],
+"/massachusetts/clinton": [
+0.5868,
+"/massachusetts/ayer"
+],
+"/massachusetts/concord": [
+0.6178,
+"/massachusetts/lexington"
+],
+"/massachusetts/danvers": [
+0.5805,
+"/massachusetts/auburn"
+],
+"/massachusetts/dedham": [
+0.5491,
+"/massachusetts/stoneham"
+],
+"/massachusetts/douglas": [
+0.5522,
+"/massachusetts/charlton"
+],
+"/massachusetts/dover": [
+0.5697,
+"/massachusetts/wellesley"
+],
+"/massachusetts/dudley": [
+0.5864,
+"/massachusetts/milford"
+],
+"/massachusetts/fitchburg": [
+0.5859,
+"/massachusetts/worcester"
+],
+"/massachusetts/foxborough": [
+0.5678,
+"/massachusetts/westborough"
+],
+"/massachusetts/framingham": [
+0.5504,
+"/massachusetts/randolph"
+],
+"/massachusetts/franklin": [
+0.5272,
+"/massachusetts/canton"
+],
+"/massachusetts/grafton": [
+0.5351,
+"/massachusetts/stoughton"
+],
+"/massachusetts/groton": [
+0.4142,
+"/massachusetts/charlton"
+],
+"/massachusetts/harvard": [
+0.4707,
+"/massachusetts/wayland"
+],
+"/massachusetts/holden": [
+0.6004,
+"/massachusetts/paxton"
+],
+"/massachusetts/holliston": [
+0.5202,
+"/massachusetts/framingham"
+],
+"/massachusetts/hopedale": [
+0.5317,
+"/massachusetts/princeton"
+],
+"/massachusetts/hopkinton": [
+0.4436,
+"/massachusetts/bolton"
+],
+"/massachusetts/hudson": [
+0.5591,
+"/massachusetts/auburn"
+],
+"/massachusetts/lancaster": [
+0.5156,
+"/massachusetts/auburn"
+],
+"/massachusetts/leicester": [
+0.5802,
+"/massachusetts/paxton"
+],
+"/massachusetts/leominster": [
+0.5927,
+"/massachusetts/blackstone"
+],
+"/massachusetts/lexington": [
+0.6178,
+"/massachusetts/concord"
+],
+"/massachusetts/lincoln": [
+0.4941,
+"/massachusetts/melrose"
+],
+"/massachusetts/littleton": [
+0.5391,
+"/massachusetts/chelmsford"
+],
+"/massachusetts/lunenburg": [
+0.5191,
+"/massachusetts/princeton"
+],
+"/massachusetts/lynn": [
+0.5626,
+"/massachusetts/brookline"
+],
+"/massachusetts/malden": [
+0.5837,
+"/massachusetts/beverly"
+],
+"/massachusetts/marlborough": [
+0.5736,
+"/massachusetts/millbury"
+],
+"/massachusetts/maynard": [
+0.555,
+"/massachusetts/saugus"
+],
+"/massachusetts/medfield": [
+0.5413,
+"/massachusetts/wayland"
+],
+"/massachusetts/medford": [
+0.5802,
+"/massachusetts/watertown"
+],
+"/massachusetts/medway": [
+0.5545,
+"/massachusetts/foxborough"
+],
+"/massachusetts/melrose": [
+0.5116,
+"/massachusetts/belmont"
+],
+"/massachusetts/mendon": [
+0.4316,
+"/massachusetts/sutton"
+],
+"/massachusetts/milford": [
+0.5864,
+"/massachusetts/dudley"
+],
+"/massachusetts/millbury": [
+0.5854,
+"/massachusetts/blackstone"
+],
+"/massachusetts/millis": [
+0.5291,
+"/massachusetts/randolph"
+],
+"/massachusetts/milton": [
+0.5403,
+"/massachusetts/sherborn"
+],
+"/massachusetts/natick": [
+0.5993,
+"/massachusetts/reading"
+],
+"/massachusetts/needham": [
+0.5447,
+"/massachusetts/burlington"
+],
+"/massachusetts/newton": [
+0.5843,
+"/massachusetts/brookline"
+],
+"/massachusetts/norfolk": [
+0.5566,
+"/massachusetts/canton"
+],
+"/massachusetts/northborough": [
+0.5455,
+"/massachusetts/ashland"
+],
+"/massachusetts/northbridge": [
+0.5819,
+"/massachusetts/millbury"
+],
+"/massachusetts/norwood": [
+0.5926,
+"/massachusetts/wakefield"
+],
+"/massachusetts/oxford": [
+0.5693,
+"/massachusetts/holden"
+],
+"/massachusetts/paxton": [
+0.6004,
+"/massachusetts/holden"
+],
+"/massachusetts/peabody": [
+0.5537,
+"/massachusetts/saugus"
+],
+"/massachusetts/princeton": [
+0.5317,
+"/massachusetts/hopedale"
+],
+"/massachusetts/quincy": [
+0.5849,
+"/massachusetts/clinton"
+],
+"/massachusetts/randolph": [
+0.5504,
+"/massachusetts/framingham"
+],
+"/massachusetts/reading": [
+0.5993,
+"/massachusetts/natick"
+],
+"/massachusetts/rutland": [
+0.5753,
+"/massachusetts/upton"
+],
+"/massachusetts/salem": [
+0.5139,
+"/massachusetts/lynn"
+],
+"/massachusetts/saugus": [
+0.555,
+"/massachusetts/maynard"
+],
+"/massachusetts/sharon": [
+0.5213,
+"/massachusetts/medfield"
+],
+"/massachusetts/sherborn": [
+0.5421,
+"/massachusetts/stow"
+],
+"/massachusetts/shirley": [
+0.5366,
+"/massachusetts/berlin"
+],
+"/massachusetts/shrewsbury": [
+0.5338,
+"/massachusetts/randolph"
+],
+"/massachusetts/somerville": [
+0.6094,
+"/massachusetts/arlington"
+],
+"/massachusetts/southborough": [
+0.5314,
+"/massachusetts/northborough"
+],
+"/massachusetts/spencer": [
+0.5787,
+"/massachusetts/fitchburg"
+],
+"/massachusetts/sterling": [
+0.1267,
+"/projects/board-batten-siding-new-construction-ma"
+],
+"/massachusetts/stoneham": [
+0.5491,
+"/massachusetts/dedham"
+],
+"/massachusetts/stoughton": [
+0.5511,
+"/massachusetts/chelmsford"
+],
+"/massachusetts/stow": [
+0.5421,
+"/massachusetts/sherborn"
+],
+"/massachusetts/sudbury": [
+0.5727,
+"/massachusetts/bedford"
+],
+"/massachusetts/sutton": [
+0.5409,
+"/massachusetts/northborough"
+],
+"/massachusetts/upton": [
+0.5908,
+"/massachusetts/wrentham"
+],
+"/massachusetts/uxbridge": [
+0.5257,
+"/massachusetts/cambridge"
+],
+"/massachusetts/wakefield": [
+0.5926,
+"/massachusetts/norwood"
+],
+"/massachusetts/walpole": [
+0.5302,
+"/massachusetts/shrewsbury"
+],
+"/massachusetts/waltham": [
+0.5109,
+"/massachusetts/salem"
+],
+"/massachusetts/watertown": [
+0.5802,
+"/massachusetts/medford"
+],
+"/massachusetts/wayland": [
+0.5413,
+"/massachusetts/medfield"
+],
+"/massachusetts/webster": [
+0.5538,
+"/massachusetts/fitchburg"
+],
+"/massachusetts/wellesley": [
+0.5697,
+"/massachusetts/dover"
+],
+"/massachusetts/west-boylston": [
+0.5016,
+"/massachusetts/lunenburg"
+],
+"/massachusetts/westborough": [
+0.5678,
+"/massachusetts/foxborough"
+],
+"/massachusetts/westford": [
+0.5135,
+"/massachusetts/southborough"
+],
+"/massachusetts/weston": [
+0.5366,
+"/massachusetts/wayland"
+],
+"/massachusetts/weymouth": [
+0.6026,
+"/massachusetts/braintree"
+],
+"/massachusetts/winchester": [
+0.4894,
+"/massachusetts/melrose"
+],
+"/massachusetts/woburn": [
+0.5474,
+"/massachusetts/ayer"
+],
+"/massachusetts/worcester": [
+0.5859,
+"/massachusetts/fitchburg"
+],
+"/massachusetts/wrentham": [
+0.5908,
+"/massachusetts/upton"
+],
+"/projects": [
+0.3247,
+"/projects/james-hardie-whole-home-siding-carlisle-ma"
+],
+"/projects/blue-gray-siding-exterior-ma": [
+0.4496,
+"/projects/commercial-siding-massachusetts"
+],
+"/projects/board-batten-siding-new-construction-ma": [
+0.4828,
+"/projects/commercial-siding-windows-massachusetts"
+],
+"/projects/cedar-shake-siding-porch-addition-webster-ma": [
+0.1985,
+"/projects/siding-window-installation-massachusetts"
+],
+"/projects/cedar-shake-siding-warren-ri": [
+0.2917,
+"/projects/siding-window-installation-massachusetts"
+],
+"/projects/commercial-siding-massachusetts": [
+0.479,
+"/projects/commercial-siding-windows-massachusetts"
+],
+"/projects/commercial-siding-windows-massachusetts": [
+0.4828,
+"/projects/board-batten-siding-new-construction-ma"
+],
+"/projects/dark-shake-siding-renovation-ma": [
+0.3312,
+"/projects/siding-window-installation-massachusetts"
+],
+"/projects/deck-siding-remodel-massachusetts": [
+0.4586,
+"/projects/siding-window-installation-massachusetts"
+],
+"/projects/exterior-siding-bellingham": [
+0.3704,
+"/projects/commercial-siding-windows-massachusetts"
+],
+"/projects/green-siding-deck-massachusetts": [
+0.4085,
+"/projects/commercial-siding-windows-massachusetts"
+],
+"/projects/james-hardie-whole-home-siding-carlisle-ma": [
+0.3247,
+"/projects"
+],
+"/projects/porch-soffit-siding-massachusetts": [
+0.4603,
+"/projects/commercial-siding-massachusetts"
+],
+"/projects/siding-window-installation-massachusetts": [
+0.4586,
+"/projects/deck-siding-remodel-massachusetts"
+],
+"/services": [
+0.0993,
+"/projects/board-batten-siding-new-construction-ma"
+],
+"/services/board-and-batten-siding": [
+0.1975,
+"/services/siding"
+],
+"/services/cedar-shake-siding": [
+0.182,
+"/services/siding"
+],
+"/services/clapboard-siding": [
+0.1845,
+"/services/siding"
+],
+"/services/commercial-siding": [
+0.1596,
+"/services/siding"
+],
+"/services/engineered-wood-siding": [
+0.1984,
+"/services/siding"
+],
+"/services/hardie-plank-siding": [
+0.1658,
+"/services/siding"
+],
+"/services/insulated-siding": [
+0.2063,
+"/services/siding"
+],
+"/services/siding": [
+0.2195,
+"/services/vinyl-siding"
+],
+"/services/vinyl-siding": [
+0.2195,
+"/services/siding"
+]
+}
