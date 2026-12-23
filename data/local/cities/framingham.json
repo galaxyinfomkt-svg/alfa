@@ -1,0 +1,48 @@
+{
+  "meta": "Framingham, MA siding: postwar ranches with cement shingles, two- to four-family rentals, and older houses in Saxonville and Framingham Centre.",
+  "answer": "Framingham is a city of postwar houses: 73 percent of its 27,918 homes predate 1980, and the 1950s and 1960s alone built 37 percent of them. Alfa Construction, 21 miles away in Bellingham, sees two jobs come up most here: ranches and Capes still wearing mid-century cement shingles, and two- to four-family buildings owned as rentals.",
+  "sections": [
+    {
+      "heading": "Mid-century ranches and the cement shingle question",
+      "paragraphs": [
+        "Census data puts 19 percent of Framingham's housing in the 1950s and 18 percent in the 1960s. Houses from that era were often sided with asbestos-cement shingles: hard, flat, slightly textured units, frequently with a wavy bottom edge, that ring when tapped and snap rather than bend. While they stay intact they are stable, but cutting, breaking or prying them loose releases fibers.",
+        "In Massachusetts, removing that material falls under MassDEP's asbestos rule, 310 CMR 7.15, which sets notification and handling steps before the work begins. An estimate for one of these houses should say plainly whether the shingles will be removed under that rule or left in place and covered, and what each path means for the condition of the sheathing behind them. Have a sample tested if you are not sure what you have; do not break one off to check."
+      ]
+    },
+    {
+      "heading": "Two- to four-family buildings and the owners who rent them",
+      "paragraphs": [
+        "Framingham has 1,154 homes in two-family houses and 2,016 in three- and four-unit buildings, 3,170 in all, and only 55 percent of its occupied homes are owner-occupied. Many of those buildings are three stories of wall on narrow lots, with porches stacked on the front and little room for staging between neighbors.",
+        "For a rental owner, durability and low upkeep usually outrank everything else. Heavier-gauge [vinyl siding](/services/vinyl-siding) or an insulated panel avoids repainting tall walls, while fiber cement suits owners who want fire-resistant cladding next to a close neighbor. Either way, the porches are where these buildings rot first: ledger connections, the wall behind each porch roof, and the trim where columns meet the floor. Tenants in pre-1978 buildings receive the EPA renovation pamphlet before painted surfaces are disturbed."
+      ]
+    },
+    {
+      "heading": "Saxonville, Concord Square and Framingham Centre",
+      "paragraphs": [
+        "The older city is well documented: the Massachusetts Historical Commission inventory lists 953 Framingham buildings, led by Colonial Revival (121), Italianate (80), Greek Revival (78) and Queen Anne (69). National Register districts cover Saxonville's mill village, Concord Square and Irving Square downtown, and Framingham Centre Common, which is also a local historic district. Inside a local district, exterior changes generally go to the historic district commission before a permit, so the profile and trim plan should be drawn up early. A painted [clapboard](/services/clapboard-siding) at the original reveal keeps these houses in step with their neighbors."
+      ]
+    },
+    {
+      "heading": "Permits and the 2026 energy code",
+      "paragraphs": [
+        "Framingham's building department issues siding permits for the city, and the contractor must hold a state Home Improvement Contractor registration (Alfa's is HIC #192348). Since July 1, 2026, Framingham has been under the state's specialized opt-in energy code, which applies to new homes and additions rather than a re-side of existing walls."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How can I tell whether my Framingham ranch has asbestos-cement siding?",
+      "a": "Shingles from the 1950s and 1960s that are rigid, brittle and gray at a broken edge are suspect. The only certain answer is a lab test of a sample taken by someone trained to do it. Until then, avoid drilling, nailing or power-washing them."
+    },
+    {
+      "q": "I rent out a three-family in Framingham. Is vinyl or fiber cement the smarter choice?",
+      "a": "Vinyl usually wins on upkeep, since it never needs paint on a tall wall. Fiber cement wins on dent resistance and fire resistance where the next building is close. Ask for both on one estimate with the porch and trim repairs listed separately."
+    },
+    {
+      "q": "Does Framingham's switch to the specialized energy code change a plain re-side?",
+      "a": "A re-side of existing walls is not new construction, so the main effect lands on additions and rebuilt walls. If you are adding space at the same time, settle the wall assembly with the designer before choosing the siding."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024, B25003); MACRIS via MassGIS; Mass. DOER; MassDEP 310 CMR 7.15; EPA RRP",
+  "derived": {"37": "19 (1950s) + 18 (1960s), ACS B25034", "3170": "1154 two-family + 2016 three/four-unit, ACS B25024"}
+}

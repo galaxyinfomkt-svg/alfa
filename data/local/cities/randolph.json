@@ -1,0 +1,49 @@
+{
+  "meta": "Randolph, MA siding for raised ranches, split-levels and two-family homes 9 miles from the coast, built for wind-driven rain and the 2026 Stretch Code.",
+  "answer": "Randolph's historic inventory reads like a catalog of postwar suburbia: Contemporary houses are recorded 253 times and split-levels and raised ranches 162 times, far ahead of any older style. With 70% of homes built before 1980 and the town only 9 miles from the coast, siding work here centers on those split-level walls and on keeping wind-driven rain out.",
+  "sections": [
+    {
+      "heading": "Raised ranches and split-levels",
+      "paragraphs": [
+        "The 1950s and 1960s produced 36% of Randolph's 13,080 homes, and the raised ranch is the signature shape. Its lower level is half in the ground, often faced in brick or concrete block, with siding above. The line where siding meets masonry is the weak point: a flat ledge that collects water, a trim board sitting on the brick, and no flashing to throw water clear. Re-siding is the chance to fix it with a drip cap or Z-flashing over the masonry and a starter strip held above it.",
+        "Split-levels add more joints: walls that step up half a story, short roof edges dying into taller walls, and garages tucked under living space. Every one of those roof-to-wall meetings needs step flashing and a kick-out at the bottom. Without the kick-out, water runs down the face of the taller wall behind the siding, and the damage shows up as soft sheathing below the garage roof."
+      ]
+    },
+    {
+      "heading": "Wind and rain 9 miles from the ocean",
+      "paragraphs": [
+        "Randolph sits about 9 miles from salt water, and the state building code gives it a design wind speed of 122 mph. NOAA averages show about 51 inches of precipitation a year. Rain driven sideways in a coastal storm will find any gap, so the weather barrier and window flashing matter more than the cladding itself.",
+        "For [vinyl siding](/services/vinyl-siding) that means a panel rated for higher wind, nailed through the center of the slots into framing, with a locking starter strip at the base. Fiber cement is heavy and stays put in wind, but needs every butt joint flashed behind and every cut end sealed. The milder side of the coastal location is the winter: about 117 frost nights a year and a ground snow load of 35 pounds per square foot, so the cold season is a little kinder to trim and caulk than it is in the hill towns."
+      ]
+    },
+    {
+      "heading": "Two-family homes and shared walls",
+      "paragraphs": [
+        "Only 63% of Randolph's homes are single-family, and 801 are in two-family buildings. A coordinated re-side of the full building, in one material and color, avoids the patched look of one side done and one side not, and gives one continuous weather barrier. [Insulated siding](/services/insulated-siding) is a good fit for owners who want to cut drafts in both units without opening interior walls."
+      ]
+    },
+    {
+      "heading": "The new Stretch Code and older paint",
+      "paragraphs": [
+        "Randolph adopted the Stretch Energy Code effective January 2026. Ask the building department how it applies to your permit; for most re-sides the code question centers on any added insulation and window changes. Homes from before 1978 need lead-safe practices when painted wood is removed.",
+        "Alfa Construction Inc travels 23 miles from Bellingham to Randolph and also works in [Canton](/massachusetts/canton) and Braintree. We are a registered Home Improvement Contractor (HIC #192348), and we put every estimate in writing, item by item, at no charge, in English or Portuguese."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Water stains appear on the ceiling below the garage roof of my Randolph split-level. Is it the roof or the siding?",
+      "a": "Often it is the wall. Where the garage roof ends against the taller wall, missing step flashing or a missing kick-out sends roof water behind the siding. Opening the siding at that corner usually shows it. The repair is new flashing, barrier and sheathing there, then matching siding."
+    },
+    {
+      "q": "What is the right way to finish siding above the brick on a raised ranch?",
+      "a": "A flashing or drip cap should sit over the top of the brick and behind the weather barrier, sloped to shed water outward. The first course of siding starts just above it, never resting on the masonry ledge. Caulk alone at that line does not last."
+    },
+    {
+      "q": "Do I need wind-rated vinyl siding in Randolph?",
+      "a": "The state code sets Randolph's design wind speed at 122 mph, so choose a panel the manufacturer rates for coastal exposure and install it exactly to their nailing pattern. Fiber cement is another sound option in wind if its joints and ends are detailed properly."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; Census ACS 2020-24 (B25024, B25034); 780 CMR 10th ed.; NOAA 1991-2020; Mass. DOER",
+  "derived": {"36": "17% built in the 1950s + 19% in the 1960s"}
+}

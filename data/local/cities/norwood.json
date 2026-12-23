@@ -1,0 +1,51 @@
+{
+  "meta": "Norwood, MA siding: 1950s Capes that may hide cement shingles, a town-owned light department at the meter, and apartment buildings near the center.",
+  "answer": "Norwood is 16 miles from our Bellingham office and built most of its housing in one burst: 49% of its 13,815 homes predate 1960, and the 1950s alone account for 20%. That postwar stock, plus a town-run electric utility and a large rental market, sets the agenda for siding work in Norwood.",
+  "sections": [
+    {
+      "heading": "Postwar Capes and the cement-shingle question",
+      "paragraphs": [
+        "Norwood's 1950s Capes and ranches were often sided, or later re-covered, with asbestos-cement shingles: stiff gray or white tiles with a pressed wood-grain face and a wavy bottom edge. Many are still on the walls, some hidden under aluminum or vinyl that went over them in the 1970s and 1980s. They are stable while intact; the trouble begins when they are broken during removal.",
+        "Massachusetts treats that removal as asbestos work under MassDEP's 310 CMR 7.15, with notification and wet, careful handling, and the pieces go out bagged rather than thrown in an open container. On a full re-side they come off first, handled under those rules, so the new weather barrier goes onto clean sheathing. A contractor should explain both paths and price them separately.",
+        "For the new face on a Cape, [vinyl siding](/services/vinyl-siding) or fiber cement lap both work; pick based on how long you plan to stay and whether you want to paint."
+      ]
+    },
+    {
+      "heading": "The meter belongs to the Norwood Municipal Light Department",
+      "paragraphs": [
+        "Norwood buys its electricity from its own light department, not from one of the large investor-owned utilities. When siding work reaches the service entrance, the meter socket and mast have to be cut around or temporarily loosened, and any disconnect is arranged with the Norwood Municipal Light Department. Gas meters are a separate call, to National Grid; gas heats 62% of homes in town.",
+        "Get those calls on the calendar early, since a wall cannot be finished around a meter that is waiting on an appointment."
+      ]
+    },
+    {
+      "heading": "Apartments, condos and multi-family buildings",
+      "paragraphs": [
+        "Only 47% of Norwood homes are single-family detached, and 3,710 homes are in buildings with five or more units. With 54% owner-occupied, the remainder belongs to landlords and associations who need work done around tenants and with fire separations, parking and access planned in advance. Larger buildings fall under our [commercial siding](/services/commercial-siding) work, where staging, phasing and documentation matter as much as the siding itself.",
+        "The 1,461 homes in three- and four-unit buildings and 1,199 in two-unit buildings sit in between: residential construction, but with stacked porches and shared walls."
+      ]
+    },
+    {
+      "heading": "Italianate and Colonial Revival houses near the center",
+      "paragraphs": [
+        "MACRIS inventories 303 buildings in Norwood, with Colonial Revival (51) and Italianate (45) recorded most, and the oldest dated to 1680. Italianate houses carry heavy paired brackets under wide eaves, tall narrow windows with hood moldings and corner boards that stop at a molded frieze. A re-side should rebuild that trim and let the clapboard die into it, rather than cover brackets and frieze with coil stock. With 71% of homes in town built before 1980, assume lead in the old paint and work lead-safe.",
+        "Norwood adopted the state's specialized energy code in July 2024. It mainly governs new buildings and large renovations, but ask the building department whether your scope touches it before you plan wall insulation. Neighboring pages: [Dedham](/massachusetts/dedham) and [Walpole](/massachusetts/walpole)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I know if my Norwood house has asbestos-cement shingles?",
+      "a": "They are hard, brittle tiles with a pressed texture and a straight or wavy bottom edge, common on 1950s houses. Only a lab test confirms it. If vinyl or aluminum covers the wall, lift a piece at a corner to see what is underneath."
+    },
+    {
+      "q": "Who shuts off power at the meter when my Norwood house is re-sided?",
+      "a": "The Norwood Municipal Light Department, since it supplies electricity in town. Call early and coordinate the date with the siding schedule."
+    },
+    {
+      "q": "Does Norwood's specialized energy code change a simple re-side?",
+      "a": "In most cases a siding replacement on an existing house is not treated like new construction, but local review decides. Ask the building department when you apply for the permit, especially if you plan to add insulation."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25034, B25040); MACRIS via MassGIS; MassGIS utility layers; Mass. DOER code list; 310 CMR 7.15",
+  "derived": {}
+}

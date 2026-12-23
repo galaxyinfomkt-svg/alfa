@@ -1,0 +1,49 @@
+{
+  "meta": "Marlborough, MA siding: two- to four-family houses from the shoe-factory era, 1960s split-levels with aluminum siding, and occupied rentals.",
+  "answer": "Marlborough is a city of shared walls: 2,970 of its homes are in two- to four-unit buildings, and only 56% of homes are owner-occupied. Alfa Construction Inc comes from Bellingham, 19 miles south, and a re-side here often means working around tenants, stacked porches and trim from the shoe-factory decades, or replacing tired aluminum on a 1960s split-level.",
+  "sections": [
+    {
+      "heading": "Multi-family houses with people living in them",
+      "paragraphs": [
+        "Census data counts 1,620 Marlborough homes in two-family buildings and 1,350 in three- and four-unit buildings, about 17% of the housing stock. These are tall, flat-walled houses, often with a porch on each floor, and they are usually re-sided while every unit is occupied. Good planning covers which entrance stays open each day, where the dumpster goes on a narrow lot, and how windows are protected while the wall above is open.",
+        "For buildings like these, [insulated siding](/services/insulated-siding) earns its place. The walls are large and simple, so foam-backed panels go up efficiently, and whoever pays the heat, owner or tenant, feels the difference. Gas heats 61% of occupied homes in the city, mostly through Eversource. On rental property built before 1978, lead-safe work practices are not optional, and occupants should get notice before paint is disturbed."
+      ]
+    },
+    {
+      "heading": "Queen Anne and Italianate from the factory years",
+      "paragraphs": [
+        "Marlborough grew on shoemaking in the 1800s, and the historic inventory shows it: 817 of the 1,217 recorded buildings date from that century. Queen Anne leads with 179 entries and Italianate follows with 126, and Monument Square, Pleasant Street and West Main Street are all listed as historic districts.",
+        "Stacked porches are the weak point on these houses. Each porch roof meets the main wall, and each of those joints needs step flashing and a kick-out under the new weather barrier, or meltwater runs straight behind the siding. Monument Square is also a local historic district, so changes there are reviewed by the city before work starts. Smooth [clapboard siding](/services/clapboard-siding) with the brackets and window caps kept is the usual answer."
+      ]
+    },
+    {
+      "heading": "The 1960s split-level and its aluminum siding",
+      "paragraphs": [
+        "Another 26% of homes went up in the 1960s and 1970s, many as split-levels and raised ranches. A lot of them still carry aluminum siding that has chalked, dented and lost its color. Under it there may be the original wood clapboard, an insulating fiberboard, or bare sheathing, and the plan depends on which one turns up.",
+        "Split-levels have their own details. The lower level often sits close to grade, so the bottom course needs clearance from soil and mulch, and where siding meets a brick or concrete foundation face the transition should be flashed, not caulked. Fiber cement such as [Hardie Plank](/services/hardie-plank-siding) is a common choice for owners who want a painted look without wood maintenance."
+      ]
+    },
+    {
+      "heading": "Manufactured homes and business buildings",
+      "paragraphs": [
+        "Marlborough also has 552 manufactured homes, and their thin wall framing calls for lightweight panels fastened to the manufacturer's spacing. Along the commercial corridors, re-cladding an office or retail building, like the [commercial re-clad](/projects/commercial-siding-windows-massachusetts) in our project gallery, means scaffolding or lifts, work scheduled around business hours, and windows tied into the new weather barrier."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "I own a Marlborough two-family with tenants on both floors. How do we handle a re-side?",
+      "a": "Give tenants written notice of the dates, keep one entry clear at all times, and work one elevation at a time so no window stays exposed overnight. If the house predates 1978, ask how lead dust will be contained near the entries."
+    },
+    {
+      "q": "What is usually under aluminum siding on a 1960s Marlborough split-level?",
+      "a": "Often the original wood clapboard or a fiberboard backer. Sound clapboard can stay under a new weather barrier, but fiberboard and any wet wood should come off so the new siding is fastened to solid sheathing."
+    },
+    {
+      "q": "Is the Monument Square area reviewed before a re-side?",
+      "a": "Yes. It is a local historic district, so visible exterior changes go to the city's historic commission first. Ask about the review timeline before ordering material."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003, B25034, B25040); MACRIS via MassGIS",
+  "derived": {"2970": "1620 two-family + 1350 three-four", "26": "15% 1960s + 11% 1970s"}
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Hopkinton, MA siding guide: newer Colonials and townhouses, the Specialized Energy Code, and work inside the Center and Woodville historic districts.",
+  "answer": "Hopkinton's housing is young for Massachusetts: the typical home dates to 1990 and 21% were built in the 2010s alone. That shifts the siding question from replacing worn-out cladding to fixing builder-grade details and matching additions, while the Hopkinton Center and Woodville local historic districts call for a different approach in the old village.",
+  "sections": [
+    {
+      "heading": "Newer houses, different problems",
+      "paragraphs": [
+        "Only 36% of Hopkinton's 6,936 homes predate 1980, and 23% have been built since 2010. On a house that age the siding rarely fails from old age. What we see instead are installation shortcuts that surface after ten or fifteen winters: water behind the cladding below a roof-to-wall intersection with no kick-out flashing, house wrap that was cut around windows instead of lapped and taped, and trim boards wicking water at the bottom because they were set tight to a deck or patio.",
+        "Those repairs are targeted. Open the wall at the stain, find where the water enters, rebuild the flashing and the weather barrier, and replace sheathing as needed. Then the cladding has to be matched. On a large Colonial with [Hardie plank siding](/services/hardie-plank-siding) that means the same profile, reveal and texture, and a finish color pulled from the existing boards rather than from a chart, since factory colors change shade with sun exposure."
+      ]
+    },
+    {
+      "heading": "Additions and new work under the Specialized Code",
+      "paragraphs": [
+        "Hopkinton adopted the Stretch Energy Code in 2011 and moved to the state's Specialized Energy Code at the start of 2025. That code is aimed mainly at new construction, so it affects the additions, in-law suites and new houses that keep going up on wooded lots here. Thicker wall assemblies with exterior foam change the depth of window returns and trim, and the siding has to be planned around them from the start.",
+        "For new work the material list opens up: [board-and-batten siding](/services/board-and-batten-siding) on a barn-style garage or modern farmhouse, engineered wood for long straight runs, or fiber cement clapboard to match a main house. Over exterior foam, a vented rainscreen gap behind the cladding helps the wall dry. You can see one of our new-construction jobs in [board and batten siding on new construction](/projects/board-batten-siding-new-construction-ma)."
+      ]
+    },
+    {
+      "heading": "Townhouse and condominium buildings",
+      "paragraphs": [
+        "About 14% of Hopkinton's homes are attached single-family units, the townhouse-style buildings that sit in shared complexes. Re-siding those buildings is an association decision, and the work has to be planned unit by unit: access through owners' yards and decks, fire separations at party walls, and one consistent color and profile across every building in the complex. An itemized written estimate by building helps a board phase the job over more than one season."
+      ]
+    },
+    {
+      "heading": "Inside the Hopkinton Center and Woodville districts",
+      "paragraphs": [
+        "The older village is a different world. Hopkinton has 635 buildings in the state historic inventory, the oldest dated 1670, and Greek Revival is recorded 282 times, far ahead of Italianate at 150. Hopkinton Center and Woodville are local historic districts, which means exterior changes visible from the street generally go through the town's historic district review before a building permit. Bring photos of the existing clapboard, trim and cornice to that conversation, and expect to keep wood or a close match in profile and exposure."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Water is staining the drywall below where my Hopkinton garage roof meets the wall. Is the siding failing?",
+      "a": "Usually the siding is fine and the flashing is missing. Where a roof edge ends against a sidewall, a kick-out flashing should push water out past the cladding. Without it, runoff goes behind the siding and into the wall. The fix is local: open that section, add the flashing, repair the barrier and sheathing, and match the siding back."
+    },
+    {
+      "q": "Can a few damaged boards on my 2010s house be matched, or do I need to re-side the whole wall?",
+      "a": "Most current fiber cement, vinyl and engineered wood profiles are still made, so a patch is often possible. The hard part is color, because years of sun change the original finish. Repainting the full elevation corner to corner after the repair is the usual way to hide the patch."
+    },
+    {
+      "q": "Does Hopkinton's higher elevation change how siding is installed?",
+      "a": "The town center sits at about 435 feet and NOAA averages show roughly 28 days a year that stay below freezing. That puts more freeze-thaw on trim and bottom courses. Keep siding and trim clear of grade, decks and roofs so they can dry, and seal cut ends of fiber cement and wood."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024); MACRIS via MassGIS; Mass. DOER code adoption list; NOAA 1991-2020",
+  "derived": {"23": "21% built in the 2010s + 2% in the 2020s", "14": "981 attached units of 6,936 homes"}
+}

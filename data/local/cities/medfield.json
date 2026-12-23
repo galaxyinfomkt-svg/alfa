@@ -1,0 +1,50 @@
+{
+  "meta": "Medfield, MA siding guide: five local historic districts, First Period and Queen Anne houses, and swapping wood shingles for fiber cement.",
+  "answer": "In Medfield the first siding question is often where the house stands: the town has five local historic districts, and 69 of its recorded buildings date before 1800. Outside those districts, most of the 4,820 homes are 1960s and 1970s Colonials and Capes, many still in wood shingle. Alfa Construction, 12 miles away in Bellingham, prices both kinds of job in a free written estimate.",
+  "sections": [
+    {
+      "heading": "Five districts, one review question",
+      "paragraphs": [
+        "Medfield's local historic districts are the Medfield Town Center Historic District, the Clark-Kingsbury Farm Historic District, the John Metcalf Historic District, the Medfield State Hospital and Vine Lake Cemetery. The State Hospital campus, a cottage-plan group of brick buildings that served as a set for the 2010 film Shutter Island, is also on the National Register and is being redeveloped by the town.",
+        "Local districts are different from a National Register listing: exterior changes visible from a public way can need approval before work starts. Before picking a material, confirm with the town whether the address falls inside one of these districts and what the review covers. Material, profile, trim and even window casings can all come up."
+      ]
+    },
+    {
+      "heading": "The oldest houses: First Period to Queen Anne",
+      "paragraphs": [
+        "MACRIS lists 478 Medfield buildings. The oldest is dated 1650, and the style counts show a long building history: Colonial Revival (48), Queen Anne (44), Greek Revival (42), Federal (27) and Italianate (21). Each needs a different hand. A Federal house wants flat, quiet trim and narrow clapboard. A Queen Anne mixes clapboard on the first floor with patterned shingles in the gables, sometimes fish-scale or staggered rows, and that texture change is the point of the design.",
+        "On these houses the job is closer to restoration than replacement. Replace rotted clapboards and shingles in kind, keep the original reveal, and rebuild corner boards and window casings at the same width. Where a Queen Anne gable needs new shingles, [cedar shake siding](/services/cedar-shake-siding) cut to the original pattern is the honest match. Expect lead-safe work under EPA rules, since paint on houses of this age is very likely to contain lead."
+      ]
+    },
+    {
+      "heading": "Shingled Capes and Colonials from the 1960s and 1970s",
+      "paragraphs": [
+        "Most Medfield homes are younger. The 1960s built 23% of the current stock and the 1970s another 15%, so 38% of the town's homes date from those two decades, and 81% of all homes are single-family. Many of those Colonials and Capes went up in natural wood shingle, which looks right in town but needs re-staining on a regular cycle and starts to cup, split and grow moss on shaded walls.",
+        "That is why so many owners convert to cedar-grain [fiber cement](/services/hardie-plank-siding) shingle or lap. It keeps the traditional look while removing the staining schedule, and it does not rot where shingles meet a roof or a deck. With a median home value of $911,100, Medfield owners also tend to weigh resale: buyers notice a wall with factory finish, solid trim and clean flashing details. Cutting it outdoors with dust collection keeps silica off the lawn and out of the house.",
+        "Converting from shingles is also the moment to fix the wall. Old shingles were often nailed straight to boards with felt paper or nothing behind them. A tear-off allows a modern weather-resistive barrier, flashing tape at the windows and a rainscreen gap that lets the wall dry."
+      ]
+    },
+    {
+      "heading": "Climate and permit notes",
+      "paragraphs": [
+        "Medfield averages 129 frost nights and 49 inches of precipitation a year, and roofs in town are designed for a 40 psf ground snow load. A building permit is required for a re-side, and the application carries the contractor's HIC registration; Alfa Construction's is #192348."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I replace wood shingles with fiber cement on a house in the Medfield Town Center Historic District?",
+      "a": "Possibly, but it is a district decision, not a contractor's. Bring product samples and a drawing of the trim details to the review. Outside the five local districts, the choice is yours."
+    },
+    {
+      "q": "How do I keep the shingle look on a 1970s Medfield Colonial without re-staining every few years?",
+      "a": "Cedar-grain fiber cement shingle panels or lap with a factory finish give a similar texture and color range. Pair them with solid trim boards rather than narrow vinyl accessories so the house keeps its depth."
+    },
+    {
+      "q": "Do Queen Anne gable shingles have to match the original pattern?",
+      "a": "If the house is in a local district, probably yes. Even outside one, matching the fish-scale or staggered pattern preserves what makes the house a Queen Anne. Cedar can be cut to almost any pattern."
+    }
+  ],
+  "sources": "ACS 2020-2024 (year built, structure type, home value); MACRIS district lists; NOAA; Massachusetts building code",
+  "derived": {"38": "1960s 23% + 1970s 15%"}
+}

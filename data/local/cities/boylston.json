@@ -1,0 +1,43 @@
+{
+  "meta": "Boylston, MA siding: board-and-batten for barns and new homes, Federal houses in the historic district, and hilltop winters above the Wachusett Reservoir.",
+  "answer": "Boylston is a small hill town of 1,998 homes where siding work often reaches past the house to barns and outbuildings, and where the electric meter belongs to the town's own light department. Alfa Construction comes from Bellingham, 22 miles away, and plans Boylston jobs around its rural buildings, its Federal-era center and winters at 385 feet above sea level.",
+  "sections": [
+    {
+      "heading": "Board-and-batten on barns, sheds and new houses",
+      "paragraphs": [
+        "Boylston's farm buildings and carriage barns were clad in vertical boards long before the style showed up on new homes, and newer custom houses in town often borrow the look. The Census still records new construction here: 4 percent of the town's homes date from the 2020s, so new walls are still going up in town.",
+        "Vertical siding is built differently from clapboard. The boards run across the studs, so the wall needs solid sheathing or horizontal furring to nail into, and every horizontal break, such as a floor line or the top of a window band, needs a Z-flashing so water does not run into the joint. The bottom ends should be cut with a slight bevel and kept well above grade, since end grain soaks up water fastest. [Board and batten siding](/services/board-and-batten-siding) in fiber cement or engineered wood keeps the rhythm of the old barns without the cupping that wide pine boards suffer."
+      ]
+    },
+    {
+      "heading": "Federal houses in the Boylston Historic District",
+      "paragraphs": [
+        "The Massachusetts Historical Commission inventory lists 66 Boylston buildings, and Federal is the most recorded style, with 15 entries, ahead of Greek Revival and Colonial Revival. Twenty-three of the inventoried buildings date before 1800. The town center is a local historic district, so changes to a house there are generally reviewed by the historic district commission before work starts.",
+        "Federal houses rely on restraint: thin clapboard, flat corner boards, a simple cornice and windows set close to the face of the wall. Re-siding them with thick panels pushes the wall out past the window frames. A [cedar or fiber cement clapboard](/services/clapboard-siding) of similar thickness keeps the windows where they belong, and paint around them must be handled under EPA lead-safe rules."
+      ]
+    },
+    {
+      "heading": "Hilltop winters and the light department",
+      "paragraphs": [
+        "NOAA averages for the town center show about 31 days a year that stay below freezing, and the building code sets a 50 psf ground snow load. Walls facing open fields or the water catch wind-driven snow. Vinyl gets brittle in deep cold, so cutting and fastening it on a frozen morning takes care, and fiber cement needs its joints and caulk detailed for freeze and thaw.",
+        "One practical difference: Boylston buys power from the Boylston Municipal Light Department rather than an investor-owned utility. If the meter or service mast has to come off the wall for new siding, that request goes to the light department. Boylston also uses the state's base energy code rather than the stretch code, which shapes what an addition must meet. Most heat in town comes from oil, at 61 percent of occupied homes, which makes [insulated siding](/services/insulated-siding) worth pricing on north and west walls."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Who removes the electric meter for a siding job in Boylston?",
+      "a": "The Boylston Municipal Light Department, since it supplies power in town. Schedule it early, because siding cannot be finished behind the meter base until the meter is pulled and reset."
+    },
+    {
+      "q": "We burn wood in Boylston. Does a chimney or stovepipe change the siding choice?",
+      "a": "Yes, on the wall around it. Vinyl softens near heat, so siding next to a chimney, a direct-vent outlet or a stovepipe pass-through needs the clearance the manufacturer specifies, or noncombustible trim and fiber cement in that zone."
+    },
+    {
+      "q": "Can board-and-batten go on a house in Boylston, or is it only for barns?",
+      "a": "It works on houses, often on gables, additions or the whole body of a newer home. The details that matter are the nailing base behind the boards and the flashing at each horizontal break."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25040); MACRIS via MassGIS; NOAA 1991-2020; 780 CMR 10th ed.; Mass. DOER; MassGIS utilities",
+  "derived": {}
+}

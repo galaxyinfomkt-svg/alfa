@@ -1,0 +1,42 @@
+{
+  "meta": "Siding in Norfolk, MA for oil-heated Colonials from the 1970s and 1980s, newer cul-de-sac homes and Federal-era houses. Bellingham crew, 8 miles away.",
+  "answer": "In Norfolk, a siding job is usually also an energy job: 63 percent of occupied homes heat with oil and 91 percent of the housing is single-family, so the walls of each house carry its own heating bill. Alfa Construction works in town from its Bellingham shop, 8 miles away, and plans each re-side around air sealing as much as appearance.",
+  "sections": [
+    {
+      "heading": "An oil-heated town where the walls matter",
+      "paragraphs": [
+        "Census data counts 2,177 Norfolk households heating with fuel oil and only 648 on piped gas. With a delivered fuel and long winters (about 134 frost nights a year at the town center, per NOAA), the drafts that slip through a wall show up on every tank fill. Re-siding is the one moment those walls are open from the outside, which makes it the easiest time to fix leaks that interior work never reaches.",
+        "The usual leak points on Norfolk Colonials are the joint where the sill plate sits on the foundation, the band joist between floors, and the gaps around dryer vents, hose bibs, electrical boxes and old cable holes. Sealing those, then covering the sheathing with a taped water-resistive barrier, does more for comfort than the cladding itself. On top of that, [insulated siding](/services/insulated-siding) adds a contoured foam backer behind each panel, which interrupts the heat that would otherwise escape through every stud."
+      ]
+    },
+    {
+      "heading": "The 1970s and 1980s houses: plywood panels, early vinyl and soft bottom courses",
+      "paragraphs": [
+        "Norfolk grew fastest in two decades: 17 percent of its homes date from the 1970s and 23 percent from the 1980s, together 40 percent of the town. Houses from that period were sided with cedar clapboard, grooved plywood panels, or the first generation of vinyl. The plywood panels age worst. Their bottom edges wick water from snow piled against the wall, the face veneer delaminates, and the rot moves sideways into the sill.",
+        "Those boards cannot simply be covered. The damaged panel and any soft sheathing come off, the framing is checked, and the new cladding starts from a straight starter strip set with clearance above grade so snow melt drains away instead of soaking the first course. On these mid-sized Colonials, [vinyl siding](/services/vinyl-siding) in a heavier gauge or fiber cement both work; the choice usually comes down to how much painting the owner wants to face later."
+      ]
+    },
+    {
+      "heading": "Houses older than the town",
+      "paragraphs": [
+        "Norfolk only became a town in 1870, carved from North Wrentham and parts of Franklin, Walpole and Medway, yet the Massachusetts Historical Commission inventory records 65 Norfolk buildings dated before 1800 and one as early as 1680. Federal and Greek Revival farmhouses line the older roads, and the Rockwood Road and Sullivan's Corner areas are listed on the National Register. On a house that old, a thin wall of wood clapboard over board sheathing is part of what makes it worth keeping, so the right replacement is usually cedar or a smooth fiber cement clapboard laid at the old exposure, never a panel that buries the corner boards. Any house built before 1978 also calls for lead-safe handling of the old paint, which a careful crew sets up before the first board comes off."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We heat with oil in Norfolk. Will new siding actually lower what we burn?",
+      "a": "Siding alone changes little; the gains come from what is done while the old cladding is off. Air sealing at the sill and band joist, a taped barrier, and an insulated panel or foam layer together cut drafts you can feel. Ask that those steps appear as separate lines on the estimate so you can see what you are paying for."
+    },
+    {
+      "q": "Our 1980s house has grooved plywood siding that is swelling near the ground. Can vinyl go right over it?",
+      "a": "Not over swollen or delaminated plywood. Covering it traps the moisture and hides the rot until it reaches the framing. The failed panels should come off, the sheathing and sill get inspected, and the new siding goes over sound, flat substrate with a fresh barrier."
+    },
+    {
+      "q": "Many Norfolk homes have attached decks. What happens to the deck during a re-side?",
+      "a": "The siding behind the ledger board, the beam bolted to the house, is the spot most likely to be rotten. A proper re-side flashes the top of the ledger so water sheds past it and keeps the house wall from wicking rain into the band joist. If the ledger itself is damaged, it is better to know before the new siding goes up around it."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024, B25040); MACRIS via MassGIS; NOAA 1991-2020; EPA RRP",
+  "derived": {"40": "17 (1970s) + 23 (1980s), ACS B25034"}
+}

@@ -1,0 +1,50 @@
+{
+  "meta": "Wellesley, MA siding: 493 Colonial Revival houses inventoried, Craftsman and Tudor details, a town-owned light plant: what a re-side involves.",
+  "answer": "Wellesley has 1,205 buildings on the Massachusetts historic inventory, and 493 of them are Colonial Revival, by far the leading style. With 57% of homes built before 1960, most siding work in Wellesley means restoring or replacing shingle and clapboard on early twentieth-century houses while keeping the cornices, columns and window trim that define them.",
+  "sections": [
+    {
+      "heading": "Colonial Revival walls: shingle, clapboard or both",
+      "paragraphs": [
+        "Colonial Revival houses built between roughly 1900 and 1940 often combine materials: clapboard on the first floor and cedar shingles on the second, or shingles throughout with corner boards and a wide water table. The original shingles were usually laid in straight courses with a consistent exposure, and a re-side that changes that exposure by even a little changes how the house reads from the street.",
+        "Many owners keep wood on the front and on the most visible sides. Others choose fiber cement shingle panels or [clapboard siding](/services/clapboard-siding) with a smooth face, which hold paint longer on south and west walls. Either way, the decorative work around entries, the dentil courses under cornices and the flat casings around windows are rebuilt to their original depth so the new wall does not swallow them."
+      ]
+    },
+    {
+      "heading": "Craftsman brackets and English Revival half-timber",
+      "paragraphs": [
+        "The inventory also counts 88 Craftsman houses, 83 Queen Anne and 62 English Revival. Craftsman houses use exposed rafter tails, knee braces and deep eaves; Queen Anne houses mix fish-scale and plain shingles in the gables. On these, partial work is common: replacing a weathered gable or a single elevation and matching the shingle pattern by hand. [Cedar shake and shingle siding](/services/cedar-shake-siding) installed in the original pattern is the usual approach.",
+        "English Revival houses, the Tudor-style homes found across town, are mostly stucco and brick with timber accents. Siding work there is usually limited to dormers, rear additions and garages, where the job is to make new cladding sit quietly next to masonry with proper flashing at every joint."
+      ]
+    },
+    {
+      "heading": "Lead, districts and the specialized code",
+      "paragraphs": [
+        "Thirty-four percent of Wellesley homes predate 1940, and nearly all of their trim has layers of old paint. Federal rules treat pre-1978 paint as lead-based, so scraping, sanding or removing painted boards calls for plastic containment, HEPA cleanup and a certified renovator. Inside the Cottage Street Local Historic District, visible changes also go through the district commission before work begins, and the town includes National Register districts such as Hunnewell Estates and Fuller Brook Park.",
+        "Wellesley adopted the specialized energy code effective January 2024. It applies mainly to new construction and major additions, so owners planning an addition alongside a re-side should confirm the requirements early."
+      ]
+    },
+    {
+      "heading": "Wellesley's own light plant",
+      "paragraphs": [
+        "Electricity in Wellesley comes from the Wellesley Municipal Light Plant rather than an investor-owned utility. When re-siding requires the meter base or service mast to come off the wall, the disconnect and reconnect are arranged with the light plant, so build that call into the schedule. Gas, which heats 70% of occupied homes, comes from National Grid, and the meter on that side needs its own clearance.",
+        "Alfa Construction is 18 miles away in Bellingham. Neighboring [Dover](/massachusetts/dover), Natick, Weston and Needham fall in the same service area, and every estimate arrives in writing, broken down item by item."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I mix wood on the front of my Wellesley Colonial Revival with fiber cement on the back?",
+      "a": "Yes, and many owners do. Match the exposure and corner details on both, and paint them the same color. From the street the difference is hard to see, and the rear walls get a material that needs repainting less often."
+    },
+    {
+      "q": "Who handles the electric meter when my Wellesley house is re-sided?",
+      "a": "The Wellesley Municipal Light Plant. If the meter or service entrance has to be removed or reset on new blocking, the utility schedules the disconnect, and an electrician may be needed for the service equipment."
+    },
+    {
+      "q": "How is a damaged Queen Anne gable repaired without re-siding the whole house?",
+      "a": "The damaged shingles are removed back to a clean course, the sheathing and paper behind them are repaired, and new shingles are cut to the original shapes and exposure. Primed and painted to match, the repair blends with the surviving work."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; Census ACS 2020-2024 (B25034, B25040); MassGIS utility layers; Mass. DOER code list; EPA RRP",
+  "derived": {}
+}

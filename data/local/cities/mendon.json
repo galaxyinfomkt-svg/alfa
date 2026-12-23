@@ -1,0 +1,49 @@
+{
+  "meta": "Mendon, MA siding: re-siding 1980s and 1990s homes, oil heat in 74% of houses, barns, and two local historic districts. Bellingham crew, 4 miles away.",
+  "answer": "Alfa Construction Inc works out of 34 Pearl Street in Bellingham, 4 miles from Mendon, and most of the re-side questions here come from one group of houses: 46% of Mendon homes were built in the 1980s and 1990s, and many still wear the vinyl they went up with. Because oil heats 74% of occupied homes in town, stripping that siding is also the one chance in a generation to tighten the walls behind it.",
+  "sections": [
+    {
+      "heading": "The 1985 Colonial and its original vinyl",
+      "paragraphs": [
+        "Census data puts the typical Mendon home at 1985, with 26% built in the 1980s and 20% in the 1990s. Builder vinyl from that period was thin, and after three decades it shows the same symptoms on lot after lot along the wooded roads: panels that ripple on the south and west walls, faded color that no longer matches the replacement pieces at the supply house, and J-channel around windows pulled loose where the trim was face-nailed.",
+        "The real story is usually underneath. Many houses of that age were wrapped in felt or an early house wrap with untaped seams, and the window openings were never flashed with tape. When the old panels come off, check the sheathing at the lower corners of each window and below any deck ledger, because that is where water has been sitting. A re-side that covers soft sheathing only hides the problem for the next owner."
+      ]
+    },
+    {
+      "heading": "Oil heat makes the wall behind the siding matter",
+      "paragraphs": [
+        "Of 2,118 occupied homes, 1,560 heat with oil and only 104 with gas, even though Eversource has gas lines in the area. Every bit of heat that leaks through a wall in Mendon is bought by the gallon. That is why a full re-side here is worth pricing two ways: plain panels, and [insulated siding](/services/insulated-siding) or rigid foam under fiber cement, both with the sheathing seams sealed and a taped weather barrier before any panel goes up.",
+        "Adding foam changes the trim. Window and door casings need extension jambs so the new face of the wall does not stand proud of the frames, and the drip cap above each head has to be rebuilt to shed water past the thicker wall. Mendon has been on the Stretch energy code since January 2012, so ask the building department what it wants to see on the permit when insulation is part of the job."
+      ]
+    },
+    {
+      "heading": "Greek Revival in the center, barns and workshops out back",
+      "paragraphs": [
+        "The state's historic inventory lists 287 Mendon buildings, and Greek Revival leads with 79 entries, followed by Federal at 38. The oldest dated building goes back to 1669. Two local historic districts, Mendon Center and Washington Street, cover part of that older stock, and exterior changes inside a local district normally go before the town's historic commission before work starts. These houses suit [clapboard siding](/services/clapboard-siding) cut to the existing reveal, with wide corner boards and the frieze kept intact. Painted wood that predates 1978 is handled under the EPA lead-safe work practices.",
+        "Larger parcels here often carry a detached barn, a workshop, or a garage built at a different time than the house. Siding them in the same visit keeps colors and trim lines consistent. Outbuildings take vertical [board-and-batten](/services/board-and-batten-siding) well, and it can sit beside clapboard on the main house without looking mismatched."
+      ]
+    },
+    {
+      "heading": "Weather at 373 feet",
+      "paragraphs": [
+        "NOAA averages show 137 frost nights a year at the town center, about 25 days that never climb above freezing, and roughly 50 inches of precipitation. Vinyl hung in January has to be gapped for July, so panels are nailed in the center of the slot and left free to slide. Fiber cement is cut outdoors with dust control, and cedar is stored off the ground and back-primed before it goes on. The state code sets a 120 mph design wind for Mendon, which is why starter strip, hem locks and fastening into framing get checked on every wall."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "The vinyl on my late-1980s Mendon Colonial is wavy on one side only. Repair or full re-side?",
+      "a": "Waviness on a single sunny wall usually means panels were nailed tight and cannot move. If the rest of the house is sound, that wall can be rehung. If color has faded everywhere, matching new panels to the old ones rarely works, and a full re-side lets you fix flashing and sheathing at the same time."
+    },
+    {
+      "q": "Does being inside the Mendon Center Local Historic District limit my siding choice?",
+      "a": "It can. Check with the historic commission before ordering material and bring a sample of the profile and the reveal you plan to use. Smooth fiber cement or cedar clapboard that copies the existing exposure is easier to discuss than a textured vinyl panel."
+    },
+    {
+      "q": "Can the house, the barn and the workshop be priced together?",
+      "a": "Yes. Ask for one written estimate that lists each building as its own line, with material, trim and square footage per structure, so you can decide to phase the outbuildings if needed."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25040, B25024); MACRIS via MassGIS; NOAA 1991-2020; 780 CMR; Mass. DOER",
+  "derived": {"46": "26% 1980s + 20% 1990s"}
+}

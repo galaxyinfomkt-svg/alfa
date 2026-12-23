@@ -1,0 +1,50 @@
+{
+  "meta": "Westborough, MA siding for a 50 psf snow zone: 1960s and 1970s raised ranches, Italianate houses on West Main Street, and apartment buildings.",
+  "answer": "Westborough's building code assumes a ground snow load of 50 pounds per square foot, a step above the 40 psf used in towns closer to Boston, and 57 percent of its homes were built before 1980. Alfa Construction, based 15 miles away in Bellingham, plans siding work here around where snow and meltwater actually reach the walls.",
+  "sections": [
+    {
+      "heading": "Where Westborough snow meets the siding",
+      "paragraphs": [
+        "The 780 CMR design tables put Westborough in a 50 psf ground snow zone, and NOAA averages show about 29 days a year when the thermometer never climbs above freezing. Snow that sits that long does its damage at predictable spots: the lowest courses behind drifts, the walls under roof valleys that dump sliding snow, and the eaves where ice dams form and push meltwater back under shingles and then down inside the wall.",
+        "Siding cannot cure an ice dam, which starts with attic heat, but it can be installed so it survives one. That means step flashing woven behind the siding where a dormer or lower roof meets a wall, a gap between the bottom of the siding and the roof shingles so the cladding is not sitting in slush, a kick-out at each roof-to-wall corner, and starter courses held above grade so piled snow does not soak the first board. On walls that take the worst drifting, a material that does not absorb water, such as [vinyl siding](/services/vinyl-siding) or a factory-finished fiber cement, is the safer pick."
+      ]
+    },
+    {
+      "heading": "Raised ranches and splits from the 1960s and 1970s",
+      "paragraphs": [
+        "Westborough's two biggest building decades were the 1960s (14 percent) and 1970s (17 percent), together 31 percent of the town's 8,342 homes. Many are raised ranches and split-levels with brick or stone veneer on the lower story and siding above, often with the upper floor cantilevered a few inches past the foundation wall.",
+        "That change of material is where these houses leak. Water running down the siding meets the top of the brick with no drip edge, or soaks the underside of the cantilever where the old siding was cut short. A re-side should add a formed metal flashing at the brick line that kicks water out past the veneer, wrap the cantilever soffit, and seal the band where the upper wall overhangs. For the upper story, [engineered wood siding](/services/engineered-wood-siding) gives a deep wood grain and long lengths with fewer butt joints across the wide, flat walls these houses have."
+      ]
+    },
+    {
+      "heading": "Italianate and Greek Revival in the older village",
+      "paragraphs": [
+        "Westborough's historic inventory runs deep, at 721 buildings, led by Italianate (153) and Greek Revival (118), with the West Main Street and Vintonville areas listed on the National Register. These houses were built with narrow wood clapboard, bracketed eaves and tall window hoods. Nearly all predate 1978, so the old paint is handled with EPA lead-safe methods, and the replacement clapboard should keep the original reveal so the brackets and corner boards still line up with the courses."
+      ]
+    },
+    {
+      "heading": "Apartments, condominiums and the 2027 energy code",
+      "paragraphs": [
+        "Only 62 percent of Westborough homes are owner-occupied, and 2,612 sit in buildings of five or more units near the I-495 and Mass Pike interchange. Those owners and boards need phased work and uniform color across buildings, covered on our [commercial siding](/services/commercial-siding) page. Westborough has also adopted the state's specialized opt-in energy code, scheduled to take effect on January 1, 2027, which applies to new homes and additions."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Ice dams stained the siding under our eaves in Westborough. Is new siding the fix?",
+      "a": "Not by itself. The stain is a symptom of meltwater getting behind the roof edge, usually because warm attic air melts the snow. Deal with the attic insulation and air leaks first, then replace the damaged siding and the sheathing behind it, or the new boards will stain the same way next winter."
+    },
+    {
+      "q": "Our split-level has brick below and siding above. Can we replace just the top?",
+      "a": "Yes, that is the most common job on these houses. The key line on the estimate is the flashing at the top of the brick: a metal drip that sends water out past the veneer, sealed behind the new barrier above it."
+    },
+    {
+      "q": "We plan an addition in Westborough in 2027. Does the new energy code change the siding?",
+      "a": "The specialized code applies to additions, so wall insulation, air sealing and possibly exterior foam are set by the design before siding is chosen. Thicker walls change window trim depth, so pick the cladding after the energy plan, not before."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024, B25003); 780 CMR 10th ed.; MACRIS via MassGIS; NOAA 1991-2020; Mass. DOER",
+  "derived": {
+    "31": "14 (1960s) + 17 (1970s), ACS B25034"
+  }
+}

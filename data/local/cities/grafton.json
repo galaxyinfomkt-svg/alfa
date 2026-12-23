@@ -1,0 +1,49 @@
+{
+  "meta": "Grafton, MA siding: 50 psf ground snow, mill-village houses in Fisherville and Farnumsville, long ranch walls and attached townhomes. What changes on each.",
+  "answer": "Grafton is 14 miles from the Alfa Construction shop in Bellingham, and the state code sets its ground snow load at 50 psf, the same figure used for neighboring [Shrewsbury](/massachusetts/shrewsbury). Add mill-village houses along the Blackstone, a historic record led by ranches, and 1,178 attached townhomes, and a Grafton re-side can look very different from village to village.",
+  "sections": [
+    {
+      "heading": "Where snow sits against the wall",
+      "paragraphs": [
+        "At 474 feet, with about 30 days a year that never get above freezing, snow in Grafton stays put. It drifts against the lowest course of siding, piles onto porch and garage roofs, and melts slowly against the wall above them. That is where siding rots and where water gets behind it, so the details there matter more than the field of the wall.",
+        "Keep the starter course well above grade and above any roof surface it meets. Where a lower roof dies into a wall, step flashing should sit under the house wrap and a kick-out flashing should push the meltwater into the gutter instead of down the face of the siding. On houses with ice dams, check the top of the wall under the eaves for staining before new cladding goes over it."
+      ]
+    },
+    {
+      "heading": "Ranches in the historic record",
+      "paragraphs": [
+        "Grafton has 1,310 buildings in the state's historic inventory, and the most recorded style is not Federal or Greek Revival but the ranch, with 185 entries. Census figures back that up: 37% of homes were built in the 1950s, 1960s and 1970s. A ranch is mostly long, low walls with few breaks, and that is where poor installation shows. Butt joints that line up, panels that wave between studs, or a mismatched lap at the garage are visible from the street.",
+        "For these walls, [engineered wood siding](/services/engineered-wood-siding) and fiber cement come in long boards that reduce joints, and both take paint. Vinyl works too if seams are staggered and laps face away from the main view. Many of these houses still heat with oil, 30% of the town overall, so adding foam behind the new siding pays back over time."
+      ]
+    },
+    {
+      "heading": "Mill-village houses in Fisherville and Farnumsville",
+      "paragraphs": [
+        "South and North Grafton grew around the mills, and the Fisherville, Farnumsville and Blackstone Canal districts are all on the National Register. The housing there is older, closer together and often divided: Grafton has 457 homes in two-family buildings and 299 in three- and four-unit buildings. Tight side yards make staging and debris control part of the plan, and neighbors may need notice before a lift goes on a shared driveway.",
+        "Under the old siding there is often painted clapboard from before 1978, which brings EPA lead-safe practices into the job. Some of these houses also carry cement-asbestos shingles from a mid-century re-side; that material is removed under MassDEP rules before any new work starts."
+      ]
+    },
+    {
+      "heading": "Townhomes and the farm buildings beyond them",
+      "paragraphs": [
+        "About 15% of Grafton's homes are attached units, which usually means an association, a board vote and one color spec for every building. Out on the farm roads, barns and sheds often sit beside the house. [Board-and-batten siding](/services/board-and-batten-siding) suits those outbuildings, and siding them in the same visit keeps the property consistent."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Grafton ranch has a low roof meeting the wall over the garage, and the siding there keeps staining. Why?",
+      "a": "That is usually missing or failed kick-out flashing. Meltwater from the lower roof runs down the wall instead of into the gutter. The fix is to open that section, install the flashing under the wrap and re-side, not just replace the stained panels."
+    },
+    {
+      "q": "How do I tell if my Fisherville house has asbestos siding?",
+      "a": "Cement-asbestos shingles are hard, brittle and usually have a dimpled or striated face with nail holes near the bottom edge. Only a lab test confirms it. If it is positive, removal must follow MassDEP rules before re-siding."
+    },
+    {
+      "q": "Can a Grafton townhouse association re-side one building at a time?",
+      "a": "Yes, as long as the board fixes the spec first so every building ends up the same. Ask for an estimate that lists each building separately so the work can be phased across seasons."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024, B25040); MACRIS via MassGIS; NOAA 1991-2020; 780 CMR; 310 CMR 7.15",
+  "derived": {"37": "12% 1950s + 11% 1960s + 14% 1970s", "15": "1178 attached / 7826 homes"}
+}

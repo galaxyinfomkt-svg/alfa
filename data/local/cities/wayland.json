@@ -1,0 +1,49 @@
+{
+  "meta": "Wayland, MA siding: mid-century ranches with cement-asbestos shingles, damp river lots, and work inside Wayland Center and Bow Road districts.",
+  "answer": "Wayland's houses are mostly mid-century: 47% were built before 1960, the 1950s alone account for 20%, and the typical home dates to 1962. On those ranches and Capes a siding job often starts with old cement-asbestos shingles and ends with insulated vinyl or fiber cement, while the town's local historic districts around the center follow their own review.",
+  "sections": [
+    {
+      "heading": "Ranches from the 1940s through the 1960s",
+      "paragraphs": [
+        "The 1940s, 1950s and 1960s together produced 42% of Wayland's 5,245 homes. Many are one-story ranches and Capes on generous lots, built with simple roof lines, long uninterrupted walls and low eaves. Long walls are where a sloppy re-side shows: courses that drift out of level over forty feet, panels that bow between studs, and joints lined up in a ladder pattern. Snap lines off a level starter strip, stagger the laps, and fasten into framing.",
+        "Those houses were built with little or no wall insulation, and the cavities are often hard to reach from inside. Owners here frequently pick [insulated siding](/services/insulated-siding), with a foam backer bonded to the panel, or a layer of rigid foam under fiber cement. Either one adds some thermal resistance and stiffens the wall face. Window and door trim has to be extended for the extra thickness so the casings still project past the siding."
+      ]
+    },
+    {
+      "heading": "Cement-asbestos shingles under the paint",
+      "paragraphs": [
+        "Gray or white mineral shingles with a dimpled face were a popular cladding when much of Wayland was built. They are often cement-asbestos. Removing them falls under MassDEP rules (310 CMR 7.15), which require advance notice and specific wet-removal and disposal practices, so the shingles are taken off and handled by the rule before any new siding work begins. Covering them over is sometimes allowed, but it leaves the material in the wall for the next owner and complicates every future window replacement.",
+        "Painted trim and clapboard on these houses usually predate 1978 as well, so lead-safe practices apply when it is disturbed."
+      ]
+    },
+    {
+      "heading": "Low ground near the Sudbury River",
+      "paragraphs": [
+        "The town center sits at about 117 feet, and Wayland borders the Sudbury River and part of the Great Meadows National Wildlife Refuge. Lots near wetlands and river meadows hold moisture and morning fog, and walls on those lots dry slowly. A drainage gap behind the cladding, from a rainscreen mat or furring strips, lets the wall breathe and is worth considering under fiber cement or wood here. Keep the bottom course well above grade and away from landscaping."
+      ]
+    },
+    {
+      "heading": "Wayland Center, Bow Road and the antique houses",
+      "paragraphs": [
+        "Wayland's oldest inventoried building is dated 1645, and the state list holds 267 buildings, led by Colonial Revival, Italianate and Federal. Wayland Center and Bow Road are local historic districts, so visible exterior changes there go through the district commission before a permit. On those antique houses the right material is usually wood clapboard or [clapboard siding](/services/clapboard-siding) in fiber cement at the original exposure, with trim and cornice details kept intact.",
+        "We come to Wayland from Bellingham, 20 miles away, and also work in [Sudbury](/massachusetts/sudbury) and Natick. Alfa Construction Inc is a registered Home Improvement Contractor (HIC #192348) and provides free written estimates, item by item, in English or Portuguese."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I know if the shingles on my Wayland ranch contain asbestos?",
+      "a": "You cannot tell by looking for certain. Hard, brittle mineral shingles with a textured face on a 1940s to 1960s house are often cement-asbestos. A lab test of a small sample settles it. If positive, removal follows MassDEP notification and handling rules before re-siding."
+    },
+    {
+      "q": "Is insulated vinyl a good choice for a mid-century Wayland ranch?",
+      "a": "It suits the long, simple walls well, lies flatter than standard vinyl and adds some insulation. If you prefer a painted look, fiber cement over rigid foam is the comparable option. In both cases plan deeper trim at windows and doors."
+    },
+    {
+      "q": "My house is near the Great Meadows refuge and the paint keeps blistering. Will new siding help?",
+      "a": "Only if the new wall can dry. Blistering usually means moisture is moving through the wall or getting trapped behind the cladding. Install the new siding over a proper weather barrier with a drainage gap, and check bathroom and dryer venting at the same time."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MACRIS via MassGIS; MassDEP 310 CMR 7.15; EPA RRP",
+  "derived": {"42": "7% built in the 1940s + 20% in the 1950s + 15% in the 1960s"}
+}

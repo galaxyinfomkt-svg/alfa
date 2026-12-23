@@ -1,0 +1,49 @@
+{
+  "meta": "Sherborn, MA siding: 59 inventoried houses older than 1800, shaded wooded lots and the specialized energy code. How to choose cedar or fiber cement.",
+  "answer": "Sherborn's state historic inventory records 59 buildings dated before 1800 and 35 in the Federal style, while 89% of all homes are detached single-family houses on large, often wooded lots. Siding work in Sherborn is mostly about wood: keeping cedar dry in the shade, or choosing fiber cement that copies it closely.",
+  "sections": [
+    {
+      "heading": "Cedar under tree cover",
+      "paragraphs": [
+        "Much of Sherborn's housing sits back from the road under mature trees, with stone walls and pasture between houses. That setting is hard on wood siding. A north wall that never sees direct sun stays damp after rain, and cedar that cannot dry grows mildew, cups and lets paint peel. The answer is rarely to abandon cedar; it is to build the wall so the back of each board can breathe.",
+        "A ventilated rainscreen, a thin gap made with furring strips or a drainage mat behind the siding, lets water drain and air move. Boards that are primed or stained on all six sides before installation absorb far less moisture through their backs and cut ends. With 48 inches of precipitation a year in the town center, those two steps decide whether [cedar shake siding](/services/cedar-shake-siding) or cedar clapboard lasts or needs attention every few seasons."
+      ]
+    },
+    {
+      "heading": "Federal and Georgian houses near the center",
+      "paragraphs": [
+        "Federal houses are thin-skinned and precise: narrow clapboards with a small exposure, delicate cornices and flat window casings set nearly flush with the wall. Georgian houses, 20 on the inventory, are heavier, with bold cornices and pedimented doorways. Both lose their character when a re-side adds thickness, because the new wall pushes out past the old casings and the trim ends up recessed.",
+        "Where the Sherborn Center Local Historic District applies, the district commission reviews visible exterior changes, so plan the profile, reveal and trim depth before choosing a product. The town also falls inside three National Register districts, including Edward's Plain and Dowse's Corner. For an antique house, any painted surface from before 1978 is treated as lead paint and has to come off with containment and cleanup to EPA standards."
+      ]
+    },
+    {
+      "heading": "The 1960s and 1970s houses most owners actually live in",
+      "paragraphs": [
+        "The antiques draw attention, but 38% of Sherborn's homes went up in the 1960s and 1970s. Builders of that era commonly sided Colonials and contemporaries in cedar or in grooved plywood panels. Plywood panel siding from that era often delaminates at the bottom edge, and the fix is a full replacement rather than patching.",
+        "On those houses [fiber cement clapboard](/services/hardie-plank-siding) is a frequent choice. It takes paint well, it does not feed mildew the way untreated wood does, and it can be ordered with a cedar-grain or smooth face to match the neighborhood. Cutting it releases silica dust, so a careful crew cuts with shears or a dust-collecting saw away from open windows."
+      ]
+    },
+    {
+      "heading": "Oil heat and the specialized code",
+      "paragraphs": [
+        "Oil heats 59% of occupied Sherborn homes, which makes air sealing during a re-side worth real money over the life of the house. With the sheathing exposed, gaps at sills and rim joists can be sealed and taped. Sherborn moved to the specialized energy code effective January 2024; it bears mainly on new homes and large additions, so check with the building department if your project includes either. Sherborn borders [Dover](/massachusetts/dover), Holliston, Natick and Millis and sits 12 miles from Alfa Construction's Bellingham office."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is cedar a mistake on a shaded Sherborn lot?",
+      "a": "Not if it is installed over a drainage gap and sealed on every face. Cedar fails in shade when it is nailed tight to the sheathing and finished only on the front. With airflow behind it and a maintained finish, it holds up well."
+    },
+    {
+      "q": "How do I keep the trim on an antique Sherborn house from looking sunken after re-siding?",
+      "a": "Match the new wall thickness to the old. Thinner clapboards over a slim rainscreen, or build-out blocks behind the casings and corner boards, keep the trim proud of the siding the way it was built."
+    },
+    {
+      "q": "Our 1970s house has grooved plywood siding. Can it be repaired?",
+      "a": "Small areas can, but once the plies separate along the bottom edges, the damage usually continues. Replacing it with fiber cement or cedar, over new house wrap, is the long-term fix."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25024, B25034, B25040); MACRIS via MassGIS; NOAA 1991-2020; Mass. DOER code list; EPA RRP",
+  "derived": {"38": "1960s 18% + 1970s 20%"}
+}

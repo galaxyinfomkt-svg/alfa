@@ -1,0 +1,49 @@
+{
+  "meta": "Medway, MA siding: how to re-side a Greek Revival or Italianate house in the village and a 1980s or 1990s Colonial in the subdivisions.",
+  "answer": "Medway has two very different kinds of siding job. The state inventory records 405 historic buildings here, led by Greek Revival and Italianate houses, while 36% of the town's homes were built in the 1980s and 1990s and are now on tired first-generation vinyl. We are 6 miles away in Bellingham and handle both.",
+  "sections": [
+    {
+      "heading": "The nineteenth-century village: Greek Revival and Italianate",
+      "paragraphs": [
+        "Of the 405 Medway buildings in the Massachusetts Historical Commission inventory, 318 date from the 1800s and another 32 from before 1800, with the oldest dated 1730. Greek Revival is the most recorded style (85 entries), followed closely by Italianate (75) and Federal (44). Three National Register districts sit in town: Medway Village, Rabbit Hill, and Evergreen Cemetery.",
+        "Those styles are defined by trim more than by the siding itself. A Greek Revival house carries wide corner pilasters and a deep frieze board under the eaves; an Italianate adds bracketed cornices and tall window hoods. If a re-side shortens the corner boards or buries the frieze behind a starter strip and J-channel, the house loses the proportions that make it what it is.",
+        "On these houses we usually suggest [clapboard siding](/services/clapboard-siding) in fiber cement or cedar, run at the narrow exposure of the original boards, with new trim milled to the old dimensions. Where original clapboard is sound on a protected wall, repairing it can make more sense than replacing it."
+      ]
+    },
+    {
+      "heading": "Disturbing old paint in the village",
+      "paragraphs": [
+        "With 54% of Medway homes built before 1980, and nearly all of the village far older than that, scraping or removing painted clapboard counts as renovation under the EPA lead rule. Expect containment sheeting at the foundation, misting and bagging of debris, and a cleaning check before the crew leaves."
+      ]
+    },
+    {
+      "heading": "Subdivision Colonials from the 1980s and 1990s",
+      "paragraphs": [
+        "The other Medway is the planned neighborhoods. The 1980s are the single largest building decade in town at 20% of homes, and the 1990s added 16%. Many of those Colonials and split-levels were sided with a thin vinyl panel of the era, and after thirty-plus New England winters it shows: chalky faded color, cracked panels near the hose bib and lawn line, and walls that ripple in the afternoon sun because the panels were nailed tight.",
+        "Re-siding these houses is a good moment to fix what builders skipped. Pull the old vinyl, check the sheathing at window corners, install a continuous house wrap, and tape and flash each opening properly before new panels go up. A heavier vinyl or [insulated siding](/services/insulated-siding) with a foam backer lies flatter and resists dents from snow shovels and lawn equipment. Fiber cement is the other common choice for owners who want painted color and a crisper shadow line."
+      ]
+    },
+    {
+      "heading": "Medway from our office",
+      "paragraphs": [
+        "Our office at 34 Pearl Street in Bellingham is 6 miles from Medway, and we also work across the line in [Millis](/massachusetts/millis), which was part of Medway until 1885, and in Franklin. A free, written, item-by-item estimate covers the tear-off, sheathing repair, wrap, flashing, trim and cladding as separate lines. Alfa Construction Inc is a registered Home Improvement Contractor (HIC #192348), and our crew works in English and Portuguese."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "My house is inside the Medway Village National Register district. Does that stop me from changing the siding?",
+      "a": "A National Register listing by itself is mostly honorary for a private owner using private money; it is not the same as a local historic district with a review commission. Medway's inventory shows National Register districts only. Confirm with the town before you start, and still keep the trim depth and clapboard exposure true to the house."
+    },
+    {
+      "q": "Why does the vinyl on my 1990s Medway Colonial look wavy on the sunny side?",
+      "a": "Vinyl grows and shrinks a lot with temperature. When panels are nailed tight instead of hung loose in the center of the slots, or butted hard into J-channel and corner posts, they have nowhere to go and buckle. Fixing it means re-hanging or replacing the panels with proper gaps, not adding more nails."
+    },
+    {
+      "q": "Is fiber cement a good match for an Italianate house in Medway?",
+      "a": "Yes, when it is detailed correctly. A smooth fiber cement clapboard at a narrow exposure reads like painted wood, and it holds paint well. The brackets, window hoods and cornice stay wood or are replicated in a durable trim stock; the siding should never be run over them."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; Census ACS 2020-24 (B25034, B25024); EPA RRP rule",
+  "derived": {"36": "20% built in the 1980s + 16% built in the 1990s"}
+}

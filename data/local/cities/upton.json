@@ -1,0 +1,52 @@
+{
+  "meta": "Upton, MA siding: Greek Revival and Queen Anne houses near the common, 1990s-2000s homes due for new cladding, and cold-weather install detail.",
+  "answer": "Alfa Construction Inc, based in Bellingham 10 miles away, re-sides two kinds of Upton houses more than any other: the Greek Revival homes that dominate the town's historic record, and the 33% of homes built in the 1990s and 2000s that are reaching the age when original siding gives out. Each needs a different material and a different level of trim work.",
+  "sections": [
+    {
+      "heading": "Reading an Upton Greek Revival before touching the siding",
+      "paragraphs": [
+        "Upton has 401 buildings in the state's historic inventory, and Greek Revival accounts for 98 of them, about one in four. The style is easy to spot: gable end facing the road, broad flat pilasters at the corners, a plain frieze band under the eaves and cornice returns at the gable. Those boards set the proportions of the whole facade, and a re-side that buries them under oversized J-channel or wraps them in coil stock flattens the house.",
+        "The better approach keeps the pilasters and frieze as wood or replaces them in kind, then runs new [clapboard siding](/services/clapboard-siding) between them at the same exposure the original boards had. Measure the reveal on a protected wall, such as under a porch roof, where weathering has not changed it. The Upton Center Historic District on the National Register holds many of these houses, and any painted surface from before 1978 is stripped under EPA lead-safe rules."
+      ]
+    },
+    {
+      "heading": "Queen Anne gables and shingle work",
+      "paragraphs": [
+        "Queen Anne and Italianate houses each have 25 entries in the Upton inventory. Queen Anne builders liked to change texture floor by floor, with clapboard below and patterned shingles in the gable. When those gable shingles are split or cupped, they can be replaced with [cedar shake siding](/services/cedar-shake-siding) cut to the original pattern while the lower walls get clapboard. Cedar should be back-primed and installed over a vented or drainable wrap so it dries from both faces."
+      ]
+    },
+    {
+      "heading": "Homes from the 1990s and 2000s",
+      "paragraphs": [
+        "Census data shows 17% of Upton homes built in the 1990s and 16% in the 2000s, mostly Colonials and Capes in the subdivisions off the main roads. Many were sided with standard vinyl over OSB. At this age the panels have usually faded unevenly, and the house wrap behind them may have been cut around windows rather than lapped and taped.",
+        "For these houses, [vinyl siding](/services/vinyl-siding) in a heavier gauge or fiber cement are both reasonable. The decision often comes down to how long the owners plan to stay and whether they want to paint. Either way, the wall should be opened, the sheathing checked at window corners, and new flashing tape installed before anything goes back on. Neighboring [Mendon](/massachusetts/mendon) has a similar wave of 1980s and 1990s houses facing the same choice."
+      ]
+    },
+    {
+      "heading": "Cold days and two-family houses",
+      "paragraphs": [
+        "NOAA averages for the town center show about 27 days a year that stay below freezing and 5 nights at or below zero. Vinyl turns brittle in that cold, so winter installs call for care when cutting and nailing, and expansion gaps set for summer heat. Oil heats 54% of occupied homes, which makes insulation behind the siding worth pricing.",
+        "Upton also has 256 homes in two- to four-unit buildings. When owners of a two-family share a wall line, agree on one profile and color before either side orders material."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should the corner pilasters on my Upton Greek Revival be wrapped in aluminum?",
+      "a": "Wrapping hides rot rather than fixing it and erases the depth that makes the style. Replace any soft sections with new wood or PVC trim milled to the same width, prime all sides, and paint."
+    },
+    {
+      "q": "Our late-1990s Upton Colonial has faded vinyl. Can it be painted instead of replaced?",
+      "a": "Vinyl can be painted with a coating made for it, in a color no darker than the original, but paint does not fix loose panels, missing flashing or wet sheathing. If the wall has those issues, re-siding is the better use of money."
+    },
+    {
+      "q": "Our Upton house backs onto woods near the state forest. Does the shade change the siding choice?",
+      "a": "It does. Walls that stay shaded and damp grow mildew and dry slowly, so keep siding and trim clear of soil and leaf litter, use a drainable wrap, and favor fiber cement or vinyl over cedar on the darkest side. Cedar still works if it gets air behind it."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024, B25040); MACRIS via MassGIS; NOAA 1991-2020",
+  "derived": {
+    "33": "17% 1990s + 16% 2000s",
+    "256": "142 two-family + 114 three-four"
+  }
+}

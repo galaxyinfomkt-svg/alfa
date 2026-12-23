@@ -1,0 +1,49 @@
+{
+  "meta": "Siding in Douglas, MA at 613 feet: shaded wooded lots, propane and oil vents, and 1990s builder vinyl due for replacement. What to plan for.",
+  "answer": "Douglas sits about 613 feet above sea level, 14 miles from our Bellingham office. It is a woodland town: Douglas State Forest covers about 5,900 acres and most homes are detached houses on shaded lots, so moisture, needles and leaf litter against the walls decide which siding lasts here.",
+  "sections": [
+    {
+      "heading": "Walls that stay damp under the trees",
+      "paragraphs": [
+        "A north wall under pines near Wallum Lake may see little direct sun from fall to spring. Siding on that side dries slowly, mildew grows on it, and needles pile against the bottom course where they hold water. The fixes are physical: keep the lowest board well clear of soil and mulch, cut back branches that touch the roof edge, and give the wall a way to drain and dry behind the cladding.",
+        "Fiber cement handles shade well because it does not rot or feed mold, though it still needs paint maintenance. Cedar can work on a wooded lot only with a ventilated gap behind it, built with furring strips over the house wrap so the back of each board can dry. On outbuildings, barns and newer houses that want a rural look, [board and batten siding](/services/board-and-batten-siding) sheds water down its vertical joints quickly; our [board and batten new construction job](/projects/board-batten-siding-new-construction-ma) shows the profile."
+      ]
+    },
+    {
+      "heading": "No gas main: propane, oil and the vents in your siding",
+      "paragraphs": [
+        "MassGIS lists no natural gas utility for Douglas, and the Census shows 59% of homes heating with oil and 18% with bottled gas. Many of those houses have direct-vent boilers, water heaters or space heaters that exhaust straight through the wall. Each vent termination needs a mounting block sized for it, and the clearances in the appliance manual still apply after the new siding goes on. Vinyl near a hot exhaust can distort, so check those distances before choosing the material.",
+        "Oil fill and vent pipes, propane regulator lines and generator hookups also pass through the wall. A careful estimate lists each penetration so none gets sided over or sealed shut."
+      ]
+    },
+    {
+      "heading": "The 1990s houses are next",
+      "paragraphs": [
+        "Douglas built late. Census decade data puts 19% of its homes in the 1990s and 14% in the 2000s, compared with 22% before 1940. Those 1990s Capes and Colonials mostly went up with thin builder-grade vinyl that is now faded, brittle and rattling loose in wind. Before re-siding, look at the sheathing around window corners and under the deck ledger, where early installs often skipped flashing tape.",
+        "Replacement vinyl comes in heavier panels with a rolled nailing hem and deeper profiles that sit flatter on the wall. If you want the house to read more traditional, [Hardie Plank](/services/hardie-plank-siding) changes its look the most."
+      ]
+    },
+    {
+      "heading": "Cold enough to change how vinyl is handled",
+      "paragraphs": [
+        "Douglas averages 33 days a year that stay below freezing and 132 frost nights. Cold vinyl is stiff and cracks if dropped or snapped into a tight channel, and every panel shrinks in winter. Installers leave a gap at each end and nail in the center of the slot, loose enough for the panel to slide; nailed tight, the wall buckles in July."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will new siding on my Douglas house grow mildew like the old one?",
+      "a": "Shade will still let mildew form on any surface, but the right setup slows it down: clearance from the ground, trimmed branches, a ventilated gap behind wood products, and a smooth face that rinses clean. Fiber cement and vinyl do not feed mold the way weathered wood does."
+    },
+    {
+      "q": "Can a seasonal cottage by Wallum Lake be re-sided in cedar?",
+      "a": "Yes, if the cedar is backed by a drainage gap and the walls closest to the water and trees can dry out. Unheated cottages see more condensation cycles, so the wrap and flashing under the shingles matter as much as the cedar."
+    },
+    {
+      "q": "How do the propane and oil vents on my Douglas house affect the new siding?",
+      "a": "Each vent needs a proper mounting block and the distance the appliance maker requires from the siding. Point out every wall penetration during the walk-through so the estimate covers it."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25034, B25040); MassGIS utility layers; NOAA 1991-2020; site note on Douglas State Forest",
+  "derived": {}
+}

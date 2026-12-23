@@ -1,0 +1,50 @@
+{
+  "meta": "Millbury, MA siding: mill-era two- and three-families, Greek Revival and Federal houses along the Blackstone, and 418-foot winters.",
+  "answer": "Millbury siding work leans toward multi-family buildings: 18% of the town's 5,819 homes are in two- to four-unit buildings, most of them mill-era housing near the Blackstone River, alongside Greek Revival and Federal houses from the armory years. Alfa Construction, a registered Home Improvement Contractor (HIC #192348), runs its crews from Bellingham, a 17-mile drive, and quotes free in writing with each item priced.",
+  "sections": [
+    {
+      "heading": "Re-siding a Millbury two- or three-family",
+      "paragraphs": [
+        "Millbury has 601 two-unit buildings and 416 homes in buildings of three or four units. Many are mill-era worker houses near the town center, and many are rented: a quarter of Millbury homes are not owner-occupied. That shapes the job in ways a single-family re-side does not.",
+        "Occupied units mean scheduling by elevation, so no tenant has staging outside every window for the whole job. Stacked porches are the hardest part. Where the porch roof, ledger and posts meet the wall, water has often been getting in for decades, and the framing behind the old siding may be soft. Ask for the porch-to-wall junction to be opened, repaired and flashed before new siding goes on, and for the estimate to price that repair as its own line.",
+        "For these buildings, [insulated siding](/services/insulated-siding) makes practical sense. Its foam back stiffens each panel on long, tall walls, bridges the wavy boards common on old frames, and wraps the framing in one more thermal layer. Fiber cement is the alternative where an owner wants a painted look and a harder surface against bikes, bins and snow shovels."
+      ]
+    },
+    {
+      "heading": "Armory-era houses along the canal",
+      "paragraphs": [
+        "The Asa Waters Mansion on Elm Street, built around 1826 to 1832, is on the National Register, as is the Blackstone Canal Historic District. The state's MACRIS inventory holds 484 Millbury entries, led by Greek Revival (84) and Federal (50), then Victorian Eclectic (36) and Colonial Revival (31). Its earliest dated entry goes back to 1725.",
+        "Federal and Greek Revival houses are plain in shape and depend on trim: flat corner boards, a simple cornice, window casings with a crown or a drip cap. Re-side these in narrow-exposure [clapboard](/services/clapboard-siding), keep the casing and corner widths, and do not let a vinyl J-channel replace the drip cap above each window. Paint layers from before 1978 bring federal lead-safe practices into play while the old siding comes off."
+      ]
+    },
+    {
+      "heading": "Snow and cold at 418 feet",
+      "paragraphs": [
+        "Town center elevation is roughly 418 feet, and Massachusetts code designs Millbury roofs for 50 psf of ground snow. Expect around 140 nights of frost in an average year and about 30 days when the thermometer stays under freezing all day. Those numbers matter for siding in three ways.",
+        "First, drifts sit against walls for weeks; hold the lowest course clear of grade and of deck and porch surfaces, so siding is not sitting in meltwater. Second, ice dams force meltwater back under shingles and into wall cavities, so diverter flashing and a properly lapped barrier at every eave and porch roof are not optional. Third, vinyl gets stiff in deep cold; panels hung during a hard freeze still need room to expand when summer comes, so the slots must not be nailed tight."
+      ]
+    },
+    {
+      "heading": "Newer houses and permits",
+      "paragraphs": [
+        "Millbury kept building: the 2010s added 10% of today's homes. Those houses usually need no re-side yet, but owners finishing a garage, addition or basement walkout often want new walls to match. [Board-and-batten siding](/services/board-and-batten-siding) on a garage or gable pairs well with lap on the main house. Millbury's building office permits each re-side or addition; the HIC registration of whoever does the work belongs on that application. Millbury borders [Grafton](/massachusetts/grafton) and [Sutton](/massachusetts/sutton), which have pages of their own."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can tenants stay in a Millbury three-family while it is re-sided?",
+      "a": "Usually yes. Work moves wall by wall, and the noisy tear-off on any one elevation is short. Give tenants a schedule, clear access to exits and parking, and confirm in writing when each porch will be closed."
+    },
+    {
+      "q": "Our Millbury two-family has asbestos-cement shingles under the vinyl. What happens?",
+      "a": "Cement-asbestos shingle is regulated by MassDEP, so taking it off follows the state's asbestos notice and work rules. Ask the contractor to explain how the estimate handles them and who performs that part of the work."
+    },
+    {
+      "q": "Why do stacked porches on Millbury multi-families cost extra on a siding job?",
+      "a": "Because the wall behind them is where hidden rot usually is. Porch ledgers and roofs tied into the wall without flashing let water in for years. Opening, repairing and flashing that junction is extra labor and lumber."
+    }
+  ],
+  "sources": "ACS 2020-2024 housing tables; MHC inventory; NOAA normals; Mass. building code; MassDEP asbestos rule",
+  "derived": {"25": "100% minus 75% owner-occupied"}
+}

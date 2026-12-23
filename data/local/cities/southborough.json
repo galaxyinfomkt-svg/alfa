@@ -1,0 +1,44 @@
+{
+  "meta": "Southborough, MA siding: 1980s and 1990s Colonials on their first re-side, large custom homes, and the Greek Revival center.",
+  "answer": "Southborough's housing is young for an old New England town: the typical home was built in 1981, and the 1980s and 1990s together account for 34% of its 3,908 homes. That makes the common job here a first full re-side of a large Colonial or custom house whose original cedar or early vinyl has worn out. Alfa Construction drives 15 miles from Bellingham for these jobs and gives a written, itemized estimate at no charge.",
+  "sections": [
+    {
+      "heading": "First re-side on a 1980s or 1990s Colonial",
+      "paragraphs": [
+        "About half of Southborough's homes were built in 1980 or later, and 85% are single-family houses. Many are big two-story Colonials and custom houses with tall gable walls, bump-outs and long rooflines. The siding they went up with, usually cedar clapboard or shingle, or a first generation of vinyl, is now well past its prime. Cedar on north walls and under trees shows cupping, splits and black staining. Early vinyl turns chalky, loses color on the south side and cracks in cold snaps.",
+        "On this age of house the question is less about historic detail and more about the wall system behind the siding. House wrap was used unevenly in that period, and window flanges were often left untaped. A full tear-off is the time to correct that: a continuous weather-resistive barrier, sill pans or flashing tape at each window, head flashing over doors, and kick-out flashing where the many roof-to-wall intersections on these houses meet.",
+        "Material choice follows the house. [Engineered wood siding](/services/engineered-wood-siding) gives a deep wood-grain lap in long boards, which suits the long walls of a Southborough Colonial and cuts down on seams. Fiber cement is the heavier, more fire-resistant option, holds paint well, and needs dust control when it is cut. Insulated vinyl is the lower-maintenance route on secondary walls. Mixing materials is common: lap on the main body, shingles or board and batten on gables and garages.",
+        "Tall walls bring practical questions too. Two-story gables over a walkout basement need proper staging, not just ladders, and the estimate should say how the crew will reach them. Long walls need careful layout so butt joints and panel overlaps fall in a planned, staggered pattern instead of lining up in a visible column."
+      ]
+    },
+    {
+      "heading": "Heating with oil and propane on a hilltop town",
+      "paragraphs": [
+        "Southborough sits about 295 feet above sea level and averages 137 frost nights a year, with around 27 days that stay below freezing from dawn to dusk. Only 30% of occupied homes use utility gas: 52% heat with oil and another 9% with bottled gas, while electricity comes from National Grid. With fuel delivered by truck, a tighter wall has real value. Siding does not insulate much on its own, but a sealed barrier, foam-backed panels or a layer of exterior insulation under the siding cut the air leakage that makes big houses expensive to heat.",
+        "Under 780 CMR, Southborough walls and roofs are designed for 119 mph wind and 40 psf of ground snow. Exposed hillside lots take wind-driven rain against the gable ends, so a rainscreen gap behind cedar or engineered wood helps the wall dry between storms."
+      ]
+    },
+    {
+      "heading": "The older houses in the center",
+      "paragraphs": [
+        "Southborough is not all new. MACRIS records 770 buildings, with Greek Revival (107) and Colonial Revival (90) at the top, and the Southborough Center Historic District on the National Register along with the Sudbury Dam district and the Wachusett and Weston aqueduct corridors, part of Boston's water system built through town. Older houses near the center call for [clapboard siding](/services/clapboard-siding) with a narrow reveal and full-width corner boards. On any pre-1978 house, the crew should work lead-safe when removing painted wood. A permit from the building department is required, filed with the contractor's HIC registration; Alfa Construction's is #192348. The same crew also covers [Westborough](/massachusetts/westborough) and [Hopkinton](/massachusetts/hopkinton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Southborough house has original cedar shingles from the late 1980s. Replace with cedar or switch?",
+      "a": "Both are fair. Cedar keeps the natural look but needs staining and a ventilated install to last. Fiber cement or engineered wood shingle panels give a similar look with less upkeep. Shaded, damp walls favor the switch."
+    },
+    {
+      "q": "Why does early vinyl on our south wall look worse than the north side?",
+      "a": "Sun exposure. Ultraviolet light fades and embrittles older vinyl formulas, so the sunniest walls fail first. Replacing the whole house keeps color consistent, since new panels rarely match faded ones."
+    },
+    {
+      "q": "Can a re-side make a large oil-heated Southborough house less drafty?",
+      "a": "It can help if the estimate includes a sealed weather barrier, taped seams and flashed openings, plus foam-backed siding or rigid insulation. Ask that those layers be listed separately so you can compare options."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25035 median year built, B25040 heating fuel); MACRIS; NOAA; 780 CMR",
+  "derived": {"51": "100% minus 49% built before 1980"}
+}

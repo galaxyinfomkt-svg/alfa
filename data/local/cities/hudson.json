@@ -1,0 +1,50 @@
+{
+  "meta": "Hudson, MA siding for two-families, Queen Anne houses and mill-era buildings near downtown, plus electric-heated homes on Hudson Light and Power.",
+  "answer": "Hudson is far from a town of single-family houses alone: only 54% of its 8,858 homes are single-family houses, and 14% sit in two-to-four-family buildings, alongside a stock of Queen Anne and Victorian-era houses near the old shoe-factory downtown. Re-siding those buildings means planning around several households, ornate trim, and a town-owned electric utility.",
+  "sections": [
+    {
+      "heading": "Two-family and three- and four-unit buildings",
+      "paragraphs": [
+        "Census counts show 487 homes in two-family buildings and 749 in buildings of three or four units. Older buildings of that type tend to have tall walls, sometimes three stories to the eave, with stacked porches front and back. Staging and ladder work take more planning than on a ranch, and porch ceilings, columns and railings meet the siding at dozens of points that each need flashing.",
+        "For a multi-family building, [insulated siding](/services/insulated-siding) is often the practical match: one contractor re-sides every wall at once, the foam backer stiffens long panels on tall elevations, and the result needs little upkeep from owners who may also be landlords. Fiber cement works too where the owner wants a painted finish. Either way, ask for an estimate that breaks out each elevation and each porch, so the cost can be shared or phased."
+      ]
+    },
+    {
+      "heading": "Queen Anne trim and fish-scale gables",
+      "paragraphs": [
+        "Hudson's state inventory of 386 buildings has an uncommon leader: Queen Anne is the most recorded style with 48 entries, followed by Victorian Eclectic with 33 and Italianate with 20. Most date from 1900 to 1949 or the late 1800s, and the Silas Felton district is the town's local historic district. Queen Anne houses mix materials on purpose: clapboard on the lower floor, patterned or fish-scale shingles in the gables, bay windows, turned porch posts and spindle work.",
+        "Re-siding one of these flat in a single profile erases that. Keep the shingle bands in [cedar shake siding](/services/cedar-shake-siding) or a fiber cement shingle panel, keep clapboard below, and retain or replicate the band boards that separate them. Painted wood on these houses predates 1978 by decades, so lead-safe containment is part of any tear-off."
+      ]
+    },
+    {
+      "heading": "Electric heat and Hudson Light and Power",
+      "paragraphs": [
+        "Hudson is one of the Massachusetts towns with its own municipal electric utility, the Hudson Light and Power Department. About 22% of homes here heat with electricity. In an electrically heated house, a tighter, better-insulated wall shows up on every bill, which makes foam-backed siding or rigid foam under fiber cement more worthwhile.",
+        "The electric meter and service mast are mounted on the siding. If they have to be loosened or reset for the re-side, that is coordinated with the town utility rather than with Eversource or National Grid, so ask early how that will be scheduled."
+      ]
+    },
+    {
+      "heading": "Capes and ranches on the edges of town",
+      "paragraphs": [
+        "Outside downtown, the 1960s added 19% of Hudson's housing. Those Capes and ranches usually need a straightforward tear-off, sheathing check, new wrap and flashed windows, then vinyl or fiber cement. The state building code puts Hudson's ground snow load at 50 pounds per square foot, so clearances at lower roofs and decks matter.",
+        "Hudson is 22 miles from our Bellingham office, and we also work in [Marlborough](/massachusetts/marlborough) and [Stow](/massachusetts/stow). Alfa Construction Inc is a registered Home Improvement Contractor (HIC #192348); estimates are free and itemized in writing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can each owner in a Hudson two-family re-side only their half?",
+      "a": "It is possible on a side-by-side building, but the dividing line rarely falls neatly, and two materials or colors on one building look patched. Agreeing on one job for the whole building gives a single weather barrier and consistent trim. An itemized estimate per side makes splitting the cost straightforward."
+    },
+    {
+      "q": "What should be done with the fish-scale shingles in my Queen Anne gable?",
+      "a": "Repair and repaint them if they are sound. If they are too far gone, replace them with cedar or fiber cement shingles cut to the same shape and exposure. Covering the gable with plain siding removes one of the features that define the house."
+    },
+    {
+      "q": "Does Hudson Light and Power need to be involved when my siding is replaced?",
+      "a": "Only if the meter, service entrance or overhead drop has to be disconnected or moved. Ask the contractor whether the job will touch them, and if so call the department before the start date to schedule it."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25034, B25040); MACRIS via MassGIS; MassGIS utility layer; 780 CMR",
+  "derived": {}
+}

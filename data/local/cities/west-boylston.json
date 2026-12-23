@@ -1,0 +1,50 @@
+{
+  "meta": "West Boylston, MA siding: 1950s Capes and ranches by the Wachusett Reservoir, a municipal light plant at the meter, and 50 psf snow country.",
+  "answer": "West Boylston is 25 miles from our Bellingham office and grew fastest in the 1950s: 23% of its 2,982 homes date from that decade. Those postwar Capes and ranches, the town's own municipal light plant and a 50 psf design snow load are the facts that matter most for a re-side here.",
+  "sections": [
+    {
+      "heading": "Postwar Capes and ranches near the reservoir",
+      "paragraphs": [
+        "Building the Wachusett Reservoir between 1896 and 1905 displaced much of West Boylston's old village. Decades later, the postwar years brought a wave of small Capes and ranches, with 44% of homes in town built before 1960. A house from that era may already wear a second skin of aluminum or early vinyl over its original wood or cement shingles, and the condition of the wall under both layers is unknown until it is opened.",
+        "A Cape's dormers are the tricky part: the cheek walls are small, the flashing where the dormer meets the roof is often patched, and water there runs behind the siding unless step flashing and counter flashing are done right. [Insulated vinyl siding](/services/insulated-siding) is a common choice on these houses because it adds a thermal layer to walls that were built thin."
+      ]
+    },
+    {
+      "heading": "The West Boylston Municipal Lighting Plant",
+      "paragraphs": [
+        "West Boylston is one of the Massachusetts towns served by a municipal light plant. When the siding job reaches the electric service, any temporary disconnect or meter work is arranged with the West Boylston Municipal Lighting Plant. Gas, which heats 42% of homes, comes from Eversource, and oil heats 36%.",
+        "Book those appointments when the job is scheduled, not when the crew reaches the meter."
+      ]
+    },
+    {
+      "heading": "Raised ranches from the 1970s and the newer houses since 2010",
+      "paragraphs": [
+        "The 1970s added another 15% of the town's homes, many of them raised ranches with a half-buried lower level. On those houses the siding stops at a concrete or block foundation that sits partly above grade, and the joint between the two is where splashing rain and snowmelt get in. A water table board with a drip cap, or a flashing bent out over the foundation, keeps the bottom edge dry; the lowest course should never be tucked tight against the concrete.",
+        "At the other end of the range, 10% of homes were built in the 2010s, and 373 are single-family attached units. Newer houses usually need repairs rather than a full re-side: a storm-damaged wall, a panel cracked by a snowblower, or an addition that has to match existing siding. Matching an older vinyl color exactly is not always possible, so the repair is often planned to end at a corner or a trim board where a slight difference will not show."
+      ]
+    },
+    {
+      "heading": "Snow, cold and old buildings on the hill",
+      "paragraphs": [
+        "The building code sets West Boylston's ground snow load at 50 psf, and NOAA averages show 33 days a year that never rise above freezing and 136 frost nights at about 506 feet. Ice at the eaves and snow against the walls make bottom-course clearance, kick-out flashing and a lapped house wrap essential.",
+        "MACRIS inventories 216 buildings in town, 41 of them dated before 1800 and the oldest to 1730. Greek Revival leads (44). The Old Stone Church, built in 1891 on the reservoir shore, is on the National Register, and the Oakdale Village and Bigelow Tavern districts are also listed. For the old houses in those areas, [clapboard siding](/services/clapboard-siding) matched to the original reveal is the right fit, and lead-safe practices apply to old paint. Neighbors: [Boylston](/massachusetts/boylston) and [Holden](/massachusetts/holden)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "My West Boylston Cape has aluminum siding over the original. Should all of it come off?",
+      "a": "Usually yes, so the sheathing can be inspected and the wall wrapped properly. If cement shingles are found underneath, their removal follows MassDEP's asbestos rule, 310 CMR 7.15."
+    },
+    {
+      "q": "Does insulated siding make sense on a 1950s West Boylston house?",
+      "a": "Often. Walls from that era are thin and poorly insulated, and the foam backer adds a continuous layer over the studs. It also stiffens the panels, which helps on long, plain ranch walls where standard vinyl can look wavy."
+    },
+    {
+      "q": "Who handles the electric meter when a West Boylston house is re-sided?",
+      "a": "The West Boylston Municipal Lighting Plant, the town's own utility, rather than a regional power company. Call it when the job date is set, and tell the installer whether the meter socket or the service mast is loose, rusted or due for an upgrade, since that work has to be coordinated before the wall around it is closed."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; 780 CMR 10th ed.; NOAA 1991-2020; MACRIS via MassGIS; 310 CMR 7.15",
+  "derived": {}
+}

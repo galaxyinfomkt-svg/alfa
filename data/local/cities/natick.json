@@ -1,0 +1,49 @@
+{
+  "meta": "Natick, MA siding: Second Empire and Queen Anne trim near downtown, postwar Capes, condo buildings, and the Specialized energy code since July 2025.",
+  "answer": "Natick has some of the most ornamented houses Alfa Construction Inc works on from its Bellingham office, 16 miles south: the state inventory lists 58 Victorian Eclectic, 49 Queen Anne and 31 Second Empire buildings here. It is also one of the towns that adopted the Specialized energy code, effective July 2025, which matters when a re-side opens the walls.",
+  "sections": [
+    {
+      "heading": "Mansards, brackets and the siding between them",
+      "paragraphs": [
+        "Of the 519 Natick buildings in the state's historic inventory, the Victorian-era styles stand out: Victorian Eclectic, Queen Anne, Italianate with 42 entries, and Second Empire with its mansard roofs. On these houses the siding is the background. The brackets under the eaves, the window hoods, the paneled corner boards and the shingled gables are what people see, and a re-side has to leave every one of them in place or replaced in kind.",
+        "Two details cause most of the trouble. Where a mansard roof meets the wall below it, the flashing is often old metal sealed with tar, and water runs behind the top course of siding. And bracketed eaves leave little room for a new J-channel, so the top edge of new siding is better finished against a trim board with a proper drip. Queen Anne gables with fishscale or sawtooth shingles can be restored in [cedar shake siding](/services/cedar-shake-siding) cut to the same pattern."
+      ]
+    },
+    {
+      "heading": "Postwar Capes and what may be under them",
+      "paragraphs": [
+        "Census data shows 45% of Natick homes built before 1960, with 15% from the 1950s alone. Houses of that era were often finished in cement-asbestos shingles, and some were later covered again with aluminum or vinyl. Before quoting, it is worth pulling a corner to see how many layers are there. Asbestos-cement shingles come off under the MassDEP notification and handling rules, and painted wood from before 1978 means the crew works lead-safe.",
+        "Once the wall is back to sheathing, these houses take [fiber-cement clapboard](/services/hardie-plank-siding) or vinyl well. Board sheathing on older Capes should be checked for gaps and loose boards and covered with a taped weather barrier."
+      ]
+    },
+    {
+      "heading": "The Specialized code and electric heat",
+      "paragraphs": [
+        "Natick adopted the state's Specialized energy code effective July 1, 2025, and about 24% of occupied homes already heat with electricity. For a house that runs on electric heat, air leakage through walls shows up on the Eversource bill. When siding comes off and empty cavities are exposed, or when a re-side is part of an addition, ask the building department which energy provisions apply before the permit is issued.",
+        "Continuous foam behind the cladding, or [insulated siding](/services/insulated-siding) on a simpler wall, is the usual way to tighten the envelope during a re-side. The window and door trim then has to be built out to the new wall depth."
+      ]
+    },
+    {
+      "heading": "Condominiums and apartment buildings",
+      "paragraphs": [
+        "About 28% of Natick homes are in buildings with five or more units, from downtown condominiums to newer townhouse complexes. Those jobs run more like [commercial siding](/services/commercial-siding) work: lifts instead of ladders, a schedule shared with residents, and one specification approved by the board."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Natick house is inside the Henry Wilson or John Eliot historic district. Can we re-side it?",
+      "a": "Usually, but exterior changes inside a local historic district go to the town's historic district commission first. Bring a sample of the proposed profile and a drawing showing which trim stays. Wood or smooth fiber cement that matches the original exposure is the easiest case to make."
+    },
+    {
+      "q": "Should the original wood clapboard on a downtown Natick Victorian be kept?",
+      "a": "If most boards are sound, repairing and repainting can be the right answer. Once more than a few walls show split boards, failed paint and soft sheathing, a re-side in cedar or fiber cement clapboard with the trim restored is the longer-lasting fix."
+    },
+    {
+      "q": "Does a siding-only job in Natick trigger the Specialized code?",
+      "a": "Not automatically. It depends on whether walls are opened, insulation is added or the job is part of an addition. Ask the building department at permit time, and ask your contractor to list the insulation and air sealing in the written estimate."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024, B25040); MACRIS via MassGIS; Mass. DOER energy code list; 310 CMR 7.15",
+  "derived": {"28": "4455 units in 5+ unit buildings / 15777 homes"}
+}

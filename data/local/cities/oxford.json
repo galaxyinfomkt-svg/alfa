@@ -1,0 +1,51 @@
+{
+  "meta": "Oxford, MA siding: 144 frost nights, electric and oil heat, Greek Revival farmhouses on Main Street and why insulated siding often fits here.",
+  "answer": "Oxford is 20 miles from our Bellingham office and it runs cold: an average of 144 frost nights a year at about 509 feet above sea level. With 58% of homes heated by oil and 21% by electricity, a re-side here is as much about the wall's thermal layer as about looks.",
+  "sections": [
+    {
+      "heading": "Electric heat, oil heat and insulated siding",
+      "paragraphs": [
+        "When a fifth of the homes run on electric resistance heat and more than half on oil, the cost of heat lost through the walls is noticeable. Many Oxford houses from the 1950s and 1970s have little or nothing in the stud cavities, and the studs themselves conduct heat straight through.",
+        "[Insulated siding](/services/insulated-siding) puts a contoured foam backer behind each vinyl panel, adding a layer outside the studs. It also makes the panels stiffer and quieter. It is not a substitute for dense-pack insulation in empty walls, but combined with a sealed house wrap and taped windows, it makes a difference that owners feel in winter. On a farmhouse where the owner wants a painted wood look, fiber cement over a layer of rigid foam is another route, though window and door trim then need extension jambs."
+      ]
+    },
+    {
+      "heading": "Cold weather numbers and how they change the work",
+      "paragraphs": [
+        "NOAA's 1991 to 2020 averages for Oxford show 144 frost nights, as many as 163 in a cold year, 32 days that never rise above freezing, and 6 nights at or below zero. The building code assigns a 50 psf ground snow load.",
+        "On site, that means vinyl handled carefully in the cold, sealants used only within their temperature range, and attention to where snow and ice sit against the walls: deck ledgers, porch roofs and low wings. Kick-out flashings at every roof-to-wall intersection and generous clearance above grade cut down on ice damage."
+      ]
+    },
+    {
+      "heading": "Greek Revival farmhouses and Main Street",
+      "paragraphs": [
+        "Oxford was settled by French Huguenots in 1687 and incorporated in 1713, and it is the birthplace of Clara Barton. MACRIS inventories 258 buildings here; Greek Revival (73) leads, followed by Federal (32). The Oxford Main Street Historic District is on the National Register.",
+        "Farmhouses in town often have a main block, an ell and a barn joined in a line, with siding of different ages on each part. A re-side can bring them together with one profile, but the corner boards and the frieze under the eaves should stay wide, as the style requires. Where the old paint dates from before 1978, lead-safe practices apply."
+      ]
+    },
+    {
+      "heading": "Ranches, Capes and split-levels on larger lots",
+      "paragraphs": [
+        "Census decade data shows 16% of homes from the 1950s, 14% from the 1970s and 18% from the 1980s. Most are ranches, Capes and split-levels on lots with room to work, which keeps staging simple and lets a crew set ladders and pump jacks without crowding a neighbor's driveway.",
+        "Split-levels have their own weak spots: the short wall where the upper level steps over the garage, and the band where siding meets a brick or concrete lower floor. Both need a drip cap and flashing so water from the upper wall does not run behind the lower one. Ranches with low eaves often have gutters dumping right against the siding at the corners; a re-side is a good moment to fix downspout placement too.",
+        "For a cedar look on a gable or porch, see our [cedar shake porch addition in Webster](/projects/cedar-shake-siding-porch-addition-webster-ma), a neighboring town. Also nearby: [Charlton](/massachusetts/charlton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does insulated siding help an electrically heated house in Oxford?",
+      "a": "It adds a continuous foam layer outside the studs and cuts drafts when it goes over a sealed, taped wrap. If the stud cavities are empty, pair it with blown-in insulation; the siding then covers the gaps the cavity fill cannot reach, such as the studs themselves and the band joist."
+    },
+    {
+      "q": "Can I re-side my Oxford house in winter?",
+      "a": "Often yes, with care. Vinyl gets brittle below freezing and has to be cut and handled gently, and caulk and paint have minimum temperatures printed on the label. Ask how cold days will be handled in the schedule and which steps, such as painting trim, may wait for spring."
+    },
+    {
+      "q": "My Oxford farmhouse has different sidings on the house, ell and barn. Should they match?",
+      "a": "Matching the main house and the ell usually looks right, since they read as one building from the road; the barn can stay different. Keep the wide corner boards and frieze of a Greek Revival main block whatever material you choose."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25040); NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; MACRIS via MassGIS; EPA RRP",
+  "derived": {}
+}

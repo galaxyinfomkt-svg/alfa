@@ -1,0 +1,49 @@
+{
+  "meta": "Wrentham, MA siding: Greek Revival antiques, 2010s subdivisions and condo buildings, all under a 122 mph design wind. What each re-side needs.",
+  "answer": "Wrentham is 7 miles from the Alfa Construction office in Bellingham, and its houses split into two eras that call for different siding plans. About 16% of homes predate 1940, many of them Greek Revival, while 26% were built from 2000 onward, so the same crew has to be ready to preserve a frieze board on one street and replace young builder vinyl on the next.",
+  "sections": [
+    {
+      "heading": "A 122 mph design wind and what it asks of the cladding",
+      "paragraphs": [
+        "The Massachusetts building code assigns Wrentham a design wind speed of 122 mph. Wind does not pull siding off the middle of a wall; it peels it from the edges, so the places to watch are outside corners, gable ends, the rake under the roof edge and the soffit. Vinyl panels hold by their nailing hem, so a hem nailed short of the framing or a lock that was never fully engaged is the first thing to fail in a gust.",
+        "For fiber cement, ask that the estimate follow the manufacturer's fastener schedule for this wind zone, including how laps are nailed near corners. On older houses with board sheathing the nails can land almost anywhere, but on the newer subdivisions with OSB, fastening into studs is what holds the wall in a storm. Vented soffit panels on tall gables deserve the same attention, because a loose one lets wind and snow into the attic."
+      ]
+    },
+    {
+      "heading": "Antique Wrentham: Greek Revival, Italianate and Victorian trim",
+      "paragraphs": [
+        "The state's historic inventory records 335 Wrentham buildings, 42 of them dated before 1800. Greek Revival leads with 77 entries, then Colonial Revival, Federal, Craftsman, and a group of Italianate and Victorian Eclectic houses with bracketed eaves. Those houses are defined more by trim than by siding: wide corner pilasters, a deep frieze, returns at the gable, window caps.",
+        "A careful re-side keeps all of that and replaces the field. Cedar or smooth fiber-cement [clapboard siding](/services/clapboard-siding) set to the original exposure lets the trim keep its proportions. Expect old wood under several coats of paint; on anything built before 1978 the removal has to follow EPA lead-safe practices, with ground covering and cleanup at the end of each day."
+      ]
+    },
+    {
+      "heading": "The newest streets and their first round of problems",
+      "paragraphs": [
+        "Census figures show 12% of Wrentham homes built in the 2010s and another 4% since 2020, the kind of house that rarely needs new siding for age. The calls from these streets are about storm damage, a repair that never matched, or owners who want to move from vinyl to [Hardie Plank siding](/services/hardie-plank-siding). Before replacing anything, look for two common misses on newer construction: missing kick-out flashing where a roof edge meets a wall above, and window heads flashed without tape under the house wrap.",
+        "Both problems show up as stained sheathing or soft spots once a few panels are pulled, and both are far easier to fix during a re-side than after."
+      ]
+    },
+    {
+      "heading": "Condominiums and two-families",
+      "paragraphs": [
+        "Wrentham has 508 homes in buildings of five or more units, plus 252 in two-family buildings. A shared building changes the job: one material and color spec approved by the board, a schedule by building or by wing, and staging kept clear of parking and walkways. Oil still heats 47% of occupied homes in town, so associations planning a re-side should also price insulated panels or foam board behind the cladding."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "A storm tore siding off our 2010s Wrentham house. Can the repair match?",
+      "a": "Only if the same profile and color are still made. Pull one undamaged panel from a hidden wall and take it to the supplier. If there is no match, the cleaner fix is to re-side the whole elevation so the change ends at a corner."
+    },
+    {
+      "q": "Is fiber cement appropriate on an antique Greek Revival in Wrentham?",
+      "a": "In most cases, yes, if it is a smooth face set to the original reveal and the wood trim stays. It holds paint well and does not feed rot. Owners who want the house exactly as built can stay with cedar clapboard."
+    },
+    {
+      "q": "How should a Wrentham condo association plan a re-side?",
+      "a": "Agree on one written spec first: material, profile, color, trim and weather barrier. Then schedule one building at a time, give owners notice before scaffolding goes up, and ask for the estimate broken out by building."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024, B25040); MACRIS via MassGIS; 780 CMR 10th ed. wind table",
+  "derived": {"26": "10% 2000s + 12% 2010s + 4% 2020s"}
+}

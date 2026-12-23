@@ -1,0 +1,49 @@
+{
+  "meta": "Berlin, MA siding: 42% of homes built since 2000, one in five attached, plus Federal farmhouses: fixing builder siding, condo re-sides, board-and-batten.",
+  "answer": "Berlin's housing is young: the typical home dates from 1992, and 42% of the town's 1,495 homes were built in 2000 or later. Siding work in Berlin splits between correcting builder-installed cladding on those newer houses and townhouses, and caring for the Federal and Greek Revival farmhouses that make up most of the town's historic inventory.",
+  "sections": [
+    {
+      "heading": "When a newer house already has siding problems",
+      "paragraphs": [
+        "A house from the 2000s or 2010s should not need new siding yet, but some do. The typical causes are installation shortcuts rather than worn-out material: vinyl nailed tight so it buckles every July, no kick-out flashing where a roof edge runs into a wall, window flanges caulked instead of taped, or J-channel above doors with no way to drain. The damage hides behind the panels until a stain appears inside or the trim at a corner turns soft.",
+        "Fixing it often means removing one elevation, not the whole house. Pull the panels, repair the sheathing, re-lap the wrap so water runs out over each layer below it, add the missing flashings and rehang the siding with proper nail spacing and expansion room. A good report of what was found, with photos, helps if the house is ever sold."
+      ]
+    },
+    {
+      "heading": "Townhouses and condominium buildings",
+      "paragraphs": [
+        "One Berlin home in five, 300 units, is a single-family attached house such as a townhouse, and another 215 sit in buildings of five or more units. Those buildings are usually governed by an association, which means one material, one color and one schedule for many owners. Long continuous walls show every wave in thin vinyl, so associations often compare a heavier or [insulated vinyl panel](/services/insulated-siding) against fiber cement.",
+        "For an association job, the estimate needs to break costs out by building and by elevation, and the sequence has to keep entrances and parking usable. Alfa Construction also handles larger [commercial and multi-unit siding](/services/commercial-siding) under the same Home Improvement Contractor registration, HIC #192348."
+      ]
+    },
+    {
+      "heading": "Federal farmhouses and outbuildings",
+      "paragraphs": [
+        "The state inventory lists 110 historic buildings in Berlin, and 82 of them are Greek Revival or Federal, with the oldest dated to 1740. These are mostly farmhouses with simple rectangular forms, narrow clapboards and modest trim. A re-side on one should keep that restraint: smooth clapboard with a tight reveal, thin corner boards and flat casings. Painted trim on those houses predates 1978 by a century or more, so it has to be handled lead-safe.",
+        "Barns, sheds and garages on Berlin's larger lots suit [board-and-batten siding](/services/board-and-batten-siding), the vertical pattern rural New England has long used on outbuildings. It also works on new houses whose owners want a modern farmhouse look, as in our [board and batten new construction](/projects/board-batten-siding-new-construction-ma) project."
+      ]
+    },
+    {
+      "heading": "Snow, wind and heating in Berlin",
+      "paragraphs": [
+        "The state code gives Berlin a 50 psf ground snow load and a 117 mph design wind. Snow sliding off a roof piles against the wall below, so siding should stop clear of grade and roof surfaces. About 47% of occupied homes heat with oil, which makes sealing the sheathing during any re-side worth the effort. Berlin is 23 miles from our Bellingham office and borders Clinton, Bolton, Hudson and Northborough."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "My Berlin house was built in the mid-2000s and the vinyl is buckling. Is it the siding or the installation?",
+      "a": "Usually the installation. Buckling means the panels cannot slide, which happens when nails are driven tight or the ends were cut without room to expand. Rehanging the affected walls correctly normally fixes it without new material."
+    },
+    {
+      "q": "Our Berlin townhouse association wants to re-side. How should we compare bids?",
+      "a": "Ask every bidder to price the same scope: removal, sheathing repair allowance, wrap, flashing, trim and siding, broken out per building. Compare the materials named, not just the totals, and ask how entrances stay open during work."
+    },
+    {
+      "q": "Does board-and-batten fit an older Berlin farmhouse?",
+      "a": "On the main house, clapboard is the historic match. Board-and-batten looks right on the barn, a carriage house or a new ell, and can tie those buildings together in color."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25024, B25034, B25035, B25040); MACRIS via MassGIS; 780 CMR 10th ed. Table 301.2(2)",
+  "derived": {"42": "2000s 19% + 2010s 17% + 2020s 6%", "82": "Greek Revival 42 + Federal 40"}
+}

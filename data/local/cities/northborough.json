@@ -1,0 +1,43 @@
+{
+  "meta": "Northborough, MA siding: garrison Colonials from the 1970s and 1980s, a 50 psf snow load, and antique houses around Meeting House Common.",
+  "answer": "Northborough is 19 miles from Alfa Construction's Bellingham office, and much of its housing is garrison and other Colonials from one era: the Census median year built is 1980, and the 1970s and 1980s together produced 32% of the town's homes. The state building code also assigns Northborough a 50 psf ground snow load, a step above the Blackstone Valley towns to the south.",
+  "sections": [
+    {
+      "heading": "The garrison overhang and other details of 1970s and 1980s Colonials",
+      "paragraphs": [
+        "A garrison Colonial has a second floor that projects a few inches past the first on the front, sometimes with carved drops at the corners. Where the overhang meets the lower wall there is a horizontal joint and a short soffit, and that is where these houses most often leak and rot: the original builders tucked the lower siding under the overhang without a drip edge, and water runs back along the underside.",
+        "On a re-side the overhang deserves its own detail: flashing over the lower wall's top course, a vented or solid soffit closed properly at the ends, and trim that sheds water outward. Many of these houses wear their original cedar or pine clapboard, now cupping under many coats of paint. Moving to [Hardie Plank](/services/hardie-plank-siding) or [engineered wood siding](/services/engineered-wood-siding) keeps the lap look with far less repainting. Engineered wood is lighter and easier to handle; fiber cement does not care about moisture at cut ends. Both need their ends sealed or capped according to the maker's instructions."
+      ]
+    },
+    {
+      "heading": "Snow at 50 psf: what it means at the bottom of a wall",
+      "paragraphs": [
+        "780 CMR sets the ground snow load for Northborough at 50 pounds per square foot. That figure is for roofs, but more snow on the roof means more ice at the eaves and deeper banks against the walls. Where a roof edge runs into a sidewall, a kick-out flashing turns meltwater away from the siding instead of letting it run down behind it. Decks and patios need clearance between the walking surface and the first course of siding, so snow sitting on the deck does not soak the bottom board.",
+        "The town averages 139 frost nights, with colder years reaching 160. Freezing water behind the cladding is the enemy; a properly lapped house wrap and taped window openings keep it out."
+      ]
+    },
+    {
+      "heading": "Older houses around Meeting House Common",
+      "paragraphs": [
+        "Northborough was set off from Westborough in 1766 and became a town in 1775. MACRIS inventories 306 buildings here, 40 of them dated before 1800 and the oldest to 1711. Greek Revival (67), Victorian Eclectic (42) and Federal (27) lead the list, with 15 Georgian houses as well. The Meeting House Common Historic District is a local district, so owners there should ask the town about review before changing siding or trim.",
+        "On a Georgian or Federal house the clapboard exposure is narrow and the corner boards slim. Cedar [clapboard](/services/clapboard-siding) can be cut to the original reveal, and replacement trim should copy the old profile. Lead-safe work practices apply when disturbing old paint. Neighbors: [Westborough](/massachusetts/westborough) and [Shrewsbury](/massachusetts/shrewsbury)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does the siding under the overhang on my Northborough garrison keep rotting?",
+      "a": "Water runs back along the underside of the overhang and into the top of the first-floor wall. A proper flashing, a drip edge and a sealed soffit stop it. Replacing the siding without fixing that joint repeats the problem."
+    },
+    {
+      "q": "Is engineered wood or fiber cement better for a Northborough Colonial?",
+      "a": "Both give a painted lap look. Engineered wood is lighter and easier to cut; fiber cement handles moisture better and is heavier. On shaded or low walls near snow banks, fiber cement is the safer bet."
+    },
+    {
+      "q": "My house is near Meeting House Common. Do I need approval to re-side?",
+      "a": "It is inside or near a local historic district, so check with the town before you order materials. A building permit and a registered Home Improvement Contractor are required in any case."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035, B25024); 780 CMR 10th ed.; MACRIS via MassGIS; NOAA 1991-2020; EPA RRP",
+  "derived": {"32": "14% built in the 1970s + 18% in the 1980s"}
+}

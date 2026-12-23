@@ -1,0 +1,49 @@
+{
+  "meta": "Lincoln, MA siding: vertical wood on modernist houses, the Gropius House era, antique colonials, attached homes, and the Specialized code since 2024.",
+  "answer": "Lincoln's historic record is led by modern houses, not antiques: the state inventory lists 249 Contemporary buildings among 659 entries, including the Gropius House, completed in 1938. Re-siding those houses means vertical wood, low roofs and wide glass, details that need a different approach from the cedar clapboard on Lincoln's older colonials. Alfa Construction Inc works here from its Bellingham shop, 25 miles away.",
+  "sections": [
+    {
+      "heading": "Vertical boards and how they fail",
+      "paragraphs": [
+        "Lincoln's modernist houses often carry vertical wood boards, laid as tongue-and-groove, shiplap or board-on-board, and frequently stained rather than painted. Vertical siding sheds water well along its length but is vulnerable at its ends. The bottom end grain soaks up splash and snowmelt, and every horizontal break, such as a floor line, a window head or a change in material, needs a Z-flashing to throw water out.",
+        "On houses with shallow overhangs, the wall takes much more rain than a colonial with deep eaves. A rainscreen helps here, but for vertical siding the furring runs horizontally, so it must be notched or vented to let water drain and air move. Replacement boards can be cedar again or a fiber-cement or [engineered wood](/services/engineered-wood-siding) vertical panel; where the owners want the original texture, [board-and-batten siding](/services/board-and-batten-siding) in cedar keeps the lines."
+      ]
+    },
+    {
+      "heading": "Contemporary houses in Lincoln's historic districts",
+      "paragraphs": [
+        "Census data shows 48% of Lincoln homes built in the 1950s, 1960s and 1970s, the decades that followed the Gropius House. The town has seven local historic districts, among them Brown's Wood, Woods End Road, the Gropius House itself, the Lincoln Historic District and the Grange Complex at the Codman Estate. In those districts, a change from stained vertical cedar to a different material or orientation is exactly the kind of thing the town reviews.",
+        "Replacing in kind is the safest route: same board width, same joint pattern, same finish. Photograph every elevation and keep a sample board before demolition, because once the old siding is in the dumpster, the profile is gone."
+      ]
+    },
+    {
+      "heading": "Antique colonials going back to 1636",
+      "paragraphs": [
+        "Lincoln's inventory also lists 49 buildings dated before 1800 and 83 Colonial Revival houses. The oldest dated building goes back to 1636. These are clapboard houses with painted trim, and on them cedar [clapboard siding](/services/clapboard-siding) at the original exposure is the right replacement. Old paint layers mean lead-safe removal under EPA rules, and older board sheathing should be checked for rot at sills and corners before new siding goes on."
+      ]
+    },
+    {
+      "heading": "Attached homes and energy rules",
+      "paragraphs": [
+        "Lincoln has 525 attached homes and 354 in three- and four-unit buildings, so association projects come up here too. One spec, one color and a schedule by building make them easier.",
+        "The town adopted the Specialized energy code effective January 2024, and 27% of occupied homes heat with electricity. When siding removal opens up empty walls or an addition is involved, check with the building department which energy provisions apply. [Sudbury](/massachusetts/sudbury) and [Wayland](/massachusetts/wayland) are nearby if you are comparing projects."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "The bottoms of the vertical cedar boards on our 1960s Lincoln house are black and soft. Can they be repaired?",
+      "a": "Often, yes. Cut back to sound wood, add a Z-flashing or drip at the new bottom edge, and seal the end grain. Raise the bottom of the siding farther above grade or deck surfaces so it does not keep wicking water."
+    },
+    {
+      "q": "Can a Contemporary in the Woods End Road district be re-sided in fiber cement?",
+      "a": "Possibly, but expect review. Bring a sample with the same width and reveal as the original boards, and show the stain or paint color. A material that changes the look of the facade may not be approved."
+    },
+    {
+      "q": "Should vertical siding go over a rainscreen in Lincoln?",
+      "a": "It helps on walls with little overhang. The furring must allow drainage, since horizontal strips can trap water. Notched or vented furring and insect screen at the bottom are the usual solution."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024, B25040); MACRIS via MassGIS; Mass. DOER energy code list",
+  "derived": {"48": "18% 1950s + 12% 1960s + 18% 1970s"}
+}
