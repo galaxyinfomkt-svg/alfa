@@ -6,6 +6,8 @@ import { fitTitle, fitDescriptionWithTail, stripTrailingPhone } from "@/lib/serp
 import { projects, getProjectBySlug, getAllProjectSlugs, normalizeImages, projectLocation } from "@/data/projects";
 import { company } from "@/data/company";
 import CTASection from "@/components/CTASection";
+import RichText from "@/components/RichText";
+import { localProjects } from "@/lib/localPages.generated";
 
 const SITE_URL = "https://alfapaintingcarpentry.com";
 
@@ -23,7 +25,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   // tinha 4.863px contra um limite de snippet de ~920px. Corta em fronteira
   // de palavra e reanexa o CTA, que antes era o trecho perdido.
   const title = fitTitle(project.title, [" | Project Portfolio", ""]);
-  const description = fitDescriptionWithTail(
+  const local = localProjects[slug];
+  const description = local ? local.meta : fitDescriptionWithTail(
     stripTrailingPhone(project.description),
     `Free estimate: ${company.phone}.`,
   );
@@ -48,6 +51,8 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
   if (!project) notFound();
 
   const images = normalizeImages(project.images);
+  // Texto proprio (data/local/projects/<slug>.json) no lugar da descricao curta, que tambem aparece em /projects.
+  const local = localProjects[slug];
   const galleryImages = images.filter((img) => img.src !== project.image);
 
   const location = project.addressArea || projectLocation(project);
@@ -220,10 +225,37 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           )}
 
           {/* Description */}
-          <div className="max-w-3xl mx-auto">
-            <h2 className="text-2xl font-bold text-ink mb-4">About This Project</h2>
-            <p className="text-ink-soft leading-relaxed text-lg">{project.description}</p>
-          </div>
+          {local ? (
+            <div className="max-w-3xl mx-auto">
+              <p className="text-ink text-xl leading-relaxed mb-10"><RichText text={local.answer} /></p>
+              {local.sections.map((s) => (
+                <div key={s.heading} className="mb-10">
+                  <h2 className="text-2xl font-bold text-ink mb-4">{s.heading}</h2>
+                  <div className="space-y-4 text-ink-soft leading-relaxed text-lg">
+                    {s.paragraphs.map((p) => (
+                      <p key={p}><RichText text={p} /></p>
+                    ))}
+                  </div>
+                </div>
+              ))}
+              {local.faqs.length > 0 && (
+                <div className="mb-8 space-y-6">
+                  {local.faqs.map((f) => (
+                    <div key={f.q}>
+                      <h3 className="font-bold text-ink mb-2">{f.q}</h3>
+                      <p className="text-ink-soft leading-relaxed"><RichText text={f.a} /></p>
+                    </div>
+                  ))}
+                </div>
+              )}
+              <p className="text-xs text-ink-soft">Sources: {local.sources}</p>
+            </div>
+          ) : (
+            <div className="max-w-3xl mx-auto">
+              <h2 className="text-2xl font-bold text-ink mb-4">About This Project</h2>
+              <p className="text-ink-soft leading-relaxed text-lg">{project.description}</p>
+            </div>
+          )}
         </div>
       </section>
 

@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { company, breadcrumbSchema } from "@/data/company";
-import ReviewsSSR from "@/components/ReviewsSSR";
 import GoogleMap from "@/components/GoogleMap";
 import CTASection from "@/components/CTASection";
 
@@ -147,20 +146,12 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Reviews */}
-      <section className="py-20 bg-mist">
-        <div className="max-w-7xl mx-auto px-4">
-          <h2 className="text-3xl font-bold text-ink text-center mb-4">Customer Reviews</h2>
-          <p className="text-ink-soft text-center max-w-2xl mx-auto mb-10">
-            {company.reviewCount} five-star reviews on Google. They update live below.
-          </p>
-          <ReviewsSSR limit={3} />
-          <div className="text-center mt-8">
-            <a href={company.googleReview} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-alfa-gold hover:bg-alfa-gold-light text-ink font-semibold px-6 py-3 rounded-full transition-all">
-              Leave a Review on Google
-            </a>
-          </div>
-        </div>
+      {/* Avaliacoes: antes 3 depoimentos inteiros, os mesmos da home e dos servicos. Agora 1 linha. */}
+      <section className="py-10 bg-mist">
+        <p className="max-w-7xl mx-auto px-4 text-center text-ink-soft">
+          Read what homeowners wrote about us{" "}
+          <a href={company.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-ink underline underline-offset-2">on Google</a>.
+        </p>
       </section>
 
       {/* Map */}

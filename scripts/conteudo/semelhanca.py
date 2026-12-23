@@ -55,6 +55,54 @@ def local_text(slug, d):
     return " ".join(out)
 
 
+
+def block(d):
+    out = [plain(d["answer"])]
+    for s in d["sections"]:
+        out.append(s["heading"]); out += [plain(x) for x in s["paragraphs"]]
+    return out
+
+
+def svc_names():
+    names = {}
+    for f in [os.path.join(R, "data/services.ts")] + glob.glob(os.path.join(R, "data/services/*.ts")):
+        t = open(f, encoding="utf-8").read()
+        for m in re.finditer(r'slug:\s*"([^"]+)",\s*name:\s*"([^"]+)",\s*shortName:\s*"([^"]+)"', t):
+            names[m.group(1)] = (m.group(2), m.group(3))
+    return names
+
+
+def local_service(slug, d, live):
+    """Texto do molde novo de servico: troca do 'About <nome>' ate 'Where we install' pelo texto proprio."""
+    name, short = svc_names()[slug]
+    i = live.find("About " + name); j = live.find("Where we install")
+    tail = live[j:] if j >= 0 else ""
+    out = [f"{name} in Massachusetts Full exterior re-sides by Alfa Construction, MA HIC #192348, since 2006. Call (508) 590-9193"]
+    out += block(d)
+
+    out.append("Registration & permits MA Home Improvement Contractor HIC #192348; work permitted under 780 CMR.")
+    out.append(f"{short} questions")
+    for f in d["faqs"]:
+        out += [f["q"], plain(f["a"])]
+    out.append("Sources: " + d["sources"])
+    out.append(tail)
+    return " ".join(x for x in out if x)
+
+
+def local_project(d, live):
+    i = live.find("About This Project ")
+    js = [k for k in (live.find("Full Photo Documentation"), live.find("More siding projects")) if k > i]
+    j = min(js) if js else len(live)
+    new = block(d)
+    for f in d.get("faqs", []):
+        new += [f["q"], plain(f["a"])]
+    new.append("Sources: " + d["sources"])
+    return live[:i] + " ".join(new) + " " + live[j:]
+
+
+ABOUT_REV = re.compile(r"Customer Reviews .*?Leave a Review on Google", re.S)
+
+
 def sh(t):
     w = re.findall(r"[a-z0-9]+(?:'[a-z]+)?", t.lower())
     return {" ".join(w[i:i + 3]) for i in range(len(w) - 2)}
@@ -77,6 +125,16 @@ def load():
             local.add(f"{BASE}/massachusetts/{s}")
         except Exception as e:
             print("ERRO lendo", s, e)
+    for f in glob.glob(os.path.join(R, "data/local/services/*.json")):
+        s = os.path.basename(f)[:-5]; u = f"{BASE}/services/{s}"
+        if u in pages:
+            pages[u] = local_service(s, json.load(open(f, encoding="utf-8")), pages[u]); local.add(u)
+    for f in glob.glob(os.path.join(R, "data/local/projects/*.json")):
+        s = os.path.basename(f)[:-5]; u = f"{BASE}/projects/{s}"
+        if u in pages:
+            pages[u] = local_project(json.load(open(f, encoding="utf-8")), pages[u]); local.add(u)
+    if f"{BASE}/about" in pages:
+        pages[f"{BASE}/about"] = ABOUT_REV.sub("Read what homeowners wrote about us on Google.", pages[f"{BASE}/about"])
     return pages, local
 
 

@@ -9,6 +9,8 @@ import FormEmbed from "@/components/FormEmbed";
 import SiteVideo from "@/components/SiteVideo";
 import { fitTitle, fitDescriptionWithTail, stripTrailingPhone } from "@/lib/serpWidth";
 import { getServiceBySlug, getAllServiceSlugs, getAllServices } from "@/data/services";
+import RichText from "@/components/RichText";
+import { localServices } from "@/lib/localPages.generated";
 
 /* Normas e materiais POR material. Antes havia um bloco unico em todas as 9
    paginas, que falava de Hardie e de janelas Andersen ate na pagina de vinyl
@@ -62,7 +64,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!service) return {};
 
   const title = fitTitle(service.metaTitle, [""]);
-  const description = fitDescriptionWithTail(
+  const local = localServices[slug];
+  const description = local ? local.meta : fitDescriptionWithTail(
     stripTrailingPhone(service.metaDescription),
     `Free estimate: ${company.phone}.`,
   );
@@ -93,6 +96,10 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   const summary = getAllServices().find((s) => s.slug === slug)?.cardSummary ?? service.description;
   const std = standards[slug] ?? standards.siding;
   const others = getAllServices().filter((s) => s.slug !== slug);
+  // Texto proprio (data/local/services/<slug>.json): substitui visao geral, problemas, processo,
+  // beneficios, avaliacoes e FAQ, que se repetiam nas 9 paginas de servico.
+  const local = localServices[slug];
+  const pageFaqs = local ? local.faqs.map((f) => ({ question: f.q, answer: f.a.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1") })) : service.faqs;
 
   return (
     <>
@@ -107,7 +114,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         url: `https://alfapaintingcarpentry.com/services/${slug}`,
         image: `https://alfapaintingcarpentry.com${service.heroImage}`,
       })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(service.faqs)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(pageFaqs)) }} />
 
       {/* ===== HERO: foto em tela cheia ===== */}
       <section className="relative min-h-[82dvh] flex flex-col">
@@ -129,7 +136,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               </ol>
             </nav>
             <h1 className="font-display text-white text-5xl sm:text-6xl lg:text-[4rem] max-w-4xl">{service.name} in Massachusetts</h1>
-            <p className="mt-5 text-white/85 text-lg md:text-xl max-w-2xl leading-relaxed">{summary} Full exterior re-sides only. Licensed MA HIC {company.license}, insured, in business since {company.foundedYear}.</p>
+            <p className="mt-5 text-white/85 text-lg md:text-xl max-w-2xl leading-relaxed">{local ? <>Full exterior re-sides by Alfa Construction, MA HIC {company.license}, since {company.foundedYear}.</> : <>{summary} Full exterior re-sides only. Licensed MA HIC {company.license}, insured, in business since {company.foundedYear}.</>}</p>
             {/* No celular a bolha flutuante ja liga; aqui o botao so aparece de sm pra cima. */}
             <div className="mt-8 hidden sm:flex gap-3">
               <a href={company.phoneTel} className="hidden sm:inline-flex items-center justify-center rounded-full bg-white/15 backdrop-blur hover:bg-white/25 text-white font-semibold px-7 py-4 text-lg transition-colors">
@@ -144,6 +151,61 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </div>
       </section>
 
+      {local ? (
+        <>
+          {/* ===== TEXTO PROPRIO (data/local/services/<slug>.json) ===== */}
+          <section className="py-16 md:py-24 bg-mist">
+            <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-[1.3fr_1fr] gap-12">
+              <div className="max-w-prose">
+                <p className="text-ink text-xl leading-relaxed mb-10"><RichText text={local.answer} /></p>
+                {local.sections.map((s) => (
+                  <div key={s.heading} className="mb-10">
+                    <h2 className="text-2xl md:text-3xl font-bold text-ink mb-4">{s.heading}</h2>
+                    <div className="space-y-4 text-ink-soft text-lg leading-relaxed">
+                      {s.paragraphs.map((p) => (
+                        <p key={p}><RichText text={p} /></p>
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+              <aside className="space-y-5 self-start">
+                <div className="bg-card shadow-soft rounded-[2rem] p-6">
+                  <h3 className="font-bold text-ink mb-2">{std.title}</h3>
+                  <p className="text-ink-soft text-sm leading-relaxed">{std.body}</p>
+                </div>
+                <div className="bg-card shadow-soft rounded-[2rem] p-6">
+                  <h3 className="font-bold text-ink mb-2">Registration &amp; permits</h3>
+                  <p className="text-ink-soft text-sm leading-relaxed">
+                    MA Home Improvement Contractor{" "}
+                    <a href="https://elicensing.hps.state.ma.us/CitizenAccess/GeneralProperty/PropertyLookUp.aspx" target="_blank" rel="noopener noreferrer" className="text-ink font-semibold underline underline-offset-2">HIC {company.license}</a>; work permitted under{" "}
+                    <a href="https://www.mass.gov/info-details/massachusetts-state-building-code-780-cmr" target="_blank" rel="noopener noreferrer" className="text-ink font-semibold underline underline-offset-2">780 CMR</a>.
+                  </p>
+                </div>
+              </aside>
+            </div>
+          </section>
+
+          <section className="py-16 md:py-24 bg-paper">
+            <div className="max-w-3xl mx-auto px-4">
+              <h2 className="font-display text-4xl md:text-5xl text-ink mb-8">{service.shortName} questions</h2>
+              <div className="space-y-3">
+                {local.faqs.map((f) => (
+                  <details key={f.q} className="group rounded-[1.5rem] bg-card shadow-soft px-6">
+                    <summary className="py-5 font-semibold text-ink text-lg flex justify-between items-center gap-4">
+                      {f.q}
+                      <svg className="w-5 h-5 text-ink-soft group-open:rotate-180 transition-transform shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
+                    </summary>
+                    <p className="pb-6 text-ink-soft leading-relaxed"><RichText text={f.a} /></p>
+                  </details>
+                ))}
+              </div>
+              <p className="mt-10 text-xs text-ink-soft">Sources: {local.sources}</p>
+            </div>
+          </section>
+        </>
+      ) : (
+        <>
       {/* ===== VISAO GERAL ===== */}
       <section className="py-16 md:py-24 bg-mist">
         <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-[1.3fr_1fr] gap-12">
@@ -243,6 +305,9 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           </div>
         </div>
       </section>
+
+        </>
+      )}
 
       {/* ===== AREA + OUTROS MATERIAIS ===== */}
       <section className="py-16 md:py-24 bg-mist">
