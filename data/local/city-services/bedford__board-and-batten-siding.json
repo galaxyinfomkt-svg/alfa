@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Bedford, MA: vertical cladding on homes built since 2010, gable accents over lap siding, blocking behind panels and flashed breaks.",
+  "answer": "About 13% of Bedford's homes were built in 2010 or later, and the town's newer construction near Hanscom Field is where vertical board and batten appears most, often as a gable or entry accent above lap siding. On an older house it usually arrives with an addition. Both cases hinge on two hidden details: something solid behind the panels to nail into, and a flashed joint where vertical meets horizontal.",
+  "sections": [
+    {
+      "heading": "Newer houses and the vertical accent",
+      "paragraphs": [
+        "Census figures show 12% of Bedford homes from the 2010s and another 1% from the 2020s. Builders of that era like vertical siding on gables, bump-outs and entry walls, with lap or shingle on the main body. When those houses come due for paint or repair, owners often want to keep the look but move to a lower-maintenance panel. Fiber cement panels with fiber cement battens, LP SmartSide engineered wood and vinyl board and batten are the common choices.",
+        "A newer house also tends to have OSB sheathing and a factory-taped wrap already in place. Opening one wall to check the condition of that layer is a better guide to scope than the age of the house alone."
+      ]
+    },
+    {
+      "heading": "Nailing a vertical panel to a horizontal frame",
+      "paragraphs": [
+        "Studs run vertically, so a vertical panel has nothing to grab between them except sheathing. Most manufacturers require horizontal blocking inside the wall or horizontal furring strips outside it, spaced to their schedule. On an existing house the outside route is usual: strapping goes over the wrap, which also creates a gap that lets water and air move down and out behind the panels.",
+        "Battens are then fastened through the panel into the same furring, so their spacing is planned with the strapping, not after it. Wide, evenly spaced battens read as a barn or farmhouse; narrow ones closer together feel more modern."
+      ]
+    },
+    {
+      "heading": "The joint between a gable and the wall below",
+      "paragraphs": [
+        "Water running down a vertical seam has no lap to shed it sideways. Wherever board and batten stops above lap siding or a window, a Z-shaped flashing sits behind the upper panel and over the course below, with a small gap so water drips clear. Skip that piece and the bottom of every panel wicks water into the sheathing. This is the most common failure on older vertical siding in the region.",
+        "Bedford's MACRIS inventory also records 37 Postwar Traditional houses. Where one of those gets an addition, a board and batten gable over the new section can set it apart from the original without fighting it, as long as the transition is flashed the same way."
+      ]
+    },
+    {
+      "heading": "See it and read more",
+      "paragraphs": [
+        "Our [board and batten on new construction](/projects/board-batten-siding-new-construction-ma) project shows the panel and batten layout on a full wall. The [board and batten service page](/services/board-and-batten-siding) explains materials, and the [Bedford page](/massachusetts/bedford) describes the town's mix of ranches, Colonials and newer homes. For the lap siding below a vertical gable, see [HardiePlank in Bedford](/massachusetts/bedford/hardie-plank-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we add board and batten just to the gables of our Bedford house?",
+      "a": "Yes, and it is a common way to update a façade. The key is flashing at the line where the vertical gable meets the lap siding below, plus furring or blocking behind the gable panels."
+    },
+    {
+      "q": "How far apart should battens be on a newer Bedford home?",
+      "a": "There is no single rule. Spacing follows the look you want and the furring layout behind it. Ask for a sketch or mockup of one wall so you can see the rhythm before materials are cut."
+    },
+    {
+      "q": "Does vertical siding need to be painted more often than lap siding?",
+      "a": "Not inherently. Paint life depends on the material, sun exposure and how well the bottom edges are sealed and flashed. Unsealed bottoms of wood-based panels are where peeling starts."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); MACRIS via MassGIS; manufacturer installation instructions",
+  "derived": {"13": "2010s 12% + 2020s 1%"}
+}

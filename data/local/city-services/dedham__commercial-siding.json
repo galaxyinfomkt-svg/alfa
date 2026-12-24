@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial siding in Dedham, MA: re-cladding apartment buildings, condos near Legacy Place and older blocks near the county seat, with permits and phasing.",
+  "answer": "Dedham has 2,002 homes in buildings of five or more units, condominiums near Legacy Place, and older office and retail blocks around the center that has served as the Norfolk County seat since 1793. Re-cladding those buildings is permitted work under the state building code, scheduled one face at a time so residents, tenants and businesses keep running.",
+  "sections": [
+    {
+      "heading": "Many owners, one wall",
+      "paragraphs": [
+        "A condominium re-side starts with governance, not ladders. The association's documents usually decide whether the exterior is common property, who votes on the material and color, and how the cost is assessed. Getting those answers before a proposal is drawn up saves a second round of pricing.",
+        "For an apartment building or a small commercial block with one owner, the questions shift to tenants and leases: which units face the work, where residents will park, and when the noisiest days fall. Dedham's housing is 27% renter-occupied, so many smaller buildings have tenants who need written notice of what will happen and when."
+      ]
+    },
+    {
+      "heading": "Code, fire separation and material choice",
+      "paragraphs": [
+        "Larger buildings fall under the building code's commercial chapters, and the building department will review the wall assembly, not just the siding. Close spacing between buildings, mixed occupancies or a business on the ground floor can all bring fire separation into the conversation. Fiber cement is non-combustible, which is one reason it is common on multi-family work; commercial-grade vinyl is used where the code and the owner allow it.",
+        "Ask for the permit drawings or submittals to list the cladding, the weather barrier and the trim so the inspector and the association see the same thing."
+      ]
+    },
+    {
+      "heading": "Older rental buildings and lead",
+      "paragraphs": [
+        "Dedham's two-family and three- or four-unit buildings, 786 and 323 of them, are mostly older stock. Any of them built before 1978 is presumed to have lead paint, and work on rental housing adds notice obligations to the lead-safe rules. Containment at the ground, misting and daily cleanup protect tenants who live in the building during the work."
+      ]
+    },
+    {
+      "heading": "Staging around a working building",
+      "paragraphs": [
+        "On a busy street or a lot shared with shops, the plan covers where the dumpster sits, where staging or lifts go, how entrances stay open and covered, and how deliveries reach the site without blocking parking. Phasing by elevation keeps only one face open at a time, with that face wrapped and flashed before the next comes down.",
+        "Our [commercial siding page](/services/commercial-siding) explains the process in more detail, the [Dedham town page](/massachusetts/dedham) covers local housing, and the [commercial building re-clad project](/projects/commercial-siding-windows-massachusetts) shows a building done with new windows."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Dedham condo association wants to re-side in stages over two years. Does that work?",
+      "a": "It can, if each stage ends at a clean break such as a corner or a full elevation, with flashing that ties into the next phase. Ordering all material from one run helps the color match."
+    },
+    {
+      "q": "What does the building department want to see for a multi-unit re-side?",
+      "a": "Expect a permit application from a registered contractor with the cladding, barrier and trim described. Larger buildings may need drawings that show fire separation where walls are close to a property line."
+    },
+    {
+      "q": "Can shops on the ground floor stay open?",
+      "a": "Usually. Covered entrances, signs routing customers around staging, and noisy work outside business hours where possible keep stores operating."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR; EPA RRP",
+  "derived": {"27": "100% - 73% owner-occupied (ACS B25003)"}
+}

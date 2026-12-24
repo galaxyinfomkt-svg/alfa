@@ -1,0 +1,48 @@
+{
+  "meta": "Cedar shake siding in Norwood, MA: shingled upper stories and gables on Victorian Eclectic and Queen Anne houses, repairs, drainage and stainless nails.",
+  "answer": "Norwood's historic inventory lists 30 Victorian Eclectic and 27 Queen Anne buildings, styles that often mix clapboard below with cedar shingles in the upper story and gables. In Norwood, cedar work is therefore often a partial job: replacing a gable or an upper floor and tying it cleanly into the siding below, in a town that averages about 49 inches of precipitation a year.",
+  "sections": [
+    {
+      "heading": "Shingles above, clapboard below",
+      "paragraphs": [
+        "On a late Victorian house the change from clapboard to shingles usually happens at a belt course or a flared skirt at the second floor. That line is where water collects. A new shingle section needs a drip cap or flashing over the belt so water from the shingled wall is shed outward, and the flare, if the house has one, needs furring shaped to rebuild the curve.",
+        "Patterned shingles, such as fish-scale, octagon or diamond cuts, often show up in Queen Anne gables. Count the courses and note the exposure before anything is removed, so replacement bands land at the same height."
+      ]
+    },
+    {
+      "heading": "Repairing rather than replacing",
+      "paragraphs": [
+        "Cedar can be repaired piece by piece. Split or cupped shingles can be cut out, the nails beneath sheared with a slate ripper, and new shingles slipped in and face-nailed just under the course above. That approach works when the wall is mostly sound and the problem is local, for example below a leaking gutter.",
+        "When most courses are cupped, black at the bottom edge or loose at the nails, the wall is due for a strip and rebuild. At that point the wrap, flashing and drainage gap can be done correctly."
+      ]
+    },
+    {
+      "heading": "Drying, nails and the wet months",
+      "paragraphs": [
+        "Cedar lasts when its back face can dry. A drainage mat or ventilated gap behind the courses, shingles primed or stained on all sides, and stainless steel nails driven flush are the basics. Norwood's long freeze-thaw season is hard on shingles that stay damp, since water that freezes inside a split widens it a little more each time."
+      ]
+    },
+    {
+      "heading": "Getting new and old cedar to agree",
+      "paragraphs": [
+        "New shingles next to weathered ones look orange against silver for a season or more. Bleaching oil or a matched semi-transparent stain brings them closer from the start. See the [dark shake siding renovation](/projects/dark-shake-siding-renovation-ma) for a solid-stain approach, our [cedar shake page](/services/cedar-shake-siding) for grades and finishes, and the [Norwood town page](/massachusetts/norwood) for the town's housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can just the shingled gable on our Norwood Victorian be redone?",
+      "a": "Yes, if the clapboard below is sound. The new gable should be flashed at its base so water from the shingles cannot get behind the clapboard."
+    },
+    {
+      "q": "Our upper story has a flared shingle skirt. Can it be rebuilt?",
+      "a": "It can. Furring or shaped blocking recreates the curve, and shingles are steamed or soaked if the flare is tight. Measure the old flare first."
+    },
+    {
+      "q": "Do new cedar shingles need to be treated before they go up?",
+      "a": "Priming or staining all faces before installation slows cupping and uneven weathering. It is worth asking for on any wall that gets heavy rain or little sun."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; cedar shingle practice",
+  "derived": {}
+}

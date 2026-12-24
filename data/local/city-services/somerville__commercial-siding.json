@@ -1,0 +1,52 @@
+{
+  "meta": "Commercial siding in Somerville, MA: re-cladding apartment, condo and mixed-use buildings, from older blocks to new construction near Assembly Row.",
+  "answer": "About 30% of Somerville's homes, 11,294 of them, are in buildings with five or more units, ranging from older brick and frame apartment blocks to new construction around Assembly Row. A commercial re-side here is run one elevation at a time under a building permit, with residents and street-level businesses working around the crew.",
+  "sections": [
+    {
+      "heading": "Old blocks and new ones need different plans",
+      "paragraphs": [
+        "Census figures put 80% of the city's housing before 1980. On an older frame apartment building, a re-clad often uncovers layered siding, lead paint on trim and sheathing that needs repair. Federal RRP lead rules apply to work on painted surfaces in pre-1978 housing, rental units included, and the containment must protect tenants, pedestrians and the building next door.",
+        "Newer buildings from the 2010s and 2020s bring different problems: failed sealant joints, balcony and window flashing details, or panels that were never back-ventilated. There the work is often a targeted repair across several floors rather than a full tear-off, and the design team's original details should be reviewed first."
+      ]
+    },
+    {
+      "heading": "Mixed-use frontage",
+      "paragraphs": [
+        "Mixed-use buildings put shops on the ground floor and apartments above. Scaffolding over a shop entrance has to leave customers a protected path and keep the sign readable, and the loudest tear-off can be scheduled before opening time. Anything placed on the public way, from a debris container to a hoist, goes through the city separately from the building permit.",
+        "Ask for a week-by-week phasing chart showing which face of the building is open, where debris leaves the site, and how fire escapes, apartment doors and shop entrances stay usable."
+      ]
+    },
+    {
+      "heading": "Cladding, code and wind",
+      "paragraphs": [
+        "On larger rental and condo buildings, owners usually weigh fiber cement (ASTM C1186), which will not burn, against commercial-grade vinyl, which suits plainer low-rise walls. Somerville's design wind speed of 119 mph sets the fastener pattern on high, exposed elevations, and a wall built near the lot line can carry fire-separation requirements that limit the choice.",
+        "The city adopted the newest optional Massachusetts energy code in 2023. A whole-building re-clad may bring requirements for added insulation outside the sheathing or for air leakage, and that answer should come from the building department before the cladding is priced, because it moves every window and door trim detail."
+      ]
+    },
+    {
+      "heading": "Getting decisions made",
+      "paragraphs": [
+        "Condo associations, property managers and the building department all have a role, and in a local historic district so does the city's preservation review. See a comparable job in our [commercial building re-clad project](/projects/commercial-siding-windows-massachusetts), read the [commercial siding page](/services/commercial-siding), and check local details on the [Somerville page](/massachusetts/somerville)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Somerville storefront stay open while the apartments above are re-sided?",
+      "a": "Usually yes, with a covered walkway or overhead protection at the entrance and noisy work scheduled with the tenant. The phasing plan should show how the storefront is protected each week."
+    },
+    {
+      "q": "Our newer condo building has leaks around balconies. Do we need a full re-clad?",
+      "a": "Not always. Opening the cladding at a few balconies often shows a repeatable flashing or sealant failure that can be corrected at every similar spot. A full re-clad is justified only if the problem is widespread."
+    },
+    {
+      "q": "How long does each elevation stay open on an occupied building?",
+      "a": "It depends on the wall size, the repairs found and the weather, so no honest contractor fixes a number before tear-off. What a proposal can commit to is the rule that no face is left without a weather barrier overnight."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25034); 780 CMR 10th ed.; Mass. DOER code list; EPA RRP; ASTM C1186",
+  "derived": {
+    "30%": "11,294 of 37,756 homes = 29.9%",
+    "30": "11,294 of 37,756 homes = 29.9%"
+  }
+}

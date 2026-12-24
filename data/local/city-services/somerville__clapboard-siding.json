@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Somerville, MA: laying out lap boards under mansard roofs and bracketed cornices on the city's Second Empire and Italianate houses.",
+  "answer": "Of the 1,152 Somerville buildings in the state historic inventory, 805 are dated to the 1800s, and Second Empire (155) and Italianate (150) are two of the styles recorded most. Both put clapboard walls under heavy cornices, brackets and, on Second Empire houses, a mansard roof, so new lap siding has to meet a lot of trim cleanly.",
+  "sections": [
+    {
+      "heading": "Where the wall meets the mansard",
+      "paragraphs": [
+        "On a Second Empire house the clapboard stops at a deep cornice with the mansard rising above it. The top course of siding meets a frieze board, and water running off the mansard's lower slope hits the cornice first. If the cornice gutter or its flashing leaks, the top courses of clapboard rot before anything else.",
+        "Any re-side should open the cornice where it meets the wall, check the gutter lining and the blocking behind the brackets, and reflash before the clapboard goes back. Replacing siding without fixing that leak only moves the rot up a few inches."
+      ]
+    },
+    {
+      "heading": "Italianate trim and board ends",
+      "paragraphs": [
+        "Italianate fronts carry tall windows with molded hoods, corner boards and sometimes quoins. Each window hood is a small roof that sheds water onto the clapboard below, so a head flashing behind the hood and over the first course is essential. Board ends that meet casings get a sealed gap rather than being jammed tight, so paint can bridge them without cracking.",
+        "Exposure on these houses is usually modest and even from bottom to top. Measuring it on each floor before tear-off, and marking a story pole so courses land at window heads and sills, keeps the new wall faithful to the old one."
+      ]
+    },
+    {
+      "heading": "Choosing a material in a district",
+      "paragraphs": [
+        "Somerville has a long list of local historic districts, among them East Somerville, Bow Street and Dane Street, plus National Register districts such as Spring Hill. In a local district, a change of material on a visible wall generally needs city review. Wood clapboard is the straightforward match; smooth fiber cement under ASTM C1186 or primed engineered wood can carry a similar shadow line; vinyl under ASTM D3679 is less likely to pass on a street face.",
+        "On the rear and on walls a few feet from the next building, owners often accept a lower-maintenance board, as long as the reveal and corner treatment continue around the house."
+      ]
+    },
+    {
+      "heading": "Joints that stay closed",
+      "paragraphs": [
+        "Butt joints fall over studs or get a joint flashing, and they are staggered so no two line up within a few courses. Every window and door head gets a drip cap lapped under the house wrap. Profiles and materials are compared on our [clapboard siding page](/services/clapboard-siding), and the [Somerville page](/massachusetts/somerville) covers multi-owner buildings."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "The top courses of clapboard on our Second Empire house keep rotting. Why there?",
+      "a": "Most often a failed built-in gutter or flashing at the cornice is leaking into the wall. The siding is the symptom. Open the cornice joint, repair the gutter lining and flashing, then replace the damaged boards."
+    },
+    {
+      "q": "Can clapboard be replaced on one floor of a Somerville two-family?",
+      "a": "Yes, if the new boards match the old reveal and profile. Paint the whole elevation afterward so the patch does not show."
+    },
+    {
+      "q": "Does clapboard need to be primed on the back?",
+      "a": "Wood clapboard lasts longer when primed on every face before installation, and fiber cement and engineered wood need their cut ends sealed. Ask the installer which products they use."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; ASTM C1186; ASTM D3679",
+  "derived": {}
+}

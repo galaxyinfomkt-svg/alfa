@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated siding in Wrentham, MA: foam-backed vinyl on oil-heated homes, deeper window and fixture trim, drainage behind the foam and the stretch code.",
+  "answer": "Fuel oil heats 2,019 of Wrentham's occupied homes, 47% of them, which is more than natural gas. For an oil-heated house, insulated vinyl siding adds a layer of foam over the studs during a re-side, cutting the heat that leaks out through the framing, but it also pushes the wall surface outward at every window, door and light.",
+  "sections": [
+    {
+      "heading": "Why studs matter in an oil-heated house",
+      "paragraphs": [
+        "Fiberglass or cellulose fills the bays between framing members, but each two-by-four itself is a weak spot, a strip of solid wood running from sill plate to top plate. On a January thermal scan of a Wrentham colonial those strips glow like ribs. Foam-backed vinyl lays a shaped slab of rigid insulation across all of them at once, and the product class is defined by ASTM D7793, which puts a floor under how much the foam must resist heat flow.",
+        "Expect a modest improvement that stacks on top of whatever is already in the bays. If the cavities of an oil-heated house are thin or empty, the bigger return usually comes from blowing in cellulose through the sheathing while the old cladding is off; the foam-backed panels then finish the outside."
+      ]
+    },
+    {
+      "heading": "Planning around a fuel switch",
+      "paragraphs": [
+        "Many oil-heated households are weighing a move to heat pumps. A tighter, better-insulated shell lowers the heat load an installer calculates, which can mean smaller equipment that runs more evenly. Wrentham averages 4 nights a year at or below zero, the stretch when a heat pump works hardest, and reducing wall losses helps most then.",
+        "If both projects are planned, re-siding first lets the heat pump contractor size the system for the improved walls."
+      ]
+    },
+    {
+      "heading": "Every opening gets deeper",
+      "paragraphs": [
+        "Because the foam pushes the finished face outward, every interruption in the wall has to come out to meet it. Windows that sat flush with the old cladding may need extension jambs or a new, deeper casing; the receiver channel around them gets wider. Exterior outlets, the porch fixture, spigots, the dryer hood and the National Grid electric meter each need a thicker mounting block. Walk the house with the estimator and agree on a solution for each one."
+      ]
+    },
+    {
+      "heading": "Water still has to leave",
+      "paragraphs": [
+        "Rigid foam on its own does not shed rain. A wrap with taped laps and flashed rough openings still goes on first, and the channels molded into the back of the foam must be able to drain out at the starter course rather than dead-ending on a trim board. Foam or not, the vinyl face still grows and shrinks with temperature, so nails sit in the center of each slot with a little play.",
+        "Wrentham has been a stretch energy code town since 2022. A plain re-side is generally not judged as new construction, but an addition built at the same time is. Our [insulated siding page](/services/insulated-siding) explains the product in more depth, and the [Wrentham town page](/massachusetts/wrentham) covers local homes and heating."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will insulated siding noticeably lower our oil use?",
+      "a": "It helps, but the larger gains on older houses usually come from air sealing and filling empty wall cavities. Treat foam-backed siding as the last layer of a weatherization plan, not the whole plan."
+    },
+    {
+      "q": "We are replacing our oil boiler with a heat pump. What should come first?",
+      "a": "Usually the envelope work, including any re-siding and cavity insulation, so the heat pump can be sized for the walls as they will be."
+    },
+    {
+      "q": "Does foam behind vinyl trap moisture in the wall?",
+      "a": "Not when the assembly is detailed right. A taped weather barrier, flashed openings and a clear drainage path at the bottom let incidental water escape."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); NOAA 1991-2020; Mass. DOER adoption list; ASTM D7793",
+  "derived": {}
+}

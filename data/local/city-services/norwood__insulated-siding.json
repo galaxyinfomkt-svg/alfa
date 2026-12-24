@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated siding in Norwood, MA: foam-backed vinyl where oil and electric heat each serve 17% of homes, plus code timing and window trim depth.",
+  "answer": "Oil and electricity each heat about 17% of Norwood's occupied homes, 2,299 and 2,292 of them, and those are the households most likely to ask whether new siding can trim heat loss. Insulated vinyl adds a continuous foam layer over the studs on the outside of the wall; it helps most when the house is being stripped anyway and the cavities are filled at the same time.",
+  "sections": [
+    {
+      "heading": "Where an outside foam layer pays off",
+      "paragraphs": [
+        "Insulation in a stud cavity stops at the wood. On an older Norwood house, the studs, plates and headers can make up a real share of the wall, and each one conducts heat straight through. A foam backer bonded to each panel, certified under ASTM D7793 for a minimum R-value, lies across that framing and reduces those cold lines.",
+        "On houses switching from oil to heat pumps, steady reductions in heat loss matter, because the system has to work hardest on the town's coldest nights, about 4 a year at or below zero."
+      ]
+    },
+    {
+      "heading": "The empty-wall question",
+      "paragraphs": [
+        "A lot of postwar Norwood houses were built with thin insulation or none. When the siding is off, a row of holes or strips cut in the sheathing lets each bay be filled with blown insulation before the wrap goes on. That fill usually saves more than the foam backer, and the two together cover both the cavity and the framing.",
+        "Electrical work deserves a check at the same time. Old outlet boxes and wires in an exterior wall should be looked at before the cavity is filled."
+      ]
+    },
+    {
+      "heading": "Norwood's energy code timeline",
+      "paragraphs": [
+        "Norwood adopted the stretch energy code in July 2019 and the strictest opt-in municipal code in July 2024. Those rules apply to new construction and to additions or major alterations. A siding-only project usually stands outside them, but if siding is part of a bigger renovation, the building department will look at the whole wall, so ask early."
+      ]
+    },
+    {
+      "heading": "Openings, blocks and a deeper wall",
+      "paragraphs": [
+        "Because the panel is thicker, windows and doors need deeper J-channel or new casing, and every light, outlet, hose bib and vent needs a mounting block sized for the foam. The electric meter is served by the Norwood Municipal Light Department, so any meter relocation goes through them. Water still has to drain: taped wrap and flashed openings behind the foam, and a clear exit at the bottom.",
+        "Our [insulated siding page](/services/insulated-siding) explains the product, [vinyl siding in Norwood](/massachusetts/norwood/vinyl-siding) covers standard panels, and the [Norwood town page](/massachusetts/norwood) describes local housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We are moving from oil to a heat pump. Should we add insulated siding?",
+      "a": "If the siding is due for replacement, it is a sensible pairing. Air sealing and filling empty wall cavities usually deliver more, so plan those first and treat the foam backer as the finishing layer."
+    },
+    {
+      "q": "Is insulated siding heavier or harder to install than regular vinyl?",
+      "a": "It is a bit thicker and stiffer, but it hangs the same way, loose in the nail slots with room at the ends. The added work is mostly at windows and fixtures."
+    },
+    {
+      "q": "Can insulated siding go on only the north side of our house?",
+      "a": "It can, but the change in panel depth shows at the corners where it meets standard vinyl. Most owners choose it for the whole house so the trim lines stay consistent."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); Mass. DOER adoption list; NOAA 1991-2020; MassGIS utilities; ASTM D7793",
+  "derived": {}
+}

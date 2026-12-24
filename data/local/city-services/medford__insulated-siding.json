@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated vinyl siding in Medford, MA: 3,543 oil-heated homes, foam over the studs, deeper window and door trim, and moisture behind the panels.",
+  "answer": "In Medford, 3,543 homes still heat with oil and another 4,723 with electricity, and owners of those houses feel a drafty wall on every bill. Insulated vinyl adds a continuous foam layer over the studs during a re-side, but the extra thickness changes every window and door edge, so the trim at those openings has to be planned before the panels are ordered.",
+  "sections": [
+    {
+      "heading": "What the foam covers on an older Medford wall",
+      "paragraphs": [
+        "Even a wall with insulation in its cavities loses heat through the studs, plates and headers, because wood conducts more heat than the insulation between it. The contoured foam backer on insulated vinyl lays a thin, unbroken layer across that framing. ASTM D7793 sets a minimum R-value for the backer, and the panel's rating should be printed on the product literature and written on the estimate.",
+        "Most Medford houses were built before modern insulation was routine; 76% predate 1980. If the stud bays turn out to be empty when the old siding comes off, filling them does more for comfort than the siding alone. The foam adds to cavity insulation; it does not stand in for it."
+      ]
+    },
+    {
+      "heading": "Window boxes and door edges",
+      "paragraphs": [
+        "Insulated panels stand farther off the wall than standard vinyl. Around older windows that sit nearly flush with the old siding, that depth can bury the casing unless the opening is built out with extension jambs or a deeper trim channel. Doors, hose bibs, dryer vents and the electric meter all need the same thought.",
+        "Ask how each type of opening will be handled and look at a finished example. A clean box around the window is the difference between a wall that looks intentional and one that looks added on."
+      ]
+    },
+    {
+      "heading": "Water still needs a way out",
+      "paragraphs": [
+        "Foam is not a weather barrier. A continuous housewrap goes on first, window heads get flashing taped into it, and the panels hang with the same slot-centered nailing and end clearance as standard vinyl, so water that gets behind them drains down and out at the starter strip."
+      ]
+    },
+    {
+      "heading": "Energy codes and your scope of work",
+      "paragraphs": [
+        "Medford adopted the stretch energy code in 2011 and the state's municipal opt-in code in July 2024. Those mainly govern new construction and major renovations, and choosing a siding product is left to the owner. Ask the building department whether your full scope, siding plus any windows or additions, triggers envelope requirements.",
+        "For the standard panel and its movement rules, see our [Medford vinyl page](/massachusetts/medford/vinyl-siding). The [insulated siding service page](/services/insulated-siding) explains the foam backer, and the [Medford page](/massachusetts/medford) lists heating fuels and housing ages. A [full re-side with new windows](/projects/siding-window-installation-massachusetts) shows the two trades done together."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should we insulate the wall cavities or buy insulated siding?",
+      "a": "If the cavities are empty, fill them first; that is the bigger gain. Insulated siding then covers the studs the cavity fill cannot reach. With the old siding off, both can be done in the same project."
+    },
+    {
+      "q": "Will thicker siding look odd next to our old windows?",
+      "a": "Only if the openings are not built out. Extension jambs or deeper trim channels bring the window trim forward to meet the new face, so the casing still reads as a frame."
+    },
+    {
+      "q": "We are replacing the windows next year. Should the siding wait?",
+      "a": "Doing both together is cleaner, because window flashing ties into the housewrap. If they must be separate, install the windows first so the siding closes around finished openings."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040, B25034); Mass. DOER adoption list; ASTM D7793",
+  "derived": {}
+}

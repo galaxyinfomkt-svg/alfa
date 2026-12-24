@@ -1,0 +1,48 @@
+{
+  "meta": "Siding replacement in Malden, MA: homes from every decade since before 1940, and what a tear-off tends to find behind siding from each era.",
+  "answer": "Malden's housing has no single typical age: the median home dates to about 1950, 56% were built before 1960, and the 2010s still added 8% of today's stock. That spread means a siding replacement here starts with the house's decade, because the sheathing, barrier and old cladding behind the siding change from one era to the next.",
+  "sections": [
+    {
+      "heading": "A field guide to Malden walls by decade",
+      "paragraphs": [
+        "Before the Second World War, walls were sheathed in wood boards, often with no real barrier behind the clapboard. From the 1940s into the 1960s, many houses got cement shingles or were re-clad in aluminum over the original wood. By the 1970s and 1980s, plywood and fiberboard sheathing were common, and some of that fiberboard crumbles once it has been wet. Homes from the 2000s and 2010s usually have OSB with a housewrap already in place.",
+        "Knowing the decade lets you read an estimate. A bid for a pre-war house should mention sheathing repair and a new barrier over board sheathing; a bid for a recent house should explain why the existing wrap is being kept or replaced."
+      ]
+    },
+    {
+      "heading": "Postwar shingles and the asbestos question",
+      "paragraphs": [
+        "Cement shingles, the gray or green kind common on postwar houses, are often asbestos-cement. Kept intact, they are stable. Removing them falls under MassDEP regulation 310 CMR 7.15, with notification and handling steps, so the shingles should be sampled before the tear-off is priced. Some owners discover them only when a corner is opened, which is why the test belongs at the estimate stage."
+      ]
+    },
+    {
+      "heading": "Lead on the older half of the city",
+      "paragraphs": [
+        "With 71% of Malden's homes built before 1980, painted trim and original clapboard almost always carry lead somewhere. Under the EPA RRP rule, crews disturbing those surfaces work lead-safe: plastic on the ground, the work area closed off and the debris bagged daily. On a tight lot, ask how the containment will protect the neighbor's yard and the shared driveway."
+      ]
+    },
+    {
+      "heading": "Matching the new wall to the house",
+      "paragraphs": [
+        "Once the structure is known, the cladding choice follows the building. On a large multi-family that needs low upkeep, vinyl or fiber cement are the usual picks; on an older single-family where the trim is worth keeping, a lapped [clapboard profile](/massachusetts/malden/clapboard-siding) protects the look. The [siding replacement service page](/services/siding) lays out the materials side by side, and the [Malden city page](/massachusetts/malden) covers the housing and climate figures.",
+        "Alfa Construction is at 34 Pearl Street in Bellingham, about 32 miles from Malden, and the team speaks English and Portuguese. Estimates are free, written and itemized, so repair allowances for each era's surprises are listed before work starts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Malden house was built in the 1970s. What might we find under the siding?",
+      "a": "Often plywood or fiberboard sheathing with a thin paper barrier. Fiberboard that has been wet for years can be soft and may need replacing in spots before new housewrap and siding go on."
+    },
+    {
+      "q": "Can we leave the cement shingles on and side over them?",
+      "a": "It is sometimes done, but it hides the sheathing and makes it hard to flash windows correctly. Most re-sides remove them under a proper asbestos plan so the wall can be inspected and rebuilt."
+    },
+    {
+      "q": "How do we know which decade our house really belongs to?",
+      "a": "The assessor's record gives a build year, but additions and earlier re-sides blur it. Looking behind an outlet cover plate on an exterior wall or inside the attic eaves often shows the sheathing type before anything comes off."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MassDEP 310 CMR 7.15; EPA RRP",
+  "derived": {}
+}

@@ -1,0 +1,43 @@
+{
+  "meta": "Board and batten siding in Waltham, MA: vertical siding on newer homes, townhouses and additions, with blocking, batten layout and flashing at every break.",
+  "answer": "About 30% of Waltham's homes were built between 1980 and the end of the 2010s, and that newer stock, along with the 2,328 attached townhouse-style units in the city, is where vertical board and batten most often shows up as an accent or a full wall. Because it hangs vertically, it needs nailing support between studs and a flashed break at every floor line.",
+  "sections": [
+    {
+      "heading": "Newer Waltham houses and vertical accents",
+      "paragraphs": [
+        "Census decade counts put 9% of Waltham's homes in the 1980s, 7% in the 1990s, 8% in the 2000s and 6% in the 2010s. Houses and townhouses from those years often mix lap siding on the main body with a vertical section on a gable, a bump-out or an entry wing. When that vertical section fails first, the owner is usually looking at a partial re-side in board and batten, sometimes extended to a whole elevation for a more modern face.",
+        "Older houses take it too. A rear addition on a 1950s cape can be clad vertically to set it apart from the original lap, which reads as an honest addition instead of a poor match."
+      ]
+    },
+    {
+      "heading": "Something solid behind every row of nails",
+      "paragraphs": [
+        "Lap siding nails into studs as it climbs the wall. Vertical panels run across the studs only at a few heights, so the wall needs horizontal blocking between studs or horizontal furring strips over the sheathing, spaced to the panel maker's fastening schedule. Furring has a second benefit: it opens a drainage gap behind the panels, which helps on a wall that will see Waltham's 48 inches of yearly precipitation.",
+        "Battens then get nailed through the panel seams or alongside them, depending on the system. With fiber cement or LP SmartSide panels, battens cover the joint between sheets; with true boards, each batten must let the boards beneath it move."
+      ]
+    },
+    {
+      "heading": "The floor line, where water stops running",
+      "paragraphs": [
+        "Water runs straight down vertical seams until something stops it. At a floor line, a window head or the transition to lap siding below, a Z-flashing or drip cap set under the upper panels and over the lower ones sends that water out. Missing that piece is the most common reason a vertical wall rots at the band joist.",
+        "Batten spacing changes the look more than most people expect. Wide spacing reads farmhouse; close spacing reads contemporary. Mock up two or three spacings in tape on the wall before ordering. The [board and batten service page](/services/board-and-batten-siding) shows the profile options, and the [new construction board and batten project](/projects/board-batten-siding-new-construction-ma) shows a finished wall."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Waltham townhouse association wants all units to match. Can one unit switch to board and batten?",
+      "a": "That is an association decision before it is a siding one. Get the approval in writing, with the material, color and batten spacing listed, so the work matches what the board signed off on."
+    },
+    {
+      "q": "Can board and batten go over the existing lap siding on a newer house?",
+      "a": "Installing over lap leaves an uneven, hollow base and hides any damage behind it. Removing the old siding, checking the sheathing and adding furring gives a flat, drained wall."
+    },
+    {
+      "q": "Which material holds up longest as vertical siding in Waltham?",
+      "a": "Fiber cement and engineered wood panels both work when the blocking, flashing and clearances are right. Cedar boards look the most traditional but need more upkeep. See the [Waltham page](/massachusetts/waltham) for the city's housing mix."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024); NOAA 1991-2020",
+  "derived": {"30": "9% 1980s + 7% 1990s + 8% 2000s + 6% 2010s"}
+}

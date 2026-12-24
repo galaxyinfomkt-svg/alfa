@@ -1,0 +1,49 @@
+{
+  "meta": "Cedar shake siding in Waltham, MA: fancy-cut shingles on Queen Anne gables, 48 inches of yearly rain and how to keep cedar drying from behind.",
+  "answer": "The state inventory lists 93 Queen Anne buildings in Waltham, a style known for gables covered in cut shingles shaped like fish scales, diamonds and staggered butts. Replacing that cedar means copying the patterns course by course and letting the back of each shingle dry, because the city gets about 48 inches of rain and melted snow a year.",
+  "sections": [
+    {
+      "heading": "Recording the pattern before it comes down",
+      "paragraphs": [
+        "A Queen Anne gable can carry three or four shingle shapes in bands, each band set to its own exposure. Once the old wall is stripped, that layout is gone. Before tear-off, photograph each gable straight on with a tape measure in the frame, note where each band starts and stops relative to windows and trim, and save a few intact shingles of each shape as templates.",
+        "Pre-cut fancy-butt cedar is sold in several standard shapes, and most Waltham patterns can be matched from stock. Odd shapes or a band that has to line up with a carved bargeboard may need shingles cut by hand on site, which takes longer and should be priced as its own line."
+      ]
+    },
+    {
+      "heading": "Wet wood dries in two directions",
+      "paragraphs": [
+        "With 48 inches of precipitation in the NOAA normals, a Waltham cedar wall is wet often. Wood that can dry only from the front cups, splits and grows moss on the shaded side. A drainage mat or thin furring behind the shingles creates a small gap so the back face dries too, and it keeps the shingle off the housewrap where trapped water would sit against both.",
+        "Each shingle gets two stainless steel nails, set about an inch above the butt line of the course that will cover them and close to each edge. Common galvanized nails react with cedar's natural extractives and leave black streaks running down the face within a few seasons."
+      ]
+    },
+    {
+      "heading": "Finish choice on an older house",
+      "paragraphs": [
+        "Original Queen Anne gables were usually painted, often in a contrasting color from the body. New cedar can be back-primed and painted to match that tradition, stained in a solid color, or left to weather on a plainer wall. Painted cedar holds up longest when every face, including the back and the cut tops, is primed before installation.",
+        "Many of these houses date to before 1978, so removing old painted shingles falls under the EPA lead-safe work rule. That is a containment and cleanup requirement, and it belongs in the written scope."
+      ]
+    },
+    {
+      "heading": "Examples and more reading",
+      "paragraphs": [
+        "Matching new cedar to existing walls is shown in the [porch addition in Webster](/projects/cedar-shake-siding-porch-addition-webster-ma) and the [dormer re-side in Warren, RI](/projects/cedar-shake-siding-warren-ri). The [cedar shake service page](/services/cedar-shake-siding) explains shakes versus shingles, and the [Waltham page](/massachusetts/waltham) describes the city's older neighborhoods."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can only the decorative gable shingles be replaced and the rest of the house left alone?",
+      "a": "Yes, as long as the new shingles tie properly into the old courses and the flashing at the gable base is rebuilt. It is a common partial job on Queen Anne houses where the gables weather faster than the sheltered walls."
+    },
+    {
+      "q": "Will new fish-scale shingles match the color of the old ones?",
+      "a": "Bare new cedar will not, at first. Painting both the new gable and the adjoining trim in one pass is the most reliable way to make a partial replacement disappear."
+    },
+    {
+      "q": "Does a drainage gap change how the trim looks?",
+      "a": "Slightly. The wall gets a little thicker, so window casings and corner boards may need a backer strip to keep their reveal. A careful installer plans that before the first course."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020 normals; EPA RRP rule",
+  "derived": {}
+}

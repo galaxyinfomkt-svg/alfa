@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Brookline, MA: beaded edges, graduated exposures and Classical Revival trim on the town's 1,253 inventoried nineteenth-century buildings.",
+  "answer": "Brookline's state inventory dates 1,253 buildings to the 1800s and 15 to before 1800, and on houses that old the clapboard often has details modern stock lacks: a beaded lower edge, exposures that change from the sill to the eaves, and boards scarfed together instead of butted. A faithful replacement copies those details, and in the local historic districts it is reviewed before work starts.",
+  "sections": [
+    {
+      "heading": "Details that came off the hand plane",
+      "paragraphs": [
+        "Early clapboards were split or sawn and planed by hand, so widths and exposures vary. Some builders graduated the reveal, narrow near the foundation and wider toward the eaves, so the wall looked even from the street. A beaded edge, a small rounded groove along the bottom of each board, adds a crisp shadow line that a plain board does not.",
+        "Before anything is removed, record the exposure every few courses from bottom to top, look for a bead, and keep a short original piece as a pattern. Cedar or pine clapboard with a beaded edge can be milled to match; fiber cement and vinyl offer fewer profiles, which matters on a house where the commission is likely to look closely."
+      ]
+    },
+    {
+      "heading": "Classical Revival fronts and their trim",
+      "paragraphs": [
+        "The inventory lists 170 Classical Revival buildings in Brookline. Their clapboard runs between pilasters, under deep cornices and around porticos with columns, so the lap work is mostly short runs between trim pieces. Each run has to end cleanly against the trim, with a sealed or flashed joint, and the trim itself often needs repair before the new boards go in.",
+        "Old trim can hide rot under paint. Probe the bases of pilasters, the bottoms of window casings and the top of the water table board; those are where water collects. Repairing or replacing that wood first keeps new clapboard from being nailed to a soft frame."
+      ]
+    },
+    {
+      "heading": "Joints, nails and lead",
+      "paragraphs": [
+        "Old clapboards were often joined with a long angled scarf so the end grain never faced the weather. Square butt joints work well today when each one sits over a stud with a flashing piece behind it. Nails should be stainless or hot-dipped galvanized, set just above the lap of the course below and driven flush.",
+        "Paint on these walls is almost certainly lead-based. Removal under the EPA lead-safe rule, with containment and daily cleanup, is part of the scope, not an option."
+      ]
+    },
+    {
+      "heading": "Further reading",
+      "paragraphs": [
+        "The [clapboard siding service page](/services/clapboard-siding) compares materials and layout. The [Brookline page](/massachusetts/brookline) lists the town's local districts, among them Pill Hill and Cottage Farm."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can new clapboard be milled with a bead to match our Brookline house?",
+      "a": "Yes. Millwork shops can run cedar or pine clapboard with a beaded edge in a matching width. Allow time for the order, and buy extra for the courses that need custom ripping near windows."
+    },
+    {
+      "q": "Do we have to replace all the clapboard, or just the rotten walls?",
+      "a": "Only damaged walls need replacing if the rest is sound. New boards woven into old ones should match the exposure exactly, and the whole wall is then painted so the patch disappears."
+    },
+    {
+      "q": "Our clapboards get wider toward the roof. Should the new ones copy that?",
+      "a": "On a house where the graduated reveal is part of the original design, yes. It takes a carefully marked layout pole for each wall, and it should be written into the estimate so it is not simplified on site."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; EPA RRP rule; ASTM C1186 and D3679 for substitute lap",
+  "derived": {}
+}

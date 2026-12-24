@@ -1,0 +1,43 @@
+{
+  "meta": "HardiePlank in Wrentham, MA: roof-line and grade clearances under a 40 psf snow load, fiber cement weight on old frames, and cutting without silica dust.",
+  "answer": "The state building code sets Wrentham's ground snow load at 40 pounds per square foot, and the snow that slides off a roof ends up piled against the walls below it for much of the winter. For HardiePlank that puts two details ahead of color or texture: the gap between the boards and any roof surface, and how far the bottom course stays above the ground.",
+  "sections": [
+    {
+      "heading": "Where snow meets fiber cement",
+      "paragraphs": [
+        "James Hardie's written instructions keep the lower edge of the plank an inch or two above the shingles wherever a sidewall rises off a roof, and roughly six inches above soil or mulch. Those gaps matter more in a town where meltwater sits against a wall for days. Fiber cement will not rot, but a cut end left soaking can draw water in, swell slightly and push paint off, and that is where most tired Hardie walls first show it.",
+        "The places to watch on a Wrentham house are the step-down where a garage roof meets the main wall, the porch roof under second-floor windows and any wall behind a snowbank. Each needs step flashing, a kick-out diverter at the bottom of the run and the full clearance, even if that leaves a strip of trim showing above the shingles."
+      ]
+    },
+    {
+      "heading": "A heavy board on an old frame",
+      "paragraphs": [
+        "Fiber cement weighs a good deal more than vinyl or cedar, and it is stiff, so it reveals every wave in the wall behind it. The state inventory lists 42 Wrentham buildings dated before 1800 and 162 from the 1800s, and frames that old are rarely straight or plumb. Before the first course, the crew should snap level lines, check the wall with a long straightedge and shim or fur out the low spots, because a plank simply bridges a hollow and leaves a shadow.",
+        "Nailing follows the pattern James Hardie lists for the stud spacing and sheathing on that particular wall, with heads snug to the face and never countersunk. On antique board sheathing, that sometimes means locating each stud rather than trusting a regular spacing."
+      ]
+    },
+    {
+      "heading": "Keeping the dust off the yard",
+      "paragraphs": [
+        "Cutting the board releases crystalline silica, which is why the method matters. Score-and-snap tools and electric shears make almost no airborne dust; a circular saw needs a fiber-cement blade and a vacuum shroud. Ask where the cutting station will be, and keep it downwind and away from open windows, play areas and a neighbor's car.",
+        "Factory-finished ColorPlus boards save a painting step and need only touch-up at cuts, while primed plank gets two field coats once it is up. Our [HardiePlank page](/services/hardie-plank-siding) compares the two finishes, and the [whole-home James Hardie project in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma) shows plank on a complete house."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can roof snow damage fiber cement on a low wall in Wrentham?",
+      "a": "The board itself tolerates snow well. Damage starts when the bottom edge sits in the meltwater, so the clearance above the shingles and the kick-out flashing do more for that wall than any coating."
+    },
+    {
+      "q": "Is HardiePlank a good fit for a house with crooked walls?",
+      "a": "It can be, with prep. Shimming and furring the low areas before the plank goes up is extra labor, and an estimate for an older Wrentham house should say whether that work is included."
+    },
+    {
+      "q": "We have small children. How worried should we be about cutting dust?",
+      "a": "Reasonably careful. Ask the crew to cut with shears or a shrouded saw, set the station well away from doors and windows, and clean up debris daily. Read more on the [Wrentham town page](/massachusetts/wrentham)."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); MACRIS via MassGIS; ASTM C1186; James Hardie installation instructions",
+  "derived": {}
+}

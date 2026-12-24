@@ -1,0 +1,43 @@
+{
+  "meta": "Vinyl siding in Somerville, MA: wind on hilltop triple-deckers, about 99 frost nights a year, and how panels are fastened so they stay on and stay flat.",
+  "answer": "Somerville is built on hills such as Prospect Hill and Spring Hill, and tall wood houses on those slopes take the full force of a 119 mph design wind. For vinyl, that means panels rated for wind load under ASTM D3679 and nailing into solid framing, while still leaving the panels free to move through about 99 frost nights a year.",
+  "sections": [
+    {
+      "heading": "Wind on a three-story wall",
+      "paragraphs": [
+        "Vinyl fails in wind when the locks are not fully engaged or the nails catch only old sheathing. On a triple-decker near the top of a hill, the upper floors and the corners feel the strongest suction. Product literature lists a design wind pressure for each panel; ask for one that suits the height and exposure, and look for a rolled or double nail hem, which resists tearing better than a single thickness.",
+        "Starter strip, corners and J-channel are part of the wind system too. A starter that is not level or not nailed well lets the first course unhook, and every course above relies on it."
+      ]
+    },
+    {
+      "heading": "Leaving room to move",
+      "paragraphs": [
+        "NOAA's 1991-2020 averages show Somerville with about 99 frost nights per year, ranging from 71 to 118 depending on the winter, and roughly 24 days that stay below freezing all day. Between those days and a sunny July wall, a long panel changes length noticeably. Nails go in the center of the slots and stop just short of tight, and the panel ends sit back from the bottom of each channel.",
+        "Wind and movement pull in different directions: tight nails hold better but buckle panels, loose nails let panels slide but rattle. The answer is correct spacing into studs with heads left slightly proud, exactly as the maker describes."
+      ]
+    },
+    {
+      "heading": "Bays, porches and short walls",
+      "paragraphs": [
+        "The fronts of many Somerville two- and three-family homes carry angled bays with short wall sections between windows, plus porches on every floor. Each of those spots needs J-channel and trim cut so water drains out, not in, and each window head gets a drip cap behind the channel. Dark colors on a south-facing bay get hot; ask for a color formulated for heat if you want a deep shade there.",
+        "Vinyl can look flat or wavy on the same building depending on how carefully these details are handled. A walk around a recent job by the same crew shows more than a brochure. Product lines and trim options are on our [vinyl siding page](/services/vinyl-siding), and the [Somerville page](/massachusetts/somerville) covers staging between buildings."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Vinyl blew off the top floor of our Somerville house in a storm. What usually causes that?",
+      "a": "Panels not locked into the course below, nails driven into sheathing between studs, or a thin panel on a very exposed wall. Replacing the missing pieces and checking the fastening on that whole elevation is the sensible repair."
+    },
+    {
+      "q": "Is vinyl allowed in a Somerville local historic district?",
+      "a": "Changes visible from the street in a local district generally go before the city's historic preservation review. Some owners use vinyl on rear walls and wood or fiber cement on the front. Check with the city before ordering material."
+    },
+    {
+      "q": "Our vinyl rattles on windy nights. Is that normal?",
+      "a": "A little noise is common. Loud rattling usually means a panel is not fully locked or a nail sits too far out. A crew can find the loose pieces and reset them without replacing the wall."
+    }
+  ],
+  "sources": "NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed., Table 301.2(2); MACRIS districts; ASTM D3679",
+  "derived": {}
+}

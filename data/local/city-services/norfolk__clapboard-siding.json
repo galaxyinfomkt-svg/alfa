@@ -1,0 +1,50 @@
+{
+  "meta": "Clapboard siding in Norfolk, MA: reveal and trim for Victorian, Colonial Revival and Four-square houses, and choosing the right lap material.",
+  "answer": "Norfolk's historic inventory records more Victorian Eclectic and Colonial Revival buildings than any other style, plus a group of Four-squares, and 71 inventoried buildings date from 1900 to 1949. On those houses clapboard has to match a period reveal and work around the trim that defines each style, so layout comes before the choice of material.",
+  "sections": [
+    {
+      "heading": "Three styles, three trim packages",
+      "paragraphs": [
+        "Victorian Eclectic houses mix textures: clapboard on the first floor, shingles or patterned boards above, with belt courses between. Colonial Revival houses are calmer, with clapboard over the whole body, crisp corner boards and a returned cornice. Four-squares have a boxy two-story body, wide eaves and often a band board at the second floor. Each tells you where clapboard starts and stops. The Rockwood Road and Sullivan's Corner districts on the National Register are good places to see these details before choosing.",
+        "When those houses are re-sided, belt courses and band boards become the places water collects. Each one needs a drip cap or Z-flashing so water leaving the upper wall clears the clapboard below."
+      ]
+    },
+    {
+      "heading": "Setting the reveal",
+      "paragraphs": [
+        "Measure the exposure on a sheltered wall or under the old siding before ordering. Colonial Revival walls often carry a narrow, even reveal; some Victorians vary it between floors. A story pole marked from window sills and heads keeps courses aligned around every opening.",
+        "Board ends meet at butt joints that should land on studs, be staggered across the wall and have a small flashing behind them."
+      ]
+    },
+    {
+      "heading": "Wood, fiber cement or engineered lap",
+      "paragraphs": [
+        "Cedar clapboard is the period match and needs repainting on a regular cycle. Fiber cement plank (ASTM C1186) and LP SmartSide give a similar painted look with less upkeep, each with its own clearance and cutting rules. Vinyl lap is the hardest to make convincing on a Victorian, where trim depth and texture carry the design.",
+        "Whatever the material, ask for a sample course mocked up on one wall beside the original trim. Seeing the reveal, the corner board and the window casing together in daylight settles more questions than any brochure."
+      ]
+    },
+    {
+      "heading": "Old paint and the permit",
+      "paragraphs": [
+        "Houses from this period almost always have lead paint somewhere on the siding and trim. Removing it falls under the EPA lead-safe rule, with containment and cleanup. A re-side also needs a building permit; Alfa is a registered Home Improvement Contractor, HIC #192348.",
+        "The [clapboard service page](/services/clapboard-siding) has details on joints and flashing, and the [Norfolk page](/massachusetts/norfolk) covers the town's housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Norfolk Four-square has a band board between floors. Does it stay?",
+      "a": "It should, since it is part of the style. It gets a drip cap along its upper edge so water clears the clapboard below."
+    },
+    {
+      "q": "Can clapboard and shingles be mixed on a Victorian?",
+      "a": "Yes, that mix is typical of the style. Each change in texture needs flashing at the transition."
+    },
+    {
+      "q": "Do clapboard butt joints really need flashing?",
+      "a": "Yes. A small flashing piece behind each joint keeps water out when the joint opens with seasonal movement."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; EPA RRP rule; ASTM C1186",
+  "derived": {}
+}

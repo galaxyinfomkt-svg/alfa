@@ -1,0 +1,52 @@
+{
+  "meta": "Malden apartment and commercial re-siding: 9,657 units in large buildings, landlords and tenants, storefront protection and a 780 CMR permit.",
+  "answer": "Roughly 35% of Malden's housing, 9,657 units, sits in apartment buildings of at least five units, and renters occupy 59% of the city's homes. A commercial re-side here usually means an apartment building or a mixed-use block downtown, where the owner, tenants and storefronts all need the building open while each elevation is stripped, wrapped and closed with a building permit pulled under the state code.",
+  "sections": [
+    {
+      "heading": "Apartment buildings with tenants at home",
+      "paragraphs": [
+        "Large apartment buildings usually stay occupied during a re-side. Each elevation is opened, repaired, wrapped and closed before the next, so no wall stays exposed longer than needed. Tenants need notice of which side is under work, when windows should stay shut and when balcony or entrance access will be limited.",
+        "Window air conditioners, satellite dishes and personal items on balconies all have to come out of the way. A posted schedule naming the dates for each elevation keeps calls to the owner manageable, and a single contact person on the crew side helps when a tenant has a question at the door."
+      ]
+    },
+    {
+      "heading": "Storefronts and mixed-use blocks",
+      "paragraphs": [
+        "Along Malden's downtown, ground-floor shops sit under apartments or offices. Siding work above a storefront needs overhead protection for customers, clear sidewalk access and a schedule that avoids blocking entrances during business hours. Ask how the contractor will handle signage that is mounted through the existing siding, and whether awnings must come down for a few days.",
+        "Older mixed-use blocks often have a wood or metal storefront cornice where the siding above meets the shop facade. That ledge collects water, so it needs a metal cap flashed under the new housewrap and lapped over the cornice face, or it will keep feeding moisture into the wall below."
+      ]
+    },
+    {
+      "heading": "Older rental buildings and lead",
+      "paragraphs": [
+        "Malden built 71% of its homes before 1980, so original trim on older rentals often hides lead. Federal RRP rules cover landlords too: occupants receive the EPA lead pamphlet ahead of the job, and dust stays contained while it runs. Asbestos-cement siding, if present, falls under MassDEP 310 CMR 7.15."
+      ]
+    },
+    {
+      "heading": "Choosing cladding for a rental building",
+      "paragraphs": [
+        "On closely spaced buildings, the non-combustible nature of C1186 fiber cement counts, and it keeps a sharp line on tall walls. D3679 commercial vinyl keeps upkeep low and spares an owner from repainting around occupied units. Our [commercial siding project](/projects/commercial-siding-massachusetts) shows a building re-clad in phases.",
+        "Phasing and staging are covered on the [commercial siding overview](/services/commercial-siding); Malden's building types are listed on the [city page](/massachusetts/malden)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will our Malden apartment building need a permit for re-siding?",
+      "a": "Yes. The state code, 780 CMR, calls for a building permit, normally applied for by the contractor. File a copy with the property's maintenance records."
+    },
+    {
+      "q": "Can the work be done without disrupting the shop on our ground floor?",
+      "a": "Mostly. Overhead protection, a clear path to the entrance and scheduling noisy work around business hours keep the shop open. Discuss the sign and awning removal early."
+    },
+    {
+      "q": "How should a landlord compare two commercial siding bids?",
+      "a": "Line by line: material and grade, barrier and flashing, lead-safe practices, staging, debris removal and how damaged sheathing is priced. A bid that leaves those out is hard to compare."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25024, B25003, B25034); MassDEP 310 CMR 7.15; ASTM C1186, D3679",
+  "derived": {
+    "35": "9,657 of 27,876 homes in buildings with 5+ units",
+    "59": "100% minus 41% owner-occupied"
+  }
+}

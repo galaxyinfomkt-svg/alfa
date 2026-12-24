@@ -1,0 +1,49 @@
+{
+  "meta": "Hardie plank siding in Waltham, MA: fiber cement on tall walls rated for 119 mph design wind, fastening schedules and silica control on close lots.",
+  "answer": "Waltham's building code tables set a 119 mph design wind speed, and a large share of the city's fiber cement work goes on three-story walls of two-families and three-unit buildings. That combination decides how HardiePlank is fastened, how it gets up the staging and how the cutting dust is kept off the house next door.",
+  "sections": [
+    {
+      "heading": "Nailing for the wind the code assumes",
+      "paragraphs": [
+        "James Hardie publishes fastener tables keyed to design wind speed, stud spacing and whether the nail lands in a stud or only in sheathing. With 119 mph in the 780 CMR table for Waltham, blind nailing at the top of each plank into framing is the normal approach, and the nail type, length and spacing should come straight from that table instead of habit.",
+        "Height matters as well. Wind pressure on the top floor of a tall wall is higher than near the ground, and corners take more suction than the middle of a wall. On a triple-decker that means the upper corners are where a lazy fastening schedule shows first, usually as planks that chatter or lift in a nor'easter."
+      ]
+    },
+    {
+      "heading": "Heavy boards, high staging",
+      "paragraphs": [
+        "Fiber cement weighs far more than vinyl or engineered wood, and a long plank snaps if it is carried flat. Waltham counts 3,217 homes in three- and four-unit buildings, and on walls that tall the planks usually travel up pump jacks or a hoist on edge, two people per board, and get cut on the staging or at a station on the ground close to the wall.",
+        "Ground snow load in Waltham is 40 pounds per square foot. Snow sliding off a steep roof onto a porch roof or a lower wing piles against the siding there, so the clearance between the bottom plank and any roof surface below it matters more than usual on a stacked-porch building."
+      ]
+    },
+    {
+      "heading": "Silica dust on a lot six feet from the neighbor",
+      "paragraphs": [
+        "Cutting fiber cement releases crystalline silica. On Waltham's close lots the neighbor's open window may be a few steps away, so ask for shears or a dust-collecting saw for most cuts, a cutting station set downwind and wet cleanup at the end of each day rather than sweeping or blowing.",
+        "Cut ends are then sealed or primed before they go up, and butt joints get a flashing strip behind them so water that gets past the joint drains out. The [HardiePlank service page](/services/hardie-plank-siding) explains joints, clearances and finish choices in more depth."
+      ]
+    },
+    {
+      "heading": "Where it fits in Waltham",
+      "paragraphs": [
+        "Fiber cement suits the Italianate and Queen Anne houses the state inventory records in Waltham, because its smooth lap can be ordered with a narrow exposure close to old wood clapboard. A finished example is the [whole-home James Hardie plank job in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma). The [Waltham page](/massachusetts/waltham) covers the city's housing mix."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is HardiePlank too heavy for the old framing on a Waltham triple-decker?",
+      "a": "Wall framing in these buildings carries the floors and roof; the cladding adds comparatively little. The real concern is the fastening base, so studs must be found and marked and any soft sheathing replaced before planks go on."
+    },
+    {
+      "q": "Can fiber cement go up when the weather is cold?",
+      "a": "The boards themselves do not mind cold, but caulk, primer for cut ends and flashing tape each carry a minimum temperature on their labels. On freezing days those steps may wait for a warmer afternoon."
+    },
+    {
+      "q": "Who handles the dust if my neighbor complains?",
+      "a": "Raise it before the job starts. A written plan for where cutting happens, how dust is captured and how the site is cleaned each day gives everyone the same expectation."
+    }
+  ],
+  "sources": "780 CMR 10th ed. Table 301.2(2); Census ACS 2020-24 (B25024); MACRIS; ASTM C1186",
+  "derived": {}
+}

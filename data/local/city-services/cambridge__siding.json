@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Cambridge, MA: what a tear-off uncovers on houses from the 1950 median build year back to the 1800s, and what to plan for.",
+  "answer": "The median Cambridge home was built around 1950, and 68% of the housing stock predates 1980, so a full re-side here is mostly a job of peeling back decades of earlier fixes. Expect paint layers containing lead, a possible course of asbestos-cement shingles and sheathing boards that need repair before any new cladding is hung.",
+  "sections": [
+    {
+      "heading": "Reading the wall before anyone pulls a nail",
+      "paragraphs": [
+        "Census figures put 54% of Cambridge homes before 1960 and another big share in the 1960s and 1970s. A house from that span has often been covered two or three times: original wood clapboard or shingles, then a postwar layer of mineral shingles or aluminum, then sometimes vinyl over the lot. A careful estimator lifts a corner board or opens a small test patch so the written estimate reflects what is actually on the frame, instead of guessing from the top layer.",
+        "That test also tells you how the trim will meet the new siding. Window casings that were furred out for the second layer may sit too proud or too deep once everything comes off, and the estimate should say whether casings are rebuilt, extended or replaced."
+      ]
+    },
+    {
+      "heading": "Two rules that change the tear-off",
+      "paragraphs": [
+        "For any home built before 1978, federal EPA RRP rules require lead-safe work practices when painted surfaces are disturbed: containment on the ground, misting, careful bagging and a certified renovator on the job. In a city where most buildings sit a few feet apart, that containment also protects the neighbor's yard and open windows.",
+        "Gray, brittle shingles with a pressed texture are frequently asbestos cement. In Massachusetts their removal falls under MassDEP rules (310 CMR 7.15), which set notification and handling steps. Ask how the contractor will identify and handle them before signing, since it affects the schedule."
+      ]
+    },
+    {
+      "heading": "Newer walls, different failures",
+      "paragraphs": [
+        "Not every re-side here involves an old house. About one in five Cambridge homes went up in the 2000s, 2010s or 2020s, and on those the trouble is usually the water barrier: house wrap torn or reversed at laps, window flanges taped in the wrong order, no kick-out flashing where a roof edge dies into a wall. Rot in those spots can be worse than on a much older building, because panel sheathing holds water longer than solid boards.",
+        "Whatever the age, the rebuild follows the same sequence: repair or add sheathing, a continuous weather-resistant barrier lapped shingle-style, flashing at every opening, then the cladding. Our [siding replacement page](/services/siding) explains the materials, and the [Cambridge page](/massachusetts/cambridge) covers districts and lot lines."
+      ]
+    },
+    {
+      "heading": "Energy code and an open wall",
+      "paragraphs": [
+        "Cambridge adopted the Massachusetts stretch energy code in July 2010 and the stricter municipal opt-in code in July 2023. Before work starts, confirm with the building department what the permit scope requires once the wall is open to the studs. Even when nothing is mandated, a stripped wall is the easiest moment to air-seal gaps around windows and add exterior insulation board, and the estimate can price that as a separate line you accept or decline."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Cambridge house has aluminum over something older. Does everything have to come off?",
+      "a": "For a proper rebuild, yes. Stacking new siding on two old layers hides rot, makes window trim look sunken and leaves no room for a real water barrier. Removing down to sheathing costs more labor but shows you the condition of the frame."
+    },
+    {
+      "q": "How do I know if the old shingles contain asbestos?",
+      "a": "Only a lab test confirms it. Many contractors send a small sample before quoting. If it comes back positive, the removal follows MassDEP notification and handling rules and is usually done by an abatement crew before the siding crew starts."
+    },
+    {
+      "q": "What should the written estimate list for a full re-side here?",
+      "a": "Tear-off and disposal, lead-safe setup if the house predates 1978, sheathing repair as a unit price, house wrap and flashing, trim work, the new cladding by area, permit and cleanup. Separate lines make it easy to compare two bids."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); Mass. DOER code adoption list; EPA RRP; MassDEP 310 CMR 7.15",
+  "derived": {}
+}

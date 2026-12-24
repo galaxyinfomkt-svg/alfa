@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated siding in Waltham, MA: foam-backed vinyl on oil and electric heated homes, window depth, heat pump line sets and the city's stretch code.",
+  "answer": "Census figures show 4,830 Waltham homes still heating with oil and 5,993 with electricity, and many of them sit in older walls with thin insulation. Insulated vinyl, rated under ASTM D7793, adds a continuous foam layer over those studs, but the extra thickness changes every window, door and wall penetration, including the line sets of heat pumps that more owners are adding.",
+  "sections": [
+    {
+      "heading": "Oil, electric and the cold wall",
+      "paragraphs": [
+        "Oil heats 19% of Waltham's occupied homes and electricity 24%, against 53% on gas. Owners paying by the gallon or the kilowatt-hour notice drafty walls faster, and wood studs conduct heat out between the cavity insulation. A contoured foam backer fused to each panel covers those studs with an unbroken layer and stiffens the panel so long walls stay flat.",
+        "The foam is modest. It improves the wall but does not replace cavity insulation, so if the old siding is coming off anyway, check whether the cavities are empty and fill them before the new layer goes on."
+      ]
+    },
+    {
+      "heading": "Every window gets deeper",
+      "paragraphs": [
+        "Adding foam pushes the siding face outward, and the old window casings may end up nearly flush with it. A careful job adds jamb extensions or builds out the trim so the casing still stands proud, then flashes the head with a drip cap sized to the new depth. Utility blocks for lights, outlets and hose bibs also need deeper bases.",
+        "Count the openings before choosing. A Waltham two-family with many windows and two entry doors on each floor has far more of this trim work than a ranch with a plain gable wall, and the estimate should show it line by line."
+      ]
+    },
+    {
+      "heading": "Planning around a future heat pump",
+      "paragraphs": [
+        "Owners leaving oil often move to heat pumps, and each indoor head needs a line set through the exterior wall. Running those lines through finished foam-backed siding later means cutting and patching. If a conversion is likely, install flashed line-set covers or mounting blocks now, while the wall is open, with National Grid or Eversource contacted early if a meter has to move.",
+        "Waltham has followed the Massachusetts stretch energy code since 2012. That code mainly governs new construction and additions; whether a re-side in your scope triggers any energy requirement is a question for the building department before the permit is filed."
+      ]
+    },
+    {
+      "heading": "Where to read further",
+      "paragraphs": [
+        "The [insulated siding service page](/services/insulated-siding) explains the foam backer, drainage and expansion rules. For plain panels on the same houses, see [vinyl siding in Waltham](/massachusetts/waltham/vinyl-siding), and the [Waltham page](/massachusetts/waltham) covers the city's building types."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will insulated siding let me shut off the oil boiler in our Waltham house?",
+      "a": "No single layer does that. The foam reduces heat loss through the framing, which helps any heating system. Retiring a boiler depends on the whole house: attic, windows, air sealing and the new equipment's size."
+    },
+    {
+      "q": "Does the foam trap moisture against the wall?",
+      "a": "The backers are grooved so water behind the panel can drain, and the housewrap underneath stays continuous. Problems show up where window flashing is skipped, not from the foam itself."
+    },
+    {
+      "q": "Can insulated siding go on just the cold north wall?",
+      "a": "It can, but the thicker panels will stand out from thinner siding next to them at the corners. Doing whole elevations, or the whole house, avoids an awkward step at the trim."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); Mass. DOER code adoption list; ASTM D7793",
+  "derived": {}
+}

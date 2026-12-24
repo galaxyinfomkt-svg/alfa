@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Bedford, MA: lead-safe rules for homes near the 1976 median year, what a tear-off finds on 1960s-70s walls, and the estimate.",
+  "answer": "The typical Bedford home was built in 1976, two years before the federal lead paint cutoff, and 54% of the town's houses were standing by 1980. Replacing siding here usually means peeling off a layer that hides older painted wood, so the job has to be planned around lead-safe removal and around whatever sheathing and window flashing the original builder left.",
+  "sections": [
+    {
+      "heading": "A median year that straddles the 1978 lead line",
+      "paragraphs": [
+        "The EPA renovation rule covers houses built before 1978. In Bedford that date cuts close to the middle of the housing stock, so neighbors on the same street can fall on different sides of it. For the older group, containment goes down before the first panel is pried loose: ground sheeting, closed windows, misting of painted wood and bagged debris. Original clapboard hidden under aluminum or vinyl was almost always painted at some point, and that paint is what the rule is about.",
+        "A house finished after 1978 skips those steps, but its tear-off still needs a plan for dumpster placement, nail sweeps across the lawn and protection for plantings along the foundation. Ask which group your address falls into before comparing proposals, because the setup changes the labor."
+      ]
+    },
+    {
+      "heading": "Behind the cladding on 1960s and 1970s walls",
+      "paragraphs": [
+        "Roughly 22% of Bedford homes come from those two decades. When their siding comes off, the usual discoveries are board or fiberboard sheathing with no wrap of any kind, windows nailed through their flanges with nothing taped over the top edge, and a rim joist darkened where a deck ledger or stoop met the wall. Fiberboard that has been wet for years turns soft and breaks apart under a flat bar; it gets cut back to sound framing and patched with plywood or OSB so the new siding has something solid to hold.",
+        "Wall cavities from that period are sometimes empty or only partly filled. With the exterior open, cellulose can be dense-packed through small holes in the sheathing before the house wrap goes on, which is far easier than doing it from inside later."
+      ]
+    },
+    {
+      "heading": "Picking the cladding after the wall is sound",
+      "paragraphs": [
+        "Bedford's ranches, Colonials and Capes take vinyl, fiber cement or cedar well, and each one is a different conversation about upkeep and look. Settle the wall first: repaired sheathing, continuous wrap, taped window and door flashing, and a kick-out where a roof edge ends against siding. Then choose the face material. Our [siding replacement guide](/services/siding) compares the options, and owners of 1970s Colonials leaning toward a lighter product can read about [vinyl siding in Bedford](/massachusetts/bedford/vinyl-siding).",
+        "A re-side in Massachusetts runs under a building permit, pulled by a registered home improvement contractor. Alfa Construction works under HIC #192348 from 34 Pearl Street in Bellingham, about 30 miles from Bedford, and has done so since 2006."
+      ]
+    },
+    {
+      "heading": "Reading the estimate line by line",
+      "paragraphs": [
+        "Alfa's estimate is free, written and itemized, so the siding, trim, wrap, flashing and lead-safe setup each appear on their own line. The item that matters most on an older Bedford house is sheathing repair priced per sheet, because nobody can count rotten boards until the wall is open. More about the town's housing is on the [Bedford page](/massachusetts/bedford)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Bedford house went up in the mid-1970s. Does the lead rule apply?",
+      "a": "If construction finished before 1978, yes. Anything older than that is covered unless a certified inspector has documented that no lead-based paint is present. Expect sheeting on the ground, wet scraping or misting, and a cleaning check before the crew leaves each day."
+    },
+    {
+      "q": "How do we know whether the sheathing needs work before signing?",
+      "a": "Usually you cannot know for sure until the old layer is off. A sound proposal sets a per-sheet price for replacement in advance, so whatever turns up is billed at a number you already agreed to."
+    },
+    {
+      "q": "Is it worth insulating the walls while the siding is off?",
+      "a": "If a small test hole shows empty or slumped insulation, filling the cavities from outside during the re-side is the simplest time to do it. Ask for that work to be listed separately from the siding so you can decide on it alone."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); EPA RRP rule, 40 CFR 745; 780 CMR",
+  "derived": {"22": "1960s 13% + 1970s 9%"}
+}

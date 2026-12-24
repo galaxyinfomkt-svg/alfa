@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated vinyl siding in Cambridge, MA: what the foam backer does on electrically heated homes, plus window depth and moisture on old walls.",
+  "answer": "Electricity heats 13,765 Cambridge homes, 28% of those occupied, a high share for Massachusetts, and owners moving to heat pumps tend to look hard at the walls. Insulated vinyl adds a continuous foam layer over the studs under ASTM D7793; it helps most when the wall behind it is air-sealed and the extra thickness is planned at every window.",
+  "sections": [
+    {
+      "heading": "Heat pumps and the outside of the wall",
+      "paragraphs": [
+        "Many Cambridge apartments heat with electric baseboard or ductless heat pumps, and Eversource bills make wall losses easy to notice. Wood studs conduct heat straight through cavity insulation, so a thin unbroken layer outside them reduces that bridging. The foam on insulated vinyl is modest compared with rigid board, and how much it changes a bill depends on the house, so treat any savings figure in a sales pitch with caution.",
+        "If a heat pump is coming, plan the line set route, the wall bracket or the ground pad and the condensate drain during the re-side. A flashed mounting block for the line set penetration avoids cutting fresh panels later."
+      ]
+    },
+    {
+      "heading": "Deeper siding, deeper openings",
+      "paragraphs": [
+        "Insulated panels stand out farther from the sheathing than standard vinyl. Window and door trim that sat flush with the old siding now sits recessed, and the J-channel around it may have nowhere to land. The usual fixes are build-out jambs or extension pieces around each opening, or new wider trim. On a two-family with many windows, that work is a real line item and should be priced per opening.",
+        "Hose bibs, dryer vents, outlets and meter bases all need deeper mounting blocks for the same reason. Each one gets flashed into the house wrap before the block goes on."
+      ]
+    },
+    {
+      "heading": "Moisture on older walls",
+      "paragraphs": [
+        "Most Cambridge buildings predate modern vapor control, and some old walls hold little or no cavity insulation. Adding foam outside keeps the sheathing warmer, which generally reduces condensation risk, but interior moisture from crowded kitchens and baths can still find its way out. A drainable house wrap behind the panels and good kitchen and bath exhaust inside keep the assembly drying in both directions.",
+        "Cambridge sees only about 2 nights a year at or below zero on average, but around 25 days that never get above freezing. That long cold stretch is when interior moisture and air leaks show up as frost or stains, so seal the obvious leaks before the foam covers them."
+      ]
+    },
+    {
+      "heading": "When to pick something else",
+      "paragraphs": [
+        "Insulated vinyl looks like vinyl, which may not suit a street face in a historic or conservation district. On those walls, exterior insulation board under fiber cement or wood can do the same job. More on the product is on the [insulated siding page](/services/insulated-siding), and local review is covered on the [Cambridge page](/massachusetts/cambridge)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We heat our Cambridge condo with electric baseboard. Will insulated siding help?",
+      "a": "It can reduce heat loss through the studs and tighten the wall if air-sealing is done at the same time. Windows, the attic and air leaks usually matter more. An energy assessment helps rank where the money goes furthest."
+    },
+    {
+      "q": "Will insulated siding make our windows look sunk into the wall?",
+      "a": "Only if nobody plans for the added thickness. Extension jambs or new trim bring the window frames out to meet the siding. Ask to see how one window will be finished before the whole house is done."
+    },
+    {
+      "q": "Should the old siding come off before insulated vinyl goes on?",
+      "a": "On most Cambridge buildings, yes. Removal exposes rot, lead-coated wood that needs lead-safe handling and gaps worth sealing, and it keeps the wall from getting so thick that every window needs heavy rework."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); NOAA RCC-ACIS 1991-2020; ASTM D7793; MassGIS utility layers",
+  "derived": {}
+}

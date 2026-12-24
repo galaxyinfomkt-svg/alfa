@@ -1,0 +1,47 @@
+{
+  "meta": "Commercial and multi-family siding in Blackstone, MA: apartment blocks, three- and four-unit buildings and mill-era structures, phased under a permit.",
+  "answer": "Blackstone has 462 housing units in buildings of five or more units and 259 in three- and four-unit buildings, and 27% of its homes are rented. Re-siding that kind of property is permitted work done one elevation at a time, with fiber cement or commercial-grade vinyl chosen for how the owner will maintain it over the next decades.",
+  "sections": [
+    {
+      "heading": "Mill buildings, apartment blocks and stacked units",
+      "paragraphs": [
+        "Multi-unit property in Blackstone ranges from apartment buildings and condos to three- and four-unit houses and structures tied to the town's mill history, such as those in the Blackstone Manufacturing Company Historic District. Taller walls, more windows per elevation and more occupants change how a re-side is staged compared with a single house.",
+        "Older wood-framed multi-unit buildings often have several siding layers and painted trim at every floor. The tear-off plan should account for that weight of debris and for lead-safe work on pre-1978 paint."
+      ]
+    },
+    {
+      "heading": "Staging and access",
+      "paragraphs": [
+        "Three-story walls usually need scaffolding or a lift, and the access plan decides where tenants can park, walk and enter. Staging is set up one elevation at a time, and each wall is fully closed with barrier, flashing and siding before the crew moves around the corner. Porches and fire escapes on older buildings need protection or temporary removal, coordinated so egress is never blocked."
+      ]
+    },
+    {
+      "heading": "Code, permit and inspections",
+      "paragraphs": [
+        "Re-siding a multi-unit building needs a building permit under 780 CMR, and inspectors may check the barrier and flashing before the walls are closed. Fiber cement's non-combustible rating can matter where buildings sit close to each other or where the code calls for fire-resistant exterior walls. Lead-safe work under the EPA rule applies to painted surfaces from before 1978, and rental owners should expect it to be documented."
+      ]
+    },
+    {
+      "heading": "Material over the long run",
+      "paragraphs": [
+        "Fiber cement costs more up front, needs repainting only after many years and resists impact and fire. Commercial-grade vinyl is lighter, faster to install and repaired panel by panel. For a rental, a matching stock of extra panels or boards makes future repairs simple. A finished example of a building re-clad with new windows is the [commercial re-clad project](/projects/commercial-siding-windows-massachusetts)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Blackstone apartment building be re-sided one wall per season?",
+      "a": "It can, if every opened wall is closed before work stops and material for later phases matches the first. Many owners prefer to do it in one run to keep staging costs down."
+    },
+    {
+      "q": "Do mill-era buildings need a different approach?",
+      "a": "Often. They may have masonry sections, tall windows and trim details worth keeping. Listing on the National Register generally does not restrict private work unless public funding is involved."
+    },
+    {
+      "q": "What should an owner prepare before asking for a quote?",
+      "a": "Unit count, access points, tenant contact plan and any past repair records. That makes a written, item-by-item estimate more precise. See the [commercial siding service page](/services/commercial-siding) and the [Blackstone town page](/massachusetts/blackstone)."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR; MACRIS",
+  "derived": {"27": "100 - 73 owner-occupied"}
+}

@@ -1,0 +1,43 @@
+{
+  "meta": "Siding replacement in Wrentham, MA: what a tear-off tends to uncover on 1980s and 1990s houses, and what a full re-side estimate should separate out.",
+  "answer": "The median Wrentham house was built in 1984, and 30% of the town's homes date from the 1980s or 1990s. On a house of that age a siding replacement is often the first time anyone has looked at the sheathing since the framers left, so the honest scope of the job depends on what the original builder put behind the first layer of cladding.",
+  "sections": [
+    {
+      "heading": "What a 1980s builder usually left under the cladding",
+      "paragraphs": [
+        "Houses framed in that era were commonly sheathed in plywood or early oriented strand board, with asphalt felt or one of the first plastic housewraps stapled over it and the seams left open. Windows were set by nailing through a flange and running a bead of caulk, often with no flashing tape at all. After three or four decades of Wrentham winters, that caulk is usually cracked and the felt under the sills has been wet many times.",
+        "The trouble spots are predictable. Look first below window sills, at the bottom of any wall where a lower roof runs into it, and along the lowest course beside the driveway, where plowed snow sits against the house for weeks. Strand board that has soaked up water swells at its edges and turns spongy; plywood separates into its layers. Either kind is cut back to solid wood and patched before any new wrap goes on."
+      ]
+    },
+    {
+      "heading": "Houses older than the subdivision stock",
+      "paragraphs": [
+        "Not every Wrentham re-side is a 1980s colonial. About 44% of homes were built before 1980, and on those the tear-off can expose two or three generations of cladding: aluminum or early vinyl over the original wood, or on some mid-century houses a layer of cement-asbestos shingles. That last material falls under MassDEP rule 310 CMR 7.15 and has to come off by its own procedure, separate from ordinary demolition.",
+        "Paint is the other question on older walls. When a house predates 1978, the federal EPA RRP rule calls for lead-safe methods while painted surfaces are cut, scraped or removed, which affects ground covers, cleanup and how debris leaves the site."
+      ]
+    },
+    {
+      "heading": "Rebuilding the wall, not just re-covering it",
+      "paragraphs": [
+        "Once the sheathing is sound, the new layers go on in order: a continuous weather-resistive barrier lapped shingle-style, flashing tape folded into every rough opening, kick-out flashing where a roof edge dies into a wall, then the starter course and trim. The material choice comes after that, and our [siding replacement overview](/services/siding) compares the options. For many owners of newer Wrentham houses, [vinyl siding in Wrentham](/massachusetts/wrentham/vinyl-siding) covers the panel product most of those homes were built with.",
+        "Wrentham has been on the state's stretch energy code since 2022. A straight replacement of cladding is generally treated as repair, but if the work grows to include an addition or a large alteration, ask the building department early how the newer rules apply. The [Wrentham town page](/massachusetts/wrentham) has more on the local housing stock."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Wrentham colonial still has its original 1980s siding. Should we expect rot behind it?",
+      "a": "Expect some, mostly in the predictable spots: under sills, at roof-to-wall corners and near grade. A written estimate should list sheathing repair as a separate line with a unit basis, so you can see what was found instead of a single lump figure."
+    },
+    {
+      "q": "Should we replace the windows at the same time as the siding?",
+      "a": "If the windows are near the end of their life, yes. With the cladding off, a new window can be flashed directly to the new barrier, which is the cleanest detail you will ever get. Installing windows later means cutting back new siding."
+    },
+    {
+      "q": "How long can a wall stay open once the old siding comes off?",
+      "a": "As short a time as possible. Ask that each stripped section be wrapped before the crew leaves for the day, so an overnight storm never reaches bare sheathing."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); Mass. DOER stretch code list; MassDEP 310 CMR 7.15; EPA RRP",
+  "derived": {"30": "16% built in the 1980s + 14% built in the 1990s"}
+}

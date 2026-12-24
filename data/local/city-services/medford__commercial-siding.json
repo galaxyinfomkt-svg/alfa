@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial and multi-family siding in Medford, MA: 6,388 homes in buildings of five or more units, condo boards, tenants, permits and phasing.",
+  "answer": "About a quarter of Medford's housing, 6,388 homes, is in buildings with five or more units, and 46% of the city's homes are rented. Re-siding one of those buildings is a group decision: a condo board or owner, tenants who stay home, a building permit under 780 CMR and a plan that opens one elevation at a time.",
+  "sections": [
+    {
+      "heading": "Condo boards and shared exteriors",
+      "paragraphs": [
+        "In a condominium, the siding is usually a common element, which means the association votes on scope, material and color and pays from reserves or a special assessment. Unit owners still care about details that touch their space: balconies, window trim, exterior lights and air conditioner sleeves. Collect those questions before the contract is signed so the scope reflects them.",
+        "Multi-year phasing by elevation is common when reserves are limited. If the work will be split, settle the material and color for the whole building at the start, so the last face matches the first."
+      ]
+    },
+    {
+      "heading": "Occupied buildings and old paint",
+      "paragraphs": [
+        "With 76% of Medford's housing built before 1980, many of these buildings have lead paint on original trim. The EPA RRP rule applies to rental and condo buildings as much as to houses, and it requires the renovator to give occupants the lead hazard pamphlet before work and to keep dust contained while it runs.",
+        "Tenants should also hear when their side of the building will be open, when windows must stay closed and how access to doors, parking and trash areas will change. A written notice per elevation answers most calls before they happen."
+      ]
+    },
+    {
+      "heading": "Staging, lifts and the street",
+      "paragraphs": [
+        "Taller buildings mean staging or lifts, and on many Medford streets that equipment sits close to sidewalks and parked cars. Ask whether the job will need space on a public way, who arranges any city approval for it and how the work area is protected at night."
+      ]
+    },
+    {
+      "heading": "Cladding for a building that stays occupied",
+      "paragraphs": [
+        "Fiber cement meeting ASTM C1186 is non-combustible, which matters on larger buildings, and holds paint for years. Commercial-grade vinyl meeting ASTM D3679 costs less to maintain and suits buildings where repainting with tenants inside is hard to schedule. Our [commercial building re-clad](/projects/commercial-siding-windows-massachusetts) shows siding and windows replaced together.",
+        "The [commercial siding service page](/services/commercial-siding) covers permits and phasing in more depth, and the [Medford page](/massachusetts/medford) breaks down the city's building types."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can our Medford condo association re-side over several years?",
+      "a": "Yes, if the full plan is set at the start: same material, color, trim and flashing details on every phase, with each elevation fully closed before the next opens. Order extra material or confirm the line will stay available."
+    },
+    {
+      "q": "Do tenants have to be told before work starts on an older building?",
+      "a": "For buildings from before 1978, the RRP rule requires the renovator to give occupants the EPA lead pamphlet before disturbing painted surfaces. Good practice adds a schedule notice for each side of the building."
+    },
+    {
+      "q": "Who pulls the permit on a building with several owners?",
+      "a": "The contractor doing the work normally applies, with the association or owner's authorization. Ask to see the permit number and keep a copy with the association's records."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR; EPA RRP; ASTM C1186; ASTM D3679",
+  "derived": {"25": "6,388 of 25,587 homes in buildings with 5+ units", "46": "100% minus 54% owner-occupied"}
+}

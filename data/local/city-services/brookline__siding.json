@@ -1,0 +1,43 @@
+{
+  "meta": "Siding replacement in Brookline, MA: tearing off interwar walls, balloon framing, stucco-and-shingle mixes and lead paint where the median house dates to 1938.",
+  "answer": "Brookline's median home was built in 1938, and the state inventory dates 2,061 of its recorded buildings to the years 1900 through 1949. Replacing siding on a house from that era usually means peeling back a later cover to the original wood, finding balloon framing with open stud bays, and deciding which original details stay before any new cladding is ordered.",
+  "sections": [
+    {
+      "heading": "What interwar walls look like once opened",
+      "paragraphs": [
+        "Many Brookline houses from the early twentieth century were built with balloon framing, where studs run from the sill to the roof without a break at each floor. With the siding off, the stud bays can be open from basement to attic. That is a chance to add fire blocking at the floor lines and to insulate, and a reason to keep debris and drafts out of those bays while the wall is exposed.",
+        "Sheathing on these houses is usually boards, often run on a diagonal, with building paper that has long since turned brittle. Diagonal boards are strong and generally worth keeping; split or rotted lengths get replaced in kind so the new wrap lies flat."
+      ]
+    },
+    {
+      "heading": "The layer cake on a Brookline wall",
+      "paragraphs": [
+        "Postwar owners covered many of these walls with asbestos-cement shingles, aluminum or early vinyl, frequently right over the original cedar or clapboard. Removing the asbestos layer falls under MassDEP rules for that material and is done before anything else. Under the covers, original clapboard sometimes survives in good shape on sheltered walls and badly on the weather side.",
+        "Some houses mix materials on purpose. English Revival houses, which the inventory records 259 times in Brookline, often pair stucco or half-timbering with shingle or clapboard on upper floors and gables. A re-side normally replaces only the wood-clad portions, with new flashing where they meet the stucco."
+      ]
+    },
+    {
+      "heading": "Paint, permits and the review that may apply",
+      "paragraphs": [
+        "With 86% of Brookline's homes built before 1980, assume lead paint on every original surface and expect the crew to work under the EPA RRP rule. A building permit pulled by a registered contractor covers the job; in the town's local historic districts, Preservation Commission review comes first.",
+        "Once the wall is sound, the material decision follows. Read the [siding replacement service page](/services/siding) for how each option is installed, compare [clapboard choices in Brookline](/massachusetts/brookline/clapboard-siding), and see the [Brookline town page](/massachusetts/brookline) for the local districts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we uncover and keep the original clapboard under our aluminum siding?",
+      "a": "Sometimes. Once a test section is opened, the boards can be judged for rot, splits and nail damage. Sound walls can be repaired and painted, and badly damaged walls replaced with new lap in a matching exposure."
+    },
+    {
+      "q": "Our Brookline house is balloon framed. Does that change the siding job?",
+      "a": "It changes what to do while the wall is open. Fire blocking at each floor and insulation in the empty bays are both easier from the outside now than at any later time. Ask for those as separate line items."
+    },
+    {
+      "q": "Should the stucco on our English Revival house be replaced too?",
+      "a": "Usually not. Stucco is repaired by a plasterer when it cracks. The siding crew's job is the wood-clad areas and the flashing that keeps water from getting behind the joint between the two."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MACRIS via MassGIS; MassDEP 310 CMR 7.15; EPA RRP",
+  "derived": {}
+}

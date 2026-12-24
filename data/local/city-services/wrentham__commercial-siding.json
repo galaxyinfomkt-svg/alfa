@@ -1,0 +1,43 @@
+{
+  "meta": "Commercial siding in Wrentham, MA: re-cladding apartment buildings, small rentals and businesses on the I-495 corridor while they stay open.",
+  "answer": "Wrentham has 508 homes in buildings of five or more units, another 360 in two- to four-unit buildings, and a commercial strip along the I-495 corridor that draws shoppers to the Premium Outlets. Re-siding any of those properties is planned around who keeps using the building, which entrances must stay open and where materials and lifts can sit.",
+  "sections": [
+    {
+      "heading": "Keeping a business open behind the scaffold",
+      "paragraphs": [
+        "For a store, office or restaurant, the front elevation is the one customers walk through, so it is often done last or at night and on weekends. Covered walkways at entries, barriers around lifts and a daily sweep of nails from parking areas are part of the job plan, not extras. A written proposal should show which face is open on which week and where the dumpster and material staging will be.",
+        "Signs, lights, cameras and rooftop equipment brackets usually have to be removed and reinstalled. List who is responsible for each, including any sign contractor or electrician."
+      ]
+    },
+    {
+      "heading": "Permit and code on a larger building",
+      "paragraphs": [
+        "Every re-clad of this kind runs under a building permit issued under the state building code, 780 CMR. On commercial and multi-unit buildings the department may ask for product data, fire-resistance information where walls are close to a property line, and details at windows and penetrations. Fiber cement is non-combustible, which can simplify those reviews; commercial-grade vinyl is lighter and quicker to hang where the code permits it.",
+        "Wind matters on tall, exposed walls. Fastener type and spacing should follow the manufacturer's tables for the building's height and exposure, and the proposal should state which tables were used."
+      ]
+    },
+    {
+      "heading": "Small rentals in town",
+      "paragraphs": [
+        "Wrentham's 252 two-family homes and 108 three- and four-unit homes are the other half of this work. These are often owner-managed, with tenants living inside during the job. Notices before each phase, keeping one entry clear at all times and covering windows during tear-off keep the job moving. Painted rentals built before 1978 also come under the federal lead-safe rule.",
+        "Our [commercial siding service page](/services/commercial-siding) explains materials and phasing, and the [commercial building re-clad project](/projects/commercial-siding-windows-massachusetts) shows a finished building. The [Wrentham town page](/massachusetts/wrentham) describes the local building mix."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a store or office in Wrentham stay open during re-siding?",
+      "a": "In most cases, yes. Entries are protected, the customer-facing wall is scheduled for the quietest hours, and staging stays out of parking and fire lanes."
+    },
+    {
+      "q": "What does the building department usually want for a commercial re-clad?",
+      "a": "Expect a permit application with product information, and on some buildings fire-separation and wind details. Ask the department early what it needs for your building."
+    },
+    {
+      "q": "Which material holds up on a wall facing a busy parking lot?",
+      "a": "Fiber cement resists impact and fire well; commercial-grade vinyl is easier to repair panel by panel. Many owners use a tougher material at ground level and a lighter one higher up."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); 780 CMR 10th ed.; EPA RRP rule",
+  "derived": {"360": "252 two-unit + 108 three- and four-unit"}
+}

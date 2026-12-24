@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Burlington, MA: vertical panels on 2010s townhouses and updated ranches, furring behind the panels, flashed breaks and batten layout.",
+  "answer": "Burlington added 14% of its homes in the 2010s, much of it in newer townhouse developments, and vertical board and batten shows up on many of them as gables, end walls or entry bays. On the town's older ranches it is a popular way to modernize a front. In both cases, what keeps it dry is hidden: horizontal furring behind the panels and a flashing at every horizontal break.",
+  "sections": [
+    {
+      "heading": "Townhouse rows and shared design",
+      "paragraphs": [
+        "Census data show 14% of Burlington homes from the 2010s and 354 single-family attached units across town. On a townhouse development, the vertical siding on one unit is part of a design repeated down the row. When a single owner repairs or replaces it, the panel width, batten spacing and color need to match the neighbors, and the association may have to approve the material.",
+        "Newer buildings often have OSB sheathing with a manufacturer's wrap. Check the condition at one opened wall, especially below windows and at the bottom of gables, before planning the rest."
+      ]
+    },
+    {
+      "heading": "A modern front on a 1960s ranch",
+      "paragraphs": [
+        "Many Burlington owners update a long, low ranch by putting board and batten on the entry bay or the gable ends and lap siding elsewhere. The contrast works when the vertical section is a deliberate block, framed with trim, rather than a strip that wanders around corners. Fiber cement panels with matching battens and LP SmartSide engineered wood are the usual products; vinyl board and batten is lighter but thinner in appearance.",
+        "Battens sit over panel joints and between them at a regular spacing. Wider spacing looks rural; closer spacing looks contemporary."
+      ]
+    },
+    {
+      "heading": "Furring, fastening and the drip edge",
+      "paragraphs": [
+        "Vertical panels need something horizontal to nail into. On existing walls that is usually furring strips over the house wrap, at the spacing the manufacturer specifies, which also creates a vent space so water and vapor can leave. The battens go through the panels into the same strips.",
+        "Wherever vertical siding stops, at a window head, a band board or the line between a gable and lap siding below, a Z-flashing tucks behind the upper panel and laps over what is below. Water running down a vertical seam has nowhere else to go, so that flashing is what separates a dry wall from a wet one. The bottom edge of every panel is sealed and held above roofs and grade."
+      ]
+    },
+    {
+      "heading": "Further reading",
+      "paragraphs": [
+        "Our [board and batten page](/services/board-and-batten-siding) compares materials. The [Burlington overview](/massachusetts/burlington) covers the town's ranches, split-levels and newer developments, and the [new construction board and batten project](/projects/board-batten-siding-new-construction-ma) shows the layout on a complete wall."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Burlington townhouse needs one wall of board and batten replaced. Will it match?",
+      "a": "It can if the panel width, batten spacing, texture and color are matched to the neighboring units. Bring a sample to the association and compare it on the wall before ordering."
+    },
+    {
+      "q": "Can we put board and batten on just the front of our ranch?",
+      "a": "Yes. Framing the vertical section with trim and flashing its top and bottom edges lets it sit cleanly beside lap siding on the rest of the house."
+    },
+    {
+      "q": "Does vertical siding need anything special behind it?",
+      "a": "Yes. It needs horizontal furring or blocking for fastening and a flashing at each horizontal break. Without those, vertical siding loosens and leaks."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024); manufacturer installation instructions",
+  "derived": {}
+}

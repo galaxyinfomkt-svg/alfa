@@ -1,0 +1,43 @@
+{
+  "meta": "Vinyl siding in Cambridge, MA, mostly on rental buildings: how 109 frost nights a year affect panels, trim and repairs when owners are absent.",
+  "answer": "Only 33% of Cambridge homes are owner-occupied, so vinyl here is often chosen by a landlord or condo board who wants a wall that needs little attention. That works when the panels are hung to move through about 109 frost nights a year and the trim is detailed so a tenant never has to report a problem.",
+  "sections": [
+    {
+      "heading": "Why rental owners pick vinyl, and what they should ask",
+      "paragraphs": [
+        "A building where the owner lives elsewhere gets looked at less often. Vinyl appeals because it never needs paint and a damaged panel can be unlocked and replaced in a short visit. The trade-off is that vinyl hides water: if flashing at a window head or a deck ledger is wrong, rot can spread behind panels for years with nobody noticing.",
+        "For an absentee owner the useful questions are practical. Will spare panels and trim from the same run be left on site or with the owner? Is the color a stocked one that will still match later? Are window heads, sills and penetrations flashed into the house wrap, with photos taken before the panels cover them?"
+      ]
+    },
+    {
+      "heading": "A cold season that ranges widely",
+      "paragraphs": [
+        "NOAA averages for Cambridge show about 109 nights a year at or below freezing, with individual years running from 84 to 126, and roughly 25 days when the temperature never climbs above freezing. Panels contract on those days and expand on a summer afternoon. Each nail goes in the middle of the slot, stops short of snug so the panel can slide, and panel ends leave a gap inside the J-channel or corner post.",
+        "Cold also makes vinyl stiffer and easier to crack. A crew working in January should store panels somewhere warmer before handling them and avoid forcing locks on a cold morning. Impact resistance is one of the properties ASTM D3679 tests, so ask which product line meets it."
+      ]
+    },
+    {
+      "heading": "Porches, stairs and tenant traffic",
+      "paragraphs": [
+        "Multi-family buildings here usually carry back porches and exterior stairs used daily by several households. Vinyl next to a stair stringer or a grill gets hit, scuffed or melted more than any other wall. Heavier panels with a rolled nail hem, a solid trim board at stair height, and a clear rule about grill placement prevent most of the repair calls.",
+        "In historic and conservation districts, confirm with the city before ordering whether a substitute material is acceptable on the street face. Our [vinyl siding page](/services/vinyl-siding) covers accessories, and the [Cambridge page](/massachusetts/cambridge) lists the districts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "A tenant reported a loose vinyl panel after a storm. Is that an installation problem?",
+      "a": "Usually a single panel pops out where its lock was not fully engaged or the nails missed solid wood. A crew can relock it with a zip tool and check nearby panels. If several come loose on the same wall, have the fastening reviewed."
+    },
+    {
+      "q": "Can vinyl be installed on a Cambridge building in winter?",
+      "a": "Yes, with care. Panels are more brittle in the cold, so they need gentle handling and slightly different gap planning, since they will lengthen in summer. Many owners prefer spring or fall for a full re-side."
+    },
+    {
+      "q": "How do we keep the color matched for future repairs?",
+      "a": "Keep a box of panels and a few trim pieces from the original order, record the manufacturer, line and color name, and store everything out of the sun. Vinyl fades slowly, so a repair years later blends better with stock from the same lot."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25003); NOAA RCC-ACIS 1991-2020; ASTM D3679",
+  "derived": {}
+}

@@ -1,0 +1,50 @@
+{
+  "meta": "Vinyl siding in Norfolk, MA: builder-grade panels on newer cul-de-sac homes, repairs and color matching, and hanging vinyl for 134 frost nights a year.",
+  "answer": "About 16% of Norfolk's homes were built in the 2010s, many in cul-de-sac developments sided with builder-grade vinyl, and some of those walls already show loose courses and storm damage. Repairing or upgrading them means matching a profile still in production and correcting the nailing that lets thin panels slip their locks through about 134 frost nights a year.",
+  "sections": [
+    {
+      "heading": "Builder-grade panels on newer houses",
+      "paragraphs": [
+        "Thin vinyl looks fine on the day a house is sold. After a few winters it is the first to show oil-canning, a wavy face on sunny walls, or panels that pop out of the lock above them in a windstorm. The cause is usually nailing: fasteners driven tight, studs missed or spacing too wide for a light panel.",
+        "A partial fix is often possible. Panels can be unlocked, re-nailed loosely in the center of the slot and relocked, which flattens a wall without replacing it."
+      ]
+    },
+    {
+      "heading": "Matching a profile on a cul-de-sac",
+      "paragraphs": [
+        "Houses in one development usually share one or two siding lines. Before ordering, read the stamp on the back of a removed panel and check whether that line and color are still made. If not, re-side a full wall from corner to corner rather than patching, so the difference falls at a natural break.",
+        "Some developments have rules on exterior color. Read them before picking a new shade for an upgrade."
+      ]
+    },
+    {
+      "heading": "Thicker panels and what they change",
+      "paragraphs": [
+        "Moving from builder vinyl to a thicker premium panel gives a flatter face, a stronger nail hem and better resistance to what a suburban yard hands out: kicked balls, mower debris, a ladder sliding along the wall. Any panel sold as vinyl siding should be certified to ASTM D3679; compare thickness and wind rating beyond that minimum.",
+        "On the walls that feel coldest, [insulated vinyl](/massachusetts/norfolk/insulated-siding) is the next step up, with a foam backer that also stiffens the panel."
+      ]
+    },
+    {
+      "heading": "Frost nights and loose nailing",
+      "paragraphs": [
+        "Norfolk sees anywhere from about 118 to 155 frost nights a year. Each cold night shortens every panel a little, and each sunny afternoon lengthens it again. Nails left a hair proud in the slot center and panel ends held back from the bottom of each channel let that happen without strain.",
+        "The [vinyl siding service page](/services/vinyl-siding) explains how to compare products and quotes, and the [Norfolk page](/massachusetts/norfolk) has the town's housing data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our 2010s Norfolk house has vinyl coming loose after storms. Does it need replacing?",
+      "a": "Not always. Loose panels are often a nailing problem. Re-fastening sections correctly can fix them; full replacement makes sense when panels are cracked or faded unevenly."
+    },
+    {
+      "q": "How can I find out which vinyl is on my house?",
+      "a": "Remove a panel from a hidden area and look for a manufacturer stamp or lot number on the back. The builder's closing paperwork may also name the product line."
+    },
+    {
+      "q": "Is thicker vinyl worth it on a newer home?",
+      "a": "On walls exposed to wind or impacts, yes. Thicker panels stay flatter and hold their locks better than builder-grade ones."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); NOAA RCC-ACIS 1991-2020; ASTM D3679",
+  "derived": {}
+}

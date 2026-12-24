@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Dedham, MA: vertical siding on newer homes and on additions to older Capes, with blocking, flashing breaks and snow at the base.",
+  "answer": "About 17% of Dedham's homes were built in the 2000s and 2010s, and those newer houses, along with additions and garages on older lots, are where vertical board and batten usually fits. Because water runs straight down every vertical seam, a Dedham board and batten wall is decided by the framing behind it and the flashing at each horizontal break.",
+  "sections": [
+    {
+      "heading": "Newer walls, sheet sheathing and something to nail into",
+      "paragraphs": [
+        "A house framed after 2000 is usually sheathed in plywood or OSB, which is flat and continuous. Even so, vertical panels and battens need solid backing at regular heights, and manufacturers spell out where. Horizontal furring strips over the wrap solve two problems at once: they give the battens a nailing line and they open a drainage gap so any water behind the panels can fall and leave at the bottom.",
+        "On an older Dedham house with board sheathing, the gaps and uneven planks make that furring layer even more useful, since it creates a flat plane the panels can follow."
+      ]
+    },
+    {
+      "heading": "Additions and gables on a 1950s house",
+      "paragraphs": [
+        "Dedham built 20% of its housing in the 1950s, and a common project is a dormer, a rear addition or a garage on one of those Capes. Board and batten on the new part with lap siding on the original body can look deliberate, but only if the line where they meet is planned. That joint needs a drip cap or Z-flashing so water from the vertical seams above is kicked out over the lap below, not into it.",
+        "Gable ends are the other natural spot. A vertical gable over horizontal walls is an old pattern, and the transition at the gable base is the same flashing problem in a different place."
+      ]
+    },
+    {
+      "heading": "Laying out the battens",
+      "paragraphs": [
+        "Batten spacing should be worked out from the windows outward, so a batten lands on each side of an opening rather than a sliver of panel. Wider spacing reads modern; tighter spacing reads more traditional. On a small Dedham addition, test the layout on paper with the real window sizes before ordering, because a spacing that looks right on a long wall can leave odd pieces between two closely placed windows."
+      ]
+    },
+    {
+      "heading": "Snow load at the base of the wall",
+      "paragraphs": [
+        "The state code sets Dedham's ground snow load at 40 pounds per square foot, the weight of snow on the ground that buildings in town are designed for. Snow sliding off a roof and drifting against a wall keeps the bottom of a vertical panel wet for weeks. Keep the bottom edge well above grade and above any deck or roof below, seal or prime the cut ends, and finish the base with a flashing that lets water out.",
+        "Our [board and batten page](/services/board-and-batten-siding) explains materials and spacing, the [Dedham town page](/massachusetts/dedham) describes the housing, and the [board and batten new construction project](/projects/board-batten-siding-new-construction-ma) shows a finished vertical wall."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we put board and batten on our new addition and keep clapboard on the old house?",
+      "a": "Yes, and it often looks intentional. The key is a flashed horizontal break where the two meet, with trim lines that align with windows or the roof edge so the change reads as planned."
+    },
+    {
+      "q": "Which materials hold up for board and batten in Dedham?",
+      "a": "Fiber cement and engineered wood are the usual choices for vertical panels. Both need their cut ends sealed, and both depend on clearance above grade where snow piles up."
+    },
+    {
+      "q": "Do battens hide the seams completely?",
+      "a": "They cover them, but the seam still carries water behind the batten. That is why the panel joints need a small gap and the wall needs a barrier and drainage behind it."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed., Table 301.2(2); manufacturer installation guides",
+  "derived": {"17": "8% built in the 2000s + 9% built in the 2010s (ACS B25034)"}
+}

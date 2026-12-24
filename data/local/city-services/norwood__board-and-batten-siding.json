@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Norwood, MA: vertical siding on 1980s and 1990s homes and townhouses, furring, batten layout and flashing at each break.",
+  "answer": "Norwood built 15% of its homes in the 1980s and 1990s, and it counts 976 single-family attached homes such as townhouses. Those are the buildings where owners most often consider vertical board and batten, as an accent on gables and entries or as a full facade change, and where the flashing at every horizontal break decides whether the wall stays dry.",
+  "sections": [
+    {
+      "heading": "Updating a 1980s or 1990s facade",
+      "paragraphs": [
+        "Houses from those decades usually have plywood or OSB sheathing and a first-generation vinyl or wood siding. Switching some walls to vertical siding is a common way to change the look without changing the house. The usual pattern is board and batten on gables, a front bump-out or the entry, with lap siding on the remaining walls.",
+        "Behind vertical panels, horizontal nailing support is needed at the heights the manufacturer specifies. Furring strips run across the studs over the wrap give the battens a solid line and leave a gap that lets water drain down and out the bottom."
+      ]
+    },
+    {
+      "heading": "Townhouses and shared walls",
+      "paragraphs": [
+        "On an attached row, the siding of one unit meets the next at a party wall or a trim line. Changing to board and batten on one unit means deciding how that edge ends: a wide vertical trim board, a step in the wall, or a corner. Condominium rules often control exterior changes on townhouses, so the association's approval comes before material is ordered.",
+        "When a whole row is re-sided together, batten spacing can run continuously across units, which looks more deliberate than each owner choosing a different layout."
+      ]
+    },
+    {
+      "heading": "Every horizontal line needs a way out for water",
+      "paragraphs": [
+        "Water that runs down a vertical seam has nowhere to go when it meets a window head, a floor band or a change to lap siding. A Z-flashing or drip cap at each of those lines sends it outside the face of the wall. Leaving it out is the most common reason vertical siding rots at the bottom of a panel above a window.",
+        "Norwood's design ground snow load is 40 pounds per square foot under the state code, and snow sliding off a roof onto a deck or walkway piles against the base of the wall. The bottom of the panels should stop well above that zone, with sealed ends."
+      ]
+    },
+    {
+      "heading": "Spacing that suits the house",
+      "paragraphs": [
+        "Narrow batten spacing gives a farmhouse look; wider spacing reads more contemporary. Plan the layout around the windows so battens frame each opening evenly. Our [board and batten page](/services/board-and-batten-siding) shows the options, the [Norwood town page](/massachusetts/norwood) covers local housing, and the [board and batten new construction project](/projects/board-batten-siding-new-construction-ma) shows the finished look."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can our Norwood townhouse get board and batten if the neighbors keep their siding?",
+      "a": "Often, with association approval. The edge where your unit meets the next needs a clean trim detail and flashing so the change looks planned."
+    },
+    {
+      "q": "Do we need to take off all the old siding to add board and batten on the gables?",
+      "a": "Only where the new siding goes. The gable is stripped to sheathing, wrapped, furred and flashed at its base where it meets the lap siding below."
+    },
+    {
+      "q": "What material should we use for vertical siding on a 1990s house?",
+      "a": "Fiber cement and engineered wood panels with matching battens are common choices. Vinyl board and batten exists too. Ask how each will be fastened and flashed at horizontal breaks."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024); 780 CMR 10th ed., Table 301.2(2)",
+  "derived": {"15": "7% built in the 1980s + 8% built in the 1990s (ACS B25034)"}
+}

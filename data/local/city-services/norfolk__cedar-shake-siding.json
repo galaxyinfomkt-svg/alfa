@@ -1,0 +1,49 @@
+{
+  "meta": "Cedar shake siding in Norfolk, MA: shingling the town's pre-1800 houses, drying walls on wooded lots and stainless fastening in 49 inches of rain.",
+  "answer": "Norfolk's historic inventory includes 65 buildings dated before 1800, the oldest recorded in 1680, and cedar shingles are the traditional skin on many of its Colonial houses. Replacing them well means matching the old wall and setting new courses so they dry, since the town gets about 49 inches of precipitation in an average year.",
+  "sections": [
+    {
+      "heading": "Shingling a Colonial from before 1800",
+      "paragraphs": [
+        "Early houses were often shingled directly over board sheathing, with sawn or hand-split shingles laid at a modest exposure. Their walls are seldom flat or plumb. New cedar should follow the wall gently rather than fight it; shimming every course to a laser line makes an eighteenth-century house look like a reproduction.",
+        "If the house lies within the Rockwood Road or Sullivan's Corner National Register districts, ask the town early whether any review applies. Photograph the existing exposure, corner treatment and trim before anything comes off."
+      ]
+    },
+    {
+      "heading": "Wooded lots and slow-drying walls",
+      "paragraphs": [
+        "Much of Norfolk is conservation land and tree-lined lots. Shade keeps north and wooded walls damp long after rain, and those faces grow moss and lichen first. Install shingles over a drainage mat or ventilated gap, keep branches cut back from the wall, and use a finish that lets moisture leave the wood.",
+        "Gutters matter too. An overflowing gutter that sheets water onto a shaded shingle wall will undo a careful installation in a few seasons."
+      ]
+    },
+    {
+      "heading": "Nails, flashing and the ground line",
+      "paragraphs": [
+        "Use stainless steel nails, two per shingle, placed where the next course covers them. Plain steel stains the wood and loosens as it corrodes. Keep the lowest course well above soil and leaf litter, flash every window head with metal, and finish sidewalls above roofs with step flashing and a kick-out."
+      ]
+    },
+    {
+      "heading": "Blending new cedar with old",
+      "paragraphs": [
+        "A full re-shingle can be stained to an even tone. A partial repair on an older wall is harder, because new shingles start pale and orange. Pre-weathering stains help, and putting repairs on secondary walls gives the colors time to converge.",
+        "See our [dark shake siding renovation](/projects/dark-shake-siding-renovation-ma) for a stained finish, the [cedar shake service page](/services/cedar-shake-siding) for shakes versus shingles, and the [Norfolk page](/massachusetts/norfolk) for the town's housing and climate data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should a pre-1800 Norfolk house get hand-split shakes or sawn shingles?",
+      "a": "Look at what is on the house now or in old photographs. Many Colonial walls carried sawn shingles at a modest exposure; heavy hand-split shakes can look out of period."
+    },
+    {
+      "q": "How do we keep moss off cedar on a shaded Norfolk lot?",
+      "a": "Cut trees back from the wall, keep gutters clean and use a breathable stain. A ventilated layer behind the shingles helps the wall dry between storms."
+    },
+    {
+      "q": "Is it fine to repair just one wall of cedar shingles?",
+      "a": "Yes, if the sheathing and flashing behind it are sound. Expect a color difference that fades as the new cedar weathers."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; NOAA RCC-ACIS / PRISM 1991-2020",
+  "derived": {}
+}

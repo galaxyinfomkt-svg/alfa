@@ -1,0 +1,43 @@
+{
+  "meta": "Board and batten siding in Lexington, MA: vertical walls on post-2000 homes, drainage behind panels, a 118 mph design wind and mixing with lap.",
+  "answer": "Roughly 23% of Lexington's homes were built in 2000 or later, and on many newer houses board and batten covers a gable, a garage wing or a whole facade. Vertical siding under a 118 mph design wind and frequent driving rain depends on what lies behind the panels: horizontal fastening, a path for water to drain, and flashing at every break.",
+  "sections": [
+    {
+      "heading": "What goes behind a vertical panel",
+      "paragraphs": [
+        "Panels running up and down need horizontal backing to nail into. On new framing that can be blocking between studs; on a re-side, furring strips go across the wall over the barrier. The catch is drainage. Solid horizontal strips form little shelves that catch water running down behind the panel, so they need to be gapped or notched, or set over a drainage mat, so water always has a way down and out at the bottom.",
+        "A vented strip at the base of the wall, with insect screening, keeps that cavity drained and ventilated without inviting pests."
+      ]
+    },
+    {
+      "heading": "Tall facades in strong wind",
+      "paragraphs": [
+        "Lexington's design wind and its 48 inches of yearly precipitation mean tall vertical walls see a lot of sideways rain. Panel seams should land on solid backing and sit under a batten, and battens should be nailed through into the framing or furring, not only into the panel. Fastener spacing follows the manufacturer's table for the wind exposure; on an exposed facade that is tighter than on a sheltered wall.",
+        "Our [board and batten new construction project](/projects/board-batten-siding-new-construction-ma) shows how those seams and battens line up on a finished wall."
+      ]
+    },
+    {
+      "heading": "Pairing vertical with lap siding",
+      "paragraphs": [
+        "Many newer houses mix the two: lap on the main body, vertical on gables or a projecting wing. The joint between them needs a Z-flashing or drip cap so water from the vertical field is thrown clear of the lap below. Proportion matters too. A thin band of vertical siding can look like an afterthought; a full gable or bay reads as deliberate.",
+        "Fiber cement panels with matching battens, LP SmartSide and vinyl all work. Our [board and batten service page](/services/board-and-batten-siding) explains the differences, and the [Lexington town page](/massachusetts/lexington) covers local homes and districts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is board and batten a good choice for a whole house in Lexington, or only accents?",
+      "a": "Either works. Whole-house vertical siding suits modern and farmhouse designs; on traditional Colonials it is more often limited to gables or additions."
+    },
+    {
+      "q": "How does water drain behind vertical panels?",
+      "a": "Through a gap created by spaced furring or a drainage mat, exiting at a screened vent at the bottom of the wall. Solid strips without gaps can trap water."
+    },
+    {
+      "q": "Do the battens need to line up with the windows?",
+      "a": "They look much better when they do. A layout drawn before ordering places battens symmetrically around windows and at wall edges."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed., Table 301.2(2); NOAA 1991-2020",
+  "derived": {"23": "10% built in the 2000s + 10% in the 2010s + 3% in the 2020s"}
+}

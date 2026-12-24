@@ -1,0 +1,43 @@
+{
+  "meta": "Vinyl siding in Douglas, MA: replacing the first vinyl on the town's 1990s and 2000s homes, heavier panels, fastening and cold-day handling.",
+  "answer": "A third of the houses in Douglas went up in the 1990s or 2000s, and many of them were finished in builder-grade vinyl that is now chalky, brittle or wavy. A second round of vinyl certified to ASTM D3679 suits those houses well, provided the tear-off also fixes the flashing and nailing mistakes that made the first layer fail.",
+  "sections": [
+    {
+      "heading": "Why the original panels are giving out",
+      "paragraphs": [
+        "Builder-grade panels from that period were thin and often hung over felt or a housewrap with untaped seams. Thin vinyl shows every bump in the sheathing, and where it was nailed tight through the slot it had no room to move. The symptoms are familiar: panels bowing between studs on the sunny side, and cracks spreading from nail slots on the shady side.",
+        "Fading tells you less than people expect. A panel that has chalked but still lies flat and locks firmly into the course below is a cosmetic issue. A panel that pops loose, or shows hairline cracks along its nail hem, usually means the wall behind it has been taking water for years."
+      ]
+    },
+    {
+      "heading": "Getting the second layer right",
+      "paragraphs": [
+        "A thicker panel with a rolled nail hem holds a straighter line and shrugs off more knocks. Each one is fastened into studs or solid sheathing at the center of the slot, with the head left a touch proud so the panel can glide. Panel ends stop short inside J-channel and corner posts, with a wider gap on a cold morning, when the vinyl is already at its shortest.",
+        "Behind the panels sits the real waterproofing. Windows on a 1990s house often have no flashing tape at all; with the old vinyl down, each opening can be taped in shingle order before new J-channel goes around it, and a kick-out added wherever a roof edge dies into a sidewall. A starter strip at the base sets the first course level, and every course after locks to the one under it."
+      ]
+    },
+    {
+      "heading": "Cold nights and tree cover",
+      "paragraphs": [
+        "NOAA's 1991-2020 normals put Douglas anywhere from 108 to 150 frost nights in a given year. Cold vinyl turns stiff and can crack under snips or a missed hammer blow, so careful crews do most of their cutting in the warmer hours. Walls shaded by trees stay damp and grow mildew on any cladding; vinyl rinses clean with a soft brush and mild detergent, which is part of its appeal on a wooded lot.",
+        "Dark colors absorb more heat, but under a heavy canopy that matters less than on an open south wall. If one face of the house gets full sun, confirm that the color you like is sold for that exposure."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can new vinyl go right over the old vinyl to skip the tear-off?",
+      "a": "It is rarely a good idea. A second layer hides the wet sheathing and untaped windows that caused the first failure, and the extra depth throws off every channel and window trim. Removing the old panels costs some labor and lets the wall be inspected and repaired."
+    },
+    {
+      "q": "Will vinyl survive a falling branch or a snowblower?",
+      "a": "Thicker panels dent less, and ASTM D3679 includes an impact test. Vinyl is most fragile when cold, so a limb dropping in January is likelier to crack it than the same hit in June. A damaged panel can be unlocked with a zip tool and swapped, which is easier if you keep a few spares from the original order."
+    },
+    {
+      "q": "How does plain vinyl compare with insulated siding on a Douglas house?",
+      "a": "Standard vinyl adds almost no insulation. If heating cost is the reason for the project, read about [insulated siding in Douglas](/massachusetts/douglas/insulated-siding), the [vinyl siding service page](/services/vinyl-siding) for the material itself, and the [Douglas town page](/massachusetts/douglas) for how homes in town are heated."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); NOAA RCC-ACIS 1991-2020; ASTM D3679",
+  "derived": {}
+}

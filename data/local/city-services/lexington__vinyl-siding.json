@@ -1,0 +1,43 @@
+{
+  "meta": "Vinyl siding in Lexington, MA: long ranch walls through 131 freezing nights, removing old aluminum and fanfold foam, and trim around gas and electric meters.",
+  "answer": "Lexington averages 131 nights a year below freezing and 27 days when the thermometer never gets above it. Vinyl copes with that when each panel is free to slide on its nails, and the longer the wall, the more it moves, which matters on the long, low ranches and split-levels built across town in the 1950s through the 1970s.",
+  "sections": [
+    {
+      "heading": "Long walls, more movement",
+      "paragraphs": [
+        "A vinyl panel's movement is proportional to its length, so a run along a ranch facade moves more in total than the short walls of a Cape. Installers handle that with overlaps instead of one rigid piece: panels lapped at staggered points, each overlap set the same way, every nail centered in its slot and left slightly proud so the panel can glide. Driven tight, a long wall bows outward on the first warm March afternoon after a freeze.",
+        "Lexington's frost count also swings by year, from about 107 nights in a mild winter to about 150 in a hard one. Gaps at corner posts and channels are set for the temperature on installation day, following the carton instructions."
+      ]
+    },
+    {
+      "heading": "Taking off the first re-side",
+      "paragraphs": [
+        "Houses from the 1960s and 1970s make up 21% of Lexington's homes, and many were re-sided once already with aluminum or early vinyl. That first re-side often went over thin fanfold foam board and the original wood, with little flashing at the windows. A full tear-off removes all of it so the sheathing can be checked and a proper wrap and window flashing installed.",
+        "Aluminum dents and chalks; old vinyl turns brittle and loses its color on the sunny walls first. Neither is worth trying to blend new panels into."
+      ]
+    },
+    {
+      "heading": "Meters, fixtures and the trim around them",
+      "paragraphs": [
+        "Most Lexington homes have at least one utility meter on an exterior wall: an Eversource electric meter and, on the 48% heated by gas, a National Grid gas meter. Vinyl needs a mounting block or trim ring around each so the panels finish neatly and can still move. Meters and their piping belong to the utilities, so if one has to be moved or loosened, that is arranged with them, not done by the siding crew.",
+        "Hose bibs, lights, dryer vents and outlets each get a mounting block too, sized to the panel profile. Our [vinyl siding service page](/services/vinyl-siding) covers panel grades and ASTM D3679, and the [Lexington page](/massachusetts/lexington) has more on local homes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why is there thin foam board behind the vinyl on our 1970s house?",
+      "a": "Fanfold foam was a common underlayment for vinyl and aluminum in that period. It adds little insulation and no drainage, so it normally comes off during a full replacement."
+    },
+    {
+      "q": "Can vinyl be installed around a gas meter without moving it?",
+      "a": "Usually yes, with a trim block cut around the piping. If the meter or its bracket must be moved, the gas utility has to be involved first."
+    },
+    {
+      "q": "Does vinyl crack in Lexington winters?",
+      "a": "Cold vinyl is more brittle and can crack from a hard hit. Thicker panels and careful handling during winter installs reduce that risk."
+    }
+  ],
+  "sources": "NOAA RCC-ACIS 1991-2020; Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; ASTM D3679",
+  "derived": {"21": "14% built in the 1960s + 7% built in the 1970s"}
+}

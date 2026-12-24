@@ -1,0 +1,49 @@
+{
+  "meta": "Cedar shake siding in Bedford, MA: matching shingles on houses dated as far back as 1638, district review, and drying details for 48 inches of yearly rain.",
+  "answer": "Bedford has 41 inventoried buildings dated before 1800 and two local historic districts, so cedar work here is often repair or matching on old walls rather than a first install. Matching starts with the existing shingle: its grade, thickness, exposure and weathered color. The town's 48 inches of yearly precipitation then decides how the new courses are allowed to dry.",
+  "sections": [
+    {
+      "heading": "Old houses, inventoried walls",
+      "paragraphs": [
+        "The Massachusetts Historical Commission inventory lists 686 Bedford buildings, the oldest dated 1638, and 235 from the nineteenth century. On houses of that age it is common to find shingles on side and rear walls even where the front is clapboard. Before a single bundle is ordered, the existing wall deserves a close look: are the shingles sawn or split, what exposure shows to the weather, and is the butt line straight or staggered? A new section that changes any of those reads as a patch from the sidewalk.",
+        "Properties inside the Bedford Historic District or the Old Burying Ground district may need a certificate from the local commission before exterior materials change. Ask the town early, since the review schedule can set the start date."
+      ]
+    },
+    {
+      "heading": "Rain, shade and the back of the shingle",
+      "paragraphs": [
+        "Forty-eight inches of precipitation a year means shingles stay wet for long stretches, especially on north walls and under old trees. Cedar resists decay, but a shingle pinned tight against sheathing cannot dry from behind, and that wet backside is what cups and splits the wood. The usual remedy is a drainage mat or thin vertical strapping over the house wrap, giving each course an air space. On an antique house the old board sheathing is also checked for soft spots before anything new is fastened to it.",
+        "Fasteners matter for the same reason. Stainless steel nails do not react with the natural acids in cedar, so they leave no dark streaks bleeding down the face, and they hold for as long as the shingle does."
+      ]
+    },
+    {
+      "heading": "Getting new cedar to sit beside old",
+      "paragraphs": [
+        "Fresh Western Red Cedar is honey-colored. Weathered cedar beside it is gray or brown. Owners repairing a section have three paths: let the new shingles weather and accept a few seasons of contrast, apply a bleaching oil that speeds the graying, or stain the whole elevation so old and new match. Each choice also sets future upkeep. How fast bare cedar grays depends on sun, shade and exposure, so a test board on the repaired wall shows what to expect before the whole section goes up.",
+        "When a wall is too far gone to patch, replacing the full elevation with shingles of the same grade and exposure gives the cleanest result."
+      ]
+    },
+    {
+      "heading": "Where to read more",
+      "paragraphs": [
+        "Our [cedar shake page](/services/cedar-shake-siding) explains hand-split shakes versus sawn shingles. The [Bedford overview](/massachusetts/bedford) lists the town's districts and housing ages, and our [cedar dormer re-side in Warren, RI](/projects/cedar-shake-siding-warren-ri) shows shingles carried around a dormer."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our house is in the Bedford Historic District. Can we replace cedar with cedar?",
+      "a": "Like-for-like replacement is the easiest case, but rules vary by district and project. Contact the local historic district commission before ordering material, and bring photos of the existing wall."
+    },
+    {
+      "q": "Should new shingles on an old Bedford wall be stained right away?",
+      "a": "Only if you want them to match immediately. Leaving them bare lets them gray naturally over a few seasons. A bleaching oil sits in between and speeds the process without hiding the grain."
+    },
+    {
+      "q": "Why do our older cedar shingles curl on the north side?",
+      "a": "Shade and moisture keep that face wet, and shingles fastened tight to sheathing dry only from the front. New courses on that wall benefit most from a drainage gap behind them."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; NOAA 1991-2020 (PRISM); Bedford local historic districts",
+  "derived": {}
+}

@@ -1,0 +1,50 @@
+{
+  "meta": "Insulated vinyl siding in Medway, MA: what a foam-backed panel does for the town's oil and gas heated homes, deeper window trim and the stretch code.",
+  "answer": "In Medway, 1,777 occupied homes heat with fuel oil and 2,283 with Eversource gas, and insulated vinyl is often chosen by owners trying to stop drafts in houses built before modern wall insulation. The foam backer on each panel adds a thin continuous layer over the studs, but it also thickens the wall, so every window and door needs new trim depth.",
+  "sections": [
+    {
+      "heading": "Covering the studs, not filling the cavity",
+      "paragraphs": [
+        "Wood studs pass heat faster than the insulation between them, so a wall loses part of its heat through the framing lines. A panel with fused foam backing, made to ASTM D7793, lays insulation across those lines. It does nothing for an empty cavity, and many Medway houses from before 1960 were built with none, so check what is in the walls before counting on the siding alone.",
+        "The open wall during a tear-off is the moment to fix that. Dense-pack cellulose can be blown through holes in the sheathing before the wrap goes on, and gaps at sills and band joists can be sealed from outside."
+      ]
+    },
+    {
+      "heading": "Window and door boxes",
+      "paragraphs": [
+        "Foam-backed panels stand farther from the sheathing than standard vinyl. Trim that sat flush ends up recessed, and ordinary J-channel no longer has enough depth to receive the panel. The usual fix is a built-out box or wider casing around each opening, wrapped in coil stock or PVC, flashed at the head and taped into the new house wrap. An estimate should count every opening, because those boxes take real labor.",
+        "The same added depth reaches everything mounted on the wall: dryer vents, hose bibs, outlets, light fixtures and the electric meter. Each needs a mounting block sized to the new surface. Anything involving the meter base is coordinated with Eversource rather than moved by the siding crew."
+      ]
+    },
+    {
+      "heading": "Stretch code and energy programs",
+      "paragraphs": [
+        "Medway adopted the Massachusetts stretch energy code in July 2011. It mainly governs new construction and additions. A re-side of an existing house is an alteration, and the building department can tell you what, if anything, applies to your scope.",
+        "Eversource customers can ask Mass Save whether an energy assessment should come before the siding contract, since wall insulation incentives are usually tied to one."
+      ]
+    },
+    {
+      "heading": "Water still runs behind foam",
+      "paragraphs": [
+        "Foam-backed vinyl lets water past its laps and channels like any vinyl. The house wrap and flashing underneath must be continuous, and panels are hung with the same loose nailing and end gaps as plain vinyl, since the foam does not stop the plastic from moving.",
+        "The [insulated siding service page](/services/insulated-siding) explains the product, and the [Medway page](/massachusetts/medway) lists the town's heating and housing figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Medway house heats with oil. Is insulated siding enough by itself?",
+      "a": "It helps, mainly by covering the framing. Pairing it with cavity insulation and air sealing while the wall is open usually does more than the siding alone."
+    },
+    {
+      "q": "Why does insulated siding need new window trim?",
+      "a": "The foam makes the wall thicker. Trim that was flush becomes recessed, so openings get built-out boxes or wider casings, flashed into the new wrap."
+    },
+    {
+      "q": "Does the stretch code require insulation when we re-side?",
+      "a": "Ask the Medway building department. Re-siding an existing house counts as an alteration, and requirements depend on the scope of the work."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25040); Mass. DOER stretch code list; MassGIS utility layers; ASTM D7793",
+  "derived": {}
+}

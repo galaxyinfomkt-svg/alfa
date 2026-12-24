@@ -1,0 +1,43 @@
+{
+  "meta": "Siding replacement in Douglas, MA: what a tear-off finds on the town's 1980s and 1990s houses and on its pre-1940 farmhouses, and how to price it.",
+  "answer": "Census figures put the median Douglas home at 1986, and 58% of the town's housing dates from the 1980s or later, so most siding replacements here peel back a first-generation exterior over plywood or strand-board sheathing. The other large group, the 22% of homes built before 1940, hides a very different wall, and a written estimate should treat those two kinds of tear-off as separate jobs.",
+  "sections": [
+    {
+      "heading": "Peeling back a 1980s or 1990s exterior",
+      "paragraphs": [
+        "A house framed around 1986 was usually sheathed in plywood or oriented strand board, and its siding went on over felt paper, an early housewrap or nothing at all. Windows from that period were often nailed through their flanges with no tape, and the paper was rarely tucked over the flange the way water needs. After three decades the damage gathers in the same few places: below the lower corners of windows, where a deck ledger is bolted to the wall, and where a roof edge pours water against a sidewall that never got a kick-out flashing.",
+        "Strand board that has stayed wet swells at its edges and turns soft under a screwdriver; plywood separates into its layers. Neither can stay on the wall. Nobody can count the bad sheets until the old cladding is off, so the fair way to price them is a unit cost per sheet written into the estimate before work starts."
+      ]
+    },
+    {
+      "heading": "Before 1940: board sheathing and old paint",
+      "paragraphs": [
+        "Roughly one home in five in Douglas predates 1940, many of them farmhouses. Those walls are usually covered in wide boards laid horizontally or on the diagonal, sometimes with the original wood clapboard still in place under later siding. Boards shrink and open gaps, so the new barrier has to bridge them, and walls that have settled for a century rarely stand plumb. Shimming or furring the low spots keeps long courses from showing every dip.",
+        "Any house built before 1978 is presumed to carry lead paint, and the EPA renovation rule requires lead-safe methods when painted trim and boards are disturbed: plastic sheeting on the ground, dust kept on site, debris bagged at the end of each day. Ask anyone bidding the job for their firm's RRP certification."
+      ]
+    },
+    {
+      "heading": "Same order on every bare wall",
+      "paragraphs": [
+        "Whatever the decade, the rebuild follows one sequence once the wall is open: repair framing and sheathing, lay a continuous weather-resistant barrier lapped from the bottom up, tape and flash each window and door in shingle order, then add kick-outs wherever a roof edge ends against a wall. Trim that was nailed over the old siding usually comes off, so corners and casings are rebuilt to suit the thickness of the new material.",
+        "The material then follows the house. Long, plain walls on a 1990s Colonial read well in vinyl or fiber cement. An older farmhouse with deep trim usually looks right in [clapboard profiles](/massachusetts/douglas/clapboard-siding) laid at a reveal close to the original. The [siding replacement service page](/services/siding) walks through the full tear-off sequence."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How can I tell whether my Douglas house will need new sheathing?",
+      "a": "Usually you cannot tell from the street. Siding that flexes when you press it below a window, stains on the drywall at the same spot inside, or paint blistering on the inside face of an outside wall are hints. Pricing sheathing as a unit cost keeps the final bill tied to what the tear-off actually uncovers."
+    },
+    {
+      "q": "Should the windows be replaced at the same time as the siding?",
+      "a": "If they are original to a 1980s or 1990s house, price them together. With the cladding off, a new window can be flashed straight into the barrier, the cleanest detail there is; doing them later means cutting back new siding around each opening. The [full re-side with new windows](/projects/siding-window-installation-massachusetts) shows the combined job."
+    },
+    {
+      "q": "What happens if rot has reached the framing, not just the sheathing?",
+      "a": "Sill plates and the feet of studs near grade take the worst of it, especially where soil or mulch was built up against an older house. Rotted framing is cut out and replaced or sistered before any barrier goes on, and the estimate should say how that repair is charged. The [Douglas town page](/massachusetts/douglas) describes the town's housing by era."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); EPA RRP rule",
+  "derived": {"58": "1980s 14 + 1990s 19 + 2000s 14 + 2010s 7 + 2020s 4"}
+}

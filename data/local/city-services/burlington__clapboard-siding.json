@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Burlington, MA: Greek Revival and Italianate profiles, postwar Colonials, choosing a lap material and laying out the courses.",
+  "answer": "Greek Revival is the style recorded most often in Burlington's historic inventory, ahead of Colonial Revival, Italianate and Federal. Those older houses set the clapboard vocabulary for the town, and its postwar Colonials borrowed it. Replacing clapboard on either kind of house is mostly about the reveal, the corner boards and how the courses meet the windows.",
+  "sections": [
+    {
+      "heading": "Greek Revival and Italianate walls",
+      "paragraphs": [
+        "MACRIS records 21 Greek Revival buildings in Burlington, 13 Colonial Revival, 6 Italianate and 6 Federal. A Greek Revival farmhouse usually has broad corner boards, a frieze under the eaves and clapboard with a narrow, regular exposure. Italianate houses add bracketed cornices and taller windows with heavier heads. When the siding is replaced, those trim pieces either stay or are copied, and the clapboard is laid to meet them without slivers.",
+        "Measure the original exposure where the boards have been sheltered, often under a porch roof, and use that number for the new layout."
+      ]
+    },
+    {
+      "heading": "Postwar Colonials and the lap profile",
+      "paragraphs": [
+        "Burlington's Colonials from the 1960s through the 1980s carry lap siding too, sometimes still the original wood, often vinyl that covered it. Owners upgrading those homes often move to fiber cement under ASTM C1186 or engineered wood, which give a deeper shadow line than vinyl. Vinyl meeting ASTM D3679 remains the low-upkeep option.",
+        "The layout process is the same for any material: a story pole for each wall, course lines adjusted to land at window heads and sills, butt joints staggered and backed with flashing, and outside corners trimmed with boards rather than metal caps."
+      ]
+    },
+    {
+      "heading": "Rain and the bottom edge",
+      "paragraphs": [
+        "Burlington's 48 inches of yearly precipitation make the lowest courses and the joints at trim the places to watch. Each board laps the one below it and must leave a small gap above any roof or deck. Painted wood or engineered wood needs every cut end sealed. A kick-out flashing at the base of each roof-to-wall line keeps runoff off the boards."
+      ]
+    },
+    {
+      "heading": "No district review, so the owner decides",
+      "paragraphs": [
+        "The state inventory lists no local historic districts in Burlington. Material choice usually rests with the owner, subject to the building permit and lead-safe work on homes built before 1978. For a Greek Revival, copying the original profile in wood or a close fiber cement match keeps the house reading as what it is.",
+        "See the [clapboard page](/services/clapboard-siding) for profile and material comparisons and the [Burlington overview](/massachusetts/burlington) for housing ages."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What exposure should new clapboard have on our Burlington Greek Revival?",
+      "a": "Match the original. Find a sheltered section of old clapboard, measure the exposure, and lay out the new boards from it, adjusting slightly at windows."
+    },
+    {
+      "q": "Can fiber cement look right on a Burlington Colonial from the 1960s?",
+      "a": "Yes. A smooth fiber cement lap with a matching reveal and wood-like corner boards reads very close to painted wood from the street."
+    },
+    {
+      "q": "Do we need approval to change clapboard material in Burlington?",
+      "a": "A building permit is needed for a re-side. The state inventory shows no local historic districts in town, but check with the building department about any property-specific rules."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; NOAA 1991-2020; ASTM C1186, D3679",
+  "derived": {}
+}

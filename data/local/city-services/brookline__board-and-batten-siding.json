@@ -1,0 +1,43 @@
+{
+  "meta": "Board and batten siding in Brookline, MA: carriage houses, garages and rear additions in a town where only 13% of homes date from 1980 or later.",
+  "answer": "Only about 13% of Brookline's homes were built from the 1980s on, so board and batten rarely covers a whole house here. It shows up on carriage houses, detached garages, sheds and rear additions, where a vertical wall sets the newer or service building apart from the clapboard and shingle of the main house.",
+  "sections": [
+    {
+      "heading": "Outbuildings first",
+      "paragraphs": [
+        "Census decades give Brookline 5% of its homes from the 1980s, 1% from the 1990s, 4% from the 2000s and 3% from the 2010s. The rest of the housing is older, and its outbuildings are where vertical siding has a long history. Board and batten was a standard finish for barns, stables and carriage houses, and the town's local historic districts include one centered on the Dr. Charles E. Wild house and its carriage barn.",
+        "A garage or carriage house in poor shape is often the first building an owner re-sides. On those, the framing can be irregular, with studs at uneven spacing or none at all where sliding doors once hung. Building out a flat, nailable base is most of the job."
+      ]
+    },
+    {
+      "heading": "Blocking, furring and a drained back side",
+      "paragraphs": [
+        "Vertical boards and panels need fastening points across the studs. On an old outbuilding, horizontal furring strips over new sheathing give a straight plane and a drainage gap at once, which matters on a building that is unheated and dries slowly. On a new addition, blocking between studs can be planned into the framing.",
+        "True wood boards should be nailed so each one can swell and shrink, with the batten fastened through the gap between boards rather than pinning both edges. Fiber cement or LP SmartSide panels with matching battens skip that movement problem but need sealed edges and their makers' clearances."
+      ]
+    },
+    {
+      "heading": "Head flashing and floor breaks",
+      "paragraphs": [
+        "Water runs straight down vertical seams. At each window and door head, and wherever the wall changes plane or material, a Z-flashing or drip cap sends that water out. On a carriage house with a hayloft door or a second-floor opening, every one of those openings needs that detail.",
+        "In a local historic district, a change of siding on an outbuilding visible from the street can still need Preservation Commission review. The [Brookline page](/massachusetts/brookline) lists the districts, the [board and batten service page](/services/board-and-batten-siding) covers profiles and spacing, and the [new construction board and batten project](/projects/board-batten-siding-new-construction-ma) shows a finished wall."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Brookline carriage house has no sheathing, only boards nailed to the frame. Can it get board and batten?",
+      "a": "Yes, but the old boards are usually removed or covered with new sheathing and a weather barrier first. Without that layer the new siding has nothing flat to fasten to and no backup against wind-driven rain."
+    },
+    {
+      "q": "Should a rear addition match the main house or contrast with it?",
+      "a": "Both work. Board and batten on an addition makes it read as a later piece, which some owners and reviewers prefer on an older house. Matching lap hides the addition. Decide before the framing is done so blocking goes where it is needed."
+    },
+    {
+      "q": "What batten spacing looks right on a garage?",
+      "a": "Wider spacing reads traditional on barns and carriage houses. Tape a few spacings on the wall and look from the street before ordering."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); MACRIS local historic district list",
+  "derived": {"13": "5% 1980s + 1% 1990s + 4% 2000s + 3% 2010s"}
+}

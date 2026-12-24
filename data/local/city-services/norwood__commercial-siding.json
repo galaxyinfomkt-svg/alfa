@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial siding in Norwood, MA: apartment buildings with 3,710 homes, three- and four-unit houses, phased re-cladding, permits and lead rules for rentals.",
+  "answer": "Norwood has 3,710 homes in buildings of five or more units and 1,461 more in three- and four-unit buildings, and 46% of its households rent. Re-cladding a building like that is a permitted project under the state building code, phased one elevation at a time so residents keep living there and shops keep their doors open.",
+  "sections": [
+    {
+      "heading": "Planning around people who live there",
+      "paragraphs": [
+        "Large apartment buildings in Norwood are occupied every day of the work. Before anything comes off, the owner or property manager sends written notice of the schedule by elevation, explains which windows and balconies will be off limits, and sets parking for the dumpster and equipment. Clear notices cut down on complaints far more than any amount of speed.",
+        "For mixed buildings with stores below apartments, entries stay open under covered walkways and signs point customers around the staging."
+      ]
+    },
+    {
+      "heading": "Three- and four-unit houses",
+      "paragraphs": [
+        "Norwood's three- and four-unit buildings sit between a house and an apartment block. They often stand close to the lot line, carry stacked porches and need staging up three stories. Each porch ceiling, floor band and roof edge is a place where old water damage hides, so the proposal should allow for repairs found during tear-off rather than guessing.",
+        "Fiber cement is a frequent choice on these buildings because it does not burn and holds paint well on tall walls; commercial-grade vinyl is the lighter option where the code allows it."
+      ]
+    },
+    {
+      "heading": "Lead rules for rental buildings",
+      "paragraphs": [
+        "Most of Norwood's multi-unit stock was built before 1978. Renovation that disturbs paint on those buildings must follow federal lead-safe rules, and on rentals the owner also has to give tenants the required lead information before work starts. Ground containment, wet methods and a cleaning check at the end of each phase are part of the job."
+      ]
+    },
+    {
+      "heading": "Permit, inspection and the elevation sequence",
+      "paragraphs": [
+        "The permit names the cladding, weather barrier and trim, and the building department may ask about fire separation where walls are close to a lot line. Electrical service drops run through the Norwood Municipal Light Department, so any work near the service entrance is coordinated with them. Each elevation is stripped, repaired, wrapped, flashed and clad before the next begins, so the building is never open on more than one side.",
+        "Our [commercial siding page](/services/commercial-siding) explains the process, the [Norwood town page](/massachusetts/norwood) covers local housing, and the [commercial siding project](/projects/commercial-siding-massachusetts) shows a finished building."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do we budget a re-side on a Norwood apartment building with unknown damage?",
+      "a": "Ask for the written estimate to list the cladding as a fixed scope and repairs as unit prices, such as per sheet of sheathing or per linear foot of sill. That keeps surprises measurable."
+    },
+    {
+      "q": "Do tenants need to move out during a commercial re-side?",
+      "a": "Normally no. Work moves one wall at a time, and residents only lose use of balconies or windows on the side being worked that day or week."
+    },
+    {
+      "q": "Who coordinates the electric service on our building during siding work?",
+      "a": "The Norwood Municipal Light Department handles service drops and meters. The contractor should contact them before work near the service entrance begins."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR; EPA RRP; MassGIS utilities",
+  "derived": {"46": "100% - 54% owner-occupied (ACS B25003)"}
+}

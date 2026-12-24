@@ -1,0 +1,50 @@
+{
+  "meta": "Clapboard siding in Bedford, MA: reveals and trim for the town's Colonial Revival, Greek Revival, Victorian and Federal houses, and districts to check first.",
+  "answer": "In Bedford the state inventory holds 174 Colonial Revival entries, more than any other style, ahead of Greek Revival, Victorian Eclectic and Federal. Every one of these calls for its own reveal, corner detail and trim thickness. Replacing clapboard here goes well when the new boards copy those proportions in whichever material the owner picks.",
+  "sections": [
+    {
+      "heading": "Four styles, four ways to lap a board",
+      "paragraphs": [
+        "MACRIS lists 174 Colonial Revival buildings in Bedford, 53 Greek Revival, 52 Victorian Eclectic and 33 Federal. On a Colonial Revival house the reveal is typically modest and even, with corner boards and simple window casing. Greek Revival walls often carry broad pilasters at the corners and a tall frieze below the eave, and the uppermost course must tuck neatly under it. Victorian Eclectic houses may mix clapboard with shingles or decorative bands on upper floors. Federal houses tend toward narrow exposures and delicate trim.",
+        "Copying the reveal matters more than copying the wood. Measure the exposure on a sheltered wall where the original boards survive, then lay out the new courses from that number."
+      ]
+    },
+    {
+      "heading": "Story poles and window lines",
+      "paragraphs": [
+        "Good clapboard looks continuous because the courses line up with the tops and bottoms of windows. A layout stick is marked for each elevation and the exposure nudged a fraction so whole courses land at each window head and sill. Skip that and thin strips of board show up over openings, which the eye picks out at once.",
+        "Each butt joint sits on a stud or gets a flashing strip behind it, and joints in neighboring courses are offset from one another."
+      ]
+    },
+    {
+      "heading": "Picking the material for a Bedford clapboard wall",
+      "paragraphs": [
+        "Clapboard can be cedar, fiber cement, engineered wood or vinyl. Fiber cement meeting ASTM C1186 holds paint well and resists rot. Engineered wood is lighter and cuts like lumber. Vinyl under ASTM D3679 costs less to maintain but its profile is thinner at the butt. Cedar is still the traditional choice on the oldest Bedford houses.",
+        "Bedford has seven National Register districts, among them Old Billerica Road and Two Brothers Rocks along Dudley Road. Local district rules are the ones that usually bind a private owner. If the house sits in one of those, the commission may weigh in on the material and the reveal."
+      ]
+    },
+    {
+      "heading": "Lead paint on the old boards",
+      "paragraphs": [
+        "Original clapboard on any house built before 1978 is presumed to carry lead paint, so removal follows the EPA's lead-safe practices. Ask how the crew will contain chips when pulling boards.",
+        "Our [clapboard siding page](/services/clapboard-siding) covers the profile in depth, and the [Bedford town page](/massachusetts/bedford) shows where these older houses are concentrated. For a Colonial that may also get new cedar on a rear wall, see [cedar shake siding in Bedford](/massachusetts/bedford/cedar-shake-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How wide should the exposure be on our Bedford Colonial Revival?",
+      "a": "Copy the existing exposure. Pull a board in a protected spot or measure a sheltered wall, then set the new layout from that exposure. Small adjustments at windows keep courses even."
+    },
+    {
+      "q": "Our Greek Revival has a wide frieze board. Does that change the siding layout?",
+      "a": "Yes. Layout starts under the frieze and works downward so the last course there looks intentional. The frieze and corner pilasters are usually kept or replicated in kind."
+    },
+    {
+      "q": "Can fiber cement clapboard go on a house in a Bedford historic district?",
+      "a": "Sometimes. It depends on the district and the commission's guidelines. Bring a sample and drawings showing the reveal and trim, and ask before you order."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; ASTM C1186, D3679; EPA RRP",
+  "derived": {"7": "count of National Register districts listed for Bedford"}
+}

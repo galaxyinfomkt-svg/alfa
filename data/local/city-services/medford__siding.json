@@ -1,0 +1,50 @@
+{
+  "meta": "Siding replacement in Medford, MA: what a tear-off uncovers on houses from around 1942, from board sheathing to cement shingles and lead paint.",
+  "answer": "The typical Medford home was built around 1942, and 64% of the city's housing went up before 1960. Replacing siding on a house that age is mostly about what sits underneath: wood board sheathing, old paper or no barrier at all, and often an earlier cladding that has to come off before anything new goes on.",
+  "sections": [
+    {
+      "heading": "One layer down on a house from the 1940s",
+      "paragraphs": [
+        "Houses framed in the first half of the twentieth century were sheathed with wood boards rather than plywood panels. The state's historic inventory dates 975 Medford buildings to that period and 876 more to the 1800s. Once the old cladding is stripped, those boards show gaps, split ends along old nail lines and patches where a window was moved. Most can stay, but loose or rotted ones should be refastened or replaced so the new courses have something solid to grip.",
+        "Behind the boards there is rarely anything that counts as a weather barrier today, perhaps a brittle building paper or a rosin sheet. A new continuous housewrap, lapped from the bottom up like shingles and taped at the seams, is what keeps wind-driven rain off that old wood once the new cladding is on."
+      ]
+    },
+    {
+      "heading": "Earlier re-sides and the rules that travel with them",
+      "paragraphs": [
+        "Plenty of Medford houses were re-sided in the middle of the last century. Gray or white cement shingles nailed over the original clapboard are common on homes of this age, and many contain asbestos. Removing asbestos-cement siding falls under MassDEP regulation 310 CMR 7.15, so the material should be identified before anyone prices the tear-off.",
+        "Under that layer, the first clapboard almost always carries old paint. With 76% of the city's housing built before 1980, plan for lead: the federal RRP rule calls for plastic on the ground, containment and a careful daily cleanup whenever painted surfaces are disturbed."
+      ]
+    },
+    {
+      "heading": "Balloon frames, sills and the bottom course",
+      "paragraphs": [
+        "Older Medford houses are often balloon framed, with studs running from sill to roof and stud bays open between floors. With the walls bare, it is the least expensive moment to have an insulation contractor dense-pack those bays and to check whether fire blocking is missing.",
+        "The lowest few feet of wall take the most water, so soft wood turns up at corners, under downspouts and beside steps. A written estimate should say how damaged sheathing and sill sections are priced, by the sheet or by the linear foot, so a surprise at the bottom of the wall does not become a dispute."
+      ]
+    },
+    {
+      "heading": "Picking the new wall once the old one is known",
+      "paragraphs": [
+        "With the substrate repaired, the material decision gets simpler. A lapped [clapboard profile](/massachusetts/medford/clapboard-siding) in fiber cement or cedar suits the Revival-era houses that fill the city's inventory, and vinyl meeting ASTM D3679 is a practical choice on a rental where repainting would be a recurring cost. The [siding replacement page](/services/siding) compares the materials, and the [Medford page](/massachusetts/medford) covers the local housing mix.",
+        "Alfa Construction works from 34 Pearl Street in Bellingham, about 30 miles away, and the estimate is free, in writing and broken out item by item."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How can we tell whether the gray shingles on our Medford house contain asbestos?",
+      "a": "Only a lab test of a sample settles it. Cement shingles from the middle of the last century often do contain it, so leave them intact until tested and make sure the removal plan follows MassDEP's asbestos rules."
+    },
+    {
+      "q": "We found the original clapboard under our aluminum. Is it worth keeping?",
+      "a": "Sometimes, if the boards are sound and the house sits in a historic district where original fabric matters. On most Medford re-sides, though, the old clapboard comes off so the sheathing can be inspected, wrapped and flashed before the new siding goes up."
+    },
+    {
+      "q": "Is a tear-off a good time to add insulation to our older walls?",
+      "a": "Yes. Open walls give an insulation contractor direct access to empty stud bays, which costs far less than drilling through plaster from inside. Have the insulation installed before the new housewrap closes the wall."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MACRIS via MassGIS; MassDEP 310 CMR 7.15; EPA RRP",
+  "derived": {}
+}

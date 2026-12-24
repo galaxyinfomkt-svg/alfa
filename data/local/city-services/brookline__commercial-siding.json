@@ -1,0 +1,45 @@
+{
+  "meta": "Commercial siding in Brookline, MA: re-cladding apartment and condo buildings, where half of all homes sit in buildings of five or more units.",
+  "answer": "Brookline has 14,668 homes in buildings of five or more units, about half of the town's housing, and 53% of its households rent. Commercial siding work here is mostly on apartment and condominium buildings and the shops-with-flats blocks of districts like Brookline Village, where the work runs under a building permit with residents at home and, often, a board of trustees signing the contract.",
+  "sections": [
+    {
+      "heading": "Where the siding is on a mostly masonry building",
+      "paragraphs": [
+        "Many larger apartment buildings have brick street fronts. On those, the cladding work is often on rear elevations, light courts, bay windows, penthouses and the wood porch structures out back. Each of those meets masonry somewhere, and the joint needs counterflashing set into the mortar or a surface-mounted reglet, not caulk alone.",
+        "Wood-frame apartment and condo buildings of five or more units are clad top to bottom. For those, commercial-grade vinyl and fiber cement are the usual choices. Fiber cement is non-combustible, which matters near lot lines and on buildings where the code limits combustible cladding; vinyl is lighter and faster on large plain walls."
+      ]
+    },
+    {
+      "heading": "Trustees, managers and a written scope",
+      "paragraphs": [
+        "In a condominium, the trustees or the board approve the contract, and the property manager often runs the bidding. A written, item-by-item estimate lets them compare bids on equal terms: square footage by elevation, the weather barrier, flashing at each opening, trim, staging, permit, and a unit rate for sheathing or framing repair found after tear-off.",
+        "Residents need a calendar. List which elevation is worked on which weeks, which windows will be covered, when balconies or porches are off-limits and where staging blocks parking. Sending it before the first day saves the manager many phone calls."
+      ]
+    },
+    {
+      "heading": "Older paint and a historic street front",
+      "paragraphs": [
+        "With 86% of Brookline's housing built before 1980, lead paint is likely on trim and old siding, and work that disturbs it in occupied rental housing follows the EPA RRP rule, including the pre-work pamphlet to residents.",
+        "Buildings in the Beacon Street or Brookline Village Commercial National Register districts, or in a local district, may need Preservation Commission review before visible changes. The [commercial siding service page](/services/commercial-siding) covers phasing and materials, the [commercial siding project](/projects/commercial-siding-massachusetts) shows a finished building, and the [Brookline page](/massachusetts/brookline) lists the districts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Who signs the contract to re-side our Brookline condominium building?",
+      "a": "Usually the condominium trustees or board, as the master deed provides. Individual owners may have a vote on a large project or a special assessment, depending on the documents."
+    },
+    {
+      "q": "Do residents have to move out while the building is re-sided?",
+      "a": "Generally not. Work goes one elevation at a time, with windows protected and access kept open. Residents should expect noise during working hours and limited use of porches on the side being worked."
+    },
+    {
+      "q": "What should a building permit application for a re-side include?",
+      "a": "Expect the building department to ask for a description of the work, the product data and, for large buildings, drawings or details at openings and transitions. Ask each bidder who will file it and whose construction supervisor license it will carry."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003, B25034); National Register via MACRIS; 780 CMR; EPA RRP",
+  "derived": {
+    "53": "100% - 47% owner-occupied"
+  }
+}

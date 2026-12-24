@@ -1,0 +1,49 @@
+{
+  "meta": "Malden board and batten: vertical cladding for 2010s apartments and newer houses, with furring, Z-flashed floor lines and a planned batten grid.",
+  "answer": "Malden added 8% of its current homes in the 2010s alone, matching the busiest decade since the war, and the city's modern apartment complexes and newer houses are where board and batten most often appears. Those walls take vertical boards only after two things are settled: a nailing base laid crosswise to the studs, and flashing at each floor line.",
+  "sections": [
+    {
+      "heading": "Infill and apartment walls of the last decade",
+      "paragraphs": [
+        "Walls from that decade are generally framed in wood and skinned in OSB, often with a factory-faced sheathing or a housewrap already in place. Vertical panels need fastening points across the studs. Strips run sideways across the OSB give them, and also open a gap where water can drain, which helps a tall vertical wall shed whatever gets past the seams.",
+        "The furring adds depth at every opening. Windows on newer buildings are often set flush with the sheathing, so trim and sill details have to be designed to meet the furred face."
+      ]
+    },
+    {
+      "heading": "Floor lines and material changes",
+      "paragraphs": [
+        "On a multistory building, board and batten rarely runs from foundation to roof in one piece. Each joint between lengths, each floor band and each change to lap siding or panels calls for a bent metal Z or a drip cap that kicks water out past the lower boards. Skip it, and rain sliding along the vertical seams pools on the top edge of the next board.",
+        "The lower end of each board is a raw cut pointing at the ground; prime or seal it and hold it off balconies, roofing and soil by the gap the maker publishes."
+      ]
+    },
+    {
+      "heading": "Laying out the battens",
+      "paragraphs": [
+        "A batten grid reads as designed when it lands on window edges and outside corners. Before ordering, draw each elevation with the batten spacing marked and adjust it so no batten lands awkwardly beside a window casing. Narrow spacing reads busier and more traditional; wide spacing reads modern and clean.",
+        "See the vertical layout on a [new-construction board and batten job](/projects/board-batten-siding-new-construction-ma). Material choices in fiber cement, engineered wood and vinyl are compared on the [vertical siding overview](/services/board-and-batten-siding), and Malden's housing by decade is on the [city page](/massachusetts/malden)."
+      ]
+    },
+    {
+      "heading": "Mixing vertical and lap on older buildings",
+      "paragraphs": [
+        "Older Malden two-families sometimes get board and batten on a new rear addition or a dormer. Keeping lap siding on the original body and vertical siding on the new part makes the addition read as an addition, which many owners prefer."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is vertical siding harder to keep watertight than lap siding?",
+      "a": "It has more places where water can sit, mainly the horizontal breaks. With furring for drainage and flashing at every break, it performs as well as lap siding."
+    },
+    {
+      "q": "Can board and batten go on just the top floor of our Malden building?",
+      "a": "Yes. Many buildings use lap on the lower floors and vertical siding above. The transition needs a band board with a drip cap so the two systems do not feed water into each other."
+    },
+    {
+      "q": "On a tall wall, what are the battens made from?",
+      "a": "Match the battens to the boards so they expand and hold paint the same way. On tall walls, fiber cement and engineered wood battens stay straighter than vinyl."
+    }
+  ],
+  "sources": "ACS 2020-24 table B25034; panel maker's install guide",
+  "derived": {}
+}

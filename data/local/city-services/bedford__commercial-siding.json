@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial siding in Bedford, MA: re-cladding the 1,013 homes in buildings of 5+ units, smaller multi-family blocks, phasing, permits and lead rules.",
+  "answer": "Bedford counts 1,013 homes in buildings of five or more units, plus 269 in three- and four-family buildings and 226 in two-family houses. Re-siding one of those buildings runs under a building permit and is phased so residents and businesses keep working while each face is stripped and closed. The cladding is chosen for the building's height, access and upkeep budget rather than for a single owner's taste.",
+  "sections": [
+    {
+      "heading": "Bedford's multi-unit stock",
+      "paragraphs": [
+        "Census figures show about 31% of Bedford's housing is renter-occupied, and much of that is in apartment complexes and condominium communities. Larger buildings may also house offices, clinics or retail along the main roads, and the town's National Register districts include the Bedford Veterans Administration Hospital. Each of these has a manager or board who must approve the scope, schedule and staging long before a crew arrives.",
+        "Condominium associations often have a reserve study that names the siding as due. A written, itemized proposal broken down by building and elevation makes it easier to compare bids and fund the work in phases."
+      ]
+    },
+    {
+      "heading": "Phasing a building, one elevation at a time",
+      "paragraphs": [
+        "Opening an entire building at once leaves too much exposed wall in a storm. The usual plan strips, repairs, wraps, flashes and re-clads one elevation before moving to the next, so open areas are always small and closed by the end of a work period. Entrances get covered walkways or temporary routing, and residents receive notice of which side is active each week.",
+        "Bedford's 118 mph design wind and 50 psf ground snow load apply to the building as a whole. Staging, debris chutes and material stacked on scaffolding have to be secured for wind, and work plans account for snow clearing during winter phases."
+      ]
+    },
+    {
+      "heading": "Permits, code and lead",
+      "paragraphs": [
+        "Re-siding a commercial or multi-family building requires a permit under the state building code, 780 CMR. Depending on the occupancy and height, the code may limit combustible cladding; fiber cement meeting ASTM C1186 is non-combustible, which simplifies that review. Commercial-grade vinyl is common on low-rise residential buildings.",
+        "Rental buildings built before 1978 fall under the EPA lead-safe renovation rule, and owners have notification duties to tenants. Asbestos-cement shingles found on older buildings are handled under MassDEP rules before any new cladding goes up."
+      ]
+    },
+    {
+      "heading": "Where to start",
+      "paragraphs": [
+        "Our [commercial siding page](/services/commercial-siding) outlines how we plan larger buildings, and the [commercial re-clad project](/projects/commercial-siding-windows-massachusetts) shows a building with new siding and windows. For housing figures across the town, see the [Bedford page](/massachusetts/bedford)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Bedford condo board wants to re-side over two years. Can the work be split?",
+      "a": "Yes. Splitting by building or by elevation is common. The proposal should price each phase separately and state how the open edge between old and new siding will be protected between phases."
+    },
+    {
+      "q": "Do residents need to move out while their building is re-sided?",
+      "a": "Normally no. Work happens outside, one face at a time. Residents may need to clear balconies and keep windows closed on the active side, and they should get a schedule in advance."
+    },
+    {
+      "q": "Is fiber cement required on Bedford apartment buildings?",
+      "a": "Not always. The building code's combustibility limits depend on the building's height, construction type and use. The permit review will confirm which claddings are allowed for your building."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR 10th ed.; EPA RRP; MassDEP 310 CMR 7.15",
+  "derived": {"31": "100% - 69% owner-occupied"}
+}

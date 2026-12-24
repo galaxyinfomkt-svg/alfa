@@ -1,0 +1,50 @@
+{
+  "meta": "HardiePlank fiber cement in Medway, MA: nailing for a 120 mph design wind, heavy boards on pre-war walls, silica control and the bottom course.",
+  "answer": "Medway's state building code figures call for a 120 mph design wind speed, and a heavy, rigid fiber cement board has to be fastened to match. The second local factor is age: about one Medway home in five was built before 1940, and HardiePlank shows every wave in an old wall unless the framing is trued before the first course.",
+  "sections": [
+    {
+      "heading": "Fastening a heavy board for Medway's wind figure",
+      "paragraphs": [
+        "A HardiePlank board weighs far more than a vinyl panel and does not flex, so it depends entirely on its fasteners. James Hardie publishes nail type, spacing and penetration tables keyed to design wind speed and stud spacing, and at Medway's figure the crew should be working from those tables rather than from habit. Nails land in framing where the tables require it, set flush with the face and never overdriven.",
+        "Blind nailing through the upper edge of each course is the standard method. Gable walls on open lots may call for face nailing near board ends. Ask which method each wall of your house will get, and why."
+      ]
+    },
+    {
+      "heading": "Pre-war walls that are not straight",
+      "paragraphs": [
+        "Houses from before 1940 were framed with rough-sawn lumber and have settled for generations. Vinyl hides a bowed wall; a stiff cement board telegraphs it. A careful installer runs a string line along each wall, shims low spots with furring, planes high studs and squares up window trim that has racked over time.",
+        "Corner boards and casings on those houses are often thicker than modern trim. Matching that depth with fiber cement trim keeps the plank from standing proud of the casing, which is what makes a re-sided old house look patched."
+      ]
+    },
+    {
+      "heading": "Dust from cutting on close village lots",
+      "paragraphs": [
+        "Cutting fiber cement releases crystalline silica. Shears handle most straight cuts, and a saw fitted with dust collection handles the rest, outdoors and downwind. Around Medway's village, where the next house can be a few steps away, it is fair to ask where the cutting station will sit and which windows should stay shut.",
+        "Houses built before 1978 add the EPA lead-safe rule when old painted clapboard is removed, so the tear-off itself is contained before any new board is cut."
+      ]
+    },
+    {
+      "heading": "Snow, roof edges and the lowest course",
+      "paragraphs": [
+        "Medway's code tables also list a 40 psf ground snow load, and snow sliding off a roof piles against the lowest boards for weeks. James Hardie calls for clearance between the plank and the ground and between the plank and any roof surface, so cut edges never sit in meltwater. Primed boards get two coats of paint on site; pre-finished ColorPlus boards arrive coated, and every field cut is sealed either way.",
+        "Our [whole-home James Hardie installation in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma) shows the finished look, the [fiber cement service page](/services/hardie-plank-siding) covers joints and clearances, and the [Medway page](/massachusetts/medway) has the local housing figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is fiber cement worth its weight on a pre-war Medway house?",
+      "a": "Often, if the framing is sound. The plank suits painted clapboard houses and will not rot, but the wall should be inspected after tear-off, and soft sheathing replaced, before heavy boards go up."
+    },
+    {
+      "q": "Does Medway's design wind speed change how Hardie is nailed?",
+      "a": "It sets the fastener schedule. The manufacturer's tables give nail spacing by wind speed and stud spacing, and the installer should follow the row that matches your house."
+    },
+    {
+      "q": "Can we stay home while fiber cement is being cut?",
+      "a": "Yes. Keep windows closed on the side where cutting happens, and ask that most cuts be made with shears or a saw with dust collection."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); Census ACS 2020-24 (B25034); ASTM C1186; EPA RRP",
+  "derived": {}
+}

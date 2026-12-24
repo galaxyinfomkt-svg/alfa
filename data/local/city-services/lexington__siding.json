@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Lexington, MA: tearing off the layers on 1950s and 1960s houses, cement-asbestos shingles, lead paint and the sheathing underneath.",
+  "answer": "The median Lexington home was built in 1965, and 31% of the town's houses went up in the 1950s and 1960s alone. A siding replacement on one of them rarely removes a single layer: aluminum or vinyl from a later decade often covers the original wood, and some walls hide cement-asbestos shingles that must come off under state rules before anything new goes on.",
+  "sections": [
+    {
+      "heading": "Peeling back a mid-century wall",
+      "paragraphs": [
+        "Postwar builders in Lexington usually finished ranches and Capes in cedar shingles or wood clapboard over board or early plywood sheathing, with black building paper between. In the 1970s and 1980s many owners covered that wood with aluminum or the first vinyl, sometimes with thin fanfold foam behind it. Tearing down to the sheathing therefore means three passes: the newer cladding, the foam or furring, then the original boards and their nails.",
+        "Each layer tells you something. Water stains on the paper show which windows have leaked, insect galleries in the old shingles point to moisture near the sills, and sheathing boards that move when pushed need new nails into the studs before the wall is wrapped."
+      ]
+    },
+    {
+      "heading": "Asbestos shingles and painted wood",
+      "paragraphs": [
+        "Cement-asbestos shingles, the hard gray or white ones with a pressed texture, were common on houses from that era. Massachusetts regulates their removal under MassDEP 310 CMR 7.15, with notification and handling requirements that ordinary demolition does not have. If you suspect them, have a sample tested before the estimate is final.",
+        "Paint is the second issue. About 65% of Lexington homes were built before 1980, and on any house older than 1978 the EPA RRP rule requires lead-safe work wherever painted surfaces are cut or removed."
+      ]
+    },
+    {
+      "heading": "What goes back on",
+      "paragraphs": [
+        "With bare sheathing exposed, the wall is rebuilt from the inside of the cladding outward: repairs to rotted boards, a weather-resistive barrier lapped so every upper sheet sheds over the one below, flashing tape folded into each window and door opening, and trim and starter in place before the first course. If the cavities behind are empty, the open wall is the easiest moment to fill them.",
+        "Our [siding replacement page](/services/siding) walks through the material choices, and the [Lexington town page](/massachusetts/lexington) describes the housing that shapes them."
+      ]
+    },
+    {
+      "heading": "Questions to settle before you sign",
+      "paragraphs": [
+        "Alfa's office is in Bellingham, 29 miles away, so a site visit is the time to answer the hidden-condition questions. Ask the estimator to lift a panel at a low corner and under a window. Ask how many layers the price assumes, how asbestos would be handled if found, and how sheathing repair will be counted."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How can we tell whether our Lexington ranch has asbestos siding?",
+      "a": "Cement-asbestos shingles are brittle, heavy and often have a wavy or stippled face. The only certain answer is a lab test of a small sample, which should happen before work is scheduled."
+    },
+    {
+      "q": "Our 1960s house has aluminum over the original shingles. Is the old wood any use?",
+      "a": "Occasionally the shingles underneath are sound enough to restore, but most have dried, split or been nailed through many times. They do show the original exposure and trim, which helps when choosing new siding."
+    },
+    {
+      "q": "Should the estimate include sheathing repairs we cannot see yet?",
+      "a": "It should include a clear method for them, such as a unit basis per board or sheet, so any repair found after tear-off is priced in a way you agreed to in advance."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MassDEP 310 CMR 7.15; EPA RRP rule",
+  "derived": {"31": "17% built in the 1950s + 14% built in the 1960s"}
+}

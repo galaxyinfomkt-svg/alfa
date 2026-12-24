@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Medway, MA: setting the reveal, corner boards and window trim to suit the town's 1800s houses before the first board goes up.",
+  "answer": "Medway's historic inventory dates 318 buildings to the 1800s, and on those houses clapboard is part of the architecture rather than a covering. Doing it right means choosing a reveal that suits the facade, rebuilding wide corner boards and casings to their old depth, and lining courses up with sills and heads before nailing starts.",
+  "sections": [
+    {
+      "heading": "Reveal: the measurement that sets the look",
+      "paragraphs": [
+        "Nineteenth-century clapboard in Massachusetts was commonly laid with a narrow exposure, often around four inches, sometimes tighter near the base of the wall. Modern lap products default to a wider reveal. On a Greek Revival front, that wider line makes the house look newer and flatter, so the first decision is whether to order a narrower board or set a standard one at a smaller exposure.",
+        "Whatever the exposure, a story pole marked off the windows lets courses meet the sill and the head casing at the same point on every elevation. A board that ends a sliver above a window head is the sign of a wall laid out from the ground up without a plan."
+      ]
+    },
+    {
+      "heading": "Corner boards, friezes and brackets",
+      "paragraphs": [
+        "Greek Revival houses carry wide corner boards, sometimes shaped as pilasters, and a deep frieze under the eave. Italianate houses add brackets and heavier window hoods. Those pieces are trim, not siding, yet a clapboard job that strips and replaces them carelessly changes the house more than the siding does. Ask whether trim will be kept and repaired, copied in a rot-resistant material or replaced at a narrower width.",
+        "Where clapboard meets those boards, the joint needs back flashing or sealant so water running down the corner does not soak into board ends."
+      ]
+    },
+    {
+      "heading": "Which lap material suits an 1800s facade",
+      "paragraphs": [
+        "Cedar clapboard is the closest match and needs paint every few years. Fiber cement plank holds paint longer and will not rot, though its texture and thickness differ from old pine. Vinyl rarely sits well on these facades, because its profile and shallow trim read as modern. Inside the Medway Village and Rabbit Hill National Register districts, owners often weigh appearance heavily; check with the town before work whether any review applies to your property."
+      ]
+    },
+    {
+      "heading": "Paint, lead and the permit",
+      "paragraphs": [
+        "Any house built before 1978 should be treated as having lead paint until tested, and removing painted clapboard falls under the EPA lead-safe rule. A re-side also needs a building permit, pulled by a contractor registered with the state Home Improvement Contractor program; Alfa holds HIC #192348.",
+        "The [clapboard service page](/services/clapboard-siding) covers joint and flashing details, and the [Medway town page](/massachusetts/medway) has more on the village and its houses."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What reveal should we use on a Greek Revival house in Medway?",
+      "a": "Measure what remains on the house, often under later siding or on a sheltered wall. Matching that exposure is the safest choice; if nothing original survives, a narrow reveal suits the period."
+    },
+    {
+      "q": "Can the original corner boards stay when the clapboard is replaced?",
+      "a": "Often, if they are sound. They can be stripped, repaired and reflashed, with only the rotted sections spliced in new wood or a rot-resistant substitute."
+    },
+    {
+      "q": "Should clapboard courses line up with the windows?",
+      "a": "Yes. Courses that meet the sill and the head casing on the same line around every opening look deliberate. That alignment is planned with a story pole before installation."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; EPA RRP rule; 780 CMR; ASTM C1186",
+  "derived": {}
+}

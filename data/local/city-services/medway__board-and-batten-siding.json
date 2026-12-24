@@ -1,0 +1,50 @@
+{
+  "meta": "Board and batten siding in Medway, MA: accent gables on subdivision Colonials, newer homes and additions, and the flashing vertical walls need.",
+  "answer": "In Medway, board and batten usually appears in two places: gable ends and additions on the town's subdivision Colonials, and newer houses in planned developments, where about one home in ten dates from 2000 or later. Either way, a vertical wall drains straight down its seams, so blocking and flashing at every horizontal break decide how it ages.",
+  "sections": [
+    {
+      "heading": "Gables and additions on a lap-sided house",
+      "paragraphs": [
+        "The most common request is a mix: lap siding on the main walls and vertical board and batten on the gables, a garage face or a new family room. The transition line is the weak point. Where vertical boards sit above horizontal lap, a Z-flashing or a water table board has to throw water out past the lower course, or it runs behind the lap and into the sheathing.",
+        "Lay out battens from the gable peak down so one batten sits on the center line and the spacing ends evenly at both rakes. A batten cut to a sliver beside a rake board is the giveaway of a layout done on the fly."
+      ]
+    },
+    {
+      "heading": "Nailing vertical boards when studs run vertical too",
+      "paragraphs": [
+        "Studs run the same direction as the boards, so behind most of a vertical panel there is only sheathing to nail into. Horizontal furring strips or blocking at regular spacing give panels and battens solid fastening. Furring also leaves a gap behind the siding that lets water drain and the back of each board dry, a useful side benefit on walls that take wind-driven rain.",
+        "Close the bottom of that gap with insect screen or a vented starter so wasps and mice cannot move in."
+      ]
+    },
+    {
+      "heading": "Where a porch or addition roof meets the wall",
+      "paragraphs": [
+        "Medway's code tables list a 35 psf flat-roof snow load, and snow that settles on a porch or addition roof melts against the wall above it for weeks. Board and batten that runs down to that roof needs step flashing, a kick-out at the eave edge and a clearance gap between the panel bottoms and the shingles, so cut ends never wick meltwater.",
+        "Gable walls often hold an attic vent as well. Frame it with its own head flashing and let the battens stop on a trim block around it, so the vent louver sheds water onto a sloped surface instead of into a batten seam."
+      ]
+    },
+    {
+      "heading": "Materials and spacing on newer houses",
+      "paragraphs": [
+        "On newer Medway houses the usual choices are fiber cement panels with fiber cement battens, LP SmartSide engineered wood, or vinyl board and batten. Tighter batten spacing reads as traditional farmhouse; wider spacing reads more modern. Whatever the material, battens should land on blocking and every window head should get its own flashing.",
+        "Our [board and batten new construction project](/projects/board-batten-siding-new-construction-ma) shows a finished wall, the [board and batten service page](/services/board-and-batten-siding) explains the system, and the [Medway page](/massachusetts/medway) has local housing data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we put board and batten on just the gables of our Medway Colonial?",
+      "a": "Yes, it is a common mix. The line where vertical meets horizontal needs a water table or Z-flashing so water clears the lap siding below."
+    },
+    {
+      "q": "What holds vertical siding on if the studs run the same way?",
+      "a": "Horizontal furring or blocking fastened through the sheathing into the studs. It gives every board and batten solid backing and leaves a drainage gap behind them."
+    },
+    {
+      "q": "Does board and batten work where an addition roof meets the house?",
+      "a": "It does with step flashing, a kick-out and a gap above the shingles so panel ends stay out of melting snow."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed., Table 301.2(2)",
+  "derived": {"10": "2000s 5% + 2010s 4% + 2020s 1%"}
+}

@@ -1,0 +1,43 @@
+{
+  "meta": "Clapboard siding in Cambridge, MA: matching reveal, corner boards and trim to Colonial Revival, Greek Revival and Italianate houses in the state inventory.",
+  "answer": "Cambridge's clapboard walls tell you their age. The state inventory records 257 Colonial Revival, 152 Greek Revival and 99 Italianate buildings here, and each style used its own board exposure, corner treatment and trim depth. New clapboard looks right on these houses when the layout copies that original geometry.",
+  "sections": [
+    {
+      "heading": "Three styles, three ways of laying boards",
+      "paragraphs": [
+        "Greek Revival houses from the first half of the 1800s tend to have narrow, closely spaced clapboards, wide flat corner boards that read as pilasters, and a deep frieze under the eaves. Italianate buildings carry similar boards but heavier window hoods and bracketed cornices, so the siding has to die cleanly into more trim. Colonial Revival houses from around 1900 onward often use a slightly wider exposure and thinner corner boards.",
+        "Before tear-off, measure the existing reveal on each floor and photograph corners, window casings and the water table at the base. Those numbers belong on the drawing or estimate, because a modern default exposure on an early 1800s front changes the whole face of the building."
+      ]
+    },
+    {
+      "heading": "Material, review and the street face",
+      "paragraphs": [
+        "Cambridge has local historic districts, landmarks and neighborhood conservation districts, and changes visible from the street may need review. Wood clapboard keeps the original texture; smooth fiber cement under ASTM C1186 or engineered wood can hold a similar reveal; vinyl under ASTM D3679 is the hardest sell on a protected facade. Ask the city's historical commission which options it will consider for your address before choosing.",
+        "Many owners split the decision: wood or fiber cement on the street elevation, a lower-maintenance option on the rear walls that nobody reviews. That only works if the reveals line up at the corners."
+      ]
+    },
+    {
+      "heading": "Laying out the courses",
+      "paragraphs": [
+        "The skill in clapboard is the story pole: a strip marked with every course, adjusted so a board edge lands at the top of each window head and the bottom of each sill. Courses then run level around the building and meet the corners at the same height on both sides. On an old frame that has settled, the installer chooses between true level and following the house, and should explain that choice before starting.",
+        "Butt joints are staggered, never stacked on the same stud bay, and each one gets a flashing tab behind it. Window heads get a drip cap flashed into the wrap. Our [clapboard siding page](/services/clapboard-siding) shows the profile options, and the [Cambridge page](/massachusetts/cambridge) covers district review and lot lines."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Greek Revival house has very narrow clapboards. Can new boards match that?",
+      "a": "Yes. Wood clapboard can be milled or bought in narrower widths, and fiber cement and engineered wood can be lapped at a smaller exposure within the maker's limits. Check the minimum lap the product allows before promising an exact match."
+    },
+    {
+      "q": "Why do the courses on our old Cambridge house look uneven?",
+      "a": "Settled framing, past patch repairs with boards of a different width, or a re-side that ignored window lines. A new layout can correct most of it, but trim may need to be adjusted where the old house is far out of level."
+    },
+    {
+      "q": "Do corner boards have to be replaced with the siding?",
+      "a": "Not always. Sound original corner boards can stay and be reflashed, which keeps the proportions intact. Rotted ones should be copied in the same width so the pilaster look survives."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; ASTM C1186; ASTM D3679",
+  "derived": {}
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Siding replacement in Blackstone, MA: stripping aluminum and early vinyl off 1950s and 1960s houses, lead-safe tear-off and rebuilt flashing.",
+  "answer": "The median Blackstone home was built in 1967, and 62% of the town's housing predates 1980, so a siding replacement here usually begins by stripping a second or third layer: aluminum or early vinyl fastened over the original wood. What waits under those layers, painted clapboard and board sheathing with no real barrier, sets the scope more than the new material does.",
+  "sections": [
+    {
+      "heading": "Layer by layer on a postwar house",
+      "paragraphs": [
+        "More than a quarter of Blackstone's homes went up in the 1950s and 1960s. Many of those Capes and ranches were later covered in aluminum or first-generation vinyl, nailed right over the wood clapboard with thin furring or none at all. Window and door trim was often wrapped in bent aluminum coil at the same time, which keeps rot out of sight for years.",
+        "Tearing off means taking every layer back to the sheathing. On houses of that age the sheathing is usually boards, sometimes with tar paper between them and the clapboard, sometimes bare. Gaps between boards, split ends at corners and soft patches under the windows get repaired before anything new goes on, and the sills at the base of the wall are probed wherever soil or a patio sits close."
+      ]
+    },
+    {
+      "heading": "Lead paint and older cladding rules",
+      "paragraphs": [
+        "Paint on a house built before 1978 is presumed to contain lead. The EPA renovation rule requires lead-safe work when it is disturbed: ground covered in plastic, dust kept within the work area, painted debris bagged and removed. If gray asbestos-cement shingles turn up under a later layer, MassDEP's 310 CMR 7.15 sets how they must be removed, and that step belongs in the estimate before work begins."
+      ]
+    },
+    {
+      "heading": "Rebuilding what keeps water out",
+      "paragraphs": [
+        "A wall that was covered twice without a barrier needs one built from scratch: housewrap or another weather-resistant layer lapped upward with taped seams, flashing tape around each window and door in shingle order, a metal drip cap over every head, and kick-outs where a roof edge stops against a wall. Old wood windows that will stay get their sills checked and their trim rebuilt to the depth of the new siding.",
+        "Utility items need attention too. Outdoor lights, outlets, hose bibs and the meter base all get mounting blocks so they sit flat on the new face instead of being trimmed around."
+      ]
+    },
+    {
+      "heading": "Picking a material for a Blackstone house",
+      "paragraphs": [
+        "Vinyl and fiber cement lap are the usual choices on the town's Capes, ranches and mill-era houses. Vinyl costs less and needs no paint; fiber cement holds a sharper shadow line and does not burn. For the tougher option, see [HardiePlank in Blackstone](/massachusetts/blackstone/hardie-plank-siding), and the [siding replacement service page](/services/siding) for the full process."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "My Blackstone ranch has aluminum siding. Could it just be painted?",
+      "a": "Sound aluminum can be cleaned and painted, and it will look better for a while. Painting does nothing for the wall behind it, though, and dents and loose panels stay. If there are signs of water inside, a tear-off is the only way to see and fix the cause."
+    },
+    {
+      "q": "Will removing the old layers harm my windows?",
+      "a": "Windows whose trim is tied into the old siding need care as it comes off, and coil-wrapped casings often reveal rot that has to be rebuilt. Discuss which windows stay and which might be replaced before the job starts, so the flashing plan fits."
+    },
+    {
+      "q": "What line items should a Blackstone re-side estimate include?",
+      "a": "Tear-off and disposal of each layer, lead-safe setup, sheathing repair as a unit price, the barrier and flashing, trim rebuilding, and the siding itself. The [Blackstone town page](/massachusetts/blackstone) explains the local housing stock."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); EPA RRP; 310 CMR 7.15",
+  "derived": {}
+}

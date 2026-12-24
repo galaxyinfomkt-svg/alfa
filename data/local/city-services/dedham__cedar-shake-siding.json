@@ -1,0 +1,48 @@
+{
+  "meta": "Cedar shake siding in Dedham, MA: about 50 inches of yearly rain, Queen Anne and Craftsman shingle work, drying gaps, stainless nails and finish choices.",
+  "answer": "Dedham averages about 50 inches of precipitation a year, and cedar shingles last through that only when water behind a course can drain and the wood can dry from its back face. The town's Queen Anne and Craftsman houses, 49 of them in the state historic inventory, are where cedar is most often the natural choice, and where coursing and corner details decide how the wall looks.",
+  "sections": [
+    {
+      "heading": "Wet years and a wall that has to breathe",
+      "paragraphs": [
+        "Cedar takes on moisture and gives it back. On a Dedham wall that sees rain or snowmelt on many weeks of the year, the trouble starts when a shingle stays damp on its hidden side, pressed flat against wrap or old boards. Cupping, splitting and black staining follow. A drainage mat or thin furring behind the courses leaves a gap so the back can dry between storms.",
+        "Finishing both faces helps as well. Back-priming or dipping shingles before they go up slows the uneven wetting that makes them curl. Stainless steel nails, placed above the course line so the next row covers them, keep the iron stains from bleeding down the wall."
+      ]
+    },
+    {
+      "heading": "Queen Anne gables and Craftsman walls",
+      "paragraphs": [
+        "Dedham's inventory lists 27 Queen Anne and 22 Craftsman buildings. Queen Anne houses often carry patterned shingles in the gables, such as fish-scale, diamond or sawtooth bands, set between plain courses. Repairing them means matching both the cut and the exposure so a new band lines up with the old one across the gable.",
+        "Craftsman walls tend to be plainer but heavier: wider exposure, sometimes doubled courses with a deep shadow line, and tapered corners woven rather than trimmed. Before stripping a wall like that, photograph and measure the coursing so the rebuild keeps the same rhythm around windows."
+      ]
+    },
+    {
+      "heading": "Where cedar meets the ground and the roof",
+      "paragraphs": [
+        "Most cedar failures on older houses start at the bottom course and along roof lines. Splash from a driveway, mulch heaped against the wall or a porch roof dumping water onto one spot will rot shingles long before the rest of the wall. Keep the bottom course well clear of soil, install kick-out flashing at roof edges, and leave a gap above roofing so the end grain is not sitting in water."
+      ]
+    },
+    {
+      "heading": "Matching new cedar to old",
+      "paragraphs": [
+        "Fresh cedar is reddish tan; weathered cedar is silver gray. A new addition shingled next to an old wall will stand out for a season or two unless it is stained to blend. The [matched cedar shake porch addition in Webster](/projects/cedar-shake-siding-porch-addition-webster-ma) shows that problem handled on a real house. Our [cedar shake page](/services/cedar-shake-siding) covers grades and finishes, and the [Dedham town page](/massachusetts/dedham) explains the local housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Queen Anne has fish-scale shingles in the front gable. Can the pattern be kept?",
+      "a": "Yes. Cut shingles in that shape are still made, and the exposure can be set to match the old band. Ask for the gable to be measured before the old work comes down."
+    },
+    {
+      "q": "Should cedar in Dedham be stained or left to weather?",
+      "a": "Either works on a well-detailed wall. Left bare, cedar grays unevenly at first, darker under eaves. A semi-transparent stain evens it out but needs renewing every few years."
+    },
+    {
+      "q": "Why is the bottom row of our cedar wall rotting first?",
+      "a": "It is the row that stays wet longest, from splash, snow and mulch. Raising grade clearance and adding a drainage gap behind the new courses usually stops it from coming back."
+    }
+  ],
+  "sources": "NOAA RCC-ACIS 1991-2020; MACRIS via MassGIS; Western Red Cedar shingle practice",
+  "derived": {"49": "27 Queen Anne + 22 Craftsman (MACRIS)"}
+}

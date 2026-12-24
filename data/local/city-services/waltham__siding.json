@@ -1,0 +1,48 @@
+{
+  "meta": "Siding replacement in Waltham, MA: what a tear-off finds on houses from the 1950s and 1960s, from cement shingles to bare board sheathing.",
+  "answer": "The median Waltham home was built in 1961, and 26% of the city's housing went up in the 1950s and 1960s alone. On those postwar houses a full re-side is mostly about what comes off the wall: cement-asbestos shingles, aluminum laid over the original wood, and sheathing that has never had a modern water barrier.",
+  "sections": [
+    {
+      "heading": "Postwar Waltham and its second and third skins",
+      "paragraphs": [
+        "Census figures put 15% of Waltham's homes in the 1950s and another 11% in the 1960s, many of them among the 9,898 detached houses on the streets away from the old mill district. Houses of that age were often re-clad once already, sometimes twice. A typical stack, from the outside in, is aluminum or early vinyl, then the original cedar or cement shingles, then board or plank sheathing with felt paper that has dried out or torn.",
+        "Each layer changes the job. Aluminum comes off quickly. Wood shingles split as they are pried and leave thousands of nails behind. Cement-asbestos shingles, common on mid-century houses, fall under MassDEP rules (310 CMR 7.15) and have to be removed intact by the method the regulation allows, with notice filed before work begins."
+      ]
+    },
+    {
+      "heading": "Reading the wall once it is bare",
+      "paragraphs": [
+        "With the cladding gone, the sheathing tells the rest of the story. Look for dark stains below window corners, soft spots at the sill plate and rot where a porch roof or deck ledger meets the wall. Plank sheathing that is sound only needs loose boards refastened; sections that crumble are replaced before any wrap goes up, because new siding nailed into mush will not hold.",
+        "This is also the one time the wall cavities are easy to reach. Many 1950s Waltham houses were built with little or no insulation in the exterior walls, so ask whether dense-pack insulation can be blown through the sheathing before it is wrapped. Sealing the holes afterward is part of that work, not an extra."
+      ]
+    },
+    {
+      "heading": "Lead, older paint and the 1978 line",
+      "paragraphs": [
+        "Waltham has a deep older layer as well: 28% of its homes predate 1940 and 69% predate 1980. Any painted trim or siding on a house built before 1978 is presumed to carry lead paint, so the crew working on it must follow the EPA RRP rule, with plastic on the ground, containment and careful cleanup each day."
+      ]
+    },
+    {
+      "heading": "Picking the new cladding after the strip",
+      "paragraphs": [
+        "Once the wall is sound, the choice is open. A low ranch with deep eaves suits [vinyl siding in Waltham](/massachusetts/waltham/vinyl-siding) or engineered wood; a Colonial Revival from between the wars may call for a narrower lap and fiber cement. The [siding replacement page](/services/siding) walks through how each material is installed, and the [Waltham city page](/massachusetts/waltham) covers the triple-deckers and two-families that make up much of the rest of the city."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We think there are asbestos shingles under the aluminum on our Waltham ranch. What happens then?",
+      "a": "A sample can confirm it. If the shingles test positive, they come off under the MassDEP procedure for non-friable asbestos-cement siding, which means wetting, removing pieces whole and bagging them, with notice filed with the state ahead of time. The new siding work starts only after that step is finished."
+    },
+    {
+      "q": "Can the old board sheathing on a 1950s house stay?",
+      "a": "Usually most of it can. Solid boards are renailed, and the rotted ones near sills, corners and under windows are cut out and patched with new sheathing of the same thickness so the wall stays flat. A continuous housewrap then goes over everything."
+    },
+    {
+      "q": "How should an estimate deal with damage nobody can see yet?",
+      "a": "A good written estimate lists the visible work item by item and then states how hidden rot will be handled, for example a unit rate per sheet of sheathing or per linear foot of sill. Alfa's estimates are free and in writing, which lets you compare that clause between bids."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024); MassDEP 310 CMR 7.15; EPA RRP rule",
+  "derived": {"26": "15% built in the 1950s + 11% built in the 1960s"}
+}

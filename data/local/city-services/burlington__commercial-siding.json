@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial siding in Burlington, MA: 2,331 apartment homes in large buildings, Route 128 business properties, work scheduled around tenants and shoppers.",
+  "answer": "About 22% of Burlington's housing, 2,331 homes, sits in buildings with five or more units, and the town's Route 128 corridor adds offices, shops and the Burlington Mall, open since 1968. Siding work on these properties is planned around the people using them: parking, entrances and business hours shape the schedule as much as the weather does.",
+  "sections": [
+    {
+      "heading": "Who owns the wall",
+      "paragraphs": [
+        "Three quarters of Burlington homes are owner-occupied, so roughly 26% are rentals, many in garden-style apartment complexes and condominium communities. On a complex, the decision maker is a property manager or an elected board, and the siding is usually one line in a long capital plan. Splitting the work by building lets that plan spread over more than one season.",
+        "Retail and office properties near the highway bring a different client: a landlord balancing tenant leases, signage and parking agreements. Before pricing, it helps to know which tenant spaces must stay accessible on which days."
+      ]
+    },
+    {
+      "heading": "Scheduling around shoppers, workers and residents",
+      "paragraphs": [
+        "A strip center cannot lose its storefront for a week. Crews on retail buildings often start with rear and side walls, then do the front in short sections, sometimes early in the day before stores open. Apartment buildings run the other way: tenants get written notice of which face is active, balconies on that side are cleared, and windows stay closed while old cladding comes down.",
+        "Lifts and scaffold in a busy parking lot need barriers and a marked walking route. Burlington's code design wind of 118 mph is a reminder to tie off staging and keep loose material off upper decks at the end of each day."
+      ]
+    },
+    {
+      "heading": "Matching cladding to the building",
+      "paragraphs": [
+        "Taller or mixed-use buildings may face limits on combustible cladding under the state building code, and fiber cement certified to ASTM C1186 avoids that question because it does not burn. Low wood-frame apartment blocks often take heavy-gauge vinyl, which is quicker to hang and never needs paint. Large office facades in glass or metal panel involve a different trade than the siding described here.",
+        "Every one of these jobs needs a permit under 780 CMR. Buildings put up before 1978 are re-sided with lead-safe methods, and any asbestos-cement shingles uncovered during demolition are removed under MassDEP rules before new work starts."
+      ]
+    },
+    {
+      "heading": "Next steps",
+      "paragraphs": [
+        "Read how larger jobs are organized on our [commercial siding page](/services/commercial-siding), see a completed example in our [commercial siding project](/projects/commercial-siding-massachusetts), and find the town's housing data on the [Burlington page](/massachusetts/burlington)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can siding on a Burlington retail building be replaced while the stores stay open?",
+      "a": "Yes, by working the rear and sides first and doing the storefront in short sections with protected entrances. Agree on daily hours with the landlord and tenants before the start date."
+    },
+    {
+      "q": "Our condominium board wants bids by building. How should they be laid out?",
+      "a": "Ask each bidder to price every building separately, with the same scope lines for siding, trim, wrap, flashing and repairs, so the board can compare and fund one phase at a time."
+    },
+    {
+      "q": "What happens to parking during work on an apartment complex?",
+      "a": "A few spaces near the active building are usually closed for lifts, dumpsters and material. Notices to residents and a marked route around the work zone keep the lot usable."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR 10th ed.; EPA RRP; MassDEP 310 CMR 7.15",
+  "derived": {"22": "2,331 of 10,371 homes", "26": "100% - 74% owner-occupied"}
+}

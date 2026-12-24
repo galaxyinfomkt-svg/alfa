@@ -1,0 +1,43 @@
+{
+  "meta": "Cedar shake siding in Brookline, MA: woven corners, flared courses and curved walls on Shingle Style houses, with 49 inches of yearly rain and stainless nails.",
+  "answer": "The state inventory records 177 Shingle Style buildings in Brookline, houses wrapped almost entirely in cedar with no corner boards, flared bottom courses and shingles bent around towers and bays. Re-shingling one is detailed carpentry, done in a town that gets about 49 inches of precipitation a year and sits eight miles from salt water.",
+  "sections": [
+    {
+      "heading": "Woven corners and no trim to hide behind",
+      "paragraphs": [
+        "On a Shingle Style house the cedar turns the corners by itself. Courses alternate, one wall's shingle overlapping the other's on one course and the reverse on the next, so the corner reads as a continuous skin. Each corner shingle is trimmed to a tight joint by hand. Replacing that with metal corners or boards changes the look of the house more than any color choice.",
+        "Flared courses at the base of a wall, or at a floor line, are built by kicking the bottom of the wall out over a tapered strip so the shingles bell outward and throw water away from the foundation. That taper has to be rebuilt in the same shape when the wall is redone."
+      ]
+    },
+    {
+      "heading": "Bending cedar around towers and bays",
+      "paragraphs": [
+        "Curved walls take narrow shingles, so the gaps between them stay tight as the courses wrap the curve, and sometimes shingles soaked or steamed to bend. The tighter the radius, the narrower the shingle. Expect this work to go slowly and to be priced by the area of curved wall rather than folded into a flat-wall rate.",
+        "Brookline's inventory also records 370 Queen Anne buildings, many with shingled upper floors over clapboard below. On those houses the shingle-to-clapboard transition, often at a belt course, needs its own flashing."
+      ]
+    },
+    {
+      "heading": "Rain, salt air and fasteners",
+      "paragraphs": [
+        "With about 49 inches of precipitation in the NOAA normals, the back of every course needs a way to dry. A drainage mat or ventilated gap under the shingles, over a continuous housewrap, keeps water from sitting against the wood. Eight miles from the coast, stainless steel nails are the sensible choice; ordinary galvanized fasteners stain cedar black and corrode faster in salty air.",
+        "Before tear-off, check the town page on [Brookline's districts](/massachusetts/brookline), since in a local historic district the Preservation Commission reviews changes to shingle pattern or finish. The [cedar shake service page](/services/cedar-shake-siding) covers shakes, shingles and finishes, and the [Webster porch addition](/projects/cedar-shake-siding-porch-addition-webster-ma) shows new cedar tied into old."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can metal corners replace the woven corners on our Brookline Shingle Style house?",
+      "a": "They can be installed, but the house will look different and, in a local historic district, the change likely needs commission review. Woven corners take longer and are worth keeping on a house whose style depends on them."
+    },
+    {
+      "q": "Should new cedar on a Shingle Style house be stained or left natural?",
+      "a": "Many of these houses were originally stained or left to weather. A clear or semi-transparent preservative slows graying and mildew; a solid stain gives a uniform color. Match what the house shows and what any review requires."
+    },
+    {
+      "q": "How long does it take to re-shingle a tower?",
+      "a": "It depends on the radius, height and staging. Ask the contractor to schedule the curved sections separately from the flat walls so the estimate and the calendar both reflect the slower work."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020 normals",
+  "derived": {}
+}

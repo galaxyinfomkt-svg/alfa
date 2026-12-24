@@ -1,0 +1,50 @@
+{
+  "meta": "HardiePlank in Medford, MA: heavy fiber cement on older walls that are rarely plumb, fastening for a 119 mph design wind, and silica dust control.",
+  "answer": "Most HardiePlank jobs in Medford go onto old walls: 64% of the city's homes were built before 1960, and walls of that age are seldom flat or plumb. Fiber cement is heavy and rigid, so the wall gets trued first, the planks are fastened to the schedule for Medford's 119 mph design wind, and cutting is set up to keep silica dust away from the house next door.",
+  "sections": [
+    {
+      "heading": "A stiff board on a wall that has settled",
+      "paragraphs": [
+        "Vinyl flexes enough to ride over a wavy wall. HardiePlank does not. Every bow in an old stud wall shows up as a crooked shadow line along the laps, so the installer should run a long straightedge over each elevation before the first course and correct the worst spots with shims or furring.",
+        "Corners on a house that has settled for eighty years are often out of plumb. Corner boards can be scribed to the wall so the planks still run level, and the first course is set to a level line rather than to an old foundation that may slope. Plan that layout once and every course above it stays straight."
+      ]
+    },
+    {
+      "heading": "Fastening for Medford's wind",
+      "paragraphs": [
+        "The state building code, 780 CMR Table 301.2(2), sets Medford's design wind at 119 mph. James Hardie publishes fastener schedules by wind speed and exposure, covering nail type, spacing and whether a plank is blind nailed through the lap or face nailed. Ask which schedule the crew will use for your address and whether nails go into studs or into sheathing alone.",
+        "On old board sheathing, locating studs takes time, and that is time worth paying for. Nails driven flush, never countersunk into the plank face, are what hold a board in a nor'easter gust."
+      ]
+    },
+    {
+      "heading": "Saws, dust and close neighbors",
+      "paragraphs": [
+        "Cutting fiber cement releases crystalline silica, and federal workplace rules require dust controls when it is cut. The common methods are electric shears, a fiber cement blade on a saw connected to a vacuum, or a cutting station placed downwind of open windows.",
+        "On streets where houses stand a driveway apart, ask where the cutting station will sit and how the crew will clean up each evening. A good answer names a location and a method instead of a promise."
+      ]
+    },
+    {
+      "heading": "Finish and the edges that matter",
+      "paragraphs": [
+        "HardiePlank comes with factory ColorPlus finish or primed for paint on site. Either way, cut ends get sealed or touched up, butt joints get flashing behind them, and the boards stop short of roofs and grade at the clearances James Hardie lists. The planks meet ASTM C1186 for fiber cement, Type A, Grade II.",
+        "The [whole-home James Hardie installation in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma) shows the full process on one house. For product details see the [fiber cement service page](/services/hardie-plank-siding), and the [Medford city page](/massachusetts/medford) has the local housing figures. On Revival-era houses the profile choice is covered on our [Medford clapboard page](/massachusetts/medford/clapboard-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Medford house is close to a century old and the walls lean a little. Can HardiePlank still go on?",
+      "a": "Yes, but budget for wall prep. Shims and furring correct bows, scribed corner boards handle walls out of plumb, and the first course is set to a level line. The estimate should list that prep as its own item."
+    },
+    {
+      "q": "Will dust from cutting fiber cement get into our neighbor's house?",
+      "a": "Not with proper controls. Shears or a vacuum-connected saw capture most of it, and placing the cutting station away from open windows handles the rest. Ask the contractor to describe the setup before work starts."
+    },
+    {
+      "q": "Does a heavier plank need more nails than vinyl?",
+      "a": "It needs different ones. Fiber cement is fastened by James Hardie's schedule for the local wind speed, with corrosion-resistant nails set flush. Vinyl hangs loose in slots, so the two are not comparable nail for nail."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed., Table 301.2(2); ASTM C1186",
+  "derived": {}
+}

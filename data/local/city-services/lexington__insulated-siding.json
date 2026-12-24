@@ -1,0 +1,48 @@
+{
+  "meta": "Insulated siding in Lexington, MA: foam-backed vinyl on oil- and electric-heated mid-century homes, filling empty walls and moisture details.",
+  "answer": "Most of Lexington heats with gas, but 3,868 homes still burn oil and 1,762 run on electricity, and a good share of them are houses from the 1950s and 1960s with little or nothing in the wall cavities. Insulated vinyl lays foam over the studs during a re-side; on those houses it pays off most when the empty walls are filled while they are open.",
+  "sections": [
+    {
+      "heading": "Mid-century walls with little inside",
+      "paragraphs": [
+        "Postwar ranches and Capes were often built with thin batts or none at all. Once the old cladding is stripped, small holes drilled through the sheathing let an insulation crew dense-pack each bay with cellulose, then the holes are plugged and the wall is wrapped. That step often matters more for comfort than the siding itself.",
+        "Foam-backed panels then add their own layer across the framing. ASTM D7793 is the standard for this product, and it requires a minimum R-value for the bonded foam. The panels are also stiffer than ordinary vinyl, so long ranch walls look straighter and resist dents better."
+      ]
+    },
+    {
+      "heading": "Oil, electric and heat pumps",
+      "paragraphs": [
+        "For the 31% of Lexington homes still on oil and the 14% on electric heat, wall losses show up directly in fuel or Eversource bills. Many of those owners are planning heat pumps, and a tighter envelope reduces the heating load the system is designed for. Lexington averages 4 nights a year at or below zero, the coldest stretch for that equipment."
+      ]
+    },
+    {
+      "heading": "Low eaves, windows and doors",
+      "paragraphs": [
+        "Mid-century houses often have shallow trim and low soffits. Thicker siding can crowd the space under the eave and make windows look sunken. Plan wider trim, extension jambs on windows, and a new frieze or soffit trim line if the panels would otherwise butt awkwardly into the overhang. Door thresholds and deck ledgers need checking too, since the siding face now sits farther out."
+      ]
+    },
+    {
+      "heading": "Keeping old walls dry",
+      "paragraphs": [
+        "A drier, better insulated wall runs colder on its outer face, so any water that gets behind the siding dries more slowly. That puts weight on the details: a continuous weather-resistive barrier, taped window flashing and a clear drainage exit at the starter strip. Interior air sealing at outlets and the attic floor also keeps warm, moist air from reaching the cold sheathing.",
+        "Our [insulated siding page](/services/insulated-siding) explains the product, and the [Lexington town page](/massachusetts/lexington) covers local homes and heating."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We are switching from oil to a heat pump. Does insulated siding help?",
+      "a": "It reduces the heat the house loses through the walls, which can lower the load the installer designs for. Filling empty cavities usually has a bigger effect."
+    },
+    {
+      "q": "Can insulation be blown into our walls while the siding is off?",
+      "a": "Yes, and it is a good moment to do it. Holes go through the sheathing and are sealed before the new barrier and siding go on."
+    },
+    {
+      "q": "Will the thicker siding crowd our low eaves?",
+      "a": "It can. Wider trim or a revised soffit line keeps the panels from jamming against the overhang. Ask to see how this will be handled at one corner."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25040); NOAA 1991-2020; ASTM D7793",
+  "derived": {}
+}

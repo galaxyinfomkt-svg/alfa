@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated vinyl siding in Somerville, MA: what the foam backer adds on oil- and propane-heated homes, and the trim work bay windows need.",
+  "answer": "About 2,200 Somerville homes still burn heating oil and roughly 1,100 use bottled gas, fuels delivered by truck and priced by the gallon, so wall heat loss is felt directly on each delivery. Insulated vinyl, built to ASTM D7793, wraps the studs in a thin foam layer; on a prewar two-family with bays and porches, the trim around all those openings is where the job is won or lost.",
+  "sections": [
+    {
+      "heading": "Delivered fuel and the walls",
+      "paragraphs": [
+        "Most Somerville homes heat with piped gas from Eversource or National Grid, but the oil and propane households are often in older buildings with original boilers and walls that were never filled. For those owners, insulated vinyl adds a continuous layer outside the framing that slows heat moving through the studs. It does not replace cavity insulation, and the gain is smaller than marketing sometimes suggests.",
+        "If a switch to heat pumps is coming, the re-side is the time to set flashed mounting blocks for the line sets and plan where the outdoor units will sit on a narrow lot."
+      ]
+    },
+    {
+      "heading": "Bays and many windows",
+      "paragraphs": [
+        "A Somerville triple-decker carries a lot of windows on every floor once the bays are counted. Insulated panels sit thicker than the old siding, so each window frame ends up recessed unless the trim is built out. Extension jambs, wider casings or a new trim package bring the opening flush with the new face. Price that work per window so it is visible in the estimate.",
+        "Angled bays add short wall sections where the foam backer has to be trimmed carefully to fit, and outside corners on the bay need posts deep enough for the thicker panel."
+      ]
+    },
+    {
+      "heading": "Keeping old walls dry",
+      "paragraphs": [
+        "Old walls in this city often have no vapor control and plenty of air leaks. The foam keeps the sheathing a little warmer, which helps, but warm, moist air from inside still needs a way out. A drainable house wrap behind the panels, sealed penetrations and working bath and kitchen fans keep moisture from collecting where nobody can see it.",
+        "Somerville sees about 1 night a year at or below zero on average, yet its long freezing stretches are when hidden air leaks frost up. Seal around rim joists and window rough openings while the wall is open."
+      ]
+    },
+    {
+      "heading": "Code and the next step",
+      "paragraphs": [
+        "Somerville adopted the stretch energy code in 2012 and the newer opt-in code in 2023, so confirm with the building department what applies once the siding is off. Product details are on our [insulated siding page](/services/insulated-siding), and the [Somerville page](/massachusetts/somerville) covers multi-owner approvals."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We heat with oil. Should we insulate the walls before switching to a heat pump?",
+      "a": "Reducing heat loss first usually lets a smaller system keep up. Walls, attic and air sealing all play a part. An energy assessment can tell you which matters most in your building."
+    },
+    {
+      "q": "Can insulated siding go on a building with three separate owners?",
+      "a": "Yes, but the association or all owners should agree on product and color, since the walls are shared. Doing complete elevations keeps the appearance even."
+    },
+    {
+      "q": "Is insulated vinyl stiffer than regular vinyl?",
+      "a": "The foam backing supports the panel, so it resists dents better and sits flatter over uneven old sheathing. It still needs the same expansion gaps at channels and corners."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); NOAA RCC-ACIS 1991-2020; Mass. DOER code list; ASTM D7793",
+  "derived": {"2,200": "2,202 oil-heated homes", "1,100": "1,108 bottled gas homes"}
+}

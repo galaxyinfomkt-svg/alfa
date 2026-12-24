@@ -1,0 +1,43 @@
+{
+  "meta": "Siding replacement in Somerville, MA: a 1938 median build year, the cladding layers stacked on it since, and what a full tear-off should include.",
+  "answer": "Somerville's median home dates to 1938, and 69% of the city's housing was standing before 1960. On a typical re-side here, the crew removes not just one siding but a history of them: asphalt roll siding, mineral shingles, aluminum or vinyl laid over the original wood, all of which change what the estimate must cover.",
+  "sections": [
+    {
+      "heading": "The usual stack on a prewar Somerville wall",
+      "paragraphs": [
+        "Many two- and three-family houses here were built with wood clapboard on the lower floors and cedar shingles above. In the decades after the war, owners covered them with whatever was cheap and new: asphalt sheets printed to look like brick or stone, then gray mineral shingles, later aluminum and finally vinyl. Each layer was nailed through the one below, often with furring strips that pushed the wall farther out from the window frames.",
+        "Peeling that stack apart shows whether the original boards and sheathing are sound. Water that got behind a loose aluminum panel decades ago can leave sheathing soft at the corners and under windows, while the rest of the wall looks fine."
+      ]
+    },
+    {
+      "heading": "Lead and asbestos change the schedule",
+      "paragraphs": [
+        "Four in five Somerville homes predate 1980, so most fall under the EPA lead renovation rule for pre-1978 housing whenever painted trim or old wood siding is disturbed. With a neighbor's driveway or yard just a few feet away, plastic sheeting, misting and daily cleanup protect both lots.",
+        "Mineral shingles from the postwar era are often asbestos cement. Massachusetts handles their removal through MassDEP rules (310 CMR 7.15), which add notification and packaging steps and sometimes a separate abatement crew. Testing a sample before signing keeps that from becoming a surprise in the middle of the job."
+      ]
+    },
+    {
+      "heading": "Rebuilding the layers properly",
+      "paragraphs": [
+        "Once the frame is bare, damaged sheathing boards are replaced, a weather-resistant barrier is lapped from the bottom up, and each window gets sill pan, side and head flashing in the right order. Because the old furring is gone, casings may need extension jambs or new trim to meet the finished face of the new siding.",
+        "The building department permit and an HIC contractor are required for this scope in Massachusetts. Somerville took up the state stretch energy code in January 2012 and its newest optional code in July 2023, so ask what an open wall triggers. Our [siding replacement page](/services/siding) compares materials, and the [Somerville page](/massachusetts/somerville) covers multi-owner buildings and access."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "There is fake brick asphalt siding under our vinyl in Somerville. Is that hazardous?",
+      "a": "Asphalt roll siding is usually not asbestos, but some older products did contain it. A lab test on a small piece settles the question. Either way it comes off during a full tear-off so the sheathing can be inspected."
+    },
+    {
+      "q": "Can we keep the original clapboard and just side over the newer layers?",
+      "a": "Adding another layer hides the rot and makes windows look deeper. If the original wood is in good shape, restoring and painting it is an option. If not, removing everything to sheathing gives the cleanest result."
+    },
+    {
+      "q": "What should be priced separately on a Somerville re-side estimate?",
+      "a": "Removal of each layer, any abatement, lead-safe setup, sheathing repair as a unit price, flashing and wrap, window trim work, new siding, staging and disposal. Separate lines show where two bids really differ."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); Mass. DOER code adoption list; EPA RRP; MassDEP 310 CMR 7.15",
+  "derived": {}
+}

@@ -1,0 +1,43 @@
+{
+  "meta": "Cedar shake siding in Wrentham, MA: 50 inches of yearly rain, shaded walls, Craftsman and Victorian shingle work, drying gaps and finish choices.",
+  "answer": "Wrentham receives about 50 inches of rain and melted snow a year and sits 24 miles inland, so its cedar walls deal with slow drying more than with salt air. New shakes or shingles there need a path for air behind each course and enough height above soil and roofs that the lowest butts can dry between storms.",
+  "sections": [
+    {
+      "heading": "Rain, shade and the inland wall",
+      "paragraphs": [
+        "Away from the coast, the enemy of cedar is a wall that never quite dries: a north side under oaks, a wall a few feet from a fence, or the back of a house facing a wet lot. Those faces grow mildew, the shingles cup and the butts split. Two details reduce it. A drainage mat or ventilated underlayment behind the courses lets the back of each piece breathe, and the bottom course stops well clear of mulch, patios and any roof below.",
+        "Fasteners matter for the same reason. Cedar contains tannins that react with plain or galvanized steel and leave dark streaks running down from each nail. Stainless steel nails or staples, two per shingle and set where the next course will cover them, avoid that and hold longer in wet wood."
+      ]
+    },
+    {
+      "heading": "Shingle work on Wrentham's older houses",
+      "paragraphs": [
+        "The state inventory records 25 Craftsman houses and 20 Victorian Eclectic houses in town, two styles in which cedar shingles were often the original finish on gables, upper stories or whole walls. On those buildings, replacement means matching what is there: the exposure, whether the butts are straight, staggered or cut to a pattern, and how the courses turn at corners and around bay windows.",
+        "Partial work is common. Our [matched cedar shake project on a porch addition in Webster](/projects/cedar-shake-siding-porch-addition-webster-ma) shows new shingles tied into an existing wall. The new cedar will look brighter at first and blend as it weathers, faster if the old wall is cleaned and both get the same finish."
+      ]
+    },
+    {
+      "heading": "Choosing a finish before the bundles open",
+      "paragraphs": [
+        "Left bare, Western Red Cedar weathers to silver gray, unevenly on a house with deep overhangs. A semi-transparent stain keeps the color closer to new and needs periodic renewal; a solid stain behaves more like paint. Whichever you choose, pre-finishing the shingles on all faces before they go up, or at least back-priming them, slows cupping on damp Wrentham walls.",
+        "Our [cedar shake service page](/services/cedar-shake-siding) explains hand-split shakes against sawn shingles, and the [Wrentham town page](/massachusetts/wrentham) describes the local housing mix."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Wrentham house is under tall trees. Will cedar shingles mildew?",
+      "a": "A shaded wall will stay damp longer, so mildew is likely without help. A drainage gap behind the courses, a stain with a mildewcide and trimming branches back from the wall all make a visible difference."
+    },
+    {
+      "q": "Can new cedar be blended into an old shingled gable?",
+      "a": "Yes, if the exposure and butt pattern are matched and both old and new get the same finish. Expect a color difference for the first season or two before the new wood catches up."
+    },
+    {
+      "q": "Does cedar need an air gap behind it on an inland house?",
+      "a": "It does. Being far from the ocean removes salt, not rain, and a wall with a drying gap behind the shingles holds its shape and finish noticeably longer than one nailed tight to the wrap."
+    }
+  ],
+  "sources": "NOAA 1991-2020 precipitation; MACRIS via MassGIS; distance to coast from town centre",
+  "derived": {}
+}

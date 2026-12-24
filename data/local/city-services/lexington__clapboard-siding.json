@@ -1,0 +1,43 @@
+{
+  "meta": "Clapboard siding in Lexington, MA: keeping the proportions of 514 Colonial Revival houses, older pre-1900 boards, lead-safe prep and smooth plank.",
+  "answer": "Colonial Revival is the most recorded style in Lexington's state inventory, with 514 houses, and nearly all of them were built with painted clapboard. Doing that siding well means preserving the even reveal, the wide corner boards and the water table at the base of the wall that give those houses their measured, formal look.",
+  "sections": [
+    {
+      "heading": "Proportions of a Colonial Revival wall",
+      "paragraphs": [
+        "A Colonial Revival facade is a composition of horizontal lines framed by trim. The clapboard reveal sets the rhythm; corner boards, often five or six inches wide on these houses, frame the wall; and a water table board at the bottom, usually with a drip cap, finishes it above the foundation. Replace the siding with a wider exposure and skinnier trim and the house looks like a newer copy.",
+        "For fiber cement or engineered wood, a smooth face usually suits these houses better than a heavy woodgrain texture, which reads as artificial on a painted Colonial. Cedar clapboard can be set at any exposure and carries paint well when primed on every face."
+      ]
+    },
+    {
+      "heading": "Older still: 658 buildings from before 1900",
+      "paragraphs": [
+        "Lexington's inventory also dates 51 buildings before 1800 and 607 to the 1800s. On those, the boards may be graduated, with tighter exposure low on the wall, and some are fastened with old cut nails. Where many boards survive, repair and repainting can be the right call, with replacement limited to rotted sections in matching profile.",
+        "Lexington has several local historic districts, including the Hancock-Clarke, Munroe Tavern and East Village districts. Exterior changes visible from the street there go before the town's historic districts commission, so confirm before choosing a material."
+      ]
+    },
+    {
+      "heading": "Paint, primer and what comes off",
+      "paragraphs": [
+        "Painted clapboard on a house built before 1978 is presumed to carry lead paint unless tested otherwise. The EPA RRP rule calls for containment, plastic ground cover and careful cleanup whenever those boards are cut, scraped or pulled. New cedar clapboard should be primed on the back and ends before installation, so moisture from behind cannot push the front paint off.",
+        "Our [clapboard siding page](/services/clapboard-siding) compares lap materials, [engineered wood siding in Lexington](/massachusetts/lexington/engineered-wood-siding) covers one of the plank options in more detail, and the [Lexington town page](/massachusetts/lexington) describes the local housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Smooth or woodgrain plank on our Colonial Revival?",
+      "a": "Smooth is usually closer to old painted clapboard, which was planed. Heavy texture tends to look out of place on a formal facade, though it is a matter of taste on a rear wall."
+    },
+    {
+      "q": "Our house is in a local historic district. Who decides what clapboard we use?",
+      "a": "The historic districts commission reviews exterior changes visible from a public way. Talk to the town before ordering, since a material change may need approval."
+    },
+    {
+      "q": "Should new cedar clapboard be primed on the back?",
+      "a": "Yes. Back-priming slows moisture movement through the board, reduces cupping and helps the face paint last."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; Lexington local historic district list; EPA RRP rule",
+  "derived": {"658": "51 dated before 1800 + 607 dated in the 1800s"}
+}

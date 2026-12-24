@@ -1,0 +1,50 @@
+{
+  "meta": "Commercial and multi-family siding in Medway, MA: apartment and condo buildings, two- to four-unit houses and storefronts near the town center.",
+  "answer": "Medway has 385 homes in buildings of five or more units and another 342 in two- to four-unit buildings, alongside an expanding commercial district around a revitalized town center. Re-siding those buildings is closer to a construction project than a home improvement job: one elevation at a time, a building permit and a schedule built around tenants and open shops.",
+  "sections": [
+    {
+      "heading": "Apartment and condominium buildings",
+      "paragraphs": [
+        "On a building with five or more units, the decision usually rests with a property manager or a condominium board, and the cladding choice is driven by maintenance cycles as much as looks. Fiber cement and commercial-grade vinyl are the usual candidates. A board will want product data sheets, color samples and a phasing plan showing which entrances stay open each week.",
+        "Phasing by elevation keeps each wall open for as short a time as possible: strip, repair sheathing, wrap, flash, side and trim one face before opening the next.",
+        "Parking lots and walkways shape the schedule as much as the walls do. Dumpsters, lifts and material drops take spaces residents rely on, so the plan should say where each sits during each phase, and how snow removal will work if the job runs into the cold months."
+      ]
+    },
+    {
+      "heading": "Two-family and three- or four-unit houses",
+      "paragraphs": [
+        "Small multi-unit houses sit between residential and commercial work. Owners often live in one unit and rent the others. When the building predates 1978, the EPA lead rule applies and occupants receive the lead hazard pamphlet before work starts.",
+        "Rear stairs and porches are the tricky parts. Siding behind a porch roof needs flashing at the ledger, and tenants who use that door every day need a clear, protected path while the wall is open."
+      ]
+    },
+    {
+      "heading": "Storefronts in the town center",
+      "paragraphs": [
+        "Mixed-use buildings around Medway's center combine retail at street level with apartments above. Work over a sidewalk needs overhead protection for people passing under staging, and coordination with business hours so a shop entrance is never blocked while open. Some of these buildings sit inside the Medway Village Historic District, listed on the National Register, so check early with the town about any review."
+      ]
+    },
+    {
+      "heading": "Permit and proposal",
+      "paragraphs": [
+        "Commercial and multi-family re-siding runs under a building permit per 780 CMR, and exterior walls close to a property line may need fire separation details shown on the plans. Ask for a written, itemized proposal that separates tear-off, sheathing repair, barrier, cladding, trim and staging.",
+        "Examples include our [commercial building re-clad](/projects/commercial-siding-windows-massachusetts), and the [commercial siding service page](/services/commercial-siding) explains phasing. Town figures are on the [Medway page](/massachusetts/medway)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Who signs the contract for re-siding a Medway condo building?",
+      "a": "Usually the condominium board or its manager, since the exterior is common property. Unit owners should see the phasing plan before work begins."
+    },
+    {
+      "q": "Do tenants in a Medway two-family need notice before siding work?",
+      "a": "If the building predates 1978, the federal lead rule requires giving occupants the lead hazard pamphlet before work begins. Practical notice about access and parking helps too."
+    },
+    {
+      "q": "Can a shop stay open while its facade is re-sided?",
+      "a": "In most cases, yes, with covered access at the entrance and staging moved around business hours."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); 780 CMR; EPA RRP rule",
+  "derived": {"342": "162 two-unit + 180 three- or four-unit"}
+}

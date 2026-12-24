@@ -1,0 +1,48 @@
+{
+  "meta": "HardiePlank in Lexington, MA: fiber cement on pre-1960 frames, straightening old walls, silica control on close lots and wind-driven rain details.",
+  "answer": "About 43% of Lexington's homes were built before 1960, and the state inventory lists 964 buildings from the first half of the twentieth century. HardiePlank on walls of that age is mostly a framing question: a stiff, heavy board needs a flat and solid surface to fasten to, and a house that has been settling for generations seldom offers one without correction.",
+  "sections": [
+    {
+      "heading": "A rigid plank on a wall that has moved",
+      "paragraphs": [
+        "Wood clapboard flexes enough to follow a bowed stud or a sagging sill. Fiber cement does not, so every dip and hump in an old Lexington wall shows as a shadow line once the plank is up. Before installation, the sheathing should be checked with a long straightedge and the low spots brought out with shims or strips, while high spots are planed or the sheathing is replaced locally.",
+        "Old frames also vary in stud spacing, and some have diagonal plank sheathing. Fastening follows the James Hardie schedule for what is actually there, which may mean marking every stud instead of assuming a regular layout. Plank weight is worth mentioning too: it is noticeably heavier than the wood it replaces, which matters on walls with soft or split sills."
+      ]
+    },
+    {
+      "heading": "Cutting near the neighbors",
+      "paragraphs": [
+        "Fiber cement contains crystalline silica, and dry saw cutting throws fine dust. On closely spaced Lexington lots, the cut station placement deserves thought: downwind, away from neighbors' open windows and gardens, with shears or score-and-snap tools for most cuts and a shrouded saw with vacuum extraction where a saw is unavoidable. Offcuts and dust should be cleaned up at the end of each day."
+      ]
+    },
+    {
+      "heading": "Wind-driven rain at joints and openings",
+      "paragraphs": [
+        "Lexington sits 15 miles from the coast with a design wind speed of 118 mph in the state code, and nor'easters push rain sideways into any gap. On a fiber cement wall the weak points are butt joints, window heads and the intersection of trim and plank. Butt joints get a flashing strip behind them, heads get a drip cap tucked under the wrap, and caulk is used where James Hardie calls for it rather than as the main defense.",
+        "The plank stays clear of roofs and grade by the distances in the installation instructions, which also keeps it out of splashback and snow."
+      ]
+    },
+    {
+      "heading": "Finish and further reading",
+      "paragraphs": [
+        "ColorPlus factory finish needs only touch-up at cut ends; primed plank gets field paint. Our [HardiePlank service page](/services/hardie-plank-siding) explains both, and the [Lexington town page](/massachusetts/lexington) covers local housing and districts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our early-twentieth-century Colonial Revival has wavy walls. Will fiber cement show every bump?",
+      "a": "It will unless the wall is trued first. Shimming and furring add labor, and the estimate should say how much straightening is included."
+    },
+    {
+      "q": "Is fiber cement much heavier than the wood clapboard it replaces?",
+      "a": "Yes. Sound framing carries it without trouble, but rotted sills or split studs should be repaired before the plank goes up."
+    },
+    {
+      "q": "Where should boards be cut on a tight lot?",
+      "a": "Somewhere downwind and away from windows, using shears or a dust-extracting saw. Agree on the spot with the crew before the first delivery."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); MACRIS via MassGIS; 780 CMR 10th ed., Table 301.2(2); ASTM C1186",
+  "derived": {}
+}

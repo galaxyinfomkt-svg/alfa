@@ -1,0 +1,43 @@
+{
+  "meta": "Clapboard siding in Waltham, MA: matching reveal, corner boards and trim on Greek Revival, Italianate and Federal houses in the city's older districts.",
+  "answer": "Waltham's state inventory records 80 Greek Revival houses, 80 Italianate and 33 Federal, and each style sets its clapboard differently: exposure, corner treatment and how the boards meet the window casings. A new clapboard wall looks right on these houses only when that layout is measured from the old wall and carried over.",
+  "sections": [
+    {
+      "heading": "Three styles, three ways of laying lap",
+      "paragraphs": [
+        "Federal houses, the oldest group, tend to have narrow exposures and thin corner boards, so the wall reads as fine lines. Greek Revival houses usually frame the clapboard between wide corner pilasters and a deep frieze board under the eaves. Italianate houses often pair the lap with bracketed cornices and tall windows with heavy hood moldings, which means many short boards between openings.",
+        "A replacement that uses one standard reveal and narrow stock corners on all three flattens the house. The fix is simple but takes time: measure the exposure on each elevation before tear-off, note how the boards die into pilasters and casings, and order trim widths to match."
+      ]
+    },
+    {
+      "heading": "Laying out courses around tall windows",
+      "paragraphs": [
+        "On a good clapboard wall the bottom edge of a course lines up with the window sill and another lines up near the head, so no thin sliver sits above or below an opening. Installers do this with a story pole, a stick marked with the window heights, adjusting the exposure by small amounts across the wall to land the lines.",
+        "Every butt joint should fall over a stud and get a flashing piece behind it, and joints in neighboring courses are staggered so water never finds a straight path. Fiber cement, engineered wood, cedar and ASTM D3679 vinyl all come in lap profiles; the [clapboard service page](/services/clapboard-siding) compares them."
+      ]
+    },
+    {
+      "heading": "Historic districts without a local commission",
+      "paragraphs": [
+        "Waltham has several National Register districts, described on the [Waltham city page](/massachusetts/waltham), among them Lyman Street, Piety Corner and the Charles Street workers' housing, but the state data lists no local historic district in the city. Register listing alone does not usually restrict a private owner's material choice. Still, call the city's building department before ordering, since any review it does apply should be known first.",
+        "The oldest dated building in the inventory goes back to 1700, and 548 of the recorded buildings date from the 1800s. Paint on those walls almost always contains lead, so removal is done under the EPA lead-safe rule."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What exposure should new clapboard have on our Waltham Greek Revival?",
+      "a": "Match the existing wall. Measure several courses on each side of the house, since exposures sometimes differ between the front and the back. A narrower reveal than modern stock means more boards per wall and should be priced that way."
+    },
+    {
+      "q": "Can fiber cement copy the wide corner pilasters?",
+      "a": "The lap can be fiber cement, and the pilasters can be built up from fiber cement or composite trim stock in layers. Ask to see a drawing of the corner before work starts so the proportions match the original."
+    },
+    {
+      "q": "Our Italianate has clapboard on the front only and shingles on the back. Should both change?",
+      "a": "That mix is common and can stay. If you replace only the clapboard, the joint where it meets the shingles needs new flashing so water does not get behind either material at the transition."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; National Register listings; ASTM C1186 and D3679; EPA RRP",
+  "derived": {}
+}

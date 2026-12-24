@@ -1,0 +1,43 @@
+{
+  "meta": "Board and batten in Medford, MA: vertical siding on newer homes, condos and additions, with blocking, furring and flashed horizontal breaks.",
+  "answer": "About 24% of Medford's homes were built in 1980 or later, and that newer stock, together with the condominiums near Tufts and the additions and dormers on older houses, is where board and batten usually appears here. Vertical siding needs something to nail into across the studs and a flashed break wherever the wall changes plane, so both are planned before the first panel goes up.",
+  "sections": [
+    {
+      "heading": "Nailing vertical panels on newer framing",
+      "paragraphs": [
+        "Homes framed since the 1980s usually have plywood or OSB sheathing over vertical studs. A vertical panel crosses only a stud or two along its edges, so it needs horizontal backing: blocking between the studs if the wall is open, or horizontal furring strips over the sheathing if it is not.",
+        "Furring has a second benefit. The strips leave a drainage space behind the boards, and water running down a vertical seam has a path out at the bottom. The extra depth means window and door trim must be built out to meet the new face, which should be drawn and priced before work starts."
+      ]
+    },
+    {
+      "heading": "Where the wall breaks",
+      "paragraphs": [
+        "Vertical boards cannot lap over each other the way clapboard does, so every horizontal break in the wall is a weak point: a floor line, a change of material, the top of a window. Each needs a Z-flashing or a drip cap that sends water out over the boards below, with the housewrap lapped over its upper leg.",
+        "The bottom ends of the boards are cut edges facing straight down, the place water collects. They should be sealed or primed and kept above roofs, decks and grade at the clearances the panel manufacturer lists."
+      ]
+    },
+    {
+      "heading": "Batten rhythm on condos and additions",
+      "paragraphs": [
+        "On a townhouse row or condominium building, battens are usually laid out to land on window edges and unit divisions so the pattern reads as intentional. On an addition to an older Medford house, board and batten often sits on the gables or the new wing while lap siding stays on the main body, a mix that keeps the original house recognizable.",
+        "Our [board and batten on new construction](/projects/board-batten-siding-new-construction-ma) shows the vertical layout from framing to finish. The [board and batten service page](/services/board-and-batten-siding) compares materials, and the [Medford page](/massachusetts/medford) covers the city's housing ages."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does board and batten suit an older Medford Colonial?",
+      "a": "As an accent on a rear addition, a gable or a garage, often yes. Across the whole front of a Colonial Revival it can look out of period, and inside a local historic district it may need commission review."
+    },
+    {
+      "q": "What should the battens be made of?",
+      "a": "The same family as the boards: fiber cement battens on fiber cement panels, LP SmartSide trim on LP panels. Matching materials expand, hold paint and age at the same rate."
+    },
+    {
+      "q": "Our condo association wants vertical siding on one building only. Will it clash?",
+      "a": "It can work if the colors and trim widths tie the buildings together. Ask for a drawn elevation of the new face next to the existing one before the board votes."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); site description of Medford housing; manufacturer installation instructions",
+  "derived": {"24": "8 (1980s) + 3 (1990s) + 6 (2000s) + 6 (2010s) + 1 (2020s)"}
+}

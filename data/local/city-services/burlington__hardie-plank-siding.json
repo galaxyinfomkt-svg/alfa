@@ -1,0 +1,48 @@
+{
+  "meta": "HardiePlank fiber cement in Burlington, MA: snowbank clearance under a 50 psf snow load, 28 freezing days, fastening for 118 mph wind and sealed cuts.",
+  "answer": "Burlington's code ground snow load is 50 psf and the town averages 28 days a year that stay below freezing, so plowed and shoveled snow often sits against the bottom of a wall for weeks. HardiePlank resists rot, but its lowest course still needs the ground and roof clearances James Hardie specifies, with every cut edge sealed, so meltwater cannot soak in and freeze.",
+  "sections": [
+    {
+      "heading": "Snow against the bottom course",
+      "paragraphs": [
+        "At 217 feet, Burlington's town center sits higher than its neighbor Bedford, and its winters keep snow on the ground. Driveways along the side of a ranch or split-level push banks right against the siding. Fiber cement does not decay, but a plank with its bottom edge buried in wet snow or soil takes on water at any unsealed point, and repeated freezing can flake the surface.",
+        "James Hardie's instructions set minimum gaps above finished grade, above paths and driveways, and above roofs where a wall rises from a shingled surface. On many Burlington houses the old siding ran nearly to the dirt. Raising the bottom course may mean a taller trim board or a cleaned-up foundation line, which should be shown on the estimate."
+      ]
+    },
+    {
+      "heading": "Fastening for the design wind",
+      "paragraphs": [
+        "780 CMR assigns Burlington a design wind of 118 mph. Plank width, nail size and spacing are chosen from the manufacturer's tables for that wind and the framing behind it. Nails go into studs or approved sheathing, set flush, never countersunk. Corners and gable walls take the strongest gusts, so those surfaces are where a careful installer double-checks spacing."
+      ]
+    },
+    {
+      "heading": "Cut ends, joints and dust",
+      "paragraphs": [
+        "Every field-cut end gets sealed or primed before it is installed. Butt joints land on framing with a flashing strip behind them, and planks meet trim with the gap and caulk the instructions call for. Cutting releases silica dust, so shears or a dust-extracting saw, with the cutting station set away from open windows and the next yard, keep the job clean.",
+        "On a 1960s or 1970s split-level, the lower level is often partly below grade. There the clearance question becomes a design question: the siding may need to stop above a parged foundation or a trim band rather than run down to the soil."
+      ]
+    },
+    {
+      "heading": "Is fiber cement right for this house",
+      "paragraphs": [
+        "Fiber cement suits owners who want painted-wood looks without rot, and it holds up well under snow and impact. It is heavier than vinyl or engineered wood, so out-of-plumb walls should be checked first. Read about the product on the [HardiePlank page](/services/hardie-plank-siding), see local housing details on the [Burlington page](/massachusetts/burlington), and compare with [engineered wood in Burlington](/massachusetts/burlington/engineered-wood-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Burlington driveway runs right beside the house. Will plowed snow damage fiber cement?",
+      "a": "Not if the bottom course keeps its clearance and its edges are sealed. Ask the installer to show where the bottom course will land relative to the driveway surface."
+    },
+    {
+      "q": "Can fiber cement go down to the foundation on our split-level?",
+      "a": "It should stop short of soil and hard surfaces by the gap James Hardie requires. A trim band or a clean parged foundation usually fills the space below it."
+    },
+    {
+      "q": "Do we need to paint HardiePlank in Burlington's climate?",
+      "a": "Prefinished planks need repainting far less often than wood. Field-painted planks depend on the paint system used. Either way, touch-up at cut ends is part of installation, not maintenance."
+    }
+  ],
+  "sources": "780 CMR 10th ed. Table 301.2(2); NOAA 1991-2020; James Hardie installation instructions; ASTM C1186",
+  "derived": {}
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Malden insulated siding: 6,068 homes on electric heat, a foam-backed vinyl panel across the framing, built-out openings and the 2017 stretch code.",
+  "answer": "In Malden, 23% of occupied homes, 6,068 of them, heat with electricity, 856 more use bottled gas, and 138 still burn coal. Where heat is bought by the kilowatt-hour, a cold outside wall shows on every bill. A foam-backed vinyl panel puts an unbroken layer of insulation across the framing when the house is re-sided, provided each opening is reworked for the thicker profile.",
+  "sections": [
+    {
+      "heading": "Electric heat and the wall",
+      "paragraphs": [
+        "Electric heat in older buildings often means baseboard units under the windows, right where walls lose the most heat. Newer installs are usually heat pumps with line sets that run out through the wall to an outdoor unit. Either way, the exterior wall is part of the heating system, and the framing in it conducts heat around any cavity insulation.",
+        "A shaped foam backing fused to each panel bridges that framing. The product standard for this siding, ASTM D7793, requires the foam to reach a minimum R-value; ask that the exact rating of the chosen line be written into the estimate."
+      ]
+    },
+    {
+      "heading": "Line sets, meters and deeper openings",
+      "paragraphs": [
+        "Foam-backed panels stand proud of the sheathing by more than a plain panel does. Each window and door gets a built-out jamb or a deep receiver channel, and each heat pump line set, electric meter and outdoor outlet needs a mounting block sized for the new depth. On a multi-family with several meters on one wall, plan that layout with the electric utility, National Grid, before panels are cut."
+      ]
+    },
+    {
+      "heading": "Behind the foam",
+      "paragraphs": [
+        "Foam sheds some water but does not stop it. A wrap over the sheathing remains the real drainage plane, with flashing at each window top lapped into that wrap. The panels still float on their nails with room at the ends, and any rain that slips past them runs down to the bottom edge and out.",
+        "Should the tear-off reveal hollow cavities, have them filled while the sheathing is bare. A panel's foam adds the most on top of a wall that is already full."
+      ]
+    },
+    {
+      "heading": "What the stretch code means here",
+      "paragraphs": [
+        "Malden took on the state's stretch energy code at the start of 2017. That code is aimed chiefly at new buildings and big additions; it leaves the siding product up to you. If the job also includes windows or an addition, a quick call to the city's building department will confirm what, if anything, applies.",
+        "Our [Malden vinyl page](/massachusetts/malden/vinyl-siding) covers the plain panel for comparison, the [insulated siding overview](/services/insulated-siding) describes how the foam is attached, and heating fuel counts for the city sit on the [Malden page](/massachusetts/malden)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We are adding heat pumps next year. Should the siding wait?",
+      "a": "Plan them together. Installing mounting blocks and flashed sleeves for the line sets during the re-side avoids cutting holes in new panels later."
+    },
+    {
+      "q": "Does insulated siding stop the cold drafts near our windows?",
+      "a": "It helps at the walls, but drafts at windows usually come from gaps around the frame. Sealing and flashing each opening properly during the re-side addresses that directly."
+    },
+    {
+      "q": "Is insulated siding stiffer than standard vinyl?",
+      "a": "Yes. The foam supports the panel, so it resists dents and lies flatter on long walls, which helps on the larger elevations common on Malden multi-families."
+    }
+  ],
+  "sources": "ACS 2020-24 table B25040; DOER stretch code list; ASTM D7793",
+  "derived": {}
+}

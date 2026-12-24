@@ -1,0 +1,43 @@
+{
+  "meta": "Commercial siding in Waltham, MA: re-cladding mixed-use and rental buildings where half the homes are rented, with storefronts open and tenants home.",
+  "answer": "Only 50% of Waltham's homes are owner-occupied, so a large share of the city's siding work is on rental and mixed-use buildings, including the storefront-and-apartment blocks in the Moody Street and Central Square historic districts. Re-cladding those means a building permit, lead-safe methods on older paint and a phasing plan that keeps shops open and tenants at home.",
+  "sections": [
+    {
+      "heading": "Shops below, apartments above",
+      "paragraphs": [
+        "A typical mixed-use building has a ground-floor storefront with glass, signs and an awning, and two or three floors of apartments above with their own entry. Siding work usually stays above the storefront cornice, but staging has to stand on the sidewalk in front of the shop. That requires coordination with the city for any sidewalk or street use, overhead protection so customers can pass, and hours that respect the business below.",
+        "Plan the sequence one elevation at a time: strip, repair, wrap, flash and close each face before opening the next. Rear walls facing parking lots or alleys are often the easiest place to start and the hardest place to stage on, because of dumpsters and delivery access."
+      ]
+    },
+    {
+      "heading": "Rental units and older paint",
+      "paragraphs": [
+        "With 69% of the city's housing built before 1980, many rental buildings carry lead paint on trim and old siding. Work that disturbs it must follow the EPA RRP rule, and in rental housing tenants are owed the lead information pamphlet before work starts. Window work in occupied units also needs a plan for dust inside, not only outside.",
+        "Tenants should get written notice of which days each side of the building will be worked on, which windows will be covered and when parking spots near the staging will be blocked. Landlords who send that notice early field far fewer complaints."
+      ]
+    },
+    {
+      "heading": "Mill-era and watch-factory buildings",
+      "paragraphs": [
+        "Waltham's National Register list includes the American Waltham Watch Company and Boston Manufacturing Company districts. Large former industrial buildings are mostly brick; where they carry siding, it is usually on later additions, stair towers or penthouses, and the attachment to masonry needs its own flashing and fastening details.",
+        "Commercial-grade vinyl and fiber cement are the two common choices for these buildings. Fiber cement adds fire resistance near property lines; vinyl is lighter and quicker on large plain walls. The [commercial siding service page](/services/commercial-siding) compares them, and the [commercial building re-clad](/projects/commercial-siding-windows-massachusetts) shows a finished job."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do we need a building permit to re-side a mixed-use building on Moody Street?",
+      "a": "Yes. Commercial and multi-family re-siding is permitted work under 780 CMR, and the building department may ask for product data and, on larger buildings, drawings. Staging on a public sidewalk usually requires a separate city permission."
+    },
+    {
+      "q": "Can the store stay open while the building is re-sided?",
+      "a": "In most cases, yes. Covered walkways under the staging, clear signage and scheduling the storefront elevation for slower hours keep customers moving."
+    },
+    {
+      "q": "Who writes the notice to the tenants?",
+      "a": "The owner or manager sends it, but the contractor should supply the schedule by elevation. A written, item-by-item estimate makes that schedule easier to build. The [Waltham page](/massachusetts/waltham) describes the city's building mix."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25003, B25034); National Register via MACRIS; 780 CMR; EPA RRP",
+  "derived": {}
+}

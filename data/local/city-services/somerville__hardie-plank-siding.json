@@ -1,0 +1,49 @@
+{
+  "meta": "Hardie plank siding in Somerville, MA: wrapping fiber cement around bay windows and porches on two- and three-family houses, with wind and weight in mind.",
+  "answer": "About 20,800 Somerville homes sit in two-, three- and four-unit buildings, the classic triple-decker and two-family stock, and most have projecting bays, stacked porches and tall walls. HardiePlank holds up well on those buildings, but the work is in the corners: every bay adds outside and inside corners, and every board has to climb three floors.",
+  "sections": [
+    {
+      "heading": "Bays mean corners, and corners mean trim",
+      "paragraphs": [
+        "A Somerville triple-decker often has a two- or three-story bay on the front, angled or rounded, with short wall segments between windows. Fiber cement planks cannot bend around a curve, and on angled bays each short segment ends at a trim piece. Planning those corners, whether with fiber cement trim, mitered metal corners or wood trim that matches the street, decides how the front reads.",
+        "Short segments also mean many board ends. Each butt joint gets a flashing strip behind it, and joints are placed so they never stack vertically between floors. Cut ends are sealed with the paint or primer James Hardie lists."
+      ]
+    },
+    {
+      "heading": "Three floors of heavy material",
+      "paragraphs": [
+        "Fiber cement weighs considerably more than vinyl or engineered wood, and a long plank will crack if lifted by one end. On a tall Somerville house the crew needs staging at every floor and a way to pass boards up the side yard, which is often shared with the next building. Agreeing on scaffold placement with the neighbor before delivery saves days.",
+        "Cutting creates silica dust, so cuts happen at one station with a dust-collecting saw or shears, positioned away from open windows on both lots. Somerville's narrow streets make it worth asking where material and the saw will sit."
+      ]
+    },
+    {
+      "heading": "Design wind and exposed upper floors",
+      "paragraphs": [
+        "The state code lists a 119 mph design wind for Somerville, and a three-story house on one of the city's hills catches more of it than a sheltered cottage. James Hardie's fastening tables tie nail type and spacing to wind exposure and framing. On old balloon-framed walls, solid nailing into studs through sound sheathing matters more than adding extra nails.",
+        "At the top, the last course stops under the frieze or soffit with room to flash and seal. At the bottom, the first board stays above grade and above any porch roof, with kick-out flashing where water leaves a roof edge."
+      ]
+    },
+    {
+      "heading": "Matching the street",
+      "paragraphs": [
+        "In a local historic district, the commission may weigh in on smooth versus textured boards and on trim depth. Smooth fiber cement with a reveal close to the original usually reads correctly from the sidewalk. More details are on our [Hardie plank siding page](/services/hardie-plank-siding), and the [Somerville page](/massachusetts/somerville) covers multi-owner approvals."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can HardiePlank go on a rounded bay window?",
+      "a": "Not as flat planks. Rounded bays are usually finished with a flexible or wood material, or the curve is faceted into short flat segments with trim. The choice should be shown on a sketch before work starts."
+    },
+    {
+      "q": "Will fiber cement add too much weight to an old Somerville wall?",
+      "a": "Walls in sound condition carry it without trouble. The concern is loose or rotted sheathing that cannot hold nails, which should be repaired during the tear-off."
+    },
+    {
+      "q": "Should both units of a two-family be done at the same time?",
+      "a": "Ideally the whole building, since fiber cement color and texture are hard to blend later. If owners phase it, record the product, finish and color so the second phase matches."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); 780 CMR 10th ed., Table 301.2(2); ASTM C1186",
+  "derived": {"20,800": "10,654 in two-unit + 10,189 in 3-4 unit buildings = 20,843"}
+}

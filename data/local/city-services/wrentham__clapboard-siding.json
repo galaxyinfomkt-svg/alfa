@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Wrentham, MA: matching reveal and coursing on Federal and pre-1900 houses, lead-safe tear-off and choosing a plank material.",
+  "answer": "Wrentham's state inventory dates 204 buildings to before 1900, among them 28 Federal-style houses whose flat, symmetrical fronts depend almost entirely on clapboard for texture. Replacing it on those houses is a layout exercise first: measuring the old exposure, planning the courses around windows and doors, and choosing a board that can hold that line.",
+  "sections": [
+    {
+      "heading": "Measuring what the old boards were doing",
+      "paragraphs": [
+        "Early clapboard was split or sawn by hand, and builders often laid it with a tight exposure, sometimes tighter low on the wall than near the eaves. A stock modern plank has a fixed, wider face. Put that on a Federal front and the house loses its fine horizontal grain. Before anything is torn off, the surviving boards should be measured at several heights and photographed with a tape in the frame.",
+        "If the original reveal cannot be reproduced in fiber cement, cedar clapboard can be installed at any exposure the layout calls for. Some owners use cedar on the street front and a plank product on the rear and sides."
+      ]
+    },
+    {
+      "heading": "Courses that land on the windows",
+      "paragraphs": [
+        "A good clapboard wall has a board edge running straight into each window head and sill rather than a thin sliver above the trim. Installers get there with a story pole, a marked stick that divides the wall height into even courses that hit the openings. On houses with mismatched window heights, the spacing is adjusted a hair at a time across several courses so the eye never catches it.",
+        "Butt joints are staggered and backed with a strip of flashing, the corner boards are set before the first course, and the bottom of the wall gets a drip edge so the lowest board kicks water away from the foundation."
+      ]
+    },
+    {
+      "heading": "Paint, lead and the layers underneath",
+      "paragraphs": [
+        "Many antique Wrentham houses were covered with aluminum or vinyl decades ago, and the original clapboard is still under it. When a house predates 1978, removing or disturbing painted wood falls under the EPA lead-safe rule, which governs containment, ground covers and cleanup. Behind the boards, wide plank sheathing with gaps is normal and needs a continuous weather barrier over it before new siding.",
+        "Owners sometimes ask about review. Wrentham has no local historic district, and its National Register listing is the former Wrentham State School campus, so most private houses do not go before a commission for siding. The building permit still applies."
+      ]
+    },
+    {
+      "heading": "Picking the board",
+      "paragraphs": [
+        "Fiber cement, engineered wood, cedar and vinyl all come in clapboard profiles, and our [clapboard siding page](/services/clapboard-siding) compares them. For the gables and bays that some older houses add, [cedar shake siding in Wrentham](/massachusetts/wrentham/cedar-shake-siding) covers shingle work. The [Wrentham overview](/massachusetts/wrentham) has more on the town."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do we match the narrow reveal on a Federal house?",
+      "a": "Measure the existing boards, then decide between a plank close to that size or cedar clapboard set to the exact exposure. A written estimate should state the reveal it is priced on."
+    },
+    {
+      "q": "Is the original clapboard under our vinyl worth saving?",
+      "a": "Sometimes. Sound boards can be repaired, primed and repainted. If most are split or rotted at the butts, replacement is more practical, and the old boards still tell you the right reveal."
+    },
+    {
+      "q": "Do lead rules apply if we only replace one side of the house?",
+      "a": "Yes. The rule covers disturbing painted surfaces on a pre-1978 home regardless of how much of the house is involved."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; National Register listings; EPA RRP rule",
+  "derived": {"204": "42 dated before 1800 + 162 dated in the 1800s"}
+}

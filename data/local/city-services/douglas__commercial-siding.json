@@ -1,0 +1,48 @@
+{
+  "meta": "Commercial and multi-family siding in Douglas, MA: apartment and condo buildings, three- and four-unit houses, mill-era structures, permits and phasing.",
+  "answer": "Census counts put 215 Douglas housing units in buildings of five or more units and another 151 in three- and four-unit buildings, a small but real stock of rentals and condos in a mostly single-family town. Re-siding those buildings runs under a building permit, one elevation at a time, with residents living inside.",
+  "sections": [
+    {
+      "heading": "Which Douglas buildings this covers",
+      "paragraphs": [
+        "Here the category means apartment and condo buildings, three- and four-unit houses, and older industrial structures like those in the Hayward Mill Historic District, which is listed on the National Register. Each has different access, different owners to answer to and different expectations about how the building should look when the scaffolding comes down.",
+        "About 16% of homes in town are rented. For a landlord or a condo board, the questions that matter are how long the cladding goes before it needs paint, how quickly a damaged piece can be replaced, and how little the work disrupts the people inside."
+      ]
+    },
+    {
+      "heading": "Working around occupied units",
+      "paragraphs": [
+        "Each face of the building is stripped, wrapped, flashed and closed before the next one is opened, so no wall sits exposed overnight. Entrances get covered walkways or are scheduled for days when another door can be used, and fire exits stay clear the whole time. Residents should know in advance which windows will be blocked and when, and where cars need to move for lifts or staging.",
+        "Debris is the other daily concern. Old siding, nails and wrap come down into a dumpster placed away from parking and walkways, and the ground is swept with a magnet at the end of each day."
+      ]
+    },
+    {
+      "heading": "Permit, code and lead-safe work",
+      "paragraphs": [
+        "Re-siding is permitted work under the state building code, 780 CMR, and on a multi-unit building the Douglas building department may ask for more detail on materials and fastening than it would for a single house. Buildings from before 1978 fall under the EPA renovation rule, so painted surfaces are disturbed with lead-safe containment, which is a bigger job when tenants and children live on site."
+      ]
+    },
+    {
+      "heading": "Picking a cladding for many owners",
+      "paragraphs": [
+        "Fiber cement does not burn, holds paint for many years and suits buildings where a fire separation or a long repaint cycle matters. Commercial-grade vinyl costs less to install and is simple to repair a panel at a time. For a condo association, the deciding factor is often how future repairs will match. The [commercial siding project](/projects/commercial-siding-massachusetts) shows a finished building."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a three-unit building in Douglas be re-sided over two seasons?",
+      "a": "Yes, if the split follows whole elevations and every open wall is closed with barrier and flashing before work stops. Order all the siding at once, or confirm the color will match across production lots, so the second half does not look different."
+    },
+    {
+      "q": "Does a building in the Hayward Mill district need special approval?",
+      "a": "National Register listing alone usually does not require approval for private work. If the project uses state or federal money or permits, a review by the Massachusetts Historical Commission can be triggered. Confirm with the town before ordering material."
+    },
+    {
+      "q": "How should a condo board compare bids?",
+      "a": "Ask for written, item-by-item estimates that state the material, the barrier, the flashing, the phasing plan and how damaged sheathing is priced. The [commercial siding service page](/services/commercial-siding) outlines the work, and the [Douglas town page](/massachusetts/douglas) covers the local housing."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR; MACRIS",
+  "derived": {"16": "100 - 84 owner-occupied"}
+}

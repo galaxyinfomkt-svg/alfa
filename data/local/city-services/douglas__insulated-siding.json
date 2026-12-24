@@ -1,0 +1,48 @@
+{
+  "meta": "Insulated siding in Douglas, MA: oil and propane heat, the stretch energy code the town adopted in 2017, foam-backed vinyl and deeper window trim.",
+  "answer": "Douglas has no gas utility, so 59% of its occupied homes heat with oil and another 18% with bottled gas, and wall heat loss is paid for by the gallon. Insulated vinyl built to ASTM D7793 lays a continuous foam layer over the studs during a re-side, a modest gain that counts most on older walls with little in their cavities.",
+  "sections": [
+    {
+      "heading": "What the foam backer does on a cold wall",
+      "paragraphs": [
+        "In a framed wall every stud is a bridge that lets heat bypass the insulation between studs. A foam-backed panel covers those studs with an unbroken layer, and the backer stiffens the vinyl so it lies flatter. On the nights Douglas reaches zero or below, about 4 a year on NOAA's averages, those studs are where an older wall loses the most.",
+        "The gain is small next to filling empty cavities or sealing the attic. If the house was built before 1940 and the walls are hollow, ask whether dense-pack insulation can be blown in while the siding is off; the foam-backed panel then becomes the second layer, not the first."
+      ]
+    },
+    {
+      "heading": "The stretch code and a re-side",
+      "paragraphs": [
+        "Douglas adopted the Massachusetts stretch energy code on 1 July 2017. The stretch code is aimed mainly at new construction and additions; a straight re-side of an existing house carries fewer energy requirements. Where the project adds heated space, such as an addition or an enclosed porch, the code applies to that new wall, and the building department will want the insulation details on the permit. Ask the town what it expects for your specific scope."
+      ]
+    },
+    {
+      "heading": "Window and door trim grows deeper",
+      "paragraphs": [
+        "Foam-backed panels stand farther off the sheathing than plain vinyl. Existing window casings can end up flush with the new face, or behind it, leaving nowhere for the J-channel to sit. The fix is to build the openings out with extension jambs or wider trim boxes, flashed into the barrier before the panels go up. Outlets, hose bibs, dryer vents and the oil fill pipe each need a mounting block sized to the new depth.",
+        "Those buildouts should be priced per opening in the written estimate. On a house with many windows, the trim work can cost more than the panels."
+      ]
+    },
+    {
+      "heading": "Water still gets behind the panel",
+      "paragraphs": [
+        "Foam is not a weather barrier. Many insulated panels have drainage grooves in the back of the backer, and the housewrap beneath should be lapped and taped like any other wall. The panels need the same expansion gaps and loose, centered nailing as standard vinyl, because the vinyl face still moves with temperature."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is insulated siding worth it on a newer Douglas house?",
+      "a": "On a 1990s or 2000s house with full cavities and decent windows, the energy gain is small; a flatter wall and better dent resistance are the main reasons to pick it. On an older house with empty or thin walls, the case is stronger."
+    },
+    {
+      "q": "Can insulated siding trap moisture in the wall?",
+      "a": "Not when it goes over a properly lapped barrier. The panels have weep openings and the backers are shaped to let water drain down and out, while the housewrap sheds whatever gets past them."
+    },
+    {
+      "q": "How does it compare with standard vinyl?",
+      "a": "It costs more per square and needs deeper trim, in exchange for a stiffer panel and a thin insulating layer. See [vinyl siding in Douglas](/massachusetts/douglas/vinyl-siding), the [insulated siding service page](/services/insulated-siding) and the [Douglas town page](/massachusetts/douglas) for heating data."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25040); Mass. DOER stretch code list; NOAA 1991-2020; ASTM D7793",
+  "derived": {}
+}

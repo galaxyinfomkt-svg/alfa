@@ -1,0 +1,54 @@
+{
+  "meta": "HardiePlank fiber cement in Dedham, MA: fastening for a 120 mph design wind, Greek Revival and Federal trim, and silica dust control on older lots.",
+  "answer": "The state building code puts Dedham's design wind speed at 120 mph, and fiber cement lap siding meets that only when each board is fastened the way James Hardie's instructions specify for the wall behind it. The second Dedham question is appearance: Greek Revival and Federal houses account for 173 buildings in the town's historic inventory, and both styles rely on crisp painted trim that HardiePlank can carry.",
+  "sections": [
+    {
+      "heading": "What a 120 mph design wind asks of a rigid board",
+      "paragraphs": [
+        "Fiber cement is heavy and stiff. Wind does not ripple it the way it can a loose vinyl panel, so the weak point is the nail line. Hardie ties fastener type, length and spacing to the design wind and to what the board is nailed into, so the installer has to know what is behind the wrap before the first course.",
+        "On an older Dedham wall that is never a safe guess. Studs drift from modern spacing, old window openings get moved, and board sheathing can be split or patched. Snapping stud lines on the wrap, and adding blocking where a rebuilt opening left a gap, keeps each nail in solid wood instead of in a patch of sheathing."
+      ]
+    },
+    {
+      "heading": "Greek Revival corners and Federal cornices",
+      "paragraphs": [
+        "Dedham's inventory records 106 Greek Revival and 67 Federal buildings. Houses in both styles are read through their trim: wide corner boards, a deep frieze under the eaves, flat casings around tall windows. Smooth HardiePlank with fiber cement trim can rebuild that frame, but the reveal should follow what the house had, which on these styles is usually a narrow exposure rather than the wider default common on new construction.",
+        "Trim depth is the other detail. If the new plank and wrap add thickness, existing casings can end up nearly flush with the siding and the house loses its shadow lines. Building out the casings or using thicker trim stock keeps the proportions the style depends on."
+      ]
+    },
+    {
+      "heading": "Cutting dust on close lots",
+      "paragraphs": [
+        "Cutting fiber cement releases crystalline silica. The safe routine is shears or a saw with dust collection, a cutting station set downwind, and cleanup of the slurry and dust at the end of each day. In the older parts of Dedham, where houses sit near each other and near the street, ask where that station will be and how neighboring cars and gardens are protected."
+      ]
+    },
+    {
+      "heading": "Factory color or a painted finish",
+      "paragraphs": [
+        "Hardie's factory-baked ColorPlus finish comes in a fixed palette. Owners matching a documented historic color, or a color a district commission has asked for, usually choose primed boards painted after installation. That adds a paint step now and a repaint cycle later, so it belongs on the estimate as its own line."
+      ]
+    },
+    {
+      "heading": "When another material fits better",
+      "paragraphs": [
+        "If a local historic district commission requires wood, or the framing is too far out of plumb to correct with shims, cedar or engineered wood may be the better call. Our [fiber cement page](/services/hardie-plank-siding) covers the product itself, and the [Dedham town page](/massachusetts/dedham) explains the local housing stock. The [Carlisle whole-home James Hardie project](/projects/james-hardie-whole-home-siding-carlisle-ma) shows lap plank on a full house."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can HardiePlank copy the narrow clapboards on our Greek Revival house?",
+      "a": "It comes in several exposures, and a smooth face reads closest to painted wood. Measure a few original boards that survive under the trim and choose the plank that lays out to that reveal."
+    },
+    {
+      "q": "Does the 120 mph design wind mean we need a special siding?",
+      "a": "No special product, but it does decide the nailing. A written proposal should state that fastening follows James Hardie's instructions for that wind speed and for the sheathing on your walls."
+    },
+    {
+      "q": "Will fiber cement dust get into our house during the job?",
+      "a": "It should not if cutting happens outside with dust collection or shears. Keep windows closed on the side where the saw is set up, and ask for a daily cleanup of the cutting area."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); MACRIS via MassGIS; ASTM C1186; James Hardie installation instructions",
+  "derived": {"173": "106 Greek Revival + 67 Federal (MACRIS)"}
+}

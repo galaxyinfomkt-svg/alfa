@@ -1,0 +1,48 @@
+{
+  "meta": "Cedar shake siding in Lexington, MA: matching Queen Anne patterned butts, Craftsman and Cape shingle walls, 48 inches of rain and stainless fasteners.",
+  "answer": "Lexington's state inventory records 169 Queen Anne houses, 133 Craftsman and 130 Capes, three styles where cedar shingles were often original to the building. With about 48 inches of precipitation a year and the ocean only 15 miles away, new cedar on those houses has to reproduce the original pattern and still dry out between storms.",
+  "sections": [
+    {
+      "heading": "Patterned butts on Queen Anne houses",
+      "paragraphs": [
+        "Queen Anne builders used shingles as ornament: bands of fish-scale, diamond, sawtooth or octagon butts across a gable or between floors. Replacing those courses starts with a template traced from a surviving piece, then shingles cut to that shape and laid at the same exposure so the bands land at the same height on every face.",
+        "Where only a gable or a band has failed, the usual plan is to replace that section and blend it with the plain courses around it. Our [dark shake siding renovation](/projects/dark-shake-siding-renovation-ma) shows how a stained finish unifies new and existing cedar."
+      ]
+    },
+    {
+      "heading": "Craftsman walls and Cape fronts",
+      "paragraphs": [
+        "Craftsman houses often used double coursing, where each visible shingle sits over an undercourse with its butt dropped slightly below, giving a deep shadow line. Matching that look requires the undercourse, not a thicker single shingle. Capes usually had a plain single course with a modest exposure; on a small front, a crooked line or a mismatched exposure is obvious from the sidewalk."
+      ]
+    },
+    {
+      "heading": "Behind the shingle: drying room and the right nail",
+      "paragraphs": [
+        "Western Red Cedar holds up when its back can dry. A rainscreen mat or ventilated underlayment over the weather barrier leaves a gap for that. Without it, a wet Lexington spring keeps the back damp, and the shingles cup and split.",
+        "Each shingle gets two stainless steel fasteners, placed so the next course hides them, about an inch in from each edge. Plain or galvanized steel reacts with cedar's tannins and bleeds dark streaks down the wall within a season or two."
+      ]
+    },
+    {
+      "heading": "Stain, oil or natural",
+      "paragraphs": [
+        "Natural cedar weathers to gray, but walls under deep eaves and porches turn at different rates. Semi-transparent stain evens that out; solid stain hides grain entirely. Dipping or back-priming shingles before installation protects the side you will never see again. Our [cedar shake page](/services/cedar-shake-siding) compares shakes and shingles, and the [Lexington town page](/massachusetts/lexington) covers the local architecture."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can fish-scale shingles on our Queen Anne be matched with new cedar?",
+      "a": "Yes. Shingles can be cut to match a traced pattern, though a custom profile takes longer to source. Plan for it in the schedule."
+    },
+    {
+      "q": "What is double coursing, and does our Craftsman need it?",
+      "a": "It is a layered method that gives a thick shadow at each butt. If the original wall was double-coursed, matching it keeps the proportions of the house right."
+    },
+    {
+      "q": "Should new cedar be stained before or after it goes up?",
+      "a": "Ideally both faces are coated before installation, then a finish coat goes on after. That protects the back of each shingle from moisture."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; NOAA 1991-2020; distance to coast from town centre",
+  "derived": {}
+}

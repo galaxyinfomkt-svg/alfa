@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Wrentham, MA: adding vertical gables and additions to 1990s and 2000s colonials, with blocking, transitions and batten layout.",
+  "answer": "In Wrentham, board and batten usually arrives as an accent on one of the colonials and capes built in the 1990s and 2000s, which together account for about a quarter of the town's homes. Putting vertical siding on a wall framed for horizontal lap means adding nailing surfaces and flashing that the original builder never needed.",
+  "sections": [
+    {
+      "heading": "A lap-siding wall asked to hold vertical panels",
+      "paragraphs": [
+        "Studs run up and down, and so does a board-and-batten panel, which leaves nothing solid behind most of its fasteners. The fix is horizontal: rows of blocking between studs where the wall is open, or furring strips laid across the sheathing at the spacing the manufacturer lists. On a re-side where the wall stays closed, furring is the usual answer.",
+        "Furring has a second job. Set over the weather barrier, it holds the panels off the wall and creates a small cavity where water can drain and air can move. Strips laid flat across a wall would trap water on their top edges, so they are either notched, spaced or paired with a drainage mat that lets moisture pass downward."
+      ]
+    },
+    {
+      "heading": "The line where vertical meets horizontal",
+      "paragraphs": [
+        "The most common Wrentham layout keeps lap siding on the body of the house and switches to vertical on the gable. That joint is the weak point. Water running down the battens hits the transition, so it needs a Z-flashing or drip cap lapped under the barrier above and over the siding below, with a small gap so the panel ends never sit in water.",
+        "The same detail repeats at every window head inside a vertical field. Each head gets flashing tucked under the wrap, and the panels stop just above it."
+      ]
+    },
+    {
+      "heading": "Spacing battens on dormers and gables",
+      "paragraphs": [
+        "Batten spacing should be planned on paper. Start from the center of the gable or from a window centerline, so the pattern lands evenly at both edges and around vents. Narrow spacing reads as a more traditional barn wall; wider spacing looks more modern. On small dormers, a tighter spacing avoids a lone batten floating beside a window.",
+        "Fiber cement panels with matching battens, LP SmartSide and vinyl are the usual materials, and the [board and batten service page](/services/board-and-batten-siding) compares them. Our [board and batten new construction project](/projects/board-batten-siding-new-construction-ma) shows the pattern on a full wall."
+      ]
+    },
+    {
+      "heading": "Exposed gables in town",
+      "paragraphs": [
+        "Gable ends take wind-driven rain head on. Battens should be fastened through the panel into the furring behind it, not just into the panel, and seams between panels belong under a batten. Some Wrentham owners also run vertical siding on a new mudroom or garage addition. More on the town's housing is on the [Wrentham page](/massachusetts/wrentham)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we add board and batten only to the gables of our colonial?",
+      "a": "Yes, and it is the most common way it is used here. The estimate should show the transition flashing between the two siding directions as its own item."
+    },
+    {
+      "q": "Does vertical siding need a different weather barrier?",
+      "a": "The barrier itself is the same. What changes is the furring and drainage layer over it, and the flashing at every horizontal break, because water runs straight down the seams."
+    },
+    {
+      "q": "How far apart should the battens be?",
+      "a": "There is no single answer. It depends on the wall width, window positions and the look you want, so ask for a drawn layout before panels are ordered."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); manufacturer installation guides for fiber cement and LP SmartSide panels",
+  "derived": {"24": "14% built in the 1990s + 10% built in the 2000s"}
+}

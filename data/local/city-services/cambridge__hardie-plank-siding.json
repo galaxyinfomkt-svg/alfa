@@ -1,0 +1,49 @@
+{
+  "meta": "Hardie plank siding in Cambridge, MA: cutting fiber cement a few feet from neighbors, 120 mph design wind, and heavy boards on tall walls.",
+  "answer": "In Cambridge, the hard part of a HardiePlank job is the space around the building. Two-, three- and four-family houses hold close to 16,000 homes here, usually separated by a narrow side yard, so silica dust from cutting, staging for heavy boards and the 120 mph design wind speed in the state code all shape how fiber cement goes on.",
+  "sections": [
+    {
+      "heading": "Dust control when the next window is close",
+      "paragraphs": [
+        "Fiber cement contains crystalline silica, and dry-cutting it with an abrasive blade sends fine dust into the air. On a typical Cambridge side yard, the neighbor's kitchen window may be within reach of a ladder. The workable approach is a single cutting station on the street side or in the rear yard, fitted with a fiber cement blade and a saw shroud connected to a vacuum, or shears for most cuts, plus a plan for where cut boards are carried along the wall.",
+        "Ask any bidder where the saw will sit and how they handle dust under OSHA's silica rule. The answer tells you a lot about how the rest of the job will be run on a tight lot."
+      ]
+    },
+    {
+      "heading": "Heavy boards on a three-story wall",
+      "paragraphs": [
+        "Planks are long and heavy, and they snap if carried flat. On a triple-decker, every board travels up two or three stages of pump jacks or pipe scaffold, edge first, usually with two people. Staging that fits between buildings without crossing the lot line should be agreed before the order arrives; if the side yard is shared, a written access agreement with the neighbor helps.",
+        "Weight also tests the wall. Older sheathing boards that are split or loose need repair so nails bite into solid wood and studs, as James Hardie's instructions specify."
+      ]
+    },
+    {
+      "heading": "Wind, nails and the face that takes it",
+      "paragraphs": [
+        "Massachusetts lists a design wind speed of 120 mph for Cambridge, and the upper floors of a tall multi-family catch more of it than a ranch house does. James Hardie publishes fastener types and spacing tied to wind exposure, and the installer should follow the schedule that matches the building, with nails driven flush rather than countersunk.",
+        "Ground snow load for the city is 40 pounds per square foot. That matters most where a porch roof or a lower roof meets a wall: keep the bottom plank above the roof surface with step and kick-out flashing in place, so meltwater and drifting snow never sit against a cut edge."
+      ]
+    },
+    {
+      "heading": "Non-combustible, close to the property line",
+      "paragraphs": [
+        "HardiePlank meets ASTM C1186 and does not burn, which owners of buildings set a few feet apart often weigh heavily. Whether a particular wall needs a fire-rated assembly is a building code question for the permit, so ask the building department when a wall sits very close to the line. More on the product is on our [Hardie plank siding page](/services/hardie-plank-siding), and the [Cambridge page](/massachusetts/cambridge) covers district review."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can fiber cement be cut inside the house or garage to keep dust off the street?",
+      "a": "Cutting indoors concentrates the dust where people breathe. Outdoors with a shrouded saw and vacuum, or with shears, is the safer setup. A crew can position the station away from open windows on both properties."
+    },
+    {
+      "q": "Does a Cambridge triple-decker need extra fasteners for HardiePlank?",
+      "a": "It needs the fastening that James Hardie specifies for its wind exposure and the wall framing. Taller, exposed walls may call for tighter spacing. A proposal should name the nail type and spacing instead of saying only to manufacturer specs."
+    },
+    {
+      "q": "Will the boards be factory painted or painted on site?",
+      "a": "Both work. Factory color avoids painting at height on a three-story building, which helps when staging time is limited. Site painting allows any color the district or owners agree on. Either way cut edges get sealed."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); 780 CMR 10th ed., Table 301.2(2); ASTM C1186; OSHA silica standard",
+  "derived": {"16,000": "6,590 in two-unit + 9,347 in 3-4 unit buildings = 15,937"}
+}

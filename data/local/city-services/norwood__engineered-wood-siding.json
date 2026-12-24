@@ -1,0 +1,49 @@
+{
+  "meta": "Engineered wood siding in Norwood, MA: LP SmartSide on raised ranches and newer homes, sealing cut ends, clearances, repainting and matching repairs.",
+  "answer": "Norwood built 10% of its homes in the 1970s, many of them raised ranches with a half-buried lower level, and about 8% since 2010, where LP SmartSide is often already on the walls. Both groups raise the same engineered wood questions: keeping board ends sealed and away from water, and planning paint and repairs so the boards keep their protection.",
+  "sections": [
+    {
+      "heading": "Raised ranches and the lower level",
+      "paragraphs": [
+        "A raised ranch puts the lower story's siding close to the ground, often above a concrete foundation that is only partly exposed. Engineered wood needs a clear gap above soil, paving and mulch at the height LP publishes, and on these houses that sometimes means a trim board, a parged foundation band or a change in grade before the first course.",
+        "The split entry is another weak spot. Stairs, a small roof over the door and railings all meet the wall there; each needs flashing and a gap so the board edges are not sitting in standing water."
+      ]
+    },
+    {
+      "heading": "Newer houses with LP already on them",
+      "paragraphs": [
+        "On a house built in the last decade or so, the question is usually repair or repaint, not replacement. Damaged boards can be cut out and replaced with the same profile, but the new piece must be primed on every cut edge and painted to match. Small details tell you whether the original install was sound: caulked gaps at trim, a clear space above roof shingles, and no swelling at the bottom edge of the lowest boards.",
+        "If swelling appears along the base or at butt joints, the cause is almost always water reaching an unsealed edge. Fixing the source comes before replacing the boards."
+      ]
+    },
+    {
+      "heading": "Paint is part of the protection",
+      "paragraphs": [
+        "LP's SmartGuard treatment uses zinc borate to protect the strands against rot and termites, and the factory primer or finish protects the surface. Field paint is a working layer, not decoration. Prefinished boards come with color already applied; pre-primed boards need a top coat soon after they go up. Either way, plan for repainting as the finish wears, and touch up any scrape or nail hole before winter.",
+        "Norwood's design wind under the state code is 121 mph, and LP's fastening table sets nail size and spacing for wind and framing. Ask for that to be stated on the written proposal."
+      ]
+    },
+    {
+      "heading": "Where it fits in Norwood",
+      "paragraphs": [
+        "Engineered wood is lighter than fiber cement and cuts like lumber, which helps on walls that are hard to stage. It accepts any paint color, which suits owners who want a custom shade. Compare it with [HardiePlank in Norwood](/massachusetts/norwood/hardie-plank-siding), read our [engineered wood page](/services/engineered-wood-siding), and see the [Norwood town page](/massachusetts/norwood) for the local housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "The bottom boards on our Norwood raised ranch are swelling. Is the siding failing?",
+      "a": "More likely water is reaching unsealed edges from splash or soil contact. Replacing those boards with proper clearance and sealed cuts usually solves it."
+    },
+    {
+      "q": "Can a few damaged LP SmartSide boards be replaced without redoing the wall?",
+      "a": "Yes, if the profile is still made. Each new board needs sealed cut ends and paint that matches the weathered color around it."
+    },
+    {
+      "q": "How often should engineered wood be repainted in Norwood?",
+      "a": "It depends on sun exposure and the finish used. Inspect the south and west walls every couple of years and repaint when the coating starts to chalk or wear thin."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed.; LP SmartSide installation instructions",
+  "derived": {"8": "7% built in the 2010s + 1% built in the 2020s (ACS B25034)"}
+}

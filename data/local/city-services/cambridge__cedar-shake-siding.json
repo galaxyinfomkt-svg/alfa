@@ -1,0 +1,49 @@
+{
+  "meta": "Cedar shake siding in Cambridge, MA: Queen Anne shingle work, 48 inches of yearly precipitation and how to let cedar dry on close-set buildings.",
+  "answer": "Cedar in Cambridge is mostly a restoration material: the state inventory records 123 Queen Anne buildings in the city, a style that used sawn shingles in bands, gables and bays. With about 48 inches of precipitation a year and houses set close together, the wood lasts only if every course can dry from behind.",
+  "sections": [
+    {
+      "heading": "Shingles that belong to the house",
+      "paragraphs": [
+        "Queen Anne builders used cedar as decoration: fish-scale and diamond shingles in a gable, a sawtooth band between floors, a flared course over the first-floor siding. When those walls fail, the goal is to match profile, exposure and pattern, not to cover them. Taking a few intact pieces off before demolition gives a template for the mill or for hand-cutting the fancy butts.",
+        "Shakes, which are split and thicker, rarely appear on these buildings; the shingle is sawn smooth on both faces. Using the right one matters if the building is in a local historic district or a neighborhood conservation district, where the city may review the change. Ask the city's historical commission early."
+      ]
+    },
+    {
+      "heading": "Rain, shade and a drying gap",
+      "paragraphs": [
+        "NOAA's 1991-2020 normal for Cambridge is about 48 inches of precipitation a year. On a side wall that sees little sun because the neighbor's house is a few feet away, cedar laid tight against the sheathing stays damp, cups and grows moss. A drainable house wrap or a thin ventilation mat behind the shingles leaves a path for water to leave and air to move, so the back face dries after each storm.",
+        "Back-priming, sealing every face before installation, adds protection when a paint or solid stain is planned. Bottom courses should stay well above the ground and above any porch roof, with step flashing and a kick-out where a roof edge meets the wall."
+      ]
+    },
+    {
+      "heading": "Fasteners and the city air",
+      "paragraphs": [
+        "Cambridge sits about 8 miles from the coast. Salt reaches it in lighter amounts than on the shore, but road salt and urban pollution still corrode plain steel, and cedar's natural extractives react with iron to leave dark streaks. Stainless steel nails or staples, two per shingle and placed so the next course covers them, keep the wall clean.",
+        "Corners can be woven, with shingles alternating from one wall to the next, or butted against corner boards. Old Cambridge houses show both; matching what was there keeps the building consistent."
+      ]
+    },
+    {
+      "heading": "Finish choice on a busy street",
+      "paragraphs": [
+        "Unfinished cedar turns gray unevenly when walls get different amounts of sun and rain, which is the norm on a dense block. Many owners here choose a semi-transparent or solid stain, applied before or right after installation, for a steady color. See our [cedar shake siding page](/services/cedar-shake-siding) for product grades and the [Cambridge page](/massachusetts/cambridge) for district notes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can damaged fancy-cut shingles in our Queen Anne gable be matched?",
+      "a": "Usually. Common patterns such as fish-scale, diamond and octagon are available pre-cut in cedar, and unusual shapes can be cut from plain shingles using an original as a template. Exposure and coursing should follow the surviving work."
+    },
+    {
+      "q": "Our cedar side wall stays green and mossy. What causes that?",
+      "a": "A shaded wall that rarely dries, often with shingles fastened directly to the sheathing. Replacing that section over a drainage layer, trimming back plantings and improving gutters usually stops it. Cleaning alone only buys time."
+    },
+    {
+      "q": "Is red cedar or white cedar used on Cambridge houses?",
+      "a": "Both appear. Western Red Cedar holds its shape well and takes stain evenly. Eastern white cedar weathers to a lighter silver. For repairs, match the species already on the wall so the colors age together."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; MassGIS coastline distance",
+  "derived": {}
+}

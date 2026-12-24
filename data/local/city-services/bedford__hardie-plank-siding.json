@@ -1,0 +1,49 @@
+{
+  "meta": "HardiePlank fiber cement in Bedford, MA: fastening for a 118 mph design wind, straightening pre-1960 walls first, and a whole-home Hardie job in Carlisle.",
+  "answer": "The state building code gives Bedford a design wind speed of 118 mph, and HardiePlank stays put in that wind only when nail type, length and spacing follow James Hardie's schedule for the exact wall. The second Bedford concern is wall shape: 32% of the town's homes predate 1960, and a stiff fiber cement plank telegraphs every bow and hollow in an old frame.",
+  "sections": [
+    {
+      "heading": "What a 118 mph rating asks of each nail",
+      "paragraphs": [
+        "That figure from 780 CMR is meant for engineers sizing the frame, yet it also tells the installer which column of the fastening table to read. Depending on product and exposure, planks are either blind nailed through the top edge, where the next course covers the head, or face nailed close to the lower edge. Either way the fastener must bite into studs or adequate structural sheathing, and the head has to sit snug on the surface without crushing it. An overdriven nail cracks the cement and loses grip, and gable ends and outside corners, where wind pressure peaks, are where loose boards show up first.",
+        "Ask that the written estimate name the fastening method for the gables and corners, not just for the main walls."
+      ]
+    },
+    {
+      "heading": "Pre-1960 frames and a rigid board",
+      "paragraphs": [
+        "Bedford's older houses include pre-war Colonials and the ranches and Capes of the 1950s boom. Their studs were often rough-sawn or have shifted with decades of settling, and old plank sheathing is rarely flat. Vinyl tends to follow those waves. Fiber cement bridges them, so the low spots read as shadow lines in raking morning light.",
+        "The cure happens before the first course: run a string line or long straightedge across each elevation, mark the hollows, and shim or fur them out to a true plane. On a badly out-of-plumb wall a furring grid with a drainage gap behind it does double duty, flattening the face and letting water drain. That work should appear as its own line in the proposal."
+      ]
+    },
+    {
+      "heading": "Cutting, edges and the joints between planks",
+      "paragraphs": [
+        "Fiber cement contains crystalline silica, so the crew should cut with shears or a saw fitted with dust collection and keep the cutting station downwind of open windows and the neighbor's yard. Factory edges arrive sealed; field cuts get primer or touch-up per the instructions. Where two planks meet end to end, a strip of flashing behind the joint keeps any water that gets past the gap off the wrap.",
+        "Bedford also sees about 4 nights a year at or below zero. Water that soaks into an unsealed cut edge and then freezes is what starts the edge chipping on cheaper installs, which is why sealing every cut matters here as much as anywhere in the state."
+      ]
+    },
+    {
+      "heading": "A Hardie house one town over",
+      "paragraphs": [
+        "Carlisle borders Bedford, and our [whole-home James Hardie plank installation in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma) shows the material on a complete house. Our [HardiePlank service page](/services/hardie-plank-siding) explains the product and its ASTM C1186 classification, and the [Bedford town page](/massachusetts/bedford) covers the local housing mix."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will our Bedford house get blind nailing or face nailing?",
+      "a": "It depends on the plank width, the exposure and the wall. James Hardie's instructions tie each method to wind conditions, so the installer should show you which one applies to your gables and corners and write it into the scope."
+    },
+    {
+      "q": "Our 1940s Colonial has wavy walls. Will fiber cement hide them?",
+      "a": "No, it tends to reveal them. The walls should be checked and shimmed or furred straight before planks go on. Budget for that step, since it is what makes the finished siding look crisp from the street."
+    },
+    {
+      "q": "Will cutting fiber cement send dust into our neighbor's yard?",
+      "a": "It should not if the crew uses shears or a dust-collecting saw and sets up the cutting area away from the property line. Ask where the cutting station will be before work starts."
+    }
+  ],
+  "sources": "780 CMR 10th ed. Table 301.2(2); Census ACS 2020-24 (B25034); NOAA 1991-2020; ASTM C1186",
+  "derived": {}
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Vinyl siding in Blackstone, MA: sidewall gas vents on Liberty Utilities homes, cold-weather handling and the fastening that keeps panels flat.",
+  "answer": "Liberty Utilities supplies natural gas in Blackstone, and 1,213 homes heat with it. High-efficiency gas furnaces and water heaters often exhaust straight out a sidewall, and that warm, moist exhaust is the one thing on a house that can warp vinyl, so a vinyl re-side here has to plan clearances and mounting blocks around every vent termination.",
+  "sections": [
+    {
+      "heading": "Gas vents and vinyl panels",
+      "paragraphs": [
+        "A condensing furnace or tankless water heater usually vents through a pair of plastic pipes in an outside wall, often low and close to a corner. The appliance maker sets how far that termination must sit from windows, doors, the ground and other openings, and the siding detail has to respect those distances. Around the pipes themselves, a vinyl mounting block or a split vent block gives the panels a clean edge and keeps them from touching the pipe.",
+        "Discolored or rippled panels next to a vent are a sign the termination is too close, aimed at a corner, or that a grill on the deck has been parked against the wall. Moving a vent is plumbing work and should be sorted out before the new panels are ordered."
+      ]
+    },
+    {
+      "heading": "Hung so it can slide",
+      "paragraphs": [
+        "Vinyl grows and shrinks along its length every day. Nails go through the middle of the slot, into a stud or solid sheathing, and stop with a small gap under the head. Each panel end sits back from the bottom of its channel, with more room when the panels are hung on a cold day. A panel you cannot shift side to side by hand after nailing is fastened too tight.",
+        "Panels should meet ASTM D3679 for impact, wind load and weathering. A thicker panel with a rolled hem lies flatter over uneven sheathing, which matters on older Blackstone walls with board sheathing that has shrunk and cupped."
+      ]
+    },
+    {
+      "heading": "Cold days in the Blackstone Valley",
+      "paragraphs": [
+        "The town sees somewhere between 103 and 144 frost nights a year in NOAA's 1991-2020 records, with about 3 nights at or below zero. Vinyl gets brittle in that cold and can crack under snips or an off-center hammer blow. Careful crews cut panels in the warmer part of the day, store them flat out of the wind, and avoid forcing locks on a frozen morning."
+      ]
+    },
+    {
+      "heading": "Panel and trim choices",
+      "paragraphs": [
+        "On a Cape or a mill-era house, a narrower exposure and wide trim boards around windows and corners keep the proportions of the original clapboard. Heavier panels and matching soffit and fascia finish the job. If the goal is a warmer wall as well as a new face, compare [insulated siding in Blackstone](/massachusetts/blackstone/insulated-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why did the vinyl melt near my furnace vent?",
+      "a": "Usually the exhaust is too close to the wall or a corner, or it blows across the siding in a gust. The fix is to correct the termination to the appliance maker's clearances and replace the damaged panels, not just swap them."
+    },
+    {
+      "q": "Does the gas meter need to move for new siding?",
+      "a": "Usually not, but the siding should be fitted around it with a proper mounting block. If the meter has to move, Liberty Utilities handles that, and it needs to be arranged well before the work."
+    },
+    {
+      "q": "Is vinyl a reasonable choice for a mill-era Blackstone house?",
+      "a": "It is a common choice for those houses because it needs no paint. Detailing the trim generously keeps it from looking flat. See the [vinyl siding service page](/services/vinyl-siding) and the [Blackstone town page](/massachusetts/blackstone) for more."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25040); MassGIS utility layers; NOAA RCC-ACIS 1991-2020; ASTM D3679",
+  "derived": {}
+}

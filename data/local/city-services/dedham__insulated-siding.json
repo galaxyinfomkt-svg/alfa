@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated siding in Dedham, MA: foam-backed vinyl for the town's oil and electric heated homes, the opt-in energy code, and deeper window trim.",
+  "answer": "In Dedham, 1,390 homes still heat with oil and 1,614 with electricity, and owners paying those bills are the ones who most often ask whether siding can help. Insulated vinyl puts a thin, unbroken layer of foam over the outside of the studs, which matters most when the old siding is coming off anyway, and it pushes every window and fixture deeper into the wall.",
+  "sections": [
+    {
+      "heading": "Heat that leaks through the studs",
+      "paragraphs": [
+        "Every stud in a wall is a strip with no insulation in it, and on a Dedham house with a dozen corners and window openings, those strips add up. Cavity insulation cannot cover them. A foam backer bonded to each vinyl panel, rated under ASTM D7793, crosses that framing on the outside and evens out the cold spots you feel near exterior walls.",
+        "The gain is modest per square foot. For a household on oil or electric resistance heat, though, any steady reduction shows up over a season, and the stiffer panel has a second benefit: it lies flatter and dents less than thin vinyl."
+      ]
+    },
+    {
+      "heading": "Fill the cavities first",
+      "paragraphs": [
+        "Many older Dedham homes were built with little or nothing in the walls. When the siding is stripped, the sheathing can be opened in strips and the bays filled with blown cellulose or fiberglass, then patched and wrapped. That step usually does more than the foam backer alone, and it is much simpler with the wall already open than drilling through new siding later.",
+        "Ask for the estimate to show insulation as a separate line, so you can see what each layer costs and decide on both together."
+      ]
+    },
+    {
+      "heading": "The opt-in energy code since January 2025",
+      "paragraphs": [
+        "Dedham adopted the stretch energy code in January 2011 and moved to the state's strictest opt-in municipal code on January 1, 2025. Those rules mostly apply to new homes, additions and major renovations. A straight re-side generally does not trigger them, but if siding is part of a larger project, ask the building department how the wall will be evaluated before panels are ordered."
+      ]
+    },
+    {
+      "heading": "Deeper windows, outlets and the meter",
+      "paragraphs": [
+        "Foam-backed panels stand proud of the sheathing, so standard J-channel may be too shallow and windows can look sunk in. Expect wider channel or new casing at each opening, deeper mounting blocks at lights, outlets and hose bibs, and an extended block where the electric meter and gas service come through. Eversource handles both utilities in Dedham; anything that moves the meter needs their involvement.",
+        "Drainage still matters. The wall gets taped wrap and flashed openings under the foam, and the panels need a clear path at the bottom for water to escape. Read more on our [insulated siding page](/services/insulated-siding), compare standard panels at [vinyl siding in Dedham](/massachusetts/dedham/vinyl-siding), or see the [Dedham town page](/massachusetts/dedham)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We heat with oil. Is insulated siding the first thing to do?",
+      "a": "Usually not. Air sealing the attic and basement and filling empty wall cavities come first. Insulated siding makes sense when the house needs new siding anyway and the walls are open."
+    },
+    {
+      "q": "Does insulated siding affect Dedham's energy code on an addition?",
+      "a": "It can count as part of the wall, but the building department reviews the full assembly. Have the designer show how the siding fits the required insulation before ordering."
+    },
+    {
+      "q": "Will our windows need new trim with insulated siding?",
+      "a": "Most do. The thicker panel needs deeper channel or built-out casing so the window sits correctly in the wall instead of looking recessed."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); Mass. DOER adoption list; MassGIS utilities; ASTM D7793",
+  "derived": {}
+}

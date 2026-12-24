@@ -1,0 +1,48 @@
+{
+  "meta": "Engineered wood siding in Lexington, MA: LP SmartSide on low 1940s and 1950s ranches and Capes, grade and roof clearances, and sealing cut ends.",
+  "answer": "More than a fifth of Lexington's homes date from the 1940s and 1950s, and many of those ranches and Capes sit low, with siding that runs close to the soil. LP SmartSide suits them only if the new boards can be held above grade and off roof surfaces, which sometimes means regrading beds or adding a trim board at the base of the wall.",
+  "sections": [
+    {
+      "heading": "Low houses and the ground line",
+      "paragraphs": [
+        "Engineered wood is treated against rot and insects, but LP still requires the bottom of the siding to stay well above finished grade, about six inches, and above patios and walks by a smaller margin. On a 1950s Lexington ranch, decades of mulch and topsoil often raise the beds until the old siding is nearly touching the ground.",
+        "Before installation, pull the beds back and slope them away from the wall. Where grade cannot drop, a rot-resistant trim board or a parged foundation skirt can fill the space between the soil and the first course so the engineered wood starts high enough."
+      ]
+    },
+    {
+      "heading": "Roofs, steps and stoops",
+      "paragraphs": [
+        "Low houses also have porch roofs, bulkheads and entry stoops tight against the walls. Each surface needs a gap between it and the siding, plus flashing that sheds water away from the board ends. Where a roof edge meets a wall, a kick-out flashing at the bottom directs runoff into the gutter rather than down the siding."
+      ]
+    },
+    {
+      "heading": "Sealing every cut",
+      "paragraphs": [
+        "LP SmartSide comes with a factory coating on its faces, but cut edges expose the strand core. LP's instructions require sealing them, and the sealer's label gives a minimum temperature. Lexington averages 27 days that stay below freezing, so winter installs need a plan for those ends.",
+        "The board itself is lighter than fiber cement, which is useful on older framing, and it cuts with standard carpentry tools without silica dust. It also takes dents better near walks and driveways."
+      ]
+    },
+    {
+      "heading": "Profiles and where to read more",
+      "paragraphs": [
+        "Engineered wood comes in lap, shake-style and vertical profiles, so it can follow the style of a modest ranch or a Cape. Our [engineered wood siding page](/services/engineered-wood-siding) explains finishes and profiles, and [clapboard siding in Lexington](/massachusetts/lexington/clapboard-siding) covers lap layout on older houses. The [Lexington town page](/massachusetts/lexington) describes local homes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "The siding on our Lexington ranch almost touches the mulch. Can LP still be used?",
+      "a": "Yes, if the grade can be lowered or a trim board added so the first course stays above the minimum clearance. Without that, a different material near the ground may be needed."
+    },
+    {
+      "q": "Does engineered wood need painting right away?",
+      "a": "Prefinished boards do not, apart from touch-up at cuts. Primed boards need finish paint within the time window LP specifies."
+    },
+    {
+      "q": "Is LP SmartSide lighter than fiber cement on an older house?",
+      "a": "Yes, noticeably. That makes it easier to handle and puts less load on older framing."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); NOAA 1991-2020; LP SmartSide installation instructions",
+  "derived": {"22": "5% built in the 1940s + 17% built in the 1950s"}
+}

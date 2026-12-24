@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Cambridge, MA: where vertical siding suits newer infill and rear additions, and the blocking and flashing it needs.",
+  "answer": "About 10% of Cambridge homes were built in the 2010s, more than in any single decade since before 1940, and much of that infill uses vertical siding on modern condominiums and additions. Board and batten fits those buildings; on the older street fronts it works mainly on rear additions, dormers and gables where it does not compete with original clapboard.",
+  "sections": [
+    {
+      "heading": "Infill, additions and the older block",
+      "paragraphs": [
+        "Census decade counts show Cambridge building picked up again in the 2000s and 2010s after a quiet stretch in the 1980s and 1990s. Those newer condominiums often pair flat panels and vertical battens with metal and glass. When one needs recladding, the goal is to keep its design and fix whatever let water in.",
+        "On a Victorian two-family, vertical siding usually goes on a rear kitchen addition, a third-floor dormer or a gable end, with lap siding kept on the main body. Lining the battens up with window edges keeps the addition looking planned rather than patched."
+      ]
+    },
+    {
+      "heading": "Nailing into something solid",
+      "paragraphs": [
+        "Lap siding nails into studs running vertically. A vertical panel needs fastening points that run across the wall, so the installer adds horizontal blocking between studs or, more often on a re-side, horizontal furring strips over the house wrap. Furring also creates a small drainage and drying gap behind the panels, which helps a lot on walls that face a neighbor a few feet away and seldom see sun.",
+        "On old balloon-framed walls with board sheathing, check whether the sheathing itself can hold the panel and batten nails as the maker requires. If it cannot, furring screwed through to the studs solves it."
+      ]
+    },
+    {
+      "heading": "Where the water goes on a vertical wall",
+      "paragraphs": [
+        "Water runs straight down the seams between boards, so every horizontal interruption is a place it can stop. Window heads, floor lines, the transition to lap siding and the top of a foundation all need a Z-flashing or drip cap lapped behind the house wrap above and over the siding below. The vertical seams under the battens should be covered by the batten itself, not by caulk alone.",
+        "Cambridge's design wind speed in the state building code is 120 mph, and wind-driven rain on a tall exposed wall pushes water sideways into any open seam. Tight batten fastening and sealed panel edges matter more here than on a sheltered one-story building."
+      ]
+    },
+    {
+      "heading": "Material and batten rhythm",
+      "paragraphs": [
+        "Fiber cement panels with matching battens, LP SmartSide engineered wood or vinyl board and batten are the usual choices. Batten spacing changes the whole look, so it should be drawn on an elevation of each wall first. See an example in our [new construction board and batten project](/projects/board-batten-siding-new-construction-ma), more on the [board and batten siding page](/services/board-and-batten-siding), and city details on the [Cambridge page](/massachusetts/cambridge)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can board and batten go on just our Cambridge dormer and leave the clapboard elsewhere?",
+      "a": "Yes, and it is common on additions. The joint between vertical and horizontal siding needs a flashed trim band. If the property is in a historic or conservation district, confirm the change is acceptable before ordering."
+    },
+    {
+      "q": "Our condo building's vertical panels are swelling at the bottom. Why?",
+      "a": "Usually a missing or reversed flashing at a horizontal break, panel ends left unsealed, or too little clearance above a roof or deck. Opening one bay at the worst spot shows which, and the repair can then be planned for the whole wall."
+    },
+    {
+      "q": "Do battens have to line up between floors?",
+      "a": "They should. Battens that jump at a floor line look like a mistake. Laying out from the center of each wall and around the windows keeps them aligned top to bottom."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed., Table 301.2(2)",
+  "derived": {}
+}

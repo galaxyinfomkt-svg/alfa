@@ -1,0 +1,48 @@
+{
+  "meta": "Siding replacement in Dedham, MA: what a tear-off finds on a typical 1956 house, from board sheathing to old shingles, and how the wall is rebuilt.",
+  "answer": "The median Dedham home was built in 1956, and 28% of the town's housing went up in the 1940s and 1950s alone. Replacing siding on those houses usually means stripping more than one generation of cladding and then building the weather barrier the original carpenters never had. The choice of material comes after you know what the wall underneath looks like.",
+  "sections": [
+    {
+      "heading": "Peeling back a postwar Dedham wall",
+      "paragraphs": [
+        "A Cape or ranch from that era was usually closed in with boards or early plywood on the studs, covered in black asphalt felt, then finished in wood clapboard, wood shingles or gray cement shingles. Plenty of them were re-sided once already, with aluminum in the 1960s or 1970s or with vinyl later, nailed straight over the first layer. A full replacement takes everything down to sheathing so the condition of each decade's work is visible.",
+        "What turns up differs from house to house. Typical findings are soft sheathing under windows that were never flashed, holes left where a dryer vent or cable line was moved, rot at the sill near the ground, and cavity insulation that has slumped to the bottom of the bay. None of that shows from the driveway, so a written estimate should price the new siding separately from a clear unit allowance for sheathing and framing repairs."
+      ]
+    },
+    {
+      "heading": "Lead paint and cement shingles change the paperwork",
+      "paragraphs": [
+        "In Dedham, 58% of houses predate 1960, so lead in the original paint is the normal assumption. For any house built before 1978, federal rules require a lead-safe renovator with ground covers, dust control and a careful cleanup. If the old gray shingles test as asbestos-cement, MassDEP's 310 CMR 7.15 governs how they come off: wetted, removed whole and bagged, never snapped off with a flat bar."
+      ]
+    },
+    {
+      "heading": "Rebuilding the wall before any panel goes up",
+      "paragraphs": [
+        "Once the house is open, the sequence matters more than the product. Sheathing repairs come first, then a continuous house wrap lapped so water always runs over the layer below, then flashing tape at each window and door, and a kick-out flashing wherever a roof edge dies into a wall. Dedham averages about 50 inches of precipitation a year, and a single missing kick-out at a porch roof can rot one corner of a house that is sound everywhere else.",
+        "Only then does the cladding decision come in. Fiber cement, vinyl, insulated vinyl, engineered wood and cedar all go over that same prepared wall; they differ in weight, upkeep and how they sit on a Cape compared with a Colonial. Our [siding replacement overview](/services/siding) compares them, and the [Dedham town page](/massachusetts/dedham) describes the town's housing mix."
+      ]
+    },
+    {
+      "heading": "One bad wall or the whole house",
+      "paragraphs": [
+        "Owners often ask to replace only the worst side. On a house that was already covered once, that leaves new wrap beside walls with none behind them, and new panels beside a faded color that will never quite match. When two or more elevations show damage, a full re-side is usually the cleaner answer. A single storm-damaged wall is a fair repair candidate if the same product is still made."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our 1956 ranch has aluminum siding over wood clapboard. Does all of it come off?",
+      "a": "For a full replacement, yes. Leaving the clapboard on hides rot and lead-painted wood behind the new siding and thickens the wall at every window. Removing both layers lets the sheathing be inspected and the new barrier lie flat."
+    },
+    {
+      "q": "What should we do inside the house before tear-off day?",
+      "a": "Take pictures and mirrors off the exterior walls, because nailing and prying can shake them loose. Clear a path along the foundation, tie back shrubs, and move cars away from the side being stripped."
+    },
+    {
+      "q": "Who applies for the permit on a Dedham siding job?",
+      "a": "Re-siding a home is permitted work under the state building code, and the registered home improvement contractor normally files for it. Alfa Construction Inc is registered as HIC #192348. If the house is in a local historic district, talk to the district commission before choosing a material."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); NOAA 1991-2020; EPA RRP; MassDEP 310 CMR 7.15; 780 CMR",
+  "derived": {"28": "8% built in the 1940s + 20% built in the 1950s (ACS B25034)"}
+}

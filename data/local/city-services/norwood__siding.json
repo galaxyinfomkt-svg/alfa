@@ -1,0 +1,43 @@
+{
+  "meta": "Siding replacement in Norwood, MA: what sits behind the siding of 1960s and 1970s houses, fiberboard sheathing, nailing and lead-safe tear-off.",
+  "answer": "The median Norwood home dates from 1960, and 22% of the town's housing was built in the 1960s and 1970s. On those houses, replacing siding often exposes soft fiberboard sheathing, a first layer of aluminum or wood, and no real weather barrier, so the plan for the wall underneath matters as much as the new material.",
+  "sections": [
+    {
+      "heading": "What a 1960s or 1970s wall is made of",
+      "paragraphs": [
+        "Builders in those decades often sheathed walls with asphalt-impregnated fiberboard instead of plywood. It insulates a little and blocks some air, but it does not hold a nail, and it softens wherever water has reached it. Over it went felt paper or nothing, then wood clapboard, wood shingles or factory-painted aluminum. Plenty of Norwood houses got vinyl over that first layer in later years.",
+        "Fiberboard changes how new siding is fastened. Every nail has to reach a stud, so the studs get marked on the new wrap, and some products require a structural panel behind them. Where the fiberboard has crumbled at a corner or under a window, those pieces are replaced with plywood or OSB before anything else."
+      ]
+    },
+    {
+      "heading": "Two or more layers coming off",
+      "paragraphs": [
+        "A complete tear-off removes every layer down to sheathing. Leaving aluminum or old clapboard in place under new siding hides decay, adds thickness that throws off window trim, and leaves the new wrap wrinkled over an uneven surface. Once the wall is bare, the old nail holes, cut-outs for vents and the joints at the sill plate are easy to inspect and repair.",
+        "In Norwood, 71% of homes predate 1980, and nearly all of the 1960s and 1970s stock predates 1978 as well. That means the original paint on trim, clapboard and window casings is presumed to contain lead, and the tear-off follows lead-safe practice: ground sheeting, misting, no open-flame or high-speed removal of paint, and a cleanup check at the end."
+      ]
+    },
+    {
+      "heading": "Putting the wall back together",
+      "paragraphs": [
+        "After repairs, a house wrap goes on in shingle fashion, every window gets sill pan and head flashing, and roof-to-wall intersections get kick-out flashing so water off a garage or porch roof is thrown clear of the wall. Norwood averages about 49 inches of precipitation a year, so those details are what keep the new siding from hiding the same damage the old siding did.",
+        "From there the cladding choice is a separate question. Our [siding replacement overview](/services/siding) lays out the five main materials, and the [Norwood town page](/massachusetts/norwood) describes the town's housing. For many Norwood owners the shortlist is fiber cement or vinyl; see [HardiePlank in Norwood](/massachusetts/norwood/hardie-plank-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do we know if our Norwood house has fiberboard sheathing?",
+      "a": "From inside, an unfinished garage wall or attic gable often shows it: brown or black panels that feel soft and fibrous. The tear-off confirms it, and the estimate should explain how fastening will work if it is there."
+    },
+    {
+      "q": "Can new siding go straight over our 1970s aluminum siding?",
+      "a": "It can be done, but it hides whatever is behind the aluminum and makes the wall thicker at every opening. A full tear-off is the way to see and fix the sheathing."
+    },
+    {
+      "q": "What paperwork does a Norwood re-side need?",
+      "a": "A building permit under the state code, filed by a registered home improvement contractor. Alfa Construction Inc is registered as HIC #192348, and the written, itemized estimate lists the permit."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); NOAA 1991-2020; EPA RRP; 780 CMR",
+  "derived": {"22": "12% built in the 1960s + 10% built in the 1970s (ACS B25034)"}
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Vinyl siding in Burlington, MA: long walls on 1960s and 1970s split-levels and ranches, cold-weather handling, color choice on sunny faces and trim.",
+  "answer": "About 32% of Burlington's homes date from the 1960s and 1970s, a period of long ranch walls and two-story split-level faces. Vinyl on walls that long moves a measurable amount between a January night and a July afternoon, so panel length, overlap and nail placement decide whether the finished wall stays flat. Color matters too: dark vinyl on a sunny elevation absorbs more heat and moves more.",
+  "sections": [
+    {
+      "heading": "Long walls, long panels",
+      "paragraphs": [
+        "A ranch built in Burlington in the 1960s often has an unbroken front wall from garage to bedroom wing. Split-levels from the 1970s add tall side walls where two floors stack. On those surfaces panels overlap end to end many times per course, and every overlap and every end at a channel needs room to slide. The installer staggers the overlaps so they never line up in adjacent rows, faces them away from the driveway and main view where possible, and leaves each nail slightly loose in its slot.",
+        "That loose nailing is not sloppy work. A panel pinned tight buckles as it grows, and the ripple shows from the street."
+      ]
+    },
+    {
+      "heading": "Burlington winters and handling",
+      "paragraphs": [
+        "Burlington averages 130 frost nights and about 4 nights at or below zero each year. In that cold, vinyl stiffens and cracks if bent or struck. Winter crews let material acclimate out of the wind, cut with fine blades, and avoid forcing locks. Gaps at panel ends are sized for the temperature on installation day, wider when it is cold, because the panels will lengthen once spring comes.",
+        "Snow pushed from the driveway or thrown off a roof can crack cold vinyl near grade. On a busy driveway side, a sturdier panel or a trim board along the bottom is worth considering."
+      ]
+    },
+    {
+      "heading": "Color on a south-facing elevation",
+      "paragraphs": [
+        "Dark colors look sharp on a split-level but soak up sun. Manufacturers make heat-resistant dark formulations that are rated for those colors; standard panels in dark shades can distort, especially where a low-emissivity window reflects sunlight back onto the wall. If you want a deep color on the sunny side, ask which product line is rated for it.",
+        "Lighter shades hide the small seasonal movement and fade less noticeably over time."
+      ]
+    },
+    {
+      "heading": "Details around the panels",
+      "paragraphs": [
+        "A good vinyl job includes a straight starter strip, mounting blocks for every light, outlet and spigot, J-channel or wider trim at windows, and vinyl or wrapped trim on soffits and fascia. Behind it, house wrap and taped flashing do the actual weather work. See the [vinyl siding page](/services/vinyl-siding) for panels certified under ASTM D3679, and the [Burlington page](/massachusetts/burlington) for local housing ages."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does the long front wall of our Burlington ranch show ripples in summer?",
+      "a": "Most often the panels were nailed tight or cut without enough end gap, so they cannot expand. Reinstalling with loose nailing and correct gaps usually fixes the look."
+    },
+    {
+      "q": "Can we choose a dark color for vinyl on our split-level?",
+      "a": "Yes, with a product rated for dark colors and heat. Ask the installer which line it is and check for reflective windows on nearby houses that could focus sun onto the wall."
+    },
+    {
+      "q": "Where should panel overlaps go on a long wall?",
+      "a": "Staggered course to course and, where possible, faced away from the main view, so the laps are less visible from the street and the driveway."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); NOAA RCC-ACIS 1991-2020; ASTM D3679",
+  "derived": {"32": "1960s 17% + 1970s 15%"}
+}
