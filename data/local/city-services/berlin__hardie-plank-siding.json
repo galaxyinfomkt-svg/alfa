@@ -1,0 +1,44 @@
+{
+  "meta": "HardiePlank in Berlin, MA: fiber cement on open rural lots, 117 mph design wind, heavy deliveries near wells and septic fields, and Cape details.",
+  "answer": "The building code assigns Berlin a 117 mph design wind, and many houses in town sit on open, multi-acre lots with little to break the wind. For HardiePlank that means nailing to James Hardie's tables for a more exposed site, and it also means planning where a heavy load of board can be delivered and stored on a rural property.",
+  "sections": [
+    {
+      "heading": "Exposure on a field-side lot",
+      "paragraphs": [
+        "Wind load on siding depends on more than the town's design speed. A house in the middle of a hayfield or at the top of an open slope sees stronger gusts than one in a wooded subdivision, and the corners, gable ends and eaves catch the most suction. Hardie's published fastening charts change with both the wind figure and the openness of the site.",
+        "On a house like that, expect closer nails at the corners and gable ends, and face nailing wherever the chart requires it. Ask which exposure category the installer is using for your lot, and why."
+      ]
+    },
+    {
+      "heading": "Delivery, staging and what is buried in the yard",
+      "paragraphs": [
+        "Fiber cement arrives in heavy pallets, and a whole-house order is far heavier than the same wall in vinyl. If the property has a private well or a septic system, as many rural lots do, their location matters. A loaded boom truck or a pallet left on a leach field can crush pipes, and a forklift driving over a well cap is a real risk.",
+        "Before delivery, mark the tank, leach field and well on a sketch and agree on a hard, flat spot near the driveway for the material. Boards should be stored flat, off the ground and covered, so they stay dry and straight."
+      ]
+    },
+    {
+      "heading": "Details on a Berlin Cape",
+      "paragraphs": [
+        "The modest Capes found across town have short walls, steep roofs and dormers. Fiber cement on dormer cheeks needs clearance above the roof shingles, step flashing behind it, and a kick-out where the dormer meets the main roof edge. Seal every field cut and back each plank joint with a piece of flashing.",
+        "Cutting releases silica dust, a regulated hazard for anyone cutting. On a large lot the cutting station can sit well away from the house and the well head, downwind of open windows.",
+        "Prefinished planks arrive with a baked-on color and a touch-up kit for cut ends and nail heads. On a property far from the road where the house is seen mostly up close, a primed plank painted on site lets the owner pick any color and repaint later without matching a factory finish."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is fiber cement too heavy for an older Berlin farmhouse?",
+      "a": "The framing usually handles it. The bigger issue is straightness, because stiff planks show every bow in an old wall. Furring or shims flatten the wall first, and soft sheathing gets swapped out."
+    },
+    {
+      "q": "Where should the HardiePlank pallets go on our property?",
+      "a": "On firm ground near the driveway, away from the septic tank, the leach field and the well. Mark those on a sketch for the crew and the delivery driver before the truck arrives."
+    },
+    {
+      "q": "Has Alfa done fiber cement work in this part of the state?",
+      "a": "Take a look at our [Carlisle fiber cement re-side](/projects/james-hardie-whole-home-siding-carlisle-ma). Product details are on the [HardiePlank page](/services/hardie-plank-siding), and Berlin's housing figures are on the [Berlin town page](/massachusetts/berlin)."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); ASTM C1186; James Hardie installation instructions; OSHA silica rule",
+  "derived": {}
+}

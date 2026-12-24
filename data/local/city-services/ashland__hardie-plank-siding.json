@@ -1,0 +1,43 @@
+{
+  "meta": "Hardie plank siding in Ashland, MA: fastening for a 119 mph design wind, cutting fiber cement next to attached neighbors, and what the quote must say.",
+  "answer": "The state building code sets Ashland's design wind speed at 119 mph, and James Hardie's instructions tie nail type, spacing and stud penetration to that figure. With 1,204 of the town's homes in attached buildings, a HardiePlank job here also has to handle silica dust and heavy boards a few feet from a neighbor's door.",
+  "sections": [
+    {
+      "heading": "Reading the wind number before ordering nails",
+      "paragraphs": [
+        "Wind speed in 780 CMR is not a forecast; it is the gust a wall must resist on paper. James Hardie publishes fastening tables keyed to that value, wall height and exposure, and they decide whether a plank can be blind nailed through the lap or needs face nailing, which fastener length reaches the framing, and how close the fasteners sit to each board end.",
+        "On a two-story Ashland colonial with an open side yard, the upper courses and the corners catch the most suction. A crew that reads the table for this town, rather than reusing the pattern from the last job, may land extra fasteners at corners and gable ends. That decision should appear in writing, because it is invisible once the paint is on."
+      ]
+    },
+    {
+      "heading": "Cutting fiber cement beside a shared wall",
+      "paragraphs": [
+        "HardiePlank contains crystalline silica, and dry cutting with an ordinary blade throws a fine dust that OSHA regulates on job sites. On a detached house in a big yard, the cutting station sits well away from windows. On a townhouse or a side-by-side unit, the neighbor's door and air intake may be steps away.",
+        "Shears and score-and-snap tools make almost no dust and suit most straight cuts. When a saw is needed, it should be a fiber cement blade on a saw with a vacuum shroud, set downwind and away from shared walls, with cut edges sealed or primed as Hardie specifies. Ask whether the association or the adjoining owner should hear about the schedule before the first day."
+      ]
+    },
+    {
+      "heading": "Weight, stacking and the walls of older homes",
+      "paragraphs": [
+        "A fiber cement plank is several times heavier than vinyl, and a full pallet set on a lawn leaves a mark. Boards carried flat can crack, so two people move long pieces on edge. On the 13% of Ashland houses built before 1940, sagging plates and walls out of plumb show up quickly under rigid planks, and furring or shimming is easier to plan than to improvise once the first courses go up.",
+        "Clearances matter just as much: Hardie asks for a gap above roofs and above finished grade, and kick-out flashing where a roof edge dies into a wall. The fuller picture of the material is on our [HardiePlank service page](/services/hardie-plank-siding), and a finished example is the [whole-home James Hardie job in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma). Housing figures for the town are on the [Ashland page](/massachusetts/ashland)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can HardiePlank go on just one unit of an attached Ashland townhouse?",
+      "a": "It can, but the transition at the shared corner needs planning: a trim board or flashing detail where the new fiber cement meets the neighbor's siding, and agreement on color if the association has rules on exterior finishes."
+    },
+    {
+      "q": "Does blind nailing hold up in Ashland's wind rating?",
+      "a": "For many wall heights it does, according to Hardie's tables. On taller or more exposed walls the tables may call for face nailing instead. The installer should name which method applies to each elevation of your house."
+    },
+    {
+      "q": "Is primed plank or factory color better for an Ashland house?",
+      "a": "Factory-finished ColorPlus arrives painted and is touched up only at cuts. Primed plank is painted on site, which allows any color. Both are installed the same way; the difference is in the finish schedule and the paint job later."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); Census ACS 2020-24 (B25024, B25034); ASTM C1186; James Hardie installation instructions; OSHA silica rule",
+  "derived": {}
+}

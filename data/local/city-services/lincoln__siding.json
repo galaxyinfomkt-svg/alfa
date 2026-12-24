@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Lincoln, MA: what comes off houses from the 1950s to the 1970s, lead-safe removal, sheathing surprises and how to scope a tear-off.",
+  "answer": "The typical Lincoln home dates from about 1972, and the 1950s and the 1970s each account for 18% of the houses standing today. A tear-off here usually exposes postwar or early-1970s wall construction: board or plywood sheathing, little or no housewrap, and paint old enough that lead-safe rules apply to the removal.",
+  "sections": [
+    {
+      "heading": "Behind siding from the 1950s through the 1970s",
+      "paragraphs": [
+        "Houses from the 1950s were often sheathed with diagonal or horizontal boards, sometimes covered with asphalt-saturated felt, sometimes with nothing at all. By the 1970s plywood was common, and some builders used fiberboard sheathing, a soft panel that crumbles once it gets wet. Original siding in that period ranged from painted wood clapboard and cedar shingles to plywood panels with vertical grooves.",
+        "Each sheathing type needs a different repair. Board sheathing with gaps can stay if it is solid, with the new barrier spanning the gaps. Fiberboard that has softened has to come out, and plywood that has delaminated near windows gets cut back to sound wood and patched at the same thickness. A careful crew opens a wall section, reports what it finds and then prices the repair, instead of guessing in advance."
+      ]
+    },
+    {
+      "heading": "Lead paint and how removal should work",
+      "paragraphs": [
+        "About 64% of Lincoln's homes were built before 1980, and painted siding on any house built before 1978 is presumed to carry lead. Under the EPA renovation rule, a firm certified for lead-safe work contains the debris with ground sheeting, limits dry scraping and power sanding, and cleans up daily. On a lot surrounded by gardens or near a well, ask where the sheeting will go and how the debris leaves the property.",
+        "Mid-century cement shingles can contain asbestos. Removing them falls under MassDEP rules in 310 CMR 7.15, with notification and specific handling, which should be a separate line in the estimate."
+      ]
+    },
+    {
+      "heading": "Windows, wall depth and the new barrier",
+      "paragraphs": [
+        "Many Lincoln houses of this era have large window walls, sliding doors and thin, flat trim. When the old siding comes off, every opening should get a sill pan, side flashing and a head flashing lapped in the right order with the new weather barrier. If the new cladding is thicker than the old, casings and sills may need build-outs so the trim still stands proud of the wall.",
+        "Ask for the order of work for each window type in writing. It is the detail that decides whether the wall stays dry."
+      ]
+    },
+    {
+      "heading": "Choosing the next cladding",
+      "paragraphs": [
+        "The [siding replacement overview](/services/siding) compares materials, and the [Lincoln town page](/massachusetts/lincoln) has the local housing data. For a heavier, non-combustible option on an older frame, our [Lincoln Hardie plank page](/massachusetts/lincoln/hardie-plank-siding) covers what fiber cement needs on walls of this age."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Lincoln ranch was built in the 1950s. Will the walls need a lot of repair?",
+      "a": "Board sheathing from that era is often still solid. Damage tends to concentrate under windows, at the base of walls and where roofs meet walls. A good estimate explains how repairs are found and priced once the wall is open."
+    },
+    {
+      "q": "How can we tell if our siding contains asbestos?",
+      "a": "Cement-based shingles from the middle of the last century are the usual suspect. A sample tested by a lab settles it. If they contain asbestos, removal follows MassDEP rules, with notification before the work starts."
+    },
+    {
+      "q": "Is it worth re-siding over the old siding to save the removal?",
+      "a": "On a house of this age, covering the old siding hides rot, adds thickness at every window and leaves no chance to install a modern barrier and flashing. A full tear-off is the safer route for most Lincoln homes."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); EPA RRP; 310 CMR 7.15",
+  "derived": {}
+}

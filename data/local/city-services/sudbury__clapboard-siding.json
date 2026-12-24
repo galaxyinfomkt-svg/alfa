@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Sudbury, MA: corner boards, water tables and cornices for Federal, Greek Revival and Italianate houses, and joints that keep water out.",
+  "answer": "Sudbury's state inventory is unusually rich in early styles: 61 Colonial Revival, 55 Greek Revival, 45 Federal and 22 Italianate buildings. On those houses the clapboard itself is plain; what gives each style away is the trim it meets, so a re-side here has to rebuild corner boards, water tables and cornice lines in the right proportions as carefully as it lays the boards.",
+  "sections": [
+    {
+      "heading": "What the clapboard meets on each style",
+      "paragraphs": [
+        "A Federal house usually has slim corner boards, a modest water table at the foundation and a delicate cornice, so the clapboard field dominates. Greek Revival houses turn the corners into wide pilasters and run a deep frieze under the eaves; the boards stop against heavy trim. Italianate houses add bracketed cornices and tall window hoods, which create many short runs of clapboard between openings.",
+        "When those trim pieces are rotted, the temptation is to replace them with stock sizes. That flattens the house. Measuring the surviving pieces and reproducing their width and projection keeps the proportions intact."
+      ]
+    },
+    {
+      "heading": "Water table, sills and the bottom course",
+      "paragraphs": [
+        "The water table is the projecting board at the base of the wall that throws water away from the foundation. Its top edge needs a drip cap or a bevel so water does not sit on it, and the first clapboard course has to lap over it. On older Sudbury houses, the water table and the bottom courses are often the first parts to rot.",
+        "Window sills follow the same rule. A sill that slopes outward with a drip groove, plus a head flashing above the casing, keeps water out of the opening. Caulk at those points is a backup, never the primary seal."
+      ]
+    },
+    {
+      "heading": "Materials and the historic districts",
+      "paragraphs": [
+        "Inside Sudbury's local historic districts, such as Old Sudbury, King Philip and the Wayside Inn district, exterior material changes go before the town's commission. Painted cedar clapboard is the expected material on most antique houses there. Outside the districts, fiber cement or engineered wood clapboard can reproduce the look with less maintenance, provided the trim is reproduced carefully.",
+        "Any layer painted before 1978 should be removed with EPA lead-safe methods. Our [clapboard siding page](/services/clapboard-siding) compares the materials, and the [Sudbury vinyl page](/massachusetts/sudbury/vinyl-siding) explains where vinyl fits in town."
+      ]
+    },
+    {
+      "heading": "Joints that open and why",
+      "paragraphs": [
+        "Old clapboard joints open because end grain absorbs water and swells, then shrinks. Priming every cut end and setting a flashing piece behind each butt joint stops most of that. Joints should be staggered so no two line up within a few courses. Local housing figures are on the [Sudbury town page](/massachusetts/sudbury)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Greek Revival in Sudbury lost its corner pilasters. Can they be rebuilt?",
+      "a": "Yes. Measure any surviving section or a similar house nearby, then build the pilasters from wood or PVC at the original width and projection before the clapboard goes back on."
+    },
+    {
+      "q": "Can fiber cement clapboard be used on a Federal-style house?",
+      "a": "Outside a historic district it can, with a smooth face and narrow exposure. Inside a district, the commission decides on materials, and painted cedar is the usual expectation."
+    },
+    {
+      "q": "Why does the bottom course of my clapboard rot first?",
+      "a": "It catches splashback, snow and water running off the water table. A properly flashed water table and adequate clearance from the ground help new clapboard last longer."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; Sudbury local historic district list; ASTM C1186; EPA RRP rule",
+  "derived": {}
+}

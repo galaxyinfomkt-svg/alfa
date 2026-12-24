@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated siding in Bolton, MA: oil and propane heat, continuous foam over the studs, window depth changes and what to expect from the upgrade.",
+  "answer": "About 65% of occupied homes in Bolton heat with fuel oil and another 16% with bottled gas, while piped natural gas reaches only 2%. When every gallon arrives by truck, cutting heat loss through the walls is a common reason to pick insulated vinyl, and the job is planned around the thicker panel at every window, door and trim piece.",
+  "sections": [
+    {
+      "heading": "Where a wall loses heat that insulation misses",
+      "paragraphs": [
+        "Insulation between studs leaves the studs themselves, plates and headers uncovered, and wood conducts heat faster than the batts beside it. On a thermal camera, an older wall shows those framing members as stripes. Insulated vinyl laminates a contoured foam backer to each panel, so the new siding lays a thin, continuous layer across the outside of every stud. ASTM D7793 sets the minimum R-value that foam must reach for the product to be sold as insulated siding.",
+        "The foam also stiffens the panel. Long walls read flatter, and the panel resists dents from a lawn tractor or a thrown ball better than plain vinyl of the same gauge."
+      ]
+    },
+    {
+      "heading": "Thicker siding, deeper openings",
+      "paragraphs": [
+        "Adding foam pushes the face of the siding outward, so the existing window and door casings may no longer stand proud of it. Each opening needs a plan: wider J-channel, built-out casing, or new extension jambs, decided before materials are ordered. The same goes for hose bibs, dryer vents, electric meters and the oil fill and vent pipes that most Bolton houses have on one wall. Those penetrations get mounting blocks sized for the new wall depth, flashed into the weather barrier.",
+        "A crew that skips this step ends up with siding cut tight around a vent pipe, which leaks and cannot move."
+      ]
+    },
+    {
+      "heading": "Keep water moving behind the foam",
+      "paragraphs": [
+        "The foam is not a weather barrier. A continuous housewrap still goes on first, lapped and taped, with flashing at every window. Many insulated panels have small grooves in the foam that let any water reaching the back of the panel drain down to the bottom. With Bolton receiving about 48 inches of precipitation a year, that path to the weep holes at the starter strip needs to stay open.",
+        "Expansion rules are the same as standard vinyl: center-slot nailing, a gap at every channel, nothing driven tight."
+      ]
+    },
+    {
+      "heading": "Using the tear-off for more",
+      "paragraphs": [
+        "With the old siding off, it is the moment to air-seal around rim joists, fill empty cavities in older sections, and check the sheathing. If you have not had a home energy assessment, ask your utility, National Grid, or your fuel supplier what is available, and schedule it before the walls are closed rather than after. The [insulated siding service page](/services/insulated-siding) explains the product, and the [Bolton town page](/massachusetts/bolton) has the local figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will insulated siding lower our oil use in Bolton?",
+      "a": "It reduces heat loss through the wall framing, which helps, but the change on a heating bill depends on the house, the existing insulation, air leaks and windows. An energy assessment before the job gives a better estimate than any rule of thumb."
+    },
+    {
+      "q": "Can insulated siding go on just one side of the house?",
+      "a": "It can, for example on a cold north wall, but the deeper profile must transition cleanly to the siding on the other walls. Ask how the corners and trim will look where the two meet."
+    },
+    {
+      "q": "Does the oil tank vent or fill pipe need to move?",
+      "a": "Usually not, but it needs a proper mounting block and flashing at the new wall depth. The fuel supplier may also have clearance rules for the vent, so confirm them before the wall is closed."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); MassGIS utilities; NOAA 1991-2020; ASTM D7793",
+  "derived": {}
+}

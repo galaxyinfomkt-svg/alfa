@@ -1,0 +1,51 @@
+{
+  "meta": "Commercial and multi-family siding in Clinton, MA: apartment blocks, triple-deckers and downtown mixed-use buildings, sidewalk staging and older rentals.",
+  "answer": "Census counts put 1,639 Clinton homes inside apartment buildings with five or more units and 1,067 more in three- and four-unit structures, while renters hold 45% of the occupied housing. A larger siding job in Clinton therefore tends to be an apartment block, an investor's triple-decker or a downtown storefront with flats overhead, phased wall by wall under a permit and staged around narrow streets and busy sidewalks.",
+  "sections": [
+    {
+      "heading": "Downtown blocks and the sidewalk",
+      "paragraphs": [
+        "Buildings in and around the Clinton Central Business District, a National Register district, often sit right at the sidewalk, with shops on the ground floor and apartments above. Staging on that side may need to use the public way, which means a separate permission from the town, covered walkways for pedestrians and a schedule that avoids blocking store entrances during business hours. Ask early which permits the contractor will pull and which the owner must request.",
+        "Where the ground floor holds shops, owners often pick a harder-wearing finish for that level and divide it from the residential floors with a belt course. Flash the top of that belt so rain shed by the upper stories drips clear instead of running behind the shopfront."
+      ]
+    },
+    {
+      "heading": "Three-deckers and investor-owned buildings",
+      "paragraphs": [
+        "A three- or four-unit building in Clinton is usually tall, close to its neighbors and full of tenants. Crews take one face down to the sheathing, rebuild its barrier and openings, and have it cladded again before opening another, so nothing is left bare overnight. Rear porches stacked three high complicate staging and need careful flashing where their roofs and ledgers meet the main wall.",
+        "Most of these buildings predate 1978, so lead-safe practice under EPA rules applies, and tenants should be notified of work areas and dust controls in advance."
+      ]
+    },
+    {
+      "heading": "What the building inspector looks at",
+      "paragraphs": [
+        "Clinton's building department issues the permit for a multi-family or mixed-use re-side under 780 CMR, and on lots where buildings nearly touch, expect questions on how close the wall is to the lot line and how the new cladding performs in a fire. That is one reason fiber cement turns up so often on dense blocks: the board is noncombustible. With a 117 mph design wind, nail type and spacing on a tall wall come from the product's published fastening schedule.",
+        "Gray asbestos-cement shingles sometimes survive under later layers; MassDEP rules govern their removal, so test before demolition."
+      ]
+    },
+    {
+      "heading": "Planning the job with property managers",
+      "paragraphs": [
+        "Managers keep tenants calm when they get a written sequence of walls, a named contact, the spots reserved for lifts and the dumpster, and the end-of-day cleanup routine. Our [commercial re-clad project](/projects/commercial-siding-windows-massachusetts) shows siding and windows replaced on an occupied building. The [commercial siding page](/services/commercial-siding) compares claddings for bigger structures, and the [Clinton town page](/massachusetts/clinton) carries the housing breakdown."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Clinton building is right on the sidewalk. Can staging go there?",
+      "a": "Often yes, with the town's permission for use of the public way and protection for people walking by. Confirm who applies for that permission before the contract is signed."
+    },
+    {
+      "q": "Our tenants park in a narrow driveway beside the building. Will they lose it?",
+      "a": "For the days the side wall is worked on, the driveway often holds staging or a lift. Agree on those dates in advance so tenants can park on the street or elsewhere, and confirm the dumpster will not block it."
+    },
+    {
+      "q": "How long does each wall stay open on a three-decker?",
+      "a": "The goal is to close each elevation before leaving it, so the exposed wall is weathertight by the end of the work period. Ask the contractor for the planned sequence."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); MACRIS; 780 CMR 10th ed.; MassDEP 310 CMR 7.15",
+  "derived": {
+    "45": "100% minus 55% owner-occupied"
+  }
+}

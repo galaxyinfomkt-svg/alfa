@@ -1,0 +1,43 @@
+{
+  "meta": "Vinyl siding in Acton, MA: gas appliance vents, meters and other wall penetrations on 4,896 gas-heated homes, plus panel movement and color choice.",
+  "answer": "More than half of Acton's homes, 4,896 of them, heat with natural gas from National Grid, and high-efficiency furnaces, boilers and water heaters often vent straight out through a side wall. On a vinyl job here, the panels themselves are the easy part; the vents, meters, line sets and fixtures that pierce the wall are where heat damage and leaks show up first.",
+  "sections": [
+    {
+      "heading": "Sidewall vents and soft plastic",
+      "paragraphs": [
+        "High-efficiency gas appliances push cool, wet exhaust out through plastic pipes, while older power-vented water heaters and dryers blow warmer air. Either way the vinyl near the terminal sees heat, moisture or both. Manufacturers of the appliance and of the siding each publish clearances and recommend a heat shield or a vent block made for the purpose, and the stricter of the two instructions should govern.",
+        "Condensing furnaces also drip. On Acton's 28 or so winter days when the temperature never rises above freezing, that drip can build an icicle or an ice patch on the siding below the vent. Positioning the terminal and the vent block so water falls clear of the wall avoids cracked panels in February."
+      ]
+    },
+    {
+      "heading": "Meters, line sets and every other hole",
+      "paragraphs": [
+        "An Acton house may carry a gas meter, an electric meter from Eversource, perhaps a heat pump line set, outdoor outlets, hose bibs, lights and a dryer vent. Each one needs a mounting block or split block flashed into the house wrap before the block is fastened, with the vinyl trimmed to leave room for movement around it. Simply cutting a hole in the panel and caulking it fails within a few seasons, because the panel keeps moving and the caulk does not.",
+        "If a utility upgrade, a new heat pump or a generator inlet is planned, schedule it before or with the siding. The utility usually controls the meter itself, so ask early whether they need to be present when the meter is pulled away from the wall."
+      ]
+    },
+    {
+      "heading": "Hung to move through a long frost season",
+      "paragraphs": [
+        "Acton sees about 138 frost nights in an average year. Vinyl shortens in that cold and lengthens again in summer sun, so each panel hangs on nails centered in the slots and left slightly loose, with clearance at every channel end. Panels should meet ASTM D3679 for impact, wind and weathering; thicker ones with a rolled nail hem stay straighter on the long walls of a colonial.",
+        "Deep colors absorb more sun and move more. If you want a dark shade on a south or west wall, choose a formula the maker rates for that color, and look at a sample on the wall at midday before ordering. Our [vinyl siding page](/services/vinyl-siding) lists the accessories that go with it, and the [Acton town page](/massachusetts/acton) has the local housing figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "The vinyl around our furnace vent in Acton is warped. Is that a siding problem or a furnace problem?",
+      "a": "Often both. Check that the vent terminal sits at the clearance its installation manual requires, then replace the damaged panels with a proper vent block and heat shield. If the panel keeps warping after that, have the appliance looked at."
+    },
+    {
+      "q": "Who moves the gas and electric meters during a siding job?",
+      "a": "The utility owns the meter and usually decides how it is handled. Many jobs leave the meter in place and build a mounting block behind it. Ask the contractor how they coordinate with National Grid and Eversource before the work starts."
+    },
+    {
+      "q": "Can we add a heat pump after the vinyl is installed?",
+      "a": "Yes, but the installer will cut new holes in fresh siding. If a heat pump is likely within a few years, install the mounting block and a flashed sleeve for the line set during the re-side, so it is ready when the equipment arrives."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); MassGIS utility layers; NOAA 1991-2020; ASTM D3679",
+  "derived": {}
+}

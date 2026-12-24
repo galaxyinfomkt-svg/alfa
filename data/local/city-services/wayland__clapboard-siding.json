@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Wayland, MA: matching reveal and trim to Colonial Revival, Italianate and Federal houses, and which material holds each profile.",
+  "answer": "Colonial Revival is the style recorded most often in Wayland's historic inventory, followed by Italianate and Federal, and each one sets its own rules for how clapboard should look. Getting it right means choosing a reveal, corner detail and trim depth that fit the house's period, then picking fiber cement, wood, engineered wood or vinyl that can hold that profile.",
+  "sections": [
+    {
+      "heading": "Three styles, three different walls",
+      "paragraphs": [
+        "Of the 267 Wayland buildings in the Massachusetts Historical Commission inventory, 47 are recorded as Colonial Revival, 37 as Italianate and 35 as Federal. A Federal house typically carries narrow clapboards with a tight exposure, thin corner boards and flat casings. Italianate walls pair the siding with deep eaves, brackets and taller window heads. Colonial Revival houses use wider corner boards and a more even, machine-sawn reveal.",
+        "Copying one style onto another is what makes a re-siding job look wrong. Before choosing a product, measure the existing exposure in a few places and photograph the corners, eaves and window heads."
+      ]
+    },
+    {
+      "heading": "Laying out the reveal around the windows",
+      "paragraphs": [
+        "Clapboard looks right when the courses line up with the bottom of window sills and the tops of head casings, so no sliver of a board is left above or below an opening. That takes a story pole: a layout stick marked with each course, adjusted by fractions of an inch so the reveal stays visually constant while hitting those points.",
+        "On a two-story Wayland Colonial this layout is worked out on each elevation before the first board goes up. A crew that starts nailing at the bottom without it usually ends up with thin strips at the frieze."
+      ]
+    },
+    {
+      "heading": "Which material holds which profile",
+      "paragraphs": [
+        "Fiber cement meeting ASTM C1186 comes in smooth or wood-grain boards at several widths and takes paint well, which suits Colonial Revival work. Cedar clapboard is still the closest match on a Federal or first-period wall, primed on all faces before install. Engineered wood holds a crisp edge and cuts like lumber. Vinyl under ASTM D3679 offers narrower profiles today, though its lock and J-channel details read differently up close.",
+        "Whatever the board, butt joints are staggered, backed by a flashing piece behind each joint, and kept away from the corners of windows where water collects."
+      ]
+    },
+    {
+      "heading": "When the historic district commission is involved",
+      "paragraphs": [
+        "Wayland has three local historic districts: Wayland Center, Bow Road and the First Parish Church group. Ask the commission early which materials and profiles it accepts. The [clapboard siding service page](/services/clapboard-siding) covers profiles in detail, and the [Wayland page](/massachusetts/wayland) lists the town's historic districts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I find the original clapboard exposure on my Wayland house?",
+      "a": "Look at a protected spot such as under a porch roof or behind a shutter, where the original boards may survive. Measure from the bottom edge of one board to the next in several places and use the average as the target reveal."
+    },
+    {
+      "q": "Can new clapboard match an Italianate house with brackets and deep eaves?",
+      "a": "Yes, if the trim is planned with the siding. Frieze boards, window heads and corner boards need enough depth to stand proud of the new clapboard, and the brackets are protected or rebuilt rather than buried under trim."
+    },
+    {
+      "q": "Why do the joints on my clapboard keep opening up?",
+      "a": "Boards shrink and swell with moisture, and a butt joint with nothing behind it lets water in each time it opens. A flashing piece behind each joint, a small gap sized to the material and primed cut ends keep the joint tight and the wall dry."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; ASTM C1186; ASTM D3679",
+  "derived": {}
+}

@@ -1,0 +1,51 @@
+{
+  "meta": "Siding replacement in Weston, MA: what a tear-off uncovers on homes from before 1940, the 1950s and after 1980, and what belongs in the estimate.",
+  "answer": "Close to half of Weston's 3,969 homes, 45%, were built before 1960, and 23% predate 1940. On a full re-side here, the age of the wall behind the old cladding usually shapes the job more than the new material does: board sheathing, missing housewrap, layers of old paint and sometimes a second siding all come to light once the tear-off starts.",
+  "sections": [
+    {
+      "heading": "What sits behind the old siding, decade by decade",
+      "paragraphs": [
+        "The 23% of Weston houses built before 1940 were framed with solid boards nailed across the studs, and the first skin was usually wood clapboard or cedar shingle over rosin paper, or over nothing at all. Many of those walls have been covered once or twice since. When the outer layer comes off, the original boards are often still there, painted many times, split at the nails and brittle enough to crumble when pried.",
+        "Houses from the 1950s, 16% of the town's stock, date from the years when asbestos-cement shingles were sold as a siding that never needed paint, and they still turn up under later vinyl or aluminum. Homes from the 1980s onward, 35% of the total, usually have plywood or OSB sheathing and some kind of wrap, so the surprises there tend to be failed flashing at windows and decks rather than hidden layers."
+      ]
+    },
+    {
+      "heading": "Paint, old shingles and the paperwork before demolition",
+      "paragraphs": [
+        "With 65% of Weston homes built before 1980, most re-siding here disturbs paint that may contain lead. Federal EPA rules then call for lead-safe practices under a certified renovator: ground covers, dust control and a careful cleanup. Asbestos-cement shingles fall under MassDEP 310 CMR 7.15, which sets notice and removal rules before they leave the wall. Both belong on the written estimate from the start.",
+        "Replacing siding also needs a building permit under 780 CMR, pulled by a registered home improvement contractor; Alfa Construction Inc is MA HIC #192348. If the re-side grows into an addition, ask the building department which energy code tier applies, since Weston opted into the strictest one in 2024."
+      ]
+    },
+    {
+      "heading": "Pricing what nobody can see yet",
+      "paragraphs": [
+        "Nobody can count rotten sheathing boards before the wall is open. A careful estimate names the likely spots instead, the sill line near grade, the area under each window, corners below gutters, and gives a line-item rate for sheathing, framing or trim replaced during the tear-off. Ask for that rate in writing, and for photos of any damage before it is covered again.",
+        "Older walls are seldom flat; ask whether furring to straighten a bowed elevation is included."
+      ]
+    },
+    {
+      "heading": "Choosing the new material once the wall is known",
+      "paragraphs": [
+        "For the Colonial and Georgian houses that set the tone in town, the published note for Weston points to western red cedar shingles or custom clapboard; see [cedar shake siding in Weston](/massachusetts/weston/cedar-shake-siding) and [clapboard siding in Weston](/massachusetts/weston/clapboard-siding). The [siding replacement service page](/services/siding) compares every material we hang, and the [Weston town page](/massachusetts/weston) covers districts and housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "My Weston house has two layers of old siding. Does all of it come off?",
+      "a": "In a full replacement, yes. Stripping down to the sheathing is the only way to judge the wall, lay a continuous weather barrier and flash each window properly. Leaving an old layer behind also pushes the new siding out beyond the window trim."
+    },
+    {
+      "q": "What happens if the tear-off finds asbestos-cement shingles?",
+      "a": "Work on that wall pauses until the shingles are removed under MassDEP rules. Ideally they are spotted during the estimate visit, by checking an edge or a hidden corner, so removal is priced and scheduled from day one."
+    },
+    {
+      "q": "Can we stay in the house while it is re-sided?",
+      "a": "Usually, yes. The work is outside, though lead-safe containment may keep windows shut on the wall being stripped, and the tear-off is noisy. Ask for the order of the walls so you know which rooms are affected each day."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); Mass. DOER energy code list; 780 CMR; MassDEP 310 CMR 7.15; EPA RRP",
+  "derived": {
+    "35": "8 + 9 + 11 + 7 (% built in the 1980s, 1990s, 2000s, 2010s)"
+  }
+}

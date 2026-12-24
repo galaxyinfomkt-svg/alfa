@@ -1,0 +1,53 @@
+{
+  "meta": "Commercial siding in Berlin, MA: re-siding small apartment buildings, two- to four-family houses and farm buildings, with permits and lead-paint duties.",
+  "answer": "Berlin is a small town, but 215 homes sit in apartment or condo buildings of five units or more, and another 188 in two- to four-family houses. Re-siding those buildings, plus the occasional business or farm structure, follows the same discipline as larger commercial work: a permit, a written scope, residents informed, and no face of the building left open overnight.",
+  "sections": [
+    {
+      "heading": "A multi-unit job in a rural town",
+      "paragraphs": [
+        "On a low-rise building, lifts and staging are simpler than on a tall city block, but access can be tight where parking runs right up to the walls. About 23% of Berlin households rent, so in many buildings the people living inside are not the ones who hired the contractor.",
+        "Notice letters should tell residents which elevation will be worked on and when, which windows to shut, and where to park. A posted schedule by the entry saves the property manager many calls."
+      ]
+    },
+    {
+      "heading": "Two- and three-family houses",
+      "paragraphs": [
+        "The 163 homes in two-family buildings and 25 in three- or four-unit buildings are usually owner-run. The job itself resembles re-siding a single-family house, yet the landlord still owes tenants certain steps. If the building predates 1978, the federal lead renovation rule applies: containment, cleanup checks, and the EPA pamphlet handed to tenants ahead of the job.",
+        "Because the state treats them as residential, the work falls under the Home Improvement Contractor program; Alfa's number there is HIC #192348."
+      ]
+    },
+    {
+      "heading": "Business and farm buildings",
+      "paragraphs": [
+        "A farm stand, an office building or a converted barn used by the public is treated differently by the building department, and the cladding may need to meet fire or exposure rules that a single-family home does not. Ask the building department what applies before choosing material.",
+        "Cement board copes with fire and knocks; heavy commercial vinyl goes up faster on broad, plain walls. On every side, old cladding comes off, the sheathing is checked, and wrap and flashing go on before any new board.",
+        "Whichever cladding is chosen, ask for the sheathing to be inspected and photographed on each face before it is covered. On a building that several owners or a lender may review later, those photos and a short note of what was repaired become part of the property record."
+      ]
+    },
+    {
+      "heading": "Where to start",
+      "paragraphs": [
+        "Our [commercial siding page](/services/commercial-siding) explains phasing and materials in more depth, the [Berlin town page](/massachusetts/berlin) breaks down housing types, and the [commercial siding project](/projects/commercial-siding-massachusetts) shows a completed building in Massachusetts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a two-family rental in Berlin need lead-safe siding work?",
+      "a": "If it was built before 1978, yes. The federal renovation rule calls for containment and the tenant pamphlet. Massachusetts lead law adds owner duties when young children live in the unit."
+    },
+    {
+      "q": "Can a farm building used for retail be sided like a barn?",
+      "a": "Not always. Once the public uses a building, the building code may treat it differently. Ask the building department before picking the cladding."
+    },
+    {
+      "q": "How should an apartment owner compare re-siding bids?",
+      "a": "Write one scope and hand it to all of them: removal, a per-sheet rate for sheathing, wrap, flashing, trim and debris. Without that, the numbers describe different jobs."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); EPA RRP; 780 CMR; Mass. HIC program",
+  "derived": {
+    "188": "163 two-unit + 25 three-or-four-unit",
+    "23": "100% minus 77% owner-occupied"
+  }
+}

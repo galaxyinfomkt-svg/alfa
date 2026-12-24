@@ -1,0 +1,49 @@
+{
+  "meta": "Multi-family and commercial siding in Holliston, MA: 3-4 unit houses, apartment complexes, working around tenants, permits and lead rules for rentals.",
+  "answer": "Holliston has 451 homes in buildings with five or more units and 287 in three- and four-unit buildings. Re-siding them means working with tenants in place, pulling a building permit, following lead-safe rules on pre-1978 rentals and closing each side before opening another.",
+  "sections": [
+    {
+      "heading": "Three- and four-family houses",
+      "paragraphs": [
+        "Smaller multi-family buildings sit in an in-between category: big enough to have several households living behind the walls, small enough that the owner often lives in one unit. Every tenant needs notice before work starts on their side of the building, along with a clear idea of when windows will be blocked and where the dumpster and ladders will be.",
+        "These buildings are often older and taller than a single-family house, with stacked porches and multiple entries. Porch roofs and ledgers each need flashing that ties into the new barrier, which is where leaks on multi-family buildings tend to start."
+      ]
+    },
+    {
+      "heading": "Apartment complexes and phased work",
+      "paragraphs": [
+        "For larger buildings, the work moves one elevation at a time: strip, inspect and repair sheathing, wrap, flash and clad, then move on. That keeps no more than one side open to weather at once and lets property managers schedule notices building by building. Lifts and staging take space, so parking and walkways may shift as each phase starts.",
+        "Snow is the other scheduling factor. Holliston's code assumes 40 pounds per square foot of ground snow, and a winter phase needs room for plowed snow away from staging and open walls."
+      ]
+    },
+    {
+      "heading": "Permits and lead on rental buildings",
+      "paragraphs": [
+        "Re-siding a multi-family building is done under a building permit issued under 780 CMR. For rentals built before 1978, federal lead-safe work practices apply during removal, and Massachusetts has its own lead law covering rental units with children under six. Ask the owner or manager whether the building has a lead inspection on file before tear-off starts.",
+        "Holliston's 2-4 family buildings make up about 7% of the housing, while single-family homes account for 80%, so multi-family work here is a smaller share but a steady one."
+      ]
+    },
+    {
+      "heading": "Picking a cladding for a shared building",
+      "paragraphs": [
+        "Fiber cement does not burn and holds paint for a long cycle; commercial-grade vinyl costs less and allows single-panel replacement. Both go over a continuous barrier with flashed openings. Our [commercial siding project](/projects/commercial-siding-massachusetts) shows a finished multi-unit job, the [commercial siding service page](/services/commercial-siding) covers phasing in more detail, and the [Holliston page](/massachusetts/holliston) breaks down housing by building type."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do tenants in my Holliston three-family need to leave during re-siding?",
+      "a": "Usually not. Work moves one side at a time, and tenants are told in advance when crews will be outside their windows. Porches and entries stay usable, with protection overhead when work is directly above."
+    },
+    {
+      "q": "Does the Massachusetts lead law affect re-siding my rental?",
+      "a": "On buildings from before 1978, removal must follow lead-safe practice regardless. If children under six live there, the state lead law may also require deleading or a letter of compliance, so check the building's status early."
+    },
+    {
+      "q": "How is a multi-family siding estimate organized?",
+      "a": "A good one breaks the job down by elevation and lists tear-off, sheathing repair, barrier, flashing, trim, cladding and any porch or ledger work separately, so the owner can phase or budget by section."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); 780 CMR 10th ed.; EPA RRP; Mass. lead law",
+  "derived": {}
+}

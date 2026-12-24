@@ -1,0 +1,49 @@
+{
+  "meta": "HardiePlank fiber cement in Holliston, MA: silica dust on close cul-de-sac lots, nailing for a 120 mph design wind, and fitting boards to 1960s and 1970s walls.",
+  "answer": "Holliston's code sets a design wind of 120 mph, and much of the town's housing from the 1950s through the 1970s sits on subdivision lots with neighbors a short distance away. A HardiePlank job here has to meet James Hardie's fastening schedule for that wind and keep the silica dust from cutting fiber cement off the neighbor's car and out of the next yard.",
+  "sections": [
+    {
+      "heading": "Cutting fiber cement next door to someone",
+      "paragraphs": [
+        "Fiber cement contains crystalline silica, and a dry saw blade throws fine dust that drifts across a cul-de-sac in a light breeze. On Holliston streets where driveways sit a few yards apart, the cutting station needs a plan: a fiber cement shear for most cuts, a saw with a dust shroud and vacuum where a saw is needed, and the station placed downwind and away from open windows on both houses.",
+        "Crews cutting this material should also wear respiratory protection. Ask how the contractor handles dust control; the answer tells you a lot about how the rest of the job will run."
+      ]
+    },
+    {
+      "heading": "Wind exposure and the nail schedule",
+      "paragraphs": [
+        "Under 780 CMR, Holliston's design wind is 120 mph. James Hardie publishes fastener type and spacing for each board width and wind zone, and the installer has to follow them: blind nailing at the top edge for some widths and exposures, face nailing at the lap where the wind requirement calls for it, always into framing.",
+        "Fastener depth matters as much as count. A nail sunk below the surface breaks the board's face and loses grip; one left high props up the next course. A nailer set and checked for flush driving keeps both problems off the wall."
+      ]
+    },
+    {
+      "heading": "Raised ranches, split-levels and heavy boards",
+      "paragraphs": [
+        "Holliston's postwar building boom ran through the 1950s, 1960s and 1970s, and many houses from those years are ranches, raised ranches and split-levels. Fiber cement is heavy and rigid, so it telegraphs any belly or dip in an older wall. After tear-off, the crew should run a straightedge along each wall and shim or plane the low spots. On split-levels, the joint where an upper wall cantilevers over a lower one needs its own flashing so water does not run behind the lower course.",
+        "The roof-to-wall gap, kick-out flashing at eaves and clearance above grade and driveways all follow James Hardie's written instructions. With 40 pounds per square foot of ground snow assumed in the local code, those gaps matter each winter."
+      ]
+    },
+    {
+      "heading": "Color, finish and further reading",
+      "paragraphs": [
+        "ColorPlus boards arrive factory-painted, with touch-up for cut ends; primed boards are painted on site. The [HardiePlank service page](/services/hardie-plank-siding) covers grades and profiles, and the [Holliston page](/massachusetts/holliston) has the town's housing figures by decade. Our [whole-home James Hardie project in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma) shows a finished install."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will installing fiber cement put dust on my neighbor's property?",
+      "a": "It should not if cutting is planned. Shears produce chips rather than fine dust, and saws fitted with a shroud and vacuum capture most of what they create. Ask where the cut station will be set up before work starts."
+    },
+    {
+      "q": "Does a split-level need anything special with Hardie siding?",
+      "a": "Yes. Where an upper floor overhangs a lower wall, a flashing at that horizontal break keeps water off the lower boards' top edge. The overhang soffit also needs venting or sealing depending on what is above it."
+    },
+    {
+      "q": "Can fiber cement be painted a different color later?",
+      "a": "It can. Factory finish or site paint both accept a fresh coat after cleaning. Use an exterior acrylic suited to masonry or fiber cement, and keep cut ends and nail heads sealed when repainting."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); ASTM C1186; James Hardie instructions; Census ACS 2020-24",
+  "derived": {}
+}

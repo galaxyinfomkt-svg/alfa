@@ -1,0 +1,48 @@
+{
+  "meta": "Hardie plank siding in Lincoln, MA: fiber cement on walls from before 1960, straightening old framing, dust control near attached homes, and details to ask for.",
+  "answer": "About 34% of Lincoln's homes were built before 1960, and walls of that age are rarely flat or plumb. Fiber cement planks are rigid and heavy, so they show every bow and dip a softer material would hide, which makes wall prep, not the board itself, the main event on a Hardie job in Lincoln.",
+  "sections": [
+    {
+      "heading": "Old walls and a stiff board",
+      "paragraphs": [
+        "Decades of settling leave older frames with studs that bow out, corners that lean and sill plates that sag between foundation supports. Wood clapboard rides over those irregularities. A fiber cement plank spans them like a straightedge, so a hollow in the wall reads as a shadow on every course. Before installing, the crew should check each wall with a long level and string, shim low spots and plane or furr out high ones until the plane is consistent.",
+        "On walls with significant waviness, a furring layer over the barrier is often the cleaner solution. It gives a true plane for the planks and a drainage gap behind them, and it lets the trim be built to a consistent depth all the way around the house."
+      ]
+    },
+    {
+      "heading": "Fastening into older framing",
+      "paragraphs": [
+        "James Hardie publishes fastening options for nailing into studs and, in some cases, into sheathing alone. Older Lincoln houses may have board sheathing of uneven thickness or studs that are not on a regular layout, so locating framing and choosing the fastening method should happen wall by wall. The code design wind speed here is 118 mph, and the fastening schedule for that exposure is what the crew should follow, including at gable ends.",
+        "Nails should be set flush with the plank face, never overdriven. An overdriven nail crushes the board and weakens its hold."
+      ]
+    },
+    {
+      "heading": "Silica dust where houses are close together",
+      "paragraphs": [
+        "Lincoln has 525 attached homes and hundreds more in multi-unit buildings, where a neighbor's window may be a few steps from the cutting station. Cutting fiber cement releases respirable crystalline silica. The cleaner practice uses shears for most cuts and a saw with dust collection for the rest, set up away from neighbors' windows and air intakes, with daily cleanup of dust and offcuts."
+      ]
+    },
+    {
+      "heading": "Joints, edges and paint",
+      "paragraphs": [
+        "Butt joints between planks need flashing behind them, and cut ends should be sealed. Clearances above roofs, decks and grade follow the manufacturer's numbers. Factory-finished planks need only touch-up at cuts, while primed planks are painted on site and can take any color, useful when matching an existing trim scheme on an older house. Our [Hardie plank service page](/services/hardie-plank-siding) covers the board in detail, and the [Lincoln town page](/massachusetts/lincoln) has local housing data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Lincoln house from the 1940s has wavy walls. Can fiber cement still work?",
+      "a": "Yes, if the walls are trued first with shims or a furring layer. Ask the contractor how they will check flatness and what they will do where the wall is out by more than the board can hide."
+    },
+    {
+      "q": "Will the dust bother our neighbor in the attached unit next door?",
+      "a": "It should not if cutting is done with shears or a dust-collecting saw, positioned away from their windows, with daily cleanup. Ask where the cutting station will sit before work begins."
+    },
+    {
+      "q": "Can fiber cement match the trim details on an older Lincoln house?",
+      "a": "Fiber cement trim boards come in several widths, and they can be combined or built up to copy corner boards, frieze and casings. The key is to measure and photograph the original trim before removal."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024); 780 CMR 10th ed. (wind); ASTM C1186; James Hardie instructions",
+  "derived": {}
+}

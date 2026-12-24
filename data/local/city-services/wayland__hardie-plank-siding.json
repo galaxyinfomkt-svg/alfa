@@ -1,0 +1,49 @@
+{
+  "meta": "HardiePlank fiber cement in Wayland, MA: roof-to-wall snow clearance, nailing for a 119 mph design wind, and fitting heavy boards to older framing.",
+  "answer": "Wayland's building code assumes a ground snow load of 40 pounds per square foot and a design wind of 119 mph, and both shape a HardiePlank job here. Fiber cement has to stop short of every roof line where snow sits against the wall, and each board needs the fastener schedule James Hardie publishes for that wind zone, driven into framing that can hold the weight.",
+  "sections": [
+    {
+      "heading": "Where snow piles against the boards",
+      "paragraphs": [
+        "Fiber cement tolerates water on its face, but a cut edge left sitting in wet snow for weeks will wick moisture, swell slightly and push paint off. James Hardie's instructions call for a gap between the bottom of the siding and any roof surface below it, plus step flashing and a kick-out where the roof edge meets the wall. On Wayland Colonials with a garage or porch roof tucked against a second story, those intersections are where a winter of drifting snow shows up first.",
+        "The same logic applies at grade. Snow shoveled off a walk lands against the lowest course, so the bottom board should sit well above soil and pavement, with its cut edge primed or sealed before it goes up."
+      ]
+    },
+    {
+      "heading": "Fastening for wind on open lots",
+      "paragraphs": [
+        "Many Wayland houses sit on large lots with fields, wetlands or conservation land on one side, which leaves at least one elevation fully exposed to wind. The 780 CMR design wind of 119 mph is the number the fastener spacing has to answer to. HardiePlank is blind-nailed through the top of each board or face-nailed at the overlap, depending on the board width and the wind requirement, and nails go into studs, not just sheathing.",
+        "Nails driven too deep crush the board and lose holding power; nails left proud keep the next course from lying flat. A pneumatic nailer set to drive flush, checked through the day, prevents both."
+      ]
+    },
+    {
+      "heading": "A heavy board on a wall that may not be straight",
+      "paragraphs": [
+        "Close to half of Wayland's houses were built before 1960, and walls of that age are seldom flat or plumb across their full length. Fiber cement is stiff and shows every dip, so the crew should check each wall with a straightedge after tear-off and shim or furr the low spots before hanging boards. That step adds labor but decides whether the shadow lines read straight from the street.",
+        "Cutting fiber cement releases crystalline silica dust. Cuts belong outdoors, with a shear or a saw fitted with dust collection, never dry-cut with an open blade next to an occupied house."
+      ]
+    },
+    {
+      "heading": "Finish and the paperwork that follows the board",
+      "paragraphs": [
+        "Factory-finished ColorPlus boards arrive painted, with touch-up for cut ends; primed boards are painted on site after install. Either way, James Hardie's written instructions govern joints, clearances and fasteners, and a careful estimate refers to them by name. More on the material sits on the [HardiePlank service page](/services/hardie-plank-siding), and housing and code figures for the town are on the [Wayland page](/massachusetts/wayland)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why is there a gap between my new Hardie siding and the roof?",
+      "a": "James Hardie requires the siding to stop above the roof surface so snow meltwater and rain cannot sit against the board's cut edge. Step flashing behind the gap and a kick-out at the eave carry the water away. Filling that gap with caulk defeats the purpose."
+    },
+    {
+      "q": "Can my older Wayland house carry the weight of fiber cement?",
+      "a": "Wood-framed walls carry it routinely, since the load goes into the studs. The real concern on an older house is straightness and sheathing condition, which the crew checks after the old siding is off and before ordering trim details."
+    },
+    {
+      "q": "Is fiber cement allowed in Wayland's historic districts?",
+      "a": "Wayland Center, Bow Road and the First Parish Church properties are listed as local historic districts, so ask the town's historic district commission before ordering material. Bring the board profile, reveal and trim plan to that conversation."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); ASTM C1186; James Hardie installation instructions; MACRIS",
+  "derived": {}
+}

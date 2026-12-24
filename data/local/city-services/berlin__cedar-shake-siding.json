@@ -1,0 +1,50 @@
+{
+  "meta": "Cedar shake siding in Berlin, MA: shingled ells, sheds and side walls on old farmhouses, 48 inches of rain, matching weathered wood, and fasteners.",
+  "answer": "Berlin's historic inventory is mostly farmhouses, and on many New England farm properties cedar shingles cover the ell, the back walls or the outbuildings while the front wears clapboard. With about 48 inches of precipitation a year, a cedar re-side in Berlin is about keeping those walls dry from behind and making new shingles sit comfortably next to wood that has weathered for decades.",
+  "sections": [
+    {
+      "heading": "Where shingles appear on a farm property",
+      "paragraphs": [
+        "A Federal or Greek Revival house in town may have a formal clapboard front and shingled sides and rear, or a long ell connecting the main block to a barn or carriage shed. Those secondary walls were often shingled because cedar was simple to repair and did not need paint.",
+        "When only part of a property is being re-sided, decide early whether the new cedar should match the old wood or be stained to blend in. New shingles start pale and turn gray over a few seasons; a bleaching stain or a gray semi-transparent finish can shorten that gap.",
+        "Shingle grade matters on these walls. Clear, edge-grain shingles lie flatter and split less, which helps on an ell that faces the prevailing weather. Lower grades with knots and flat grain can work on a shed, but they cup more as they dry out after each rain."
+      ]
+    },
+    {
+      "heading": "Drying from the back",
+      "paragraphs": [
+        "Old shingles on plank sheathing dried because the boards had gaps and the house leaked air. A modern wall is tighter, so a new cedar wall in a wet climate needs another way to dry. The common solution is a drainage mat or thin battens behind the courses, creating a small gap that lets water drain and air move.",
+        "Fasten each shingle with two stainless steel nails, hidden by the course above. Ordinary steel corrodes and stains the wood, and over time loosens the shingle."
+      ]
+    },
+    {
+      "heading": "Ground, gutters and the bottom course",
+      "paragraphs": [
+        "Ells and sheds are often built low to the ground and without gutters. Splashback from the drip line wets the lowest courses on every rain. Keep the bottom course well above the soil or gravel, add a gutter where the roof sheds directly onto the wall, and slope the grade away.",
+        "On houses built before 1978, painted or stained old shingles are removed with lead-safe methods."
+      ]
+    },
+    {
+      "heading": "Cedar elsewhere on the site",
+      "paragraphs": [
+        "Our [cedar shake siding page](/services/cedar-shake-siding) explains hand-split versus sawn shingles, and the [Berlin town page](/massachusetts/berlin) has local housing figures. A related example is a [matched cedar shake porch addition in Webster](/projects/cedar-shake-siding-porch-addition-webster-ma)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can new shingles on our ell match the gray of the old ones?",
+      "a": "Not on day one. A bleaching oil or gray semi-transparent stain can make the new wood look close right away, and it continues to weather toward the same tone."
+    },
+    {
+      "q": "Do shingles on a barn or shed need the same housewrap as the house?",
+      "a": "On an unheated barn, a simpler assembly can work. On a heated ell or a converted shed, treat it like the house: housewrap, flashing at openings and a drying gap behind the cedar."
+    },
+    {
+      "q": "Why is the lowest row of shingles on our shed rotting first?",
+      "a": "Rain from the roof edge splashes back onto those courses, and soil or mulch may be touching them. Raising the bottom course, adding a gutter and lowering the grade usually stop it."
+    }
+  ],
+  "sources": "NOAA PRISM 1991-2020; MACRIS via MassGIS; EPA RRP",
+  "derived": {}
+}

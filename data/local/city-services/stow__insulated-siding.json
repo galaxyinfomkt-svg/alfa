@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated vinyl siding in Stow, MA: what the foam backer does for electric-heated homes on Hudson Light and Power, window depth and drainage.",
+  "answer": "Stow's electricity comes from Hudson Light and Power, a municipal utility, and 445 homes in town heat with electricity, by baseboard or heat pump. For those houses, insulated vinyl siding adds a thin, continuous foam layer over the studs during a re-side; it trims heat lost through the framing but needs deeper trim at every window and a drainage path behind the foam.",
+  "sections": [
+    {
+      "heading": "What the foam changes on an electric-heated wall",
+      "paragraphs": [
+        "Insulated siding is vinyl with a contoured rigid foam panel bonded to its back. ASTM D7793, the standard that covers it, sets a minimum R-value for that backing. The foam crosses every stud, where the batts or cellulose inside the wall cannot reach, so heat that used to leak out through the wood framing has one more layer to pass through.",
+        "On a home heated with electric baseboard or a heat pump, that matters to the monthly bill from the town utility, and on cold nights it makes outside walls feel less chilly. It does not turn an empty wall into an insulated one. If the cavities are bare, which is common in older Stow farmhouses, filling them while the siding is off is a separate step worth pricing."
+      ]
+    },
+    {
+      "heading": "Openings get deeper, so trim must change",
+      "paragraphs": [
+        "Foam-backed panels stand farther off the wall than standard vinyl, so the J-channel and casing around each window and door need more depth. Most manufacturers sell wider window trim and deeper accessories for this. On a house where the windows are set flush with the old siding, the alternatives are extension jambs, built-out window trim, or replacing the windows at the same time.",
+        "Outlets, hose bibs, dryer vents, light fixtures and the electric meter also come out farther. Each one needs a mounting block sized for the thicker siding, flashed into the weather barrier before the block goes on."
+      ]
+    },
+    {
+      "heading": "Keeping water moving behind the foam",
+      "paragraphs": [
+        "The foam is not a weather barrier. Water that gets past a panel lap must still find its way down and out, so the wall gets a continuous house wrap with taped seams and flashing at every opening, just as it would under any vinyl. Many insulated products have grooves in the back of the foam for drainage; those grooves need a clear exit at the bottom, not a starter strip caulked shut.",
+        "Like any vinyl, the panels must be free to slide as they expand and contract, so nails sit in the middle of the slots without being driven tight."
+      ]
+    },
+    {
+      "heading": "Matching the investment to the house",
+      "paragraphs": [
+        "With 85% of Stow homes occupied by their owners, many people here plan to stay long enough to feel the comfort difference over several winters. In 2024 Stow adopted the state's opt-in municipal energy code, the strictest of the three tiers, which matters if a re-side comes with an addition or major remodel. Our [insulated siding page](/services/insulated-siding) explains the product, and the [Stow town page](/massachusetts/stow) gives the local figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will insulated siding pay for itself on my Stow house?",
+      "a": "That depends on the house, the heating system and how leaky the walls are now, so nobody can promise a figure. It makes most sense on a complete tear-off of a house you plan to keep, especially when cavity insulation is added at the same time."
+    },
+    {
+      "q": "We are getting a heat pump. Should the siding come before or after?",
+      "a": "Plan them together. The heat pump's line set, condenser bracket and any wall penetrations are easier to flash and trim once, with blocks sized for the thicker siding, than to cut into new panels later."
+    },
+    {
+      "q": "Can insulated vinyl go over the old siding on our house?",
+      "a": "It is sometimes done, but removing the old layer shows rot, lets the crew install a proper house wrap and flashing, and keeps the window depth from growing even more. On most Stow homes a complete tear-off is the more reliable route."
+    }
+  ],
+  "sources": "MassGIS utility layers; Census ACS 2020-24 (B25040, B25003); Mass. DOER; ASTM D7793",
+  "derived": {}
+}

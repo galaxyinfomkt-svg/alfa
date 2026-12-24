@@ -1,0 +1,48 @@
+{
+  "meta": "Commercial siding in Ashland, MA: re-cladding apartment and condo buildings of five or more units, phasing by elevation, permits and lead rules.",
+  "answer": "Census counts put 1,331 of Ashland's homes in buildings with five or more units, about one home in six. Re-siding one of those apartment or condominium buildings is a permitted project under 780 CMR, planned one elevation at a time so residents keep using entrances, parking and windows while the work moves around the building.",
+  "sections": [
+    {
+      "heading": "Planning the building face by face",
+      "paragraphs": [
+        "A multi-unit building cannot be stripped all at once. The usual sequence opens one face, removes the old cladding, repairs sheathing, installs the weather barrier and flashing, and closes it with new siding before the crew moves to the next face. That way no wall sits open overnight in bad weather, and residents on the other sides are barely affected.",
+        "Each phase needs its own plan for staging or lifts, protected walkways at doors, dumpster placement and which parking spaces are blocked. A written schedule shared with the property manager or the condo board, listing which elevation is open each week, prevents most complaints before they start."
+      ]
+    },
+    {
+      "heading": "Code, wind and the building department",
+      "paragraphs": [
+        "Ashland's design wind speed under 780 CMR is 119 mph, and taller walls on larger buildings see higher pressures near corners and roof edges. Fastener schedules for fiber cement or commercial-grade vinyl should be taken from the manufacturer's tables for the actual wall height. The building department will expect a permit application from the contractor, along with the registration numbers the state requires for the type of work.",
+        "The town has been on the stretch energy code since 2013 and on the state's municipal opt-in code since January 2025. Re-cladding alone rarely triggers new insulation rules, but if walls are opened extensively or windows replaced, ask the building department early which requirements apply."
+      ]
+    },
+    {
+      "heading": "Older rental buildings and lead",
+      "paragraphs": [
+        "Forty-two percent of Ashland's homes were built before 1980. In rental housing built before 1978, EPA RRP rules require lead-safe practices when painted surfaces are disturbed. Containment, cleanup and record-keeping should be priced as their own items. If cement-asbestos shingles are found under later layers, removal falls under MassDEP 310 CMR 7.15 and is a separate scope."
+      ]
+    },
+    {
+      "heading": "Choosing a cladding for many units",
+      "paragraphs": [
+        "Fiber cement holds paint well and does not burn, which matters on buildings where units share walls and stairs. Commercial-grade vinyl costs less to maintain and is lighter to stage. Many owners pick one material for the main body and another for accents, keeping trim colors consistent for the whole complex. Our [Commercial Siding project](/projects/commercial-siding-massachusetts) shows a finished multi-unit re-clad, and the [commercial siding service page](/services/commercial-siding) covers the process in detail."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can residents stay in an Ashland apartment building during re-siding?",
+      "a": "Yes, when the work is phased by elevation. Each face is opened and closed before the next, and entrances are protected. Notices to residents before each phase help."
+    },
+    {
+      "q": "Who signs off on a condo re-side in Ashland?",
+      "a": "Usually the condominium board under the association's documents, plus the town building department through the permit. Some associations also require bids in writing from more than one contractor."
+    },
+    {
+      "q": "What should a multi-unit siding proposal include?",
+      "a": "A phase plan by elevation, access and staging, permit, barrier and flashing details, lead-safe steps for older buildings, disposal and a sheathing repair rate. Local figures are on the [Ashland town page](/massachusetts/ashland)."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25034); 780 CMR 10th ed.; Mass. DOER adoption list; EPA RRP; MassDEP 310 CMR 7.15",
+  "derived": {}
+}

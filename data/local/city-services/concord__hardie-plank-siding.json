@@ -1,0 +1,49 @@
+{
+  "meta": "HardiePlank in Concord, MA: fastening for a 118 mph design wind, heavier boards on older framing, and dust control on tight lots near neighbors.",
+  "answer": "The state building code sets Concord's design wind speed at 118 mph, and fiber cement lap boards resist that load only through their fasteners. A HardiePlank job here comes down to nailing into framing at the spacing James Hardie publishes for that wind zone, on walls that are straight and strong enough to carry a board that weighs far more than vinyl or wood.",
+  "sections": [
+    {
+      "heading": "Nail schedule for a 118 mph zone",
+      "paragraphs": [
+        "Hardie's instructions give fastener type, length and spacing tables tied to wind speed and exposure. On a Concord house with an open field or a long lawn on one side, that wall sees more suction at the corners and along the eaves than a wall screened by trees. A crew working to the tables will often tighten the spacing near corners and gables.",
+        "Blind nailing through the top of each plank, hidden by the course above, looks cleanest. Face nailing near the butt edge is sometimes needed where wind loads are higher. Either way the head should sit snug against the surface; an overdriven nail cracks the board and loses holding power. Ask which method and spacing the crew plans before work starts."
+      ]
+    },
+    {
+      "heading": "Weight on old framing",
+      "paragraphs": [
+        "Close to a quarter of Concord's homes, 23%, were built before 1940. Many of those walls are framed with rough-cut lumber, have settled, or carry board sheathing that has shrunk and gapped. Fiber cement is stiff and does not bend to hide a bowed stud, so a wavy wall shows every hump along the shadow line of each plank.",
+        "On houses like these, plan for shimming or furring to bring the face into plane, and for nailing into studs located by layout rather than by guessing. Sheathing that crumbles at the nail should be replaced before the first course goes on."
+      ]
+    },
+    {
+      "heading": "Cutting fiber cement next door to the neighbors",
+      "paragraphs": [
+        "Sawing fiber cement releases crystalline silica, which OSHA regulates on job sites. The usual controls are shears for most cuts, saws with dust collection or water feed for the rest, and a cutting station placed downwind and away from open windows, gardens and a neighbor's car.",
+        "On village lots near Monument Square or Main Street, houses can sit close enough that placement of that station needs some thought. Ask where the crew intends to set up."
+      ]
+    },
+    {
+      "heading": "Details at the bottom and the top",
+      "paragraphs": [
+        "James Hardie asks for clearance above the ground, above roofs where a dormer or porch meets the wall, and above decks. Butt joints get a flashing strip behind them, and cut ends are sealed or primed. Prefinished boards come with touch-up kits for those cut ends."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a 118 mph wind rating mean my Concord house needs a special HardiePlank product?",
+      "a": "No. The same plank is used across the region. What changes is fastener length, type and spacing, which come from James Hardie's tables for the wind speed and exposure of your lot."
+    },
+    {
+      "q": "Can fiber cement go on an old Concord house with uneven walls?",
+      "a": "Yes, with preparation. Shims or furring strips flatten the plane, and any weak sheathing is replaced. A wall that is left wavy will look wavy, because the stiff planks follow it exactly."
+    },
+    {
+      "q": "Has Alfa installed HardiePlank near Concord?",
+      "a": "One example is a [whole-home James Hardie plank installation in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma), a neighboring town. Our [HardiePlank service page](/services/hardie-plank-siding) explains the product, and the [Concord town page](/massachusetts/concord) covers local housing and districts."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); Census ACS 2020-24 (B25034); ASTM C1186; James Hardie installation instructions",
+  "derived": {}
+}

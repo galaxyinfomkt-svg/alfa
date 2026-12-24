@@ -1,0 +1,51 @@
+{
+  "meta": "Board and batten siding in Berlin, MA: vertical siding on houses built since 2010, detached garages and barns, blocking, flashing and batten layout.",
+  "answer": "Nearly a quarter of Berlin's homes, 23%, were built in 2010 or later, and many newer houses in town borrow the farm look: vertical siding on the gables, a garage or the whole body. Board and batten on those houses depends on two things a builder may have rushed, a solid horizontal nailing base and a flashing detail at every break in the wall.",
+  "sections": [
+    {
+      "heading": "Built recently, already showing wear",
+      "paragraphs": [
+        "Vertical siding on a house from the last decade or so can look tired early for predictable reasons: panels fastened into sheathing alone with nothing solid behind it, battens loosening as the panels move, and no flashing at the floor line where the gable meets the lower wall. Water runs straight down the vertical seams and stops on whatever horizontal edge it meets.",
+        "If you are re-siding or repairing one of those walls, open a section first. Check what the fasteners hit, whether there is any drainage gap, and how the head of each window was flashed."
+      ]
+    },
+    {
+      "heading": "Giving vertical panels something to hold",
+      "paragraphs": [
+        "Lap siding nails into studs. Vertical panels run across studs only at their edges, so they need horizontal blocking between studs or horizontal furring strips over the sheathing at regular heights. Furring has a second benefit: it holds the panel off the wall and creates a drainage and drying space.",
+        "Screen the bottom of that space against insects and leave the top vented, so air can move through it."
+      ]
+    },
+    {
+      "heading": "Garages, barns and the house that goes with them",
+      "paragraphs": [
+        "On a multi-acre lot, a new detached garage or barn is a common project, and vertical siding is often chosen to set it apart from the house. If the building is heated or has living space above, give it the full wall assembly: housewrap, flashed openings, furring and sealed cut ends. An unheated barn can use a simpler build-up but still needs flashing over doors and windows.",
+        "Batten spacing is a design choice. Draw it out on each elevation so battens fall evenly between corners and frame the windows, and adjust the spacing slightly rather than ending with a narrow strip."
+      ]
+    },
+    {
+      "heading": "Material and next steps",
+      "paragraphs": [
+        "Fiber cement panels and battens, LP SmartSide engineered wood and vinyl are the usual choices. Our [board and batten siding page](/services/board-and-batten-siding) compares them, the [Berlin town page](/massachusetts/berlin) covers local housing, and the [board and batten new construction project](/projects/board-batten-siding-new-construction-ma) shows a finished job in Massachusetts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Berlin house went up in the 2010s and the battens are already pulling away. Why?",
+      "a": "Often the battens were nailed only into sheathing or into the panel seam, so movement and wet seasons loosen them. Refastening into solid backing, or adding furring and re-hanging the wall, fixes it."
+    },
+    {
+      "q": "Can we use board and batten on a new barn but keep lap siding on the house?",
+      "a": "Yes. That pairing is common on farm properties. Choosing the same trim color on both helps the two buildings read together."
+    },
+    {
+      "q": "Which way should board and batten go on a gable?",
+      "a": "Vertically, with a flashed break where the gable meets the wall below. The break can be a simple trim band with a Z-flashing over it."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); manufacturer installation guidance",
+  "derived": {
+    "23": "2010s 17% + 2020s 6%"
+  }
+}

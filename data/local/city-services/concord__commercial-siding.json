@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial siding in Concord, MA: re-cladding apartment and condo buildings, phasing around residents, permits, lead rules and material choice.",
+  "answer": "Census counts put 1,290 Concord homes in buildings with five or more units, and about 24% of occupied homes in town are rented. Re-siding one of those apartment or condominium buildings is less about the panel and more about sequencing: one face at a time, under a permit, with residents living inside and the association or owner approving each step.",
+  "sections": [
+    {
+      "heading": "Who decides, and when",
+      "paragraphs": [
+        "On a condominium, the board usually needs owner approval for a full re-side, and the scope, material and color have to be settled before bids are worth comparing. On a rental building, the owner sets scope but should plan notices to tenants well ahead. Either way, get a written scope that every bidder prices the same way: tear-off, sheathing repair by unit, housewrap, flashing at each opening, trim and cleanup.",
+        "A larger complex may also have a site plan or earlier approvals that mention exterior materials. Check those before choosing something different from what is on the buildings now."
+      ]
+    },
+    {
+      "heading": "Working around people at home",
+      "paragraphs": [
+        "Each elevation is stripped, repaired, wrapped and closed before the next one opens. Balconies, entries and parking near the active wall are taped off, and residents are told which windows to keep closed on which days. Staging or lifts are placed so that exits stay clear.",
+        "The 356 homes in three- and four-unit buildings and the 210 in two-family houses are a different case: smaller buildings where one owner lives on site. There the work looks more like a house job, but tenant notice and lead rules still apply."
+      ]
+    },
+    {
+      "heading": "Lead, permits and the contractor",
+      "paragraphs": [
+        "Any building put up before 1978 is treated as having lead paint unless tested. Under federal EPA rules, renovation in rental housing from that era uses lead-safe practices, and owners must give tenants the required lead pamphlet before work starts.",
+        "Re-siding needs a building permit under 780 CMR. For residential buildings with up to four units, Massachusetts also requires a registered Home Improvement Contractor; Alfa Construction's registration is HIC #192348."
+      ]
+    },
+    {
+      "heading": "Material for a multi-unit building",
+      "paragraphs": [
+        "Fiber cement and commercial-grade vinyl are the usual choices. Fiber cement holds up to impact and fire better; vinyl is lighter and faster to install on tall walls. Our [commercial siding page](/services/commercial-siding) compares them, the [Concord town page](/massachusetts/concord) has local housing data, and a [commercial building re-clad](/projects/commercial-siding-windows-massachusetts) shows similar work in Massachusetts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can residents stay in a Concord condo building while it is re-sided?",
+      "a": "Yes, normally. Work moves one elevation at a time, and only the units on that face see daily activity. Plan notices so residents know when to move cars and keep windows shut."
+    },
+    {
+      "q": "Our condo board is comparing bids. What makes them comparable?",
+      "a": "Give every bidder the same written scope and ask them to price rot repair by unit. Bids that leave out flashing, trim or lead-safe setup will look cheaper and cost more later."
+    },
+    {
+      "q": "Does a four-unit Concord building count as commercial siding work?",
+      "a": "In permit terms it is still residential, so the HIC registration applies. The planning, phasing and tenant notices are the same as on a larger building."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); EPA RRP; 780 CMR; Mass. HIC program",
+  "derived": {"24": "100% minus 76% owner-occupied"}
+}

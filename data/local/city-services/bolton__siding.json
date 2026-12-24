@@ -1,0 +1,48 @@
+{
+  "meta": "Siding replacement in Bolton, MA: what a tear-off finds on houses from the late 1980s and 1990s, older layered walls, and how to scope the job.",
+  "answer": "The typical Bolton house was built around 1988, and the 1990s were the town's busiest building decade, at 18% of the homes standing today. So most re-siding here removes a first-generation exterior, put on by the original builder roughly a generation ago, and the condition of the sheathing, window flashing and housewrap behind it decides how much of the job is siding and how much is repair.",
+  "sections": [
+    {
+      "heading": "Opening a wall from the late 1980s or 1990s",
+      "paragraphs": [
+        "Builders in that period usually sheathed with plywood or OSB, then covered it with asphalt felt or one of the early housewraps. The wrap was often cut tight around windows and stapled rather than lapped and taped, and the windows themselves were nailed through their fins with little or no flashing tape at the sill. When the old cladding comes off, those sill corners are the first place to look: dark, swollen OSB there means water has been getting past the window for years.",
+        "OSB that got wet and dried a few times tends to flake at the edges and lose its nail-holding grip, while plywood delaminates in layers. A crew should probe suspect areas with an awl before covering them, cut out anything soft back to solid framing, and patch with sheathing of matching thickness so the new courses stay in plane."
+      ]
+    },
+    {
+      "heading": "A new weather barrier, built in the right order",
+      "paragraphs": [
+        "Once the sheathing is sound, the barrier goes on from the bottom up so each sheet laps over the one below. At each window the sequence matters more than the brand: sill pan or sill tape first, side flashing next, the head flashing last and tucked under the wrap above it. Bolton gets about 48 inches of precipitation a year, and a wall assembled in the wrong order funnels that water behind the trim instead of out over it.",
+        "At every spot where a roof edge dies into a wall, a kick-out flashing turns runoff away from the siding. Many houses of that era were built without them, and the rot pattern under a missing kick-out is easy to recognize once the wall is open."
+      ]
+    },
+    {
+      "heading": "The older houses, with more than one layer",
+      "paragraphs": [
+        "About 12% of Bolton's homes predate 1940, and the state inventory dates 53 buildings to before 1800. On those houses a tear-off can reveal vinyl or aluminum over wood clapboard, sometimes over a still earlier layer. Painted wood on a house built before 1978 calls for lead-safe work practices under the EPA rule, and cement shingles from the mid-century may contain asbestos, which MassDEP regulates under 310 CMR 7.15. Both change how the old siding comes off and where it goes, so the estimate should say how each will be handled."
+      ]
+    },
+    {
+      "heading": "Picking what goes back on",
+      "paragraphs": [
+        "Many owners on Bolton's larger lots choose wood or a wood look, and our [Bolton cedar shake page](/massachusetts/bolton/cedar-shake-siding) covers what cedar needs on an open site. The [siding replacement overview](/services/siding) compares the materials side by side, and the [Bolton town page](/massachusetts/bolton) has the local housing and weather figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Bolton Colonial went up around 1990. Is the sheathing under the siding likely to be fine?",
+      "a": "Usually most of it is. The trouble tends to concentrate below window sills, under roof-to-wall corners without kick-outs and along the lowest course near grade. Ask the contractor to describe how damaged sheathing will be found, documented and repaired before the new wrap goes on."
+    },
+    {
+      "q": "Should we replace the windows at the same time?",
+      "a": "If the windows are near the end of their life, yes, because the flashing is integrated with the new barrier in one pass. If they are sound, they can stay, but the sill and head flashing around them should still be rebuilt when the siding comes off."
+    },
+    {
+      "q": "What should a written scope list for a Bolton tear-off?",
+      "a": "Removal and disposal of each existing layer, how sheathing repairs are handled, the weather barrier and tapes, flashing at every window, door and roof intersection, trim and corner details, the new cladding and the building permit. A clear scope makes two estimates comparable."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MACRIS via MassGIS; NOAA 1991-2020; EPA RRP; 310 CMR 7.15",
+  "derived": {}
+}

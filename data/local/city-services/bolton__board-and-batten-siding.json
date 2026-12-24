@@ -1,0 +1,45 @@
+{
+  "meta": "Board and batten siding in Bolton, MA: the farmhouse and barn look on newer homes, blocking behind vertical boards, and keeping ice out of seams.",
+  "answer": "Board and batten in Bolton usually borrows its look from the town's barns and farm buildings, while the walls it goes onto are often much newer: homes built between 1980 and the end of the 2000s make up about 46% of the town. Those walls were framed for horizontal siding, so a vertical job here starts with adding horizontal nailing behind the boards and detailing every break in the wall so meltwater cannot freeze in the seams.",
+  "sections": [
+    {
+      "heading": "The farmhouse look on a newer frame",
+      "paragraphs": [
+        "Many Bolton owners use vertical siding on a gable, a garage, a mudroom wing or an addition, keeping lap siding on the main body. Others want the whole house to read like a converted barn. Either way, the wall underneath was usually built in the 1980s, 1990s or 2000s for lap siding, with studs running vertically and sheathing that may not be thick enough to hold nails on its own.",
+        "Vertical boards need something horizontal to fasten into. The usual answer is rows of furring strips or blocking across the studs, at the spacing the panel maker requires. Furring has a second benefit: it creates a drainage gap behind the boards, so water that gets past a batten can run down and out at the bottom."
+      ]
+    },
+    {
+      "heading": "Horizontal breaks are where winter gets in",
+      "paragraphs": [
+        "Water runs straight down a vertical seam. Wherever the wall is interrupted, at a window head, a floor line, a belly band or the top of a lower roof, that water meets a ledge. Bolton averages 31 days that stay below freezing all day, and on those days runoff from a sunny roof refreezes as soon as it reaches a shaded ledge. Ice in an unflashed joint pushes boards apart and holds water against the sheathing.",
+        "Every horizontal break needs a Z-flashing or drip cap lapped under the weather barrier above and over the boards below, with a small gap so the board ends do not sit in standing water. Window heads get the same treatment, with the flashing extending past the casing on both sides."
+      ]
+    },
+    {
+      "heading": "Batten width, spacing and corners",
+      "paragraphs": [
+        "Narrow battens set close together give a fine, modern rhythm. Wider battens at a looser spacing look closer to a traditional barn. On a Bolton farmhouse Colonial, a spacing that lands evenly between the corners and centers on the windows looks deliberate. Corners should be trimmed with boards thick enough to stand proud of the battens, and the battens themselves should stop short of the drip edge at the bottom so they shed water cleanly.",
+        "The boards can be fiber cement panels with fiber cement battens, LP SmartSide engineered wood, or vinyl board and batten. On a wall that takes heavy weather, the panel's own installation rules for joints and fastening are the ones to follow. The [board and batten service page](/services/board-and-batten-siding) covers panel options, and the [Bolton town page](/massachusetts/bolton) has the local housing data; a vertical job from start to finish is in the [board and batten new construction project](/projects/board-batten-siding-new-construction-ma)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can board and batten go over our existing Bolton siding?",
+      "a": "It is rarely a good idea. The old siding is uneven, hides any damage, and leaves nothing solid to fasten into. Stripping to the sheathing, repairing it, wrapping and furring gives a flat, drained wall that vertical boards need."
+    },
+    {
+      "q": "Will vertical siding on our gable match lap siding on the rest of the house?",
+      "a": "It can if the color and trim are consistent and the transition between the two is flashed. A belly band or frieze board at the change in direction gives a clean line and a place for the flashing."
+    },
+    {
+      "q": "Which material lasts longer in vertical form on a Bolton house?",
+      "a": "Fiber cement and LP SmartSide both make vertical panels and battens. Fiber cement resists moisture and fire, while engineered wood is lighter and easier to cut. The detail at each horizontal break matters as much as the material."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); NOAA RCC-ACIS 1991-2020; manufacturer installation guides",
+  "derived": {
+    "46": "13 (1980s) + 18 (1990s) + 15 (2000s)"
+  }
+}

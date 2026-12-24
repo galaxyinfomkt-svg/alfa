@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Northborough, MA: vertical siding on newer homes, gables and garages, blocking, flashing at breaks and snow at the base.",
+  "answer": "Homes built since 2000 make up 19% of Northborough's housing, and many of them already use vertical board and batten on a gable, garage or bump-out. Whether you are extending that look or adding it to an older house, the wall needs horizontal blocking or furring to fasten into and a flashed break wherever the vertical boards stop, because water runs straight down every seam.",
+  "sections": [
+    {
+      "heading": "Mixing vertical and lap on one Northborough house",
+      "paragraphs": [
+        "The most common use here is an accent: vertical panels on the upper gables, lap siding on the main body, and a trim band where the two meet. That band is the detail to watch. It needs a Z-flashing or a sloped cap so water coming down the battens is pushed out over the lap siding instead of into the gap between them.",
+        "Garages and mudroom additions are another frequent spot. With 4,566 detached houses in town, plenty of properties have a separate or attached garage that can take vertical siding as a contrast to a lap-sided main house."
+      ]
+    },
+    {
+      "heading": "Fastening a vertical board to a wall built for lap",
+      "paragraphs": [
+        "Lap siding nails into vertical studs. Vertical boards need something horizontal behind them, at regular intervals up the wall, to catch the nails. On new framing that means blocking between studs. On an existing house the usual approach is horizontal furring strips over the weather barrier, which also creates a drainage space if the strips are spaced or grooved so water can drain.",
+        "If furring adds depth, every window and door needs extended trim or jamb extensions so the casing still sits proud of the siding. That carpentry is easy to forget on a quote and obvious once the boards are on."
+      ]
+    },
+    {
+      "heading": "End grain where the boards stop",
+      "paragraphs": [
+        "Vertical boards expose their end grain at the bottom edge, which is where Northborough's snowbanks sit for weeks. Fiber cement and engineered wood both require a minimum clearance above grade and above any roof surface, and the bottom edges should be sealed or primed. A drip cap or flashing at the base keeps water from wicking up the board ends. Over a deck or porch roof, the gap matters even more, since snow slides and piles there.",
+        "For the panel choice itself, fiber cement holds its shape well, and LP SmartSide engineered wood is lighter and easier to handle on tall gables. The [Northborough engineered wood page](/massachusetts/northborough/engineered-wood-siding) covers sealing those cut ends."
+      ]
+    },
+    {
+      "heading": "Spacing, proportion and where to see it",
+      "paragraphs": [
+        "Batten spacing changes the look more than any color. Narrow spacing reads as a farm building; wider spacing looks more contemporary. Mock up two or three options with tape on the wall before ordering. Our [board and batten page](/services/board-and-batten-siding) shows panel and batten options, the [new construction board and batten project](/projects/board-batten-siding-new-construction-ma) shows a finished vertical wall, and the [Northborough town page](/massachusetts/northborough) has the housing figures used above."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "My newer Northborough house has vinyl board and batten on the gables. Can I switch to fiber cement?",
+      "a": "Yes, but the wall behind it must have blocking or furring that fiber cement can be fastened into, and the trim band between gable and body may need rebuilding. Ask the contractor to check the gable framing before pricing."
+    },
+    {
+      "q": "Does vertical siding hold up under snow piles?",
+      "a": "It does if the bottom edge has proper clearance and the board ends are sealed. Without that, end grain soaks up meltwater. Keep the lowest edge above grade and away from where snow collects against the house."
+    },
+    {
+      "q": "Can board and batten go on just the garage?",
+      "a": "Often that is the easiest place to start. It works as a contrast to lap siding on the house, as long as the trim and color tie the two buildings together."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024); manufacturer installation guidance",
+  "derived": {"19": "2000s 9% + 2010s 10%"}
+}

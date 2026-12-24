@@ -1,0 +1,43 @@
+{
+  "meta": "Clapboard siding in Acton, MA: getting reveal, corner boards and eave trim right on Colonial Revival, Greek Revival and Italianate houses.",
+  "answer": "Three styles dominate Acton's state historic inventory almost evenly: Colonial Revival (112 buildings), Greek Revival (105) and Italianate (100). All three are clapboard houses, yet each sets its boards against a different kind of trim, so a clapboard replacement in Acton starts with identifying which vocabulary the house speaks before any reveal or material is chosen.",
+  "sections": [
+    {
+      "heading": "Three styles, three ways of framing the boards",
+      "paragraphs": [
+        "Greek Revival houses treat the corners as columns: wide flat pilasters at each corner, a broad frieze board below the eaves, and clapboards running between them like infill. Italianate houses push the roof out on deep, bracketed eaves and often use narrower corner boards with heavier window hoods. Colonial Revival houses, from the late 1800s into the mid-1900s, return to slimmer corner boards and crisp, narrow reveals that echo houses from before 1800.",
+        "The subdivision colonials built across Acton later in the century borrowed the Colonial Revival look, usually with a wider reveal and thinner trim. Re-siding one of those in fiber cement or vinyl lap is straightforward. On an older house, matching the trim proportions matters as much as matching the boards."
+      ]
+    },
+    {
+      "heading": "Taking the measurements before tear-off",
+      "paragraphs": [
+        "Measure the exposure on several walls, because it often changes slightly from the first floor to the second. Note the width and thickness of corner boards, the depth of the frieze and the shape of window caps. A previous re-side may have covered or cut some of these; the attic gable or the wall behind a porch frequently preserves the original pattern.",
+        "Acton's inventory has 491 buildings dated to the 1800s and 73 from before 1800, with the oldest recorded at 1650. On houses that old, studs and sheathing boards vary, and the new courses have to be laid out with a story pole so they land cleanly at sills and window heads despite walls that are not quite square."
+      ]
+    },
+    {
+      "heading": "Picking the material for each house",
+      "paragraphs": [
+        "Wood clapboard, cedar or primed pine, remains the closest match for an antique and the simplest proposal to bring to the commission in any of the three village districts. Fiber cement lap meets ASTM C1186 and holds paint longer; a smooth face looks closer to planed wood than an embossed grain. Engineered wood is lighter and easier to work around complex trim. Vinyl lap to ASTM D3679 asks the least upkeep but needs J-channel at every opening, which changes how a Greek Revival corner or an Italianate window hood reads.",
+        "Whatever the board, each butt joint gets a flashing behind it, window heads get a drip cap tucked under the wrap, and boards are back-primed when the material calls for it. Our [clapboard siding page](/services/clapboard-siding) compares the profiles, and the [Acton town page](/massachusetts/acton) has the inventory figures. For shingled Queen Anne houses, see [cedar shakes in Acton](/massachusetts/acton/cedar-shake-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Acton Greek Revival had its corner pilasters wrapped in aluminum. Can they be restored during a re-side?",
+      "a": "Usually. Once the cladding is off, the original pilasters may still be there underneath, or their outline can be read from the framing. New wood or composite trim can be built to the old width, and the clapboards then die into it as they were meant to."
+    },
+    {
+      "q": "What reveal is right for a Colonial Revival house?",
+      "a": "Measure what remains. Many have narrow exposures, which give a finer texture than the wide reveal common on later subdivision houses. Using the original figure keeps the facade from looking flatter and newer than it is."
+    },
+    {
+      "q": "Is fiber cement clapboard acceptable on an Italianate house outside the historic districts?",
+      "a": "Outside a district, the choice is yours. A smooth board, careful reveal and full-size trim around the bracketed eaves and window hoods let fiber cement sit comfortably on an Italianate house."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; ASTM C1186, D3679; manufacturer installation guidance",
+  "derived": {}
+}

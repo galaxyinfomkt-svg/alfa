@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Stow, MA: matching reveal and trim to Federal, Greek Revival and Victorian houses when no local district reviews the work.",
+  "answer": "Stow's state inventory records more Greek Revival (50) and Federal (47) buildings than any other style, and the town has no local historic district, so no commission reviews a re-clad. That puts the choice of reveal, corner boards and material on the owner, and on an old clapboard house those choices decide whether the result still looks like the house it was.",
+  "sections": [
+    {
+      "heading": "Reading the house before choosing a reveal",
+      "paragraphs": [
+        "Clapboard is a shape, a horizontal board lapped over the one below, and the amount of each board left showing, the reveal, sets the rhythm of the whole facade. Federal houses from the decades around 1800 tend toward narrow exposures and slim trim. Greek Revival houses, the next wave in Massachusetts towns like this one, pair similar boards with wide corner pilasters and a deep frieze under the eaves. Italianate (17 recorded) and Queen Anne (25) buildings add brackets, bays and mixed textures.",
+        "Before tear-off, measure the existing reveal at several heights and photograph the corners, the window casings and the eave trim. If a previous re-side changed them, the oldest surviving wall, often a rear ell or a protected porch wall, usually shows the original pattern."
+      ]
+    },
+    {
+      "heading": "Laying out courses around old windows",
+      "paragraphs": [
+        "A good clapboard wall has its courses line up with the window sills and head casings so no thin sliver of board ends up above a window. On a house built in the 1800s, where window heights vary from room to room, that means a story pole and a little adjustment in reveal from course to course, done so gradually the eye never catches it.",
+        "Butt joints are staggered and backed with flashing so water that gets into the joint runs out onto the board below. Every window head gets a drip cap tucked under the wrap, and corner boards go on before the field so the boards can die into them cleanly."
+      ]
+    },
+    {
+      "heading": "Which material carries the clapboard shape",
+      "paragraphs": [
+        "Cedar or pine clapboard is the closest match for an antique and accepts paint well when back-primed. Fiber cement lap meets ASTM C1186, holds paint longer and comes in smooth faces that resemble planed wood. Engineered wood is lighter and easy to cut on site. Vinyl lap, made to ASTM D3679, is the least work over time, though its J-channel and wide trim are hard to hide on a Federal front.",
+        "Many Stow owners split the difference: real wood or fiber cement on the street facade, a lower-maintenance board on the barn side. Our [clapboard siding page](/services/clapboard-siding) shows the profiles side by side, and the [Stow town page](/massachusetts/stow) gives the inventory and housing figures behind this page."
+      ]
+    },
+    {
+      "heading": "Working on a house older than its paint records",
+      "paragraphs": [
+        "Of the 412 inventoried buildings in town, 153 date from the 1800s and 30 from before 1800. Layers of paint on those walls almost always include lead, so work follows the EPA lead-safe rule. Expect hand-forged or cut nails, irregular studs and sheathing boards of varying thickness, all of which take patience to bring into a straight line."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What reveal should new clapboard have on my Stow Greek Revival?",
+      "a": "Measure what survives on the oldest wall and repeat it. If nothing original remains, look at well-kept houses of the same style nearby. A reveal noticeably wider than the original is the most common reason a re-sided old house looks newer than it is."
+    },
+    {
+      "q": "Do I need approval from a historic commission to change my clapboard?",
+      "a": "The state inventory lists no local historic district in Stow, so the usual building permit is the main approval. If your house is individually listed, or you are using state or federal grants, check those terms before you choose a material."
+    },
+    {
+      "q": "Can the original clapboard on an old Stow house be saved?",
+      "a": "Often in part. Sound boards can be removed, stripped where needed, and reinstalled on the front, with new boards milled to match on the less visible walls. That takes more labor, so ask for it priced as a separate option."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; ASTM C1186, D3679; EPA RRP",
+  "derived": {}
+}

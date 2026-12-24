@@ -1,0 +1,54 @@
+{
+  "meta": "Commercial siding in Weston, MA: re-cladding buildings with five or more units, condo associations, lead rules for rentals, permits and phasing.",
+  "answer": "Weston is mostly single-family, but 289 homes sit in buildings with five or more units, and 12% of occupied homes are rentals. Re-siding one of these buildings is a commercial job: a building permit under 780 CMR, lead-safe rules for rentals built before 1978, and a phased plan that keeps residents in their homes while each side is closed.",
+  "sections": [
+    {
+      "heading": "Condo boards and building managers",
+      "paragraphs": [
+        "In a town where 88% of homes are owner-occupied, many multi-unit buildings are condominiums. That means a board, a property manager and owners who each want to understand the work. A clear written scope, with the material, colors, phasing and how each unit is affected, helps a board vote and keeps owners informed. Ask for an estimate broken down by elevation so the board can see where the money goes."
+      ]
+    },
+    {
+      "heading": "Phasing by elevation",
+      "paragraphs": [
+        "On a building with many units, stripping every wall at once leaves too many homes exposed. Instead, each face is stripped, wrapped, flashed and re-sided before the next opens. Scaffolding or lifts move with the work, and parking and walkways are kept clear. Residents on the active side should get notice of which days their windows and balconies are affected."
+      ]
+    },
+    {
+      "heading": "Lead, permits and fire separation",
+      "paragraphs": [
+        "Rental housing built before 1978 falls under the federal EPA lead renovation rule. Lead-safe containment and cleanup protect residents and neighbors. Re-siding needs a building permit under the state building code, and on multi-family buildings the inspector may look at fire separation, combustibility near property lines and fastening for Weston's 119 mph design wind."
+      ]
+    },
+    {
+      "heading": "Vents, balconies and details multiplied by the unit count",
+      "paragraphs": [
+        "A single house has a handful of dryer vents, bath fans and light fixtures on its walls. A building with many units can have dozens, plus balcony ledgers, meter banks and hose bibs. Each penetration needs a mounting block, flashing tape lapped in the right order and a sealed trim ring, and a mistake repeated on every unit becomes a building-wide leak. Ask that the proposal count these items by elevation and describe the detail used for each type."
+      ]
+    },
+    {
+      "heading": "Cladding for a building, not a house",
+      "paragraphs": [
+        "Fiber cement is non-combustible and holds paint well, which suits larger buildings and close property lines. Commercial-grade vinyl costs less and needs little upkeep, though it is combustible and moves with temperature. The [commercial siding Massachusetts project](/projects/commercial-siding-massachusetts) shows a completed building. Our [commercial siding page](/services/commercial-siding) covers the process, and the [Weston town page](/massachusetts/weston) has the housing figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can residents stay in their Weston condo during re-siding?",
+      "a": "Yes. Work is phased by elevation so only one face is open at a time. Residents on that side may need to close windows and clear balconies for a few days."
+    },
+    {
+      "q": "What should a condo board ask for in a siding proposal?",
+      "a": "A scope by elevation, the material and its standard (such as ASTM C1186 for fiber cement), the weather barrier and flashing details, the phasing plan, lead-safe procedures if the building predates 1978, and permit responsibility."
+    },
+    {
+      "q": "Who pulls the permit for a Weston multi-family re-side?",
+      "a": "The contractor normally applies for the building permit. Alfa Construction Inc is MA HIC #192348; on larger buildings the building department may also ask for drawings or engineering."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR 10th ed.; EPA RRP",
+  "derived": {
+    "12": "100 - 88 (% owner-occupied)"
+  }
+}

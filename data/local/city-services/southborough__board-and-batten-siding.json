@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten in Southborough, MA: vertical siding for farmhouse conversions and barns, furring and blocking, flashing breaks and new construction.",
+  "answer": "Southborough's housing mix includes historic farmhouse conversions alongside newer custom homes; 2% of its homes date from the 2020s and 7% from the 2010s. Vertical board and batten ties both together, giving barns, carriage houses and new additions a farm-building look, but it needs blocking or furring behind it and flashing at every horizontal break to keep water out.",
+  "sections": [
+    {
+      "heading": "Barns, carriage houses and converted farm buildings",
+      "paragraphs": [
+        "An older farm property may still have an outbuilding that was once a barn or stable. When such a building are converted to living space or a studio, vertical siding keeps their original character. The framing in a barn is often post-and-beam with wide spacing, so new horizontal nailers are installed between posts before the boards go on.",
+        "On the main house, board and batten is usually reserved for a gable, a connector, or an ell, with clapboard or shingles on the rest. That keeps the farmhouse look without turning the main building into a barn."
+      ]
+    },
+    {
+      "heading": "New construction and recent additions",
+      "paragraphs": [
+        "On a house built in the past decade, vertical siding is often part of the design from the start. In new framing, horizontal blocking is added between studs at regular heights to give each board and batten a solid nailing point. On additions to an older house, the same blocking makes the new wall easier to side and stronger at the trim line.",
+        "The [new construction board and batten project](/projects/board-batten-siding-new-construction-ma) shows a finished vertical wall on a new house."
+      ]
+    },
+    {
+      "heading": "Water and the horizontal breaks",
+      "paragraphs": [
+        "Vertical seams carry water straight down, so anywhere the boards stop, at a window head, a floor line or a change in material, there must be flashing that sends water outward. A Z-flashing between panel runs or a sloped cap over a trim band does that job. Missing breaks are the most common cause of rot in vertical siding, usually found at the top of the first-floor windows.",
+        "At the bottom, keep the boards above grade and above any roof or deck by the manufacturer's required clearance, and seal or prime the end grain. A drip edge or starter flashing at the base keeps water from wicking up."
+      ]
+    },
+    {
+      "heading": "Material and spacing",
+      "paragraphs": [
+        "Fiber cement panels with fiber cement battens are stable and do not rot. LP SmartSide engineered wood is lighter and cuts more easily, which helps on tall barn gables. Batten spacing defines the look: close spacing feels traditional, wide spacing more modern. Our [board and batten page](/services/board-and-batten-siding) shows options, and the [Southborough town page](/massachusetts/southborough) lists the house ages and styles mentioned here."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I put board and batten on a Southborough barn with post-and-beam framing?",
+      "a": "Yes. Horizontal nailers are added between the posts first, then a weather barrier, then the vertical boards and battens. This also gives a chance to insulate if the barn will be heated."
+    },
+    {
+      "q": "Does vertical siding need a different flashing than lap siding?",
+      "a": "It needs flashing at every horizontal break, because water runs down the seams without being shed at each course. Window heads, floor lines and material changes all need a flashing that sends water out."
+    },
+    {
+      "q": "What batten spacing suits a farmhouse?",
+      "a": "Closer spacing reads more like a traditional farm building. Mock up two spacings on the wall with tape before ordering to see how each looks from the street."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); manufacturer installation guidance",
+  "derived": {}
+}

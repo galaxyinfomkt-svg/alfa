@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated vinyl siding in Grafton, MA: what the foam backer does on oil- and wood-heated houses, window and meter details, and the stretch code question.",
+  "answer": "About 2,303 Grafton homes, 30% of the occupied total, heat with oil, and another 192 burn wood, so a cold exterior wall costs real money here each winter. Insulated vinyl, covered by ASTM D7793, adds a rigid foam backer under each panel that runs over the studs as well as between them, which is where it helps most on these houses.",
+  "sections": [
+    {
+      "heading": "The studs are the weak spot",
+      "paragraphs": [
+        "Insulation inside a wall sits between the studs, but the studs themselves conduct heat straight through to the siding. Seen through an infrared camera on a cold night, a wall often shows each stud as a bright vertical stripe. A foam backer laid continuously across the outside of the wall covers those stripes. The R-value of the backer is modest, and it adds to what is already in the cavity rather than replacing it, but on an oil-heated house the reduction in heat loss through framing is the reason to choose it.",
+        "If the cavities are empty, which is common in older Grafton houses, blowing in cellulose or fiberglass while the siding is off can be coordinated with the re-side. That is separate work, by a separate trade, and should appear as its own line."
+      ]
+    },
+    {
+      "heading": "Thicker panels change every opening",
+      "paragraphs": [
+        "The foam makes the finished wall thicker, so window and door casings can end up recessed behind the siding. Crews handle that with deeper J-channel, extended window trim or new jamb extensions inside. Ask which method will be used before signing, because it changes the look of every opening.",
+        "Light fixtures, outlets, dryer vents and hose bibs need new mounting blocks sized for the thicker wall. The National Grid meter base and the Eversource gas meter are utility equipment; if either must move, that is the utility's or a gas fitter's work, scheduled ahead."
+      ]
+    },
+    {
+      "heading": "Drainage behind the foam",
+      "paragraphs": [
+        "Water that gets past a vinyl panel needs a way out. Most insulated panels have grooved or channeled foam that lets water run down the wrap. A continuous barrier lapped shingle-style, with flashing tape at each window and a kick-out at each roof edge, is what that drainage relies on.",
+        "The same expansion rules as plain vinyl apply: nails in the slot centers, not driven tight, and room at the ends for movement through Grafton's frost season."
+      ]
+    },
+    {
+      "heading": "Stretch code and additions",
+      "paragraphs": [
+        "Grafton adopted the state's stretch energy code in 2017. A straight re-side normally falls under ordinary permit rules, but if the siding is part of an addition or a larger renovation, ask the building department which energy requirements apply. Compare plain vinyl on the [Grafton vinyl page](/massachusetts/grafton/vinyl-siding), read the [insulated siding service page](/services/insulated-siding), or see heating data on the [Grafton town page](/massachusetts/grafton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We heat our Grafton house with oil. Is insulated siding worth more than regular vinyl?",
+      "a": "It adds a continuous layer over the framing that regular vinyl lacks, which matters more on an expensive fuel. How much it saves depends on what is already in the walls; ask for the panel's rated R-value in writing."
+    },
+    {
+      "q": "Will our windows look sunk in after insulated siding?",
+      "a": "They can if the thickness is ignored. Extended trim or deeper channel keeps the casing flush with the new face. Ask to see the detail on one window first."
+    },
+    {
+      "q": "Does a wood stove change anything about the siding?",
+      "a": "Keep chimney and stovepipe clearances to combustibles as the stove and chimney makers require. Vinyl should stop where those rules say, with a noncombustible trim at the chase."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); Mass. DOER stretch code list; ASTM D7793",
+  "derived": {}
+}

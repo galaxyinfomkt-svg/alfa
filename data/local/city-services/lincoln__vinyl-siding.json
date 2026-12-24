@@ -1,0 +1,49 @@
+{
+  "meta": "Vinyl siding in Lincoln, MA: heat from wide glass, local historic district rules, condos and attached homes, and how vinyl should be fastened here.",
+  "answer": "Lincoln has seven local historic districts and many modern houses built around large panes of glass, and both shape a vinyl job here. Inside a local district, exterior changes usually go through the town's historic district commission first. Outside them, on attached homes and houses from the 1970s, vinyl works well if panels are kept clear of the concentrated sunlight that big windows reflect onto nearby walls.",
+  "sections": [
+    {
+      "heading": "Reflected sunlight from big windows",
+      "paragraphs": [
+        "Energy-efficient glass with a low-emissivity coating reflects part of the sun's heat. When a wall of glass faces another wall, such as an inside corner of an L-shaped house, a neighboring unit or a garage, that reflection can focus on the vinyl and heat it beyond what the panel was designed for. The result is a patch of panels that bulge or ripple, sometimes after a single afternoon.",
+        "Before choosing vinyl for a house with large window walls, walk the site on a sunny day and look at where the glass throws light. Options include a different cladding on the affected wall, a screen or plantings that break the reflection, or panels from a line rated for higher heat."
+      ]
+    },
+    {
+      "heading": "Historic districts and what to check",
+      "paragraphs": [
+        "Lincoln's local districts include the Lincoln Historic District, Woods End Road, Brown's Wood and Cory-Brown-Hunt, among others. A local district works differently from a National Register listing: the commission can review exterior materials. Ask the town before ordering vinyl for any address in those districts.",
+        "Outside them, vinyl is a practical choice for attached housing and on houses from the 1970s, the decade that tied the 1950s for the most homes still standing, at 18% each."
+      ]
+    },
+    {
+      "heading": "Movement, fastening and the cold months",
+      "paragraphs": [
+        "A vinyl panel changes length noticeably between a hot afternoon and a frozen night, and Lincoln averages 27 days a year that stay below freezing. Nails go in the center of each slot, left slightly proud so the panel can slide, and each end stops short of the channel with a gap sized for the temperature on installation day. Panels certified to ASTM D3679 have passed tests for impact, wind and weathering, and thicker panels lie flatter on long walls.",
+        "The code design wind speed here is 118 mph, so nail spacing should follow the manufacturer's high-wind chart, especially at gables and corners."
+      ]
+    },
+    {
+      "heading": "Condos and attached homes",
+      "paragraphs": [
+        "In an attached complex, every unit should get the same panel, color and trim so later repairs match. An association should keep a record of the product line and color name. The [vinyl siding service page](/services/vinyl-siding) explains panel grades, and the [Lincoln town page](/massachusetts/lincoln) has local housing data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "The vinyl next to our neighbor's large window has warped. Is it a defect?",
+      "a": "Usually it is heat from reflected sunlight, not a defect in the panel. Replacing the warped panels with a heat-resistant line, or blocking the reflection, prevents a repeat. Ask the installer to check the angle before replacing them."
+    },
+    {
+      "q": "Can we use vinyl on a house in one of Lincoln's local historic districts?",
+      "a": "It depends on the commission. Many local districts prefer traditional materials on visible elevations. Contact the town before choosing a material and get any approval in writing."
+    },
+    {
+      "q": "Our condo association wants to switch to vinyl. What should we decide first?",
+      "a": "Pick one product line, color and trim system for all buildings, set a phasing order, and confirm whether any building sits inside a local district. Keep the product records for future repairs."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (local districts); Census ACS 2020-24 (B25034); NOAA 1991-2020; 780 CMR; ASTM D3679",
+  "derived": {}
+}

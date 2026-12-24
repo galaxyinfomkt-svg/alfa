@@ -1,0 +1,43 @@
+{
+  "meta": "Insulated siding in Ashland, MA: what foam-backed vinyl adds on oil-heated and electric homes, the new depth at windows, and how to judge the payback.",
+  "answer": "About 1,520 Ashland homes still heat with fuel oil and another 801 with electricity, according to the Census, and those owners notice drafty walls on the bill first. Insulated vinyl adds a continuous layer of foam over the studs, rated under ASTM D7793, which trims heat lost through the framing but also makes the wall thicker at every window and door.",
+  "sections": [
+    {
+      "heading": "Where the heat leaves an older wall",
+      "paragraphs": [
+        "In a stud wall, the wood framing itself conducts heat around the insulation between the studs. On houses from the 1950s, which make up 13% of Ashland's stock, the cavities may hold thin or slumped batts, or nothing. A foam backer fused to the siding panel covers studs and cavities alike, so the cold spots at each stud are reduced even before anyone touches the inside.",
+        "The effect is real but modest. The foam on these panels is thin compared with a full wall of insulation. What it does well is stop the thermal bridging and stiffen the panel so long walls stay straight. On a tear-off, the open wall is also a chance to dense-pack cellulose into empty cavities from outside before the wrap goes on."
+      ]
+    },
+    {
+      "heading": "Oil, heat pumps and the payback question",
+      "paragraphs": [
+        "Owners heating with oil or electric resistance typically pay more per unit of heat than neighbors on Eversource gas, so any reduction in heat loss shows up faster. Ashland adopted the stretch energy code in 2013 and the municipal opt-in code took effect in January 2025, which pushes new homes toward heat pumps; existing owners switching to a heat pump often find that a tighter, better-insulated shell lets them choose a smaller unit.",
+        "Ask anyone selling insulated siding to separate the claims: what the panel's foam adds on its own, and what air sealing and cavity insulation done at the same time add. A written estimate should list those items on separate lines."
+      ]
+    },
+    {
+      "heading": "The extra thickness at openings",
+      "paragraphs": [
+        "Foam-backed panels sit farther from the sheathing than standard vinyl, so the original window and door trim may end up recessed or flush with the new face. Installers fix this with deeper J-channel, built-out window surrounds or new trim boxes. On a house with many windows, those details take real time and should be listed in the estimate rather than discovered.",
+        "Outlets, hose bibs, dryer vents and light fixtures also need extended mounting blocks. More on the product is on our [insulated siding service page](/services/insulated-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is insulated siding worth it on an oil-heated Ashland ranch?",
+      "a": "It helps most when combined with air sealing and cavity insulation done while the wall is open. On its own, the foam backer gives a modest improvement; ask for a breakdown of what each measure contributes."
+    },
+    {
+      "q": "Will insulated siding cause moisture problems inside the wall?",
+      "a": "The foam is thin and installed over a weather barrier with the same drainage rules as standard vinyl. Water that gets behind the panel still has a path down and out. Flashing at windows remains the key detail."
+    },
+    {
+      "q": "Does Ashland's opt-in energy code require insulated siding?",
+      "a": "No code requires a particular siding. The opt-in code mainly affects new construction and major renovations. Ask the Ashland building department how it applies to your project. More local data is on the [Ashland town page](/massachusetts/ashland)."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040, B25034); Mass. DOER adoption list; ASTM D7793; MassGIS utility layers",
+  "derived": {}
+}

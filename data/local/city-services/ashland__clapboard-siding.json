@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Ashland, MA: getting the reveal right on houses from 1740 to the 1980s, choosing the board, and flashing the joints that leak first.",
+  "answer": "Ashland's houses span from a building the state dates to 1740 all the way to 1980s and 2000s colonials, and clapboard on each period was laid at a different reveal. Colonial Revival is the style the state inventory records most often in town, with 34 entries, so the usual task is to keep a narrow, even shadow line that suits the house rather than switching to a wide modern plank.",
+  "sections": [
+    {
+      "heading": "Reveal is the first decision, not the last",
+      "paragraphs": [
+        "Exposure, the part of each board left showing, sets the whole character of a clapboard wall. Many eighteenth-century houses were laid with a narrow exposure, sometimes tighter near the sill and wider toward the eaves. Colonial Revival builders around 1900 kept a fairly narrow, even reveal. Builders in the 1980s tended toward wider, uniform courses.",
+        "Before any board is cut, a story pole marked with course lines lets the installer adjust the reveal slightly so a course lines up with the top of the window casings and the sill. That small adjustment is the difference between a wall that looks drawn and one that looks assembled."
+      ]
+    },
+    {
+      "heading": "Wood, fiber cement, engineered or vinyl",
+      "paragraphs": [
+        "The profile is available in several materials. Cedar clapboard can be laid at any exposure and is the natural fit for the oldest houses. Fiber cement planks come in fixed widths that land near 7 inches of exposure, which reads wider than period clapboard; narrower products exist and are worth asking about on an older facade. Engineered wood and vinyl both offer lap profiles too, each with its own fastening rules.",
+        "For a closer look at the fiber cement option on this town's houses, see the [Ashland HardiePlank page](/massachusetts/ashland/hardie-plank-siding). The general guide is on our [clapboard siding page](/services/clapboard-siding)."
+      ]
+    },
+    {
+      "heading": "Butt joints, window heads and corners",
+      "paragraphs": [
+        "Water finds the ends of boards first. On cedar, joints are scarfed or set tight over a strip of flashing; on fiber cement, a flashing piece goes behind every butt joint and the ends are sealed; on vinyl, panels overlap and stop short of the channels. Window heads need a cap flashing that laps over the course below, never caulk alone.",
+        "Outside corners on period houses are usually wide corner boards, and the clapboard should die into them squarely. Woven or mitered corners belong to other styles and look out of place on a colonial."
+      ]
+    },
+    {
+      "heading": "When an old wall is opened",
+      "paragraphs": [
+        "Of the 220 Ashland buildings in the state inventory, 15 are dated before 1800. Their original clapboard may be hand-planed, nailed with cut nails and covered by later layers. Any painted layer from before 1978 should be handled as lead paint under EPA RRP rules. Where sections are sound, saving and repainting them can be the better choice than replacement. Local housing figures are on the [Ashland town page](/massachusetts/ashland)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What reveal should new clapboard have on my Ashland colonial?",
+      "a": "Measure the original boards where they survive, often under trim or on a protected wall, and match that. If nothing original is left, look at houses of the same period nearby and choose a narrow, even exposure."
+    },
+    {
+      "q": "Can fiber cement look like old clapboard?",
+      "a": "It can come close with a smooth face and a narrower plank. Standard widths show a wider line than period cedar, so ask to see the narrower options and a sample course before committing."
+    },
+    {
+      "q": "Why are the boards on my old clapboard splitting at the ends?",
+      "a": "End grain absorbs water and swells. Unsealed or unprimed ends, missing flashing behind joints and nails set too close to the end all cause splits. Replacement boards should have every cut end primed."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; Census ACS 2020-24 (B25034); ASTM C1186; ASTM D3679; EPA RRP rule",
+  "derived": {}
+}

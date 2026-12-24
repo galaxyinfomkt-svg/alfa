@@ -1,0 +1,50 @@
+{
+  "meta": "Engineered wood siding in Weston, MA: LP SmartSide on Postwar Traditional and 1950s homes, sealed cuts, deck and grade clearance and paint planning.",
+  "answer": "MACRIS lists 79 Postwar Traditional buildings in Weston, and 28% of the town's homes date from the 1950s and 1960s. Houses of that period often have low eaves, decks close to the ground and walls that sit near grade. LP SmartSide fits these houses well, but only if each cut end is sealed and the boards stop short of the soil, deck and roof where water collects.",
+  "sections": [
+    {
+      "heading": "Low walls, decks and the clearance rule",
+      "paragraphs": [
+        "Postwar houses were often built close to the ground, and decades of landscaping can raise the soil even closer to the siding. Engineered wood absorbs water through any edge that touches soil, mulch or a deck surface. LP's instructions call for a clear gap above grade, above roofs and above deck boards. Meeting that may mean regrading a bed, lowering a walkway or adding a flashed trim board at the base.",
+        "Where a deck meets the wall, flashing behind the ledger and a gap between the bottom board and the deck surface let the edge dry after snow melts."
+      ]
+    },
+    {
+      "heading": "Sealing every cut",
+      "paragraphs": [
+        "SmartSide strands are treated through LP's SmartGuard process with zinc borate, which resists rot and termites. The factory edges are protected, but any end cut on site exposes raw strands. A crew should prime or seal every cut end before installation, including the short pieces around windows and at outside corners. Skipping that step is the most common reason engineered wood swells at the ends."
+      ]
+    },
+    {
+      "heading": "Paint, color and the 1950s Weston house",
+      "paragraphs": [
+        "Weston's 1950s and 1960s homes were usually painted wood originally. SmartSide arrives factory primed or prefinished. A prefinished board keeps its color longer; a primed board is painted on site, which allows any color and makes touch-ups simpler. Either way, ask which paint system will be used and how cut ends are touched up.",
+        "Engineered wood is lighter than fiber cement, cuts with ordinary carpentry tools and can be lifted by one person on long runs. On ranch-style houses with long walls, that makes handling easier. For a detailed comparison see our [engineered wood siding page](/services/engineered-wood-siding)."
+      ]
+    },
+    {
+      "heading": "Behind the board",
+      "paragraphs": [
+        "LP SmartSide goes over a weather-resistive barrier and flashing at every window, door and penetration. Nails should be driven flush, not countersunk, into studs. A furring layer creating a drainage gap is optional, though it helps on walls that rarely get sun. The [Weston town page](/massachusetts/weston) has more on the local housing stock."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can engineered wood go right down to my Weston patio?",
+      "a": "It should not. LP specifies a minimum clearance above paved surfaces and soil. A trim board, a flashing kick or a short strip of masonry can fill the gap visually while keeping the siding dry."
+    },
+    {
+      "q": "Is engineered wood a fit for a Weston house near a pond or wetland?",
+      "a": "It works when clearances and sealing are done right, but damp, shaded walls stay wet longer. On those walls, a rainscreen gap behind the boards helps them dry."
+    },
+    {
+      "q": "How does engineered wood compare with the original cedar on my 1950s house?",
+      "a": "Engineered wood is more uniform and holds paint longer between coats. Cedar has a natural texture and grain that some owners prefer. Both need care at cut ends and clearances."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; Census ACS 2020-24 (B25034); LP SmartSide installation instructions",
+  "derived": {
+    "28": "16 + 12 (% built in the 1950s and 1960s)"
+  }
+}

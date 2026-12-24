@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Lincoln, MA: flat and low-slope roofs on mid-century houses, snow at roof edges, batten rhythm and blocking for vertical boards.",
+  "answer": "Houses built in the 1950s and 1960s make up about 30% of Lincoln's homes, and the modern ones among them often have flat or low-slope roofs with little overhang. Board and batten on that kind of house has no eave to shelter it, so the details where the roof edge meets the wall, and where snow sits on a flat roof, decide whether the vertical boards stay dry.",
+  "sections": [
+    {
+      "heading": "No overhang, more water on the wall",
+      "paragraphs": [
+        "A traditional Colonial throws rain clear of the wall with a deep eave. A mid-century flat-roof house often ends in a thin fascia flush with the siding, so rain runs off the roof edge and straight down the boards. Vertical siding sends that water down every seam between boards, which makes the head of the wall the most important detail on the house.",
+        "A drip edge that projects past the face of the battens, a continuous flashing under the roof membrane, and a small gap at the top of each board all help. So does a drainage space behind the boards, made with furring strips that double as the horizontal nailing that vertical boards require."
+      ]
+    },
+    {
+      "heading": "Snow on flat roofs and the walls above them",
+      "paragraphs": [
+        "The state code sets Lincoln's flat roof snow load at 35 psf. On a split-level or a house with a low wing, snow piles on the lower roof against the taller wall and melts slowly against the bottom of the boards. That wall needs clearance between board ends and the roof surface, a flashing that rises up behind the boards, and bottom edges sealed or primed.",
+        "Clerestory windows and glass walls under a flat roof add more horizontal breaks. Each window head gets a flashing lapped under the barrier above it, extended past the casing, with the boards above held off it slightly."
+      ]
+    },
+    {
+      "heading": "Choosing a batten rhythm for a modern house",
+      "paragraphs": [
+        "Modernist houses in Lincoln, including those in districts such as Brown's Wood and Woods End Road, were often clad in tight vertical boards with almost no shadow between them. Board and batten adds a visible rhythm, which can suit a mid-century house well if the spacing relates to the window mullions and panel widths. Laying the battens out on a drawing first avoids narrow slivers at corners and openings.",
+        "If the house is inside a local historic district, changing from flush vertical boards to battens changes its character, so expect the commission to weigh in. Outside the districts, fiber cement, LP SmartSide and vinyl all offer board and batten systems."
+      ]
+    },
+    {
+      "heading": "Further reading",
+      "paragraphs": [
+        "Our [board and batten service page](/services/board-and-batten-siding) explains blocking and flashing in general, and the [Lincoln town page](/massachusetts/lincoln) covers local housing and districts. The [board and batten new construction project](/projects/board-batten-siding-new-construction-ma) shows battens laid out around windows."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our flat-roof Lincoln house leaks where the roof meets the vertical siding. Where do we start?",
+      "a": "Start with the roof edge. The roof membrane should lap over or under a flashing that extends past the siding face. Many of these leaks come from a flashing that stops behind the boards instead of shedding water past them."
+    },
+    {
+      "q": "Can we switch from flush vertical boards to board and batten?",
+      "a": "Outside a local historic district, yes, provided the boards get furring, flashing and a new barrier behind them. Inside a district, ask the commission first, because the change alters the original look of the house."
+    },
+    {
+      "q": "What spacing should the battens have on a mid-century house?",
+      "a": "There is no single answer. Lay the spacing out so battens align with window edges and corners, and compare a sketch with photos of the original siding before deciding."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed., Table 301.2(2); MACRIS (local districts)",
+  "derived": {"30": "18 (1950s) + 12 (1960s)"}
+}

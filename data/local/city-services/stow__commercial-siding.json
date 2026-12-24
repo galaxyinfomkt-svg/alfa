@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial and multi-family siding in Stow, MA: condo and apartment buildings, association choices, permits, lead rules and phasing around residents.",
+  "answer": "Stow is mostly single-family, yet 265 of its homes sit in buildings of five or more units and another 108 in three- and four-unit buildings. Re-siding them is a building-permit job under the state code, decided by an association board or an owner, and phased so residents keep using their entrances, decks and parking while the work moves around the buildings.",
+  "sections": [
+    {
+      "heading": "Who decides on a condo or apartment re-side",
+      "paragraphs": [
+        "In a small rural town the multi-unit buildings are few, so each project is closely watched. On a condominium, the board usually hires the contractor, but owners want to know what color is coming, how long staging will block their windows and what the special assessment covers. On a rental property, the owner decides and the tenants live with the noise.",
+        "Either way, the decision goes better when the board or owner gets a scope that treats the building as a building: elevation drawings marked with what comes off, a list of trim and flashing details, the cladding product and color, and a phasing plan. Comparing three bids that describe different scopes is how associations end up with surprises."
+      ]
+    },
+    {
+      "heading": "Choosing cladding for shared walls and long runs",
+      "paragraphs": [
+        "Fiber cement and commercial-grade vinyl are the usual choices. Fiber cement is non-combustible, which helps where buildings sit close together or where the building department raises fire separation, and it holds paint well on long walls. Heavy-gauge vinyl costs less to maintain and is easy to replace one panel at a time after a lawn mower or a moving truck dents it.",
+        "Long runs of siding on a multi-unit building show every wave in the wall, so the crew should check the framing for straightness before the field goes up. Where units share a wall that projects outward, the flashing at the roof-to-wall joint is where leaks into neighboring units start."
+      ]
+    },
+    {
+      "heading": "Permit, lead and asbestos on older buildings",
+      "paragraphs": [
+        "Work on these buildings is filed for a building permit under 780 CMR, and the building department may ask about fire separation and the weather barrier. Any building painted before 1978 triggers the EPA lead-safe rule, which on a rental adds notice to tenants. Older cement-asbestos shingles fall under MassDEP 310 CMR 7.15 and must be handled before the main tear-off begins."
+      ]
+    },
+    {
+      "heading": "Phasing around people who live there",
+      "paragraphs": [
+        "The usual sequence is one elevation at a time: strip, wrap, flash, side, and close it up before opening the next. Residents should get written notice a few days before staging appears outside their units, with a note about balconies, decks and parked cars. Debris containers belong where they do not block emergency access.",
+        "Our [commercial siding page](/services/commercial-siding) explains the approach, and the [commercial building re-clad project](/projects/commercial-siding-windows-massachusetts) shows a finished job. The [Stow town page](/massachusetts/stow) covers the local housing mix."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our condo association in Stow wants to re-side in stages over a few years. Is that a good idea?",
+      "a": "It can be, if each stage finishes a complete building or elevation and the same product line and color are still available later. Ask the contractor to describe the transition detail between new and old work and to name the product so future stages can match."
+    },
+    {
+      "q": "Do lead rules apply to a condo complex?",
+      "a": "Yes, when painted surfaces built before 1978 are disturbed. The EPA lead-safe rule covers housing regardless of ownership type. Ask how the crew will contain debris near entrances, play areas and gardens."
+    },
+    {
+      "q": "What should be in a multi-unit siding proposal?",
+      "a": "Elevations to be done and in what order, the cladding and trim products, the weather barrier and flashing details, permit responsibility, how residents will be notified, and how hidden damage found during tear-off will be priced."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); 780 CMR; EPA RRP; MassDEP 310 CMR 7.15",
+  "derived": {}
+}

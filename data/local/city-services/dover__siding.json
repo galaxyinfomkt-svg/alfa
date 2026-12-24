@@ -1,0 +1,48 @@
+{
+  "meta": "Siding replacement in Dover, MA: what comes off a house built around 1970, lead-safe work on the 61% built before 1980, and how a tear-off is scoped.",
+  "answer": "The typical Dover home was built in 1970, and 61% of the town's houses predate 1980. Replacing siding on a house of that age usually means removing a first or second generation of cladding, finding plywood or board sheathing with felt paper behind it, and working lead-safe on paint that may be original to the house.",
+  "sections": [
+    {
+      "heading": "A house from 1970, opened up",
+      "paragraphs": [
+        "Houses framed around 1970 in Massachusetts usually had plywood or boards nailed to the studs, a layer of asphalt felt, and cedar clapboard or shingles on top. Few had flashing tape at windows; they relied on a metal drip cap over the head casing and caulk at the sides. Fifty-odd years on, that caulk has long since failed, so the sheathing under window corners is the first place to look for soft wood.",
+        "Many of these houses were later covered with vinyl or aluminum over the original wood. Stripping both layers shows the true condition of the wall, and it pulls the new siding back to a depth the window trim was designed for."
+      ]
+    },
+    {
+      "heading": "Older houses in the mix",
+      "paragraphs": [
+        "Dover is not only a 1960s and 1970s town. 10% of homes were built before 1940, and MACRIS records 32 inventoried buildings dated before 1800, the oldest from 1685. Walls on those houses can be plank-framed, with no studs at all in places, and new siding has to be fastened into whatever solid wood is there. A contractor should probe the wall during the estimate and say how fastening will be handled."
+      ]
+    },
+    {
+      "heading": "Lead paint and old shingles",
+      "paragraphs": [
+        "On houses built before 1978, federal EPA renovation rules require lead-safe practice: plastic on the ground, misting or vacuums to control dust, and a cleaning check at the end. Asbestos-cement shingles, common on mid-century houses, are removed under MassDEP 310 CMR 7.15 with notice before work starts. Both should be identified during the estimate visit and written into the scope."
+      ]
+    },
+    {
+      "heading": "Permit, sequence and a written estimate",
+      "paragraphs": [
+        "A full re-side in Dover needs a building permit under 780 CMR, pulled by a registered home improvement contractor such as Alfa Construction Inc (MA HIC #192348). Dover follows the stretch energy code, in effect since 2017, which mainly affects new construction and additions.",
+        "A useful estimate lists each wall, the tear-off, the weather barrier, flashing at every window and door, trim, the siding itself and a unit rate for any sheathing replaced. The [siding replacement page](/services/siding) explains each step, and the [Dover town page](/massachusetts/dover) covers housing and history. If the house was built with cedar and you plan to keep it, see [cedar shake siding in Dover](/massachusetts/dover/cedar-shake-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Dover house has aluminum siding over the original clapboard. Should the clapboard stay?",
+      "a": "In most cases it comes off too. Keeping it hides rot, adds thickness at every window and prevents a proper weather barrier. If the clapboard is in sound condition and historic, ask about restoring it instead of covering it."
+    },
+    {
+      "q": "How do I know whether my Dover house has lead paint on the old siding?",
+      "a": "Any house built before 1978 is presumed to have it unless a test shows otherwise. A certified renovator can test, or simply work lead-safe from the start."
+    },
+    {
+      "q": "Is it better to re-side all at once or one wall at a time?",
+      "a": "All at once usually gives a uniform color and a single permit, and the weather barrier is continuous. Wall by wall can spread the cost, but each phase needs careful flashing where new meets old."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MACRIS via MassGIS; 780 CMR; MassDEP 310 CMR 7.15; EPA RRP",
+  "derived": {}
+}

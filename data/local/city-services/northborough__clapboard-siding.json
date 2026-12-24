@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Northborough, MA: matching reveal and corner trim to Greek Revival, Federal and Victorian houses, material options and layout checks.",
+  "answer": "Of the 306 Northborough buildings in the state historic inventory, 210 are dated to the 1800s, and Greek Revival is the style recorded most often, with 67 entries. Clapboard on those houses was never generic: board exposure, corner boards and the frieze under the eaves all followed the style, so a new clapboard wall looks right only when those proportions are measured from the house before anything is ordered.",
+  "sections": [
+    {
+      "heading": "Reveal and trim by style",
+      "paragraphs": [
+        "Greek Revival houses carry wide corner boards, often treated as flat pilasters, and a deep frieze band under the roof. Clapboards on them tend to run at a fairly narrow exposure so the trim looks heavy by comparison. Federal houses, with 27 recorded in town, are flatter and more delicate, with thin corner boards and close, even courses. The Victorian Eclectic and Queen Anne houses, 42 and 17 entries, mix clapboard with shingle bands, so the clapboard often stops at a belt course rather than running to the eaves.",
+        "Measure the existing exposure in several places before tearing anything off, and photograph each elevation. A new wall laid at a wider reveal uses fewer boards but changes the house's scale in a way neighbors notice."
+      ]
+    },
+    {
+      "heading": "Planning the courses around windows",
+      "paragraphs": [
+        "Good clapboard layout makes the bottom edge of a course line up with the top of the window casings and the sill where possible, so the wall avoids thin slivers of board above or below openings. That takes a story pole: a marked stick that shows each course height, adjusted slightly so the reveal stays even while the lines land on the windows.",
+        "Every butt joint between two boards needs a flashing piece behind it, and joints should be staggered so they never stack in a vertical line. At inside corners and where clapboard meets trim, a small gap is left for sealant or the manufacturer's detail, depending on the material."
+      ]
+    },
+    {
+      "heading": "Material choices for the same profile",
+      "paragraphs": [
+        "The look of clapboard can come from cedar, fiber cement certified to ASTM C1186, engineered wood or vinyl under ASTM D3679. On an inventoried house where historic review applies, wood is usually expected on the street-facing walls. On a newer Colonial elsewhere in town, fiber cement or engineered wood gives a similar shadow line with less repainting. Vinyl clapboard reads thinner at the butt edge, which is visible up close on older houses.",
+        "Our [clapboard siding page](/services/clapboard-siding) compares those materials, and the [Northborough town page](/massachusetts/northborough) has the full list of styles and historic districts. For cedar walls specifically, the [Northborough cedar page](/massachusetts/northborough/cedar-shake-siding) covers drying and finish."
+      ]
+    },
+    {
+      "heading": "What the old boards can tell you",
+      "paragraphs": [
+        "On a house from the 1800s, the original clapboards may survive under later siding. Their nail pattern, exposure and paint layers record how the wall was built. Ask that a few boards be kept or photographed during demolition, especially near the front door and corners, so trim and reveal can be copied accurately."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What clapboard exposure should I use on a Greek Revival house in Northborough?",
+      "a": "Match what is already there. Measure the original boards on several walls, since exposure sometimes varies from front to back. If the original is gone, look at a similar house nearby with intact siding."
+    },
+    {
+      "q": "Can fiber cement clapboard work on an 1800s house?",
+      "a": "It can on secondary walls or houses outside historic review, provided the trim is rebuilt in proportion. Fiber cement boards have a slightly different texture and edge than old pine or cedar, so decide with samples beside the original."
+    },
+    {
+      "q": "Why are there flashing pieces behind each joint?",
+      "a": "Water runs along the bottom edge of a clapboard and finds the joint between two boards. A small flashing behind each butt joint sends that water back outside instead of into the sheathing."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; ASTM C1186; ASTM D3679",
+  "derived": {}
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Sudbury, MA: what comes off a 1970s house, lead-safe removal on pre-1978 walls, and the estimate lines that keep a re-side on track.",
+  "answer": "The median Sudbury house dates from 1977, and 54% of the town's homes were built before 1980. Replacing siding on that generation usually means removing plywood panel siding, stained cedar or an aluminum skin added later, often over lead paint, so the removal method and the sheathing repair weigh as much in the plan as the new material.",
+  "sections": [
+    {
+      "heading": "The cladding a 1970s Sudbury house tends to wear",
+      "paragraphs": [
+        "Builders in the late 1960s and 1970s favored grooved plywood panels, rough-sawn cedar or redwood clapboard and stained shingles on contemporaries and garrisons. Plywood panels were nailed straight to the studs, acting as both siding and sheathing. Remove them and the wall is open to the framing, which changes the job: new sheathing has to go on before any barrier or siding.",
+        "Stained cedar and redwood usually sat on board or fiberboard sheathing with felt paper. Decades later, owners often covered those walls with aluminum or vinyl without taking the wood off. A tear-off on such a house removes two layers, and what lies between them, trapped moisture and old nails, tells the crew how much of the sheathing survived."
+      ]
+    },
+    {
+      "heading": "Lead and the order of work",
+      "paragraphs": [
+        "Any painted or stained surface from before 1978 is assumed to contain lead until tested. Under the EPA RRP rule, the crew covers the ground, contains dust and debris, mists rather than dry scrapes and cleans to a standard before the house is wrapped. On a large Sudbury lot this is easier than in a dense neighborhood, but the steps are the same and should appear as their own estimate line.",
+        "If the testing or the inspection finds cement-asbestos shingles under the outer layer, removal must follow MassDEP 310 CMR 7.15 and is handled as a separate scope before the siding crew starts."
+      ]
+    },
+    {
+      "heading": "Repairs the tear-off usually reveals",
+      "paragraphs": [
+        "Window rough openings from that era were framed without pan flashing, and many have soft sills. Rim joists behind decks added in the 1980s are another frequent find, along with gaps where additions meet the original house. A good plan prices sheathing replacement per sheet and lists any framing repair at a known rate, so a surprise does not stall the job.",
+        "Once the wall is sound, the new system goes on in layers: weather barrier lapped from the bottom up, taped window and door openings, kick-out flashing at roof edges, then trim and siding. Our [siding service page](/services/siding) explains how each material fits that sequence."
+      ]
+    },
+    {
+      "heading": "Planning a re-side from Bellingham to Sudbury",
+      "paragraphs": [
+        "Alfa Construction Inc is based at 34 Pearl Street in Bellingham, 22 miles from Sudbury, and provides free written estimates broken out item by item, in English or Portuguese. Housing figures and the town's historic districts are covered on the [Sudbury town page](/massachusetts/sudbury)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our 1970s Sudbury contemporary has plywood panel siding. What replaces it?",
+      "a": "Because those panels often serve as sheathing too, the wall needs new sheathing before the new siding. After that, vertical board and batten, lap fiber cement or engineered wood all work, depending on the look you want."
+    },
+    {
+      "q": "How do I know if my Sudbury house has lead paint on the siding?",
+      "a": "If it was painted before 1978, assume yes until testing shows otherwise. A certified renovator can test, and lead-safe methods should be in the plan either way."
+    },
+    {
+      "q": "Can new siding go over the aluminum on our house?",
+      "a": "It is possible but usually unwise. Covering it hides any rot underneath and leaves no chance to install a proper barrier and window flashing. A full tear-off is the safer path."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); EPA RRP rule; MassDEP 310 CMR 7.15",
+  "derived": {}
+}

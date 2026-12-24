@@ -1,0 +1,51 @@
+{
+  "meta": "Board and batten siding in Weston, MA: additions under the 2024 opt-in energy code, exterior foam, furring for vertical boards and flashing breaks.",
+  "answer": "On July 1, 2024 Weston moved to the strictest opt-in tier of the Massachusetts energy code, and walls designed to that tier can carry rigid foam outside the sheathing. Board and batten pairs naturally with that wall: the furring strips that hold foam in place also give vertical boards the horizontal nailing they need, and they open a drainage gap behind the siding.",
+  "sections": [
+    {
+      "heading": "Foam, furring and a vertical board",
+      "paragraphs": [
+        "Lap siding nails into studs. Vertical boards run across studs, so they need something horizontal to fasten to: blocking between studs, or furring strips laid across the wall. When the design adds exterior foam for energy-code reasons, horizontal furring screwed through the foam into framing does both jobs at once. It holds the foam, carries the boards, and leaves a gap where water can drain.",
+        "Horizontal furring can trap water above it if it is not detailed carefully. Short breaks in each strip, or a vented crossing layer, let water drip past instead of pooling."
+      ]
+    },
+    {
+      "heading": "Recent houses and their additions",
+      "paragraphs": [
+        "About 35% of Weston homes were built from the 1980s on, and houses of that era are a common place for vertical siding on a gable, a garage or a newer wing, with lap siding on the main body. When an older house gets an addition, the opt-in code can shape that new wall in ways the building department will explain, so it is worth asking before the wall is designed, not after the siding is ordered.",
+        "Mixing materials on one house works when the change happens at a logical line: a floor level, a gable, a different wing. Vertical siding should not stop in the middle of a wall."
+      ]
+    },
+    {
+      "heading": "Where the battens break",
+      "paragraphs": [
+        "Every horizontal interruption in a vertical wall is a place water can enter. That includes window heads, a belly band between floors and the transition from vertical to lap siding. Each one needs a Z-flashing or drip cap behind the boards above it, lapped over the boards below. Window tops also need flashing that sheds water out and over the battens below.",
+        "Batten spacing should be planned from the center of the wall outward, so the end battens on each side are equal and land cleanly at corners and windows. The [board and batten new construction project](/projects/board-batten-siding-new-construction-ma) shows a finished vertical layout."
+      ]
+    },
+    {
+      "heading": "Choosing the board",
+      "paragraphs": [
+        "Fiber cement panels with matching battens, LP SmartSide engineered wood and vinyl all come in vertical formats. Fiber cement holds paint well but is heavy to handle overhead. Engineered wood is lighter and cuts with standard tools, provided every cut edge is sealed. Our [board and batten page](/services/board-and-batten-siding) compares them in detail, and the [Weston town page](/massachusetts/weston) covers the local code dates."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can board and batten go on a Weston addition while the main house keeps clapboard?",
+      "a": "Yes, and it is common. The change should happen at a natural break, such as where the addition meets the original house, with a trim board and flashing at the joint."
+    },
+    {
+      "q": "Does the 2024 opt-in energy code apply to re-siding my existing Weston house?",
+      "a": "It is written mainly for new construction. Work on an existing house is reviewed under the rules for alterations. Ask the building department for your specific scope."
+    },
+    {
+      "q": "How wide should the battens be on a Weston gable?",
+      "a": "That depends on the scale of the wall and the look you want. Narrow battens with tight spacing read more modern; wider ones further apart look more traditional. A mockup on one section of wall helps decide."
+    }
+  ],
+  "sources": "Mass. DOER energy code adoption list; Census ACS 2020-24 (B25034); manufacturer instructions",
+  "derived": {
+    "35": "8 + 9 + 11 + 7 (% built in the 1980s, 1990s, 2000s, 2010s)"
+  }
+}

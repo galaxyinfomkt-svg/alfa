@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Southborough, MA: tearing off postwar Capes and ranches, asbestos and lead checks, sheathing repair and a line-by-line estimate.",
+  "answer": "Southborough built 26% of its current homes in the 1950s and 1960s, and the state inventory records 38 Postwar Traditional houses and 38 Capes among its surveyed buildings. A full siding replacement on one of those postwar homes usually means removing more than one layer, testing for asbestos-cement shingles, working lead-safe on old paint, and repairing sheathing that has never had a weather barrier.",
+  "sections": [
+    {
+      "heading": "Layers you can expect on a postwar Southborough house",
+      "paragraphs": [
+        "Houses from the 1950s and 1960s were commonly built with wood clapboard or cedar shingles nailed directly over board sheathing, sometimes with only tar paper behind. Over the following decades many owners added a second skin: asbestos-cement shingles in the 1950s, aluminum in the 1960s and 1970s, vinyl after that. A tear-off can uncover two or three of those layers on the same wall.",
+        "Each layer adds disposal weight and time, so ask how many layers the contractor expects and how a surprise extra layer will be handled. Pulling one bottom panel and a corner piece before pricing answers most of that question."
+      ]
+    },
+    {
+      "heading": "Asbestos shingles and lead paint",
+      "paragraphs": [
+        "Gray or off-white cement shingles with a pressed texture were popular on postwar houses and frequently contain asbestos. In Massachusetts their removal falls under MassDEP 310 CMR 7.15, which sets notification and handling steps. A lab test on a small sample, done before the job is bid, tells you which path applies.",
+        "Any house built before 1978 may have lead in its paint. Disturbing it requires EPA lead-safe practices: ground covering, containment, and no dry sanding or torching. That applies to old clapboard and trim even when they are hidden under later siding."
+      ]
+    },
+    {
+      "heading": "Rebuilding the wall before the new cladding",
+      "paragraphs": [
+        "Once the old layers are off, the crew can see the sheathing and framing. Board sheathing from this era is usually solid but gapped, so a continuous house wrap and taped seams turn it into a drainage plane. Rotted sections near sills, under windows and at the bottom plate get cut out and replaced. Window openings are flashed with tape lapped from the sill up, so any water that gets behind the siding runs out at the bottom.",
+        "With the wall open, it is also the moment to add blocking for future fixtures and to check whether the window trim will need extensions for the new cladding's thickness."
+      ]
+    },
+    {
+      "heading": "Picking the material and getting the quote in writing",
+      "paragraphs": [
+        "Our [siding replacement overview](/services/siding) covers fiber cement, vinyl, engineered wood and cedar in more detail, and the [Southborough town page](/massachusetts/southborough) lists the housing and climate figures used here. Alfa Construction Inc provides a free written estimate itemized by task, so you can see the cost of tear-off, testing, repairs, wrap, flashing, trim and new siding as separate lines and compare quotes on equal terms."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "My Southborough Cape has cement shingles under aluminum. What happens to them?",
+      "a": "They are tested first. If they contain asbestos, removal follows MassDEP's rules for that material. The estimate should show testing and removal as their own lines so the rest of the job is priced separately."
+    },
+    {
+      "q": "Can new siding go over the old layers on a postwar house?",
+      "a": "It is possible on a flat, sound wall, but it hides rot and adds depth at every window. On a house with two layers already, removing them is usually the better path because it allows a proper weather barrier and sheathing repairs."
+    },
+    {
+      "q": "How long does a tear-off with lead-safe work take?",
+      "a": "It depends on the size of the house and the number of layers. Lead-safe setup and daily cleanup add time to each phase. A written schedule should show tear-off, repair and installation by wall so you can track progress."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); MACRIS via MassGIS; MassDEP 310 CMR 7.15; EPA RRP rule",
+  "derived": {"26": "1950s 13% + 1960s 13%"}
+}

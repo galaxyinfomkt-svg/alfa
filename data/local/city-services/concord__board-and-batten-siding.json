@@ -1,0 +1,43 @@
+{
+  "meta": "Board and batten siding in Concord, MA: vertical siding on newer homes, additions and garages, blocking, horizontal breaks and the 2024 energy code.",
+  "answer": "About 35% of Concord's homes were built in 1980 or later, and since January 2024 new houses and large additions in town fall under the stricter energy code the town adopted on top of the stretch code. That combination is where board and batten shows up most here: on newer designed homes, on additions and garages beside older houses, and often over furring that sits on top of exterior insulation.",
+  "sections": [
+    {
+      "heading": "Vertical siding on a newer Concord house",
+      "paragraphs": [
+        "Houses built in the 2000s, 12% of the town's stock, include many architect-drawn designs that mix lap siding on the main body with vertical board and batten on a wing, a gable or a garage. The goal is a clean, deliberate change in texture, and it only works if the battens land on a planned rhythm that lines up with windows and corners.",
+        "Before any panel is hung, draw the batten layout on the elevations. Spacing is set so that battens fall at both sides of each window where possible and so the last bay at a corner is not a thin sliver."
+      ]
+    },
+    {
+      "heading": "Nailing base when there is foam on the wall",
+      "paragraphs": [
+        "Vertical panels need horizontal backing to fasten into, either solid blocking in the framing or horizontal furring strips over the sheathing. On new Concord work built to that stricter code, a layer of rigid foam outside the sheathing is a common way to meet the insulation target, and furring screwed through the foam into the studs then gives the siding its nailing base.",
+        "That furring layer also creates an air gap behind the siding. Leave the bottom open behind an insect screen and vent the top under the soffit or trim, so water that gets past the battens can drain out and the back of the panels can dry."
+      ]
+    },
+    {
+      "heading": "Every horizontal line is a water detail",
+      "paragraphs": [
+        "Water runs straight down the seams of vertical siding, so any place the wall changes, such as a floor line, a belly band, a window head or the transition to lap siding, needs a Z-flashing or a sloped cap that kicks water out. Skipping one leaves water sitting on the top edge of the panel below.",
+        "On a garage or addition joined to an older house, the connection between the new vertical wall and the original clapboard deserves its own flashing plan. Our [board and batten siding page](/services/board-and-batten-siding) covers the basics, and the [Concord town page](/massachusetts/concord) explains local review in the historic districts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can board and batten be added to a garage beside our older Concord house?",
+      "a": "Yes, and it is a common way to set an outbuilding apart from the main house. If the property is in a local historic district, show the plan to the Historic Districts Commission first."
+    },
+    {
+      "q": "Which material works for vertical siding on a new Concord build?",
+      "a": "Fiber cement panels with matching battens, LP SmartSide engineered wood and vinyl are the usual choices. A good example is our [board and batten work on new construction](/projects/board-batten-siding-new-construction-ma) in Massachusetts."
+    },
+    {
+      "q": "What spacing should battens have?",
+      "a": "There is no single rule. Common layouts put them a set distance apart and adjust slightly so windows and corners land neatly. Ask for the layout drawn on the elevations before material is ordered."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); Mass. DOER energy code adoption list; 780 CMR 10th ed.",
+  "derived": {"35": "100% minus 65% built before 1980"}
+}

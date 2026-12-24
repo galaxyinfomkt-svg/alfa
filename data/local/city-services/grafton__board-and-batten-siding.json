@@ -1,0 +1,44 @@
+{
+  "meta": "Board and batten siding in Grafton, MA: barns, sheds and garages, gables on 1980s to 2000s houses, blocking behind vertical panels and flashing at breaks.",
+  "answer": "Grafton's farm heritage left barns, sheds and carriage houses on many lots, and 40% of its homes date from the 1980s through the 2000s, the houses where owners now add vertical siding on gables, garages and additions. Board and batten in Grafton is mostly that mix: an outbuilding brought in line with the house, or a vertical accent on a newer Colonial, each needing blocking behind the panel and flashing at every horizontal break.",
+  "sections": [
+    {
+      "heading": "Matching the house to the barn",
+      "paragraphs": [
+        "A vertical board wall reads as agricultural, which is why it looks at home on a Grafton property with a working or converted barn. Siding the garage, a breezeway or a rear addition in board and batten can tie the house to that outbuilding, while lap siding stays on the main body. On the barn itself, fiber cement or LP SmartSide panels with matching battens give a similar line to the old rough-sawn boards with far less upkeep.",
+        "Old barns often have no sheathing and framing spaced wider than a house. Before quoting panels, the estimator should check whether girts and posts give a nailing base or whether furring has to be added."
+      ]
+    },
+    {
+      "heading": "What vertical panels need behind them",
+      "paragraphs": [
+        "Lap siding is nailed into studs that run up the wall. Vertical panels run the same direction as the studs, so the fasteners need something horizontal to grab: blocking set between studs at regular heights, or horizontal furring over the sheathing. Furring also creates a small drainage gap, which helps panels dry after a soaking rain.",
+        "On a newer Grafton house getting vertical gables, the blocking is added from outside once the old siding is off. On an addition, it is easier to frame it in from the start, so mention board and batten before the framer is done."
+      ]
+    },
+    {
+      "heading": "Horizontal breaks are where it leaks",
+      "paragraphs": [
+        "Water runs straight down a vertical seam, so any place where the wall changes, like a window head, a belly band between floors or the line where a gable meets lap siding below, needs a Z-flashing that kicks water out over the lower material. Leaving that piece out is the most common reason vertical siding rots at the bottom of a gable.",
+        "Battens should be spaced to land evenly at both corners and centered on the windows where possible. Narrower spacing feels more traditional on a barn, wider spacing more modern on a garage.",
+        "Our [new-construction board and batten project](/projects/board-batten-siding-new-construction-ma) shows the vertical look on a full house. The [board and batten service page](/services/board-and-batten-siding) compares panel materials, and the [Grafton town page](/massachusetts/grafton) breaks down the housing by decade."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can our Grafton barn get board and batten without new framing?",
+      "a": "Sometimes. If posts and girts are sound and close enough for the panel's fastening schedule, furring can go straight over them. Where spacing is too wide, extra nailers are added first, which the estimate should list."
+    },
+    {
+      "q": "Should the gables on our 1990s house be vertical while the walls stay lap?",
+      "a": "It is a common look on Colonials from that era. The key is a flashed transition where the vertical panels meet the lap siding, so water from the gable runs out over the lower wall."
+    },
+    {
+      "q": "Which material holds up better on a barn: fiber cement or engineered wood?",
+      "a": "Both work if installed to the maker's instructions. Engineered wood is lighter and easier on long boards; fiber cement does not burn. On a barn near animals or stored hay, ask how each handles impact and how cut edges will be sealed."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); manufacturer installation guides",
+  "derived": {"40": "10% built in the 1980s + 14% in the 1990s + 16% in the 2000s"}
+}

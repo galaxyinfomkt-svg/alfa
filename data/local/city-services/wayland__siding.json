@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Wayland, MA: what a tear-off on a 1950s or 1960s house exposes, lead-safe rules for older paint, and how to read the estimate.",
+  "answer": "In Wayland, 69% of homes were built before 1980, so most re-siding jobs here start on a wall that carries layers of old paint and no modern weather barrier. A replacement done right treats the old paint as lead until tested, strips to the sheathing, repairs what the tear-off reveals and rebuilds the wrap and flashing before any new cladding goes up.",
+  "sections": [
+    {
+      "heading": "What a wall from around 1962 tends to hold",
+      "paragraphs": [
+        "The typical Wayland house dates to 1962, and the 1950s and 1960s together account for about a third of the housing stock. Walls framed in those years were usually sheathed in boards or early plywood, covered with asphalt felt in places, and finished in painted wood that may since have been wrapped in aluminum or an older vinyl. Window openings from that era rarely had metal flashing or tape; the trim was simply caulked and painted.",
+        "Once those layers come off, the questions are concrete. Is the sheathing solid at the sill and below each window? Did water get behind the trim on the weather side? Are there gaps where a later addition meets the original wall? A crew should photograph what it finds and explain any repair before closing the wall again."
+      ]
+    },
+    {
+      "heading": "Paint older than 1978 changes how the old siding comes off",
+      "paragraphs": [
+        "Federal EPA rules treat paint on homes built before 1978 as a possible lead hazard, and in Wayland that covers the large majority of houses. The tear-off then follows lead-safe practice: plastic on the ground, misting instead of dry scraping, a daily cleanup and bagged debris. Ask that the contractor's lead-safe certification appear on the written estimate.",
+        "If the original layer turns out to be cement-asbestos shingle, that removal is governed separately by MassDEP 310 CMR 7.15, and the shingles have to come off whole rather than broken up."
+      ]
+    },
+    {
+      "heading": "The layers that go back before the cladding",
+      "paragraphs": [
+        "New siding is only the outer face. Under it goes a continuous weather-resistant barrier, lapped so water always runs outward, with flashing tape folded into each window and door opening, metal head flashing above, and a kick-out wherever a roof edge dies into a wall. On a house from the early 1960s this is often the first real drainage layer the wall has ever had.",
+        "Electrical boxes, hose bibs and dryer vents also need mounting blocks so the new cladding seals around them cleanly."
+      ]
+    },
+    {
+      "heading": "Picking the material once the wall is understood",
+      "paragraphs": [
+        "Wayland homeowners who want a painted clapboard look with little upkeep often weigh [fiber cement in Wayland](/massachusetts/wayland/hardie-plank-siding) against insulated vinyl, which adds a foam backer to each panel. The [siding replacement service page](/services/siding) lays out the five materials side by side, and the [Wayland town page](/massachusetts/wayland) has the housing and climate figures behind these notes. A free written estimate from Alfa Construction lists tear-off, barrier, flashing, trim and cladding as separate lines."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I replace the windows when I re-side my Wayland house?",
+      "a": "If the windows are near the end of their life, doing both together lets the new units be flashed directly into the new barrier, so the opening is detailed once. If the windows are recent, they can stay, and the crew flashes around the existing frames instead."
+    },
+    {
+      "q": "What happens if the tear-off finds rotted sheathing?",
+      "a": "The soft area is cut back to solid wood and patched with new sheathing of matching thickness before any wrap goes on. A clear estimate prices that repair per sheet or per area so there is no guesswork when it turns up."
+    },
+    {
+      "q": "Can one side of the house be done now and the rest later?",
+      "a": "It can, but the barrier, trim and color have to tie in cleanly at the corner where old meets new, and a matching product run may not be available years later. Most owners get the whole house priced, then decide."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); EPA RRP rule; MassDEP 310 CMR 7.15",
+  "derived": {}
+}

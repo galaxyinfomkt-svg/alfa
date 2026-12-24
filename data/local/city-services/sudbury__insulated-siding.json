@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated siding in Sudbury, MA: foam-backed vinyl for homes on oil or propane, 1960s wall cavities, trim depth at windows, and what the foam really adds.",
+  "answer": "Census figures show 22% of Sudbury's occupied homes burn fuel oil for heat and 7% use bottled gas, so close to three in ten households buy delivered fuel. For those owners, insulated vinyl under ASTM D7793 is a way to wrap the studs in a continuous foam layer during a re-side, provided the deeper panels are detailed at every window and door.",
+  "sections": [
+    {
+      "heading": "The 1960s wall behind the siding",
+      "paragraphs": [
+        "Sudbury built 18% of its housing in the 1960s, more than in any other decade the Census tracks. Walls from that period usually got thin fiberglass batts or no insulation at all, and the studs themselves conduct heat straight from the warm side to the cold side. The foam laminated behind every panel blankets those studs, which is where much of the heat loss in an insulated wall actually happens.",
+        "A stripped wall is the moment to do more. Empty or slumped cavities can be dense-packed with cellulose through the sheathing, and gaps at the rim joist and around window frames can be sealed. Those steps often save more than the foam backer alone."
+      ]
+    },
+    {
+      "heading": "Delivered fuel and the new energy code",
+      "paragraphs": [
+        "Oil and propane households in Sudbury tend to feel each cold snap on the next delivery bill, which is why they often ask about insulated siding. Sudbury adopted the stretch code in 2011 and the state's opt-in code for new building took effect here in September 2025; neither dictates what goes on an existing wall. Many owners planning a switch to heat pumps tighten the shell first, which can allow smaller equipment.",
+        "Ask the contractor to price the panels apart from cellulose and sealing work, so you can weigh each piece on its own."
+      ]
+    },
+    {
+      "heading": "Windows, doors and fixtures",
+      "paragraphs": [
+        "Because the foam adds thickness, original casings can end up almost level with the siding surface. Wider receiver channel or casings packed out to the panel depth correct it. A big Sudbury colonial may have dozens of openings, so that line item deserves attention when comparing bids.",
+        "Vents, faucets, receptacles and lights need deeper mounting blocks to sit flat. The product itself is explained on the [insulated siding page](/services/insulated-siding)."
+      ]
+    },
+    {
+      "heading": "Where another material fits better",
+      "paragraphs": [
+        "On antique houses inside Sudbury's local historic districts, vinyl of any kind may not be approved, and the deeper profile can bury trim details. For those houses, insulation work is usually done from the inside or under a wood or fiber cement cladding. Housing figures are on the [Sudbury town page](/massachusetts/sudbury)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much can foam-backed vinyl trim the oil bill on our Sudbury ranch?",
+      "a": "That depends on the walls, windows and attic. By itself the foam helps a little; filling the cavities and sealing leaks during the tear-off usually matters more."
+    },
+    {
+      "q": "Does insulated siding replace the weather barrier?",
+      "a": "No. Wrap and taped openings come first, and the panels hang over them under the expansion and drainage rules that govern any vinyl."
+    },
+    {
+      "q": "Will insulated vinyl make our window trim look recessed?",
+      "a": "It can, unless each opening is packed out to match the thicker wall."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040, B25034); Mass. DOER adoption list; ASTM D7793",
+  "derived": {"29": "22% oil + 7% bottled gas"}
+}

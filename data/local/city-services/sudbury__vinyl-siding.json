@@ -1,0 +1,49 @@
+{
+  "meta": "Vinyl siding in Sudbury, MA: where vinyl fits on the town's post-1980 homes, long walls and panel movement, historic district limits, and panel grade.",
+  "answer": "About 46% of Sudbury's homes were built from 1980 onward, and those newer colonials and contemporaries outside the town's historic districts are where vinyl most often makes sense. Their long walls magnify the material's movement: a panel run across a wide elevation shifts noticeably between July heat and roughly 135 frost nights, so the hanging technique decides whether the wall stays straight.",
+  "sections": [
+    {
+      "heading": "Wide elevations and how vinyl moves",
+      "paragraphs": [
+        "Vinyl lengthens in heat and shortens in cold. On a short wall, the change is absorbed easily at the panel ends. On a broad Sudbury elevation with several panels lapped end to end, every joint has to slide. Fasteners go in the middle of the slots and stop short of the nail hem, leaving the panel free to travel. Laps face away from the main view, so they are less visible from the street.",
+        "Frost season in Sudbury ranges from about 112 to 153 nights depending on the winter. Panels hung on a cold day need more room at channel ends than those hung in summer. A careful installer adjusts that gap to the temperature of the day rather than using one number all year."
+      ]
+    },
+    {
+      "heading": "Picking a panel for a larger house",
+      "paragraphs": [
+        "ASTM D3679 is the baseline certification for impact, wind load and weathering. Above that baseline, thicker panels and deeper profiles resist waviness on long walls better and keep a straighter line in raking light. Heat-resistant formulations are worth considering for dark colors on south or west walls.",
+        "Trim matters on houses of this scale. Wide corner posts, frieze boards and window surrounds in vinyl or cellular PVC keep a large facade from looking flat, and they need the same allowance for movement as the panels."
+      ]
+    },
+    {
+      "heading": "When vinyl is not the right call in Sudbury",
+      "paragraphs": [
+        "Sudbury has five local historic districts, and changes to exterior materials on a house inside them go before the town's historic district commission. On antique houses, vinyl often covers trim details or changes the shadow lines that define the style. For those homes, painted wood or fiber cement is usually the stronger choice. The [Sudbury clapboard page](/massachusetts/sudbury/clapboard-siding) looks at those older profiles.",
+        "For the houses where vinyl fits, the barrier and flashing behind it still do the work of keeping water out. Our [vinyl siding service page](/services/vinyl-siding) covers the full system."
+      ]
+    },
+    {
+      "heading": "Questions for the estimate",
+      "paragraphs": [
+        "Ask which panel line and thickness are quoted, how laps will be oriented on each elevation, what trim is included and whether the old siding comes off. Housing data for the town is on the [Sudbury town page](/massachusetts/sudbury)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will vinyl look wavy on the long walls of my Sudbury colonial?",
+      "a": "It can if panels are nailed tight or the wall is uneven. Thicker panels, nails centered and loose in the slots and a flat substrate keep long runs straight."
+    },
+    {
+      "q": "Is vinyl allowed in a Sudbury historic district?",
+      "a": "Exterior material changes inside a local historic district need review by the town's historic district commission. Ask the commission before choosing a product."
+    },
+    {
+      "q": "Should vinyl be installed differently in winter?",
+      "a": "Yes. Cold panels are less flexible, so cuts are scored rather than forced and more room is left at channel ends because the panel will grow when the weather warms."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); NOAA RCC-ACIS / PRISM 1991-2020; MACRIS via MassGIS; ASTM D3679",
+  "derived": {"46": "100% minus the 54% built before 1980"}
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Ashland, MA: vertical accents on the town's 1990s to 2010s houses, nailing over OSB, and flashing the horizontal breaks.",
+  "answer": "More than a third of Ashland's homes went up between 1990 and 2019, mostly on OSB sheathing, and those are the houses where board and batten usually appears: a garage gable, a bump-out or a whole addition set against lap siding. Vertical boards need solid nailing that OSB alone does not give, and a flashed break wherever the vertical section stops.",
+  "sections": [
+    {
+      "heading": "Why OSB is not enough to nail into",
+      "paragraphs": [
+        "Lap siding is fastened through the sheathing into studs, which run vertically. A vertical panel runs parallel to the studs, so most of its nails would land in sheathing between them. Manufacturers of fiber cement and engineered wood panels do not count on OSB alone to hold their product against wind, which is why horizontal blocking between studs or horizontal furring strips over the wrap are built first.",
+        "Furring strips have a second benefit: they hold the panel off the barrier and create a drainage space. On a gable that faces the weather, that gap lets wind-driven rain run out at the bottom instead of sitting behind the boards."
+      ]
+    },
+    {
+      "heading": "The line where vertical meets horizontal",
+      "paragraphs": [
+        "On most Ashland houses with this look, board and batten covers a gable above lap siding. The joint between them is the weak point. Water running down the vertical seams reaches that line and needs a Z-flashing or a sloped water table board to send it outward over the lap below. A bead of caulk in its place will open within a few winters.",
+        "The same idea applies at window heads, at a floor line on a two-story wall and anywhere the vertical section stops against a roof. The more breaks a design has, the more flashing details the estimate should list."
+      ]
+    },
+    {
+      "heading": "Spacing the battens",
+      "paragraphs": [
+        "Batten spacing changes the style. Narrow spacing reads as traditional and rural; wider spacing reads cleaner and more modern. Spacing should be laid out from the center of the wall or gable so both edges finish with equal boards, and battens should fall on the furring or blocking so they are nailed solidly.",
+        "Battens in fiber cement or engineered wood are separate pieces nailed over panel joints. Vinyl board and batten comes as a single profile with the batten formed in, which is lighter but gives less depth. Our [Board and Batten New Construction project](/projects/board-batten-siding-new-construction-ma) shows the panel-and-batten approach on a full wall."
+      ]
+    },
+    {
+      "heading": "Adding it to an existing Ashland house",
+      "paragraphs": [
+        "Converting an existing gable from lap to vertical means removing the old siding on that section, checking the OSB, adding blocking or furring and flashing the new transition. It is a contained job that often pairs well with new gutters or a roof. The broader guide is on our [board and batten service page](/services/board-and-batten-siding), and local housing numbers are on the [Ashland page](/massachusetts/ashland)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can board and batten be added only to the gable of our 2000s Ashland colonial?",
+      "a": "Yes. It is one of the most common uses. The key details are blocking or furring behind the panels and a proper flashing at the line where the gable meets the lap siding below."
+    },
+    {
+      "q": "Which material should we use for vertical siding?",
+      "a": "Fiber cement and engineered wood panels both work, each with its own nailing and clearance rules. Vinyl is lighter and needs no paint, but its formed battens look flatter up close."
+    },
+    {
+      "q": "Will vertical siding leak more than lap siding?",
+      "a": "Not if it is detailed correctly. Water runs straight down vertical seams, so the flashing at every horizontal break and window head is what keeps it out."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); manufacturer installation guidance for fiber cement and engineered wood panels",
+  "derived": {"1990": "decade boundary from Census pctByDecade", "2019": "end of the 2010s decade", "37": "13% 1990s + 15% 2000s + 9% 2010s"}
+}

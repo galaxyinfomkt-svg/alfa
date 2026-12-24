@@ -1,0 +1,43 @@
+{
+  "meta": "Commercial and multi-family siding in Northborough, MA: re-cladding apartment and condo buildings, permits under 780 CMR, phasing and access planning.",
+  "answer": "Northborough has 584 homes in buildings with five or more units and 322 more in three- and four-unit buildings, mostly apartment and condominium complexes rather than storefronts. Re-siding one of those buildings is a permitted job under the state building code, phased so residents keep living there, and the material is usually chosen for low upkeep across many walls rather than for a single owner's taste.",
+  "sections": [
+    {
+      "heading": "Phasing a complex, not just a building",
+      "paragraphs": [
+        "A condo or apartment property often has several buildings of the same design. Re-cladding them one building at a time, and one elevation at a time within each, keeps open walls to a minimum. The barrier, window flashing and new cladding go on before the crew moves to the next face. A written schedule by building and elevation helps a property manager send notices to residents ahead of each phase.",
+        "Parking areas, dumpster placement and staging for lifts or scaffolding take more planning than on a house. Ask the contractor for a site plan showing where materials will be stored and which spaces will be blocked on which days."
+      ]
+    },
+    {
+      "heading": "Permits and what the inspector looks at",
+      "paragraphs": [
+        "Under 780 CMR, re-siding a multi-unit building requires a building permit, and the work must meet current code for the materials being installed. For residential buildings of one to four units, the contractor needs a Massachusetts Home Improvement Contractor registration; Alfa Construction Inc holds HIC #192348. Larger buildings fall under the commercial side of the code, where fire separation between units and exposure distances to neighboring buildings can affect which cladding is allowed on certain walls.",
+        "If a building was put up before 1978, disturbing painted surfaces in occupied units or common areas triggers the EPA lead-safe practices for renovation, which matters most in rental buildings where tenants have children."
+      ]
+    },
+    {
+      "heading": "Choosing a cladding for many walls",
+      "paragraphs": [
+        "Fiber cement is non-combustible and holds paint for long periods, which suits buildings close to each other or near parking. Commercial-grade vinyl is lighter and needs no painting, a reasonable choice where budget per unit drives the decision. Either one depends on correct fastening: Northborough's design wind speed is 118 mph, and taller buildings see higher pressure at the corners and upper floors.",
+        "Our [commercial siding service page](/services/commercial-siding) explains the options for buildings, and the [Northborough town page](/massachusetts/northborough) has the full count of building types. Finished examples include the [commercial siding project](/projects/commercial-siding-massachusetts) and the [commercial building re-clad](/projects/commercial-siding-windows-massachusetts) with new windows."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Northborough condo association re-side one building per year?",
+      "a": "Yes, and many do to spread the cost. The catch is matching color and profile across years, so lock in the product line and keep a record of the exact color so later phases match."
+    },
+    {
+      "q": "Who pulls the permit for a multi-family re-side?",
+      "a": "The contractor normally applies for the building permit and arranges inspections. The owner or association provides authorization and any building information the department asks for."
+    },
+    {
+      "q": "Do residents have to move out during the work?",
+      "a": "Usually not. Work moves around the building one face at a time, and windows on the active side may need to stay closed. Noise and access limits should be shared with residents before each phase starts."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); 780 CMR 10th ed.; EPA RRP rule",
+  "derived": {}
+}

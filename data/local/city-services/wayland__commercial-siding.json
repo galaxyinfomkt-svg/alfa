@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial and multi-family siding in Wayland, MA: apartment and condo buildings, attached townhouses, phasing work around residents, and permits.",
+  "answer": "Wayland is mostly single-family, but it also has 367 homes in buildings of five or more units and 506 single-family attached homes such as townhouses and condos. Re-siding those buildings in Wayland means planning around residents and a condo board, running the job under a building permit, and closing each elevation before opening the next.",
+  "sections": [
+    {
+      "heading": "Condo boards, townhouse rows and shared walls",
+      "paragraphs": [
+        "Attached homes add a layer of decision-making that a single house never has. The exterior usually belongs to the association, the budget runs through reserve funds, and owners want a say in color and material. A clear written scope, broken down by building and elevation, lets the board compare bids line by line and vote with real numbers in front of it.",
+        "Townhouse rows also share fire separations at party walls. Where those walls meet the exterior, the cladding and trim have to respect any rated assembly, and fiber cement, which does not burn, is often the material associations choose for that reason."
+      ]
+    },
+    {
+      "heading": "Phasing around the people who live there",
+      "paragraphs": [
+        "Residents of a 5-plus unit building keep living in it while the work happens. The usual approach is to strip, wrap, flash and close one face of the building before the next is opened, so no wall sits exposed through a storm. Entries, parking and mail areas need a protected route, and notices should go out ahead of each phase.",
+        "Staging and lifts on a multi-story building take more room than ladders on a house. Plan where equipment and dumpsters will sit, and check it against snow storage if the job runs into winter."
+      ]
+    },
+    {
+      "heading": "Permit, code and older rental stock",
+      "paragraphs": [
+        "Every re-siding job of this size runs under a building permit issued under 780 CMR, the state building code, and the permit application names the contractor doing the work. Alfa Construction is registered as Massachusetts Home Improvement Contractor HIC #192348. Wayland has been on the stretch energy code since 2011 and the stricter municipal opt-in code since 2025, so ask the building department early whether your scope touches either.",
+        "Apartment buildings from before 1978 fall under the EPA lead-safe rules during removal, the same as houses, with containment at each elevation."
+      ]
+    },
+    {
+      "heading": "Choosing a cladding for a shared building",
+      "paragraphs": [
+        "Fiber cement and commercial-grade vinyl cover most multi-family work: fiber cement for fire performance and paint life, vinyl for lower first cost and easy panel replacement. Either goes over a continuous barrier with flashed openings. See our [commercial building re-clad](/projects/commercial-siding-windows-massachusetts) for an example, the [commercial siding service page](/services/commercial-siding) for scope and phasing, and the [Wayland page](/massachusetts/wayland) for housing counts by building type."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How does a Wayland condo association compare siding bids?",
+      "a": "Ask every bidder to price the same scope, building by building and elevation by elevation, with tear-off, barrier, flashing, trim and cladding listed separately. That turns a stack of totals into something the board can actually compare."
+    },
+    {
+      "q": "Do residents have to move out while their building is re-sided?",
+      "a": "Normally no. Work moves one face at a time, windows stay in place unless they are part of the scope, and entries are kept open with protection overhead when crews work above them."
+    },
+    {
+      "q": "Can a townhouse owner re-side only their own unit?",
+      "a": "That depends on the association's documents, which usually control the exterior. Even where allowed, the new siding has to tie into the neighbors' walls with matching profile and a flashed joint at the shared line."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); 780 CMR 10th ed.; Mass. DOER adoption list; EPA RRP",
+  "derived": {}
+}

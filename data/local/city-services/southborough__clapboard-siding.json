@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Southborough, MA: repairing or replacing clapboard on Greek Revival and 1800s homes, back-priming, joints and material choices.",
+  "answer": "The state inventory lists 770 surveyed buildings in Southborough, 391 of them dated to the 1800s, and Greek Revival leads the styles with 107 entries. On houses that old, a clapboard job often starts with a choice between repairing the original boards and replacing them, and either way the new work should keep the original exposure, the trim depth and a painted wood surface that can breathe.",
+  "sections": [
+    {
+      "heading": "Repair, partial replacement or a full new wall",
+      "paragraphs": [
+        "Old-growth pine or spruce clapboards from the 1800s are dense and often still sound under failed paint. Where boards are split or rotted, usually near the ground, under windows and at corners, a carpenter can cut out sections and splice in new boards of the same profile. If most of a wall is damaged, or the house was covered with later siding that trapped moisture, full replacement on that wall may be more practical.",
+        "A good estimate separates these choices by wall, so you can keep original clapboard on the front of the house and replace it on a weathered back wall if that is what the budget allows."
+      ]
+    },
+    {
+      "heading": "Preparing new wood clapboard",
+      "paragraphs": [
+        "Wood clapboard lasts longest when it is primed on all sides before installation, including the back and the cut ends. That back-priming slows moisture movement through the board and reduces cupping and paint failure. Installing over a drainable wrap or thin furring gives the back of each board room to dry after a wet week.",
+        "Joints are placed over studs, staggered from course to course, and backed with a small flashing. Nails go into framing near the bottom of each board, just above the course below, so the board can expand without splitting."
+      ]
+    },
+    {
+      "heading": "Other materials with the same shadow line",
+      "paragraphs": [
+        "On a house outside any review, or on additions and secondary walls, fiber cement under ASTM C1186 and engineered wood give a clapboard profile with less upkeep. Vinyl clapboard under ASTM D3679 is lighter and needs no paint but has a thinner butt edge. The 270 surveyed buildings from 1900 to 1949, many of them Colonial Revival, are often good candidates for fiber cement or engineered wood because their trim is simpler to rebuild.",
+        "Our [clapboard siding page](/services/clapboard-siding) compares these materials. For HardiePlank specifically on Colonial Revival houses, the [Southborough fiber cement page](/massachusetts/southborough/hardie-plank-siding) has more detail."
+      ]
+    },
+    {
+      "heading": "Districts and where to check",
+      "paragraphs": [
+        "Southborough Center and the Sudbury Dam area are listed as National Register districts. Register listing mostly matters when public money or permits from state or federal agencies are involved, but ask the town whether your property has any local review before work begins. The [Southborough town page](/massachusetts/southborough) lists the historic districts and the styles counted in the inventory."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can damaged clapboards on my 1800s Southborough house be repaired instead of replaced?",
+      "a": "Often yes. Rotted sections can be cut out and new boards spliced in with the same profile and exposure. The rest of the wall stays original. A carpenter should check each wall and mark which boards are sound."
+    },
+    {
+      "q": "Why should new wood clapboard be primed on the back?",
+      "a": "Priming the back and ends slows how quickly water enters and leaves the wood. That keeps the board flatter and helps the paint on the face last longer."
+    },
+    {
+      "q": "Is fiber cement allowed on a house in a National Register district?",
+      "a": "Register listing usually does not restrict private work on its own. Local bylaws or a preservation restriction on the deed can. Check with the town before choosing materials."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; ASTM C1186; ASTM D3679",
+  "derived": {}
+}

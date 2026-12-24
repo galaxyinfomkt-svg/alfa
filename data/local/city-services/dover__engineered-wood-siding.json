@@ -1,0 +1,49 @@
+{
+  "meta": "Engineered wood siding in Dover, MA: LP SmartSide on homes from the 1980s and 1990s, roof and deck junctions, sealed ends and matching old lap boards.",
+  "answer": "Roughly one Dover home in five, 21%, went up in the 1980s or 1990s, a period of porches, decks and roofs that step down against walls. LP SmartSide is a sensible fit for those walls, provided water never reaches a raw edge: each site cut gets coated, and every board stops short of shingles, decking and soil by the gaps LP prints in its guide.",
+  "sections": [
+    {
+      "heading": "Junctions on a house from the eighties and nineties",
+      "paragraphs": [
+        "Picture where a porch roof dies into a two-story wall, or where a deck ledger is bolted through the rim. Snow piles there, meltwater runs there, and a board edge sitting in that water wicks it up. Step flashing with a kick-out at the bottom of each roof-to-wall line, a metal or membrane cap over each ledger, and an open gap under the lowest course are what LP asks for. They are cheap to build in and costly to add later."
+      ]
+    },
+    {
+      "heading": "Strands, resin and zinc borate",
+      "paragraphs": [
+        "SmartSide is wood strands pressed with resin, with LP's SmartGuard treatment of zinc borate to resist fungal decay and termites. The faces and factory edges arrive coated. A saw cut opens fresh strands, so the crew should coat every cut, including the small pieces trimmed for window returns and corners, before the board is nailed. Swollen board ends on older installs almost always trace back to that step."
+      ]
+    },
+    {
+      "heading": "Blending new boards with the old ones",
+      "paragraphs": [
+        "Houses from those decades were often first sided in cedar lap, painted pine or hardboard. When only an addition or one elevation changes, the new boards must sit beside the old ones. SmartSide lap is made in several exposures and in smooth or cedar-grain faces; hold a sample against the existing wall in daylight and match the reveal before the width. Trim thickness matters as much, so the join between sections does not show."
+      ]
+    },
+    {
+      "heading": "Finish and fastening",
+      "paragraphs": [
+        "Boards come either primed for site painting, which allows any color, or prefinished from the factory, which tends to hold color longer. Ask which coating system is planned and how nail heads and field cuts get touched up. Nails go flush into studs, never sunk below the surface, over a lapped weather barrier and taped window openings.",
+        "Our [engineered wood siding page](/services/engineered-wood-siding) compares it with other cladding, and the [Dover town page](/massachusetts/dover) covers the housing mix."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "The ends of the LP boards on our Dover garage are swelling. Is the whole wall failing?",
+      "a": "Usually not. End swelling points to unsealed cuts or boards sitting in water at a roof, deck or grade line. Fix the gap or the flashing first, then swap the swollen pieces one by one."
+    },
+    {
+      "q": "Can SmartSide go on a Dover addition next to old cedar lap?",
+      "a": "Yes, if the reveal and trim are matched and the joint between materials is flashed. Paint will hide the texture difference from a few steps away."
+    },
+    {
+      "q": "How does SmartSide compare with HardiePlank for a Dover house?",
+      "a": "Fiber cement weighs more and will not burn. SmartSide is easier to carry, cuts with normal carpentry tools and is more forgiving of impact. Either lasts when hung to its maker's instructions."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); LP SmartSide installation guide",
+  "derived": {
+    "21": "13 + 8 (% built in the 1980s and 1990s)"
+  }
+}

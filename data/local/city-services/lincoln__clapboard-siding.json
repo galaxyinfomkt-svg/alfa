@@ -1,0 +1,48 @@
+{
+  "meta": "Clapboard siding in Lincoln, MA: repairing or replacing clapboard on antique houses, local historic district review, lead-safe work and matching old boards.",
+  "answer": "Lincoln's state inventory lists 49 buildings dated before 1800 and 102 from the 1800s, many of them inside the town's local historic districts. On those houses, the first question for clapboard is often whether to repair the original boards or replace a wall, and the answer usually goes through the historic district commission before any material is ordered.",
+  "sections": [
+    {
+      "heading": "Repair first, replace where it fails",
+      "paragraphs": [
+        "Clapboards cut from old-growth wood a century or two ago are dense and often outlast the paint on them. Rot tends to stay local: the lowest courses, the ends near corner boards, and the boards under a leaking window sill. A careful repair removes only the failed boards, slides new ones under the course above and fastens them at the same exposure. Done well, the patch disappears once it is painted.",
+        "When a wall has many failed boards, several generations of mismatched repairs, or paint that has failed down to bare wood across large areas, replacing that elevation can give a straighter, drier wall. Doing it one elevation at a time keeps the house closed and lets the rest of the original siding stay."
+      ]
+    },
+    {
+      "heading": "Matching what the original builders did",
+      "paragraphs": [
+        "Old clapboards often taper more sharply than modern stock and were laid at exposures that change from floor to floor or even course to course, graduated so the lines meet window heads and sills cleanly. Greek Revival, Federal and Colonial houses, which together account for 77 inventory entries in Lincoln, each have their own corner and cornice details. Before removal, record the exposure on every wall, the corner board widths and the shape of the casings.",
+        "Replacement boards can be quartersawn or vertical-grain cedar, primed on all sides before installation. Fiber cement and engineered wood clapboards exist in smooth finishes, but on an antique house in a local district, the commission decides what is acceptable."
+      ]
+    },
+    {
+      "heading": "Paint, lead and how the work is staged",
+      "paragraphs": [
+        "Every layer of paint on an antique house likely includes lead, so removal and scraping follow the EPA lead-safe rule: ground sheeting, misting instead of dry sanding, sealed waste bags and a careful daily cleanup. That matters on a lot next to gardens or conservation land, where chips can travel far. Ask how the crew will protect the ground and where waste goes."
+      ]
+    },
+    {
+      "heading": "Districts and the paperwork",
+      "paragraphs": [
+        "Local districts in Lincoln include the Lincoln Historic District, Cory-Brown-Hunt and the Grange Complex at the Codman Estate. A local commission can review materials, profiles and trim on visible walls, separately from the building permit. Plan time for that review, and bring photos, sketches and a material sample. The [clapboard service page](/services/clapboard-siding) explains profiles and joints, and the [Lincoln town page](/massachusetts/lincoln) has the local records."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Lincoln Colonial has rot only on the lowest clapboards. Do we have to replace the whole wall?",
+      "a": "Usually not. The lowest courses can be replaced alone at the same exposure, often together with a new water table and drip cap. Check the sill and sheathing behind them while the boards are off."
+    },
+    {
+      "q": "Does a clapboard repair need approval in a local historic district?",
+      "a": "In-kind repair rules differ from town to town. Ask the historic district commission whether like-for-like repair needs a certificate or a simpler sign-off before scheduling work."
+    },
+    {
+      "q": "How long should new clapboards wait before painting?",
+      "a": "Boards primed on all sides before installation can take finish coats soon after. Unprimed wood left out in the weather loses paint adhesion, so ask the contractor how and when the boards will be primed."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (dates, styles, local districts); EPA RRP; Lincoln historic district listings",
+  "derived": {"77": "28 Greek Revival + 26 Federal + 23 Colonial"}
+}

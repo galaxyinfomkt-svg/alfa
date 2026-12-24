@@ -1,0 +1,43 @@
+{
+  "meta": "Siding replacement in Acton, MA: what comes off 1950s ranches and capes versus 1980s and 1990s houses, cement shingles, sheathing and quote checks.",
+  "answer": "Acton built 13% of its current homes in the 1950s and another 22% across the 1980s and 1990s, and those two groups hide very different walls. A siding replacement on a 1950s ranch or cape may start with cement-asbestos shingles and board sheathing; on a house from the 1980s or 1990s it usually means first-generation vinyl or wood over OSB or fiberboard that has been wet at the windows for decades.",
+  "sections": [
+    {
+      "heading": "Post-war ranches and capes",
+      "paragraphs": [
+        "Post-war houses in suburbs like Acton were usually built quickly and simply: one or one-and-a-half stories, solid board sheathing, wood clapboard or shingles. Many were later covered with cement-asbestos shingles, aluminum or early vinyl, sometimes all three in turn. Tear-off on these houses tends to go slower than expected, because each layer comes off separately and the boards beneath carry old nail holes from every round.",
+        "Cement-asbestos shingles, the hard gray or white tiles with a textured face, are common on this generation. In Massachusetts their removal follows MassDEP 310 CMR 7.15, with a notice filed and handling rules in place before tear-off. Paint underneath them almost always predates 1978, so the job also runs under the EPA lead-safe rule."
+      ]
+    },
+    {
+      "heading": "Houses from the 1980s and 1990s",
+      "paragraphs": [
+        "This group usually has plywood, OSB or fiberboard sheathing, sometimes with an early house wrap and sometimes with nothing at all. The original siding was often vinyl, cedar or hardboard lap. Hardboard in particular swells and flakes at the bottom edges once its paint fails, and water that gets behind it can soften the sheathing along the sill and under windows.",
+        "On these houses expect less layering and more localized rot: below window corners, around deck ledgers, and where a roof edge meets a side wall without kick-out flashing. A written estimate should state how replacement sheathing and trim are priced per piece, so the decision on each soft spot is quick once the wall is open."
+      ]
+    },
+    {
+      "heading": "What every Acton re-side should rebuild",
+      "paragraphs": [
+        "Whatever the decade, once the old cladding is gone the wall gets a continuous weather-resistive barrier lapped like shingles, taped flashing around windows and doors, kick-outs at roof edges and fresh starter strip set level. Acton averages 48 inches of rain and melted snow a year, so those details decide more about the next decades than the color does.",
+        "Then the material: Acton houses are often re-sided in vinyl or fiber cement, with cedar and engineered wood on houses where the owner wants real texture. Our [siding replacement service](/services/siding) compares them in general, [vinyl siding in Acton](/massachusetts/acton/vinyl-siding) covers that option in detail, and the [Acton town page](/massachusetts/acton) gives the local housing record."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our 1950s Acton ranch has gray cement shingles under the vinyl. What now?",
+      "a": "Have a shingle tested at an accredited lab. If it contains asbestos, removal is planned as its own step under the MassDEP rule before any new siding is hung. The estimate should show that work on a separate line with its own schedule."
+    },
+    {
+      "q": "Why is the bottom of the siding on our 1990s house swelling?",
+      "a": "If it is hardboard lap, water has gotten into the board where the paint cracked. Once it swells it cannot be fixed with paint. Check the sheathing behind the worst spots before deciding whether to replace a wall or the whole house."
+    },
+    {
+      "q": "Is it worth replacing the trim at the same time as the siding?",
+      "a": "Usually. Old trim often hides the worst rot, and the new flashing at windows and corners ties into the trim. Wrapping rotten wood in aluminum or covering it with new boards only hides the problem until it returns."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); NOAA 1991-2020; MassDEP 310 CMR 7.15; EPA RRP",
+  "derived": {"22": "10% built in the 1980s + 12% in the 1990s"}
+}

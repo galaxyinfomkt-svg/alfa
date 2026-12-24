@@ -1,0 +1,51 @@
+{
+  "meta": "Commercial and multi-family siding in Acton, MA: 2,254 homes in buildings of five or more units, permits, rental lead rules and elevation phasing.",
+  "answer": "Nearly a quarter of Acton's housing, 2,254 homes, sits in buildings of five or more units, and a quarter of all households rent. Re-siding apartment complexes and condominium buildings at that scale means a permit under the state building code, lead-safe work on anything painted before 1978, and a phasing plan that keeps every entrance, stairway and parking area usable.",
+  "sections": [
+    {
+      "heading": "Large buildings in a town of single-family streets",
+      "paragraphs": [
+        "Acton is often pictured as colonials on quiet roads, yet the Census counts more homes in five-plus-unit buildings here than in two-, three- and four-unit buildings combined, which together hold 426. Those larger buildings tend to have long, straight walls, several stories, balconies, shared stairwells and parking right up to the siding.",
+        "Each feature shapes the job. On a long facade any bow in the framing becomes obvious once the new courses go up, so the substrate is checked with a string line and corrected first. Balconies need the siding stopped and flashed above each deck surface. Parking lots bring car doors and snowplows against the lowest courses, which argues for tougher materials near the ground."
+      ]
+    },
+    {
+      "heading": "What Acton's inspectors look at on a multi-family job",
+      "paragraphs": [
+        "Apartment and condominium re-cladding is permitted work under the state code, and plan reviewers tend to focus on three things: separation between neighboring buildings, whether the cladding can burn where walls sit close to a lot line, and what water-resistive layer goes behind it. Fiber cement will not ignite, which settles part of that discussion; heavy commercial vinyl weighs less and is cheaper to keep up. Some owners mix them, with fiber cement on tight side yards and vinyl on open elevations."
+      ]
+    },
+    {
+      "heading": "Rental units and lead",
+      "paragraphs": [
+        "With 25% of Acton households renting, many of these buildings have tenants who need notice before work begins. Where paint predates 1978, the federal Renovation, Repair and Painting rule governs the job: the required pamphlet goes to occupants, debris is contained and the site is cleaned daily. Old cement-asbestos panels, sometimes found on older apartment buildings, come off first as a separate step under the state's asbestos regulation."
+      ]
+    },
+    {
+      "heading": "Working one elevation at a time",
+      "paragraphs": [
+        "Crews generally finish an entire face, from tear-off through the last trim piece, before they open another, so no wall is left exposed overnight to rain. Staging moves with the work; residents hear several days ahead which balconies, windows and parking spaces are affected. Entrances stay protected with covered walkways when the work is overhead.",
+        "A proposal should list each elevation in order, the products, flashing details at balconies and roof lines, how concealed rot will be charged and who pulls the permit. Alfa's [multi-family and commercial siding service](/services/commercial-siding) describes the process, the [commercial siding project](/projects/commercial-siding-massachusetts) shows completed work, and the [Acton town page](/massachusetts/acton) covers the town's housing mix."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does staging stay outside each unit on an Acton apartment re-side?",
+      "a": "It depends on the elevation's size and the weather, so ask the contractor for an estimate per face rather than a single figure for the building. A written phasing plan lets the property manager give tenants accurate notice."
+    },
+    {
+      "q": "Can tenants stay home while their wall is being re-sided?",
+      "a": "Usually, yes. Expect noise during tear-off, and windows on the active wall may need to stay closed for a day or two. Balconies on that face are typically off-limits until the cladding around them is complete."
+    },
+    {
+      "q": "Who handles the lead notice to tenants?",
+      "a": "The renovation firm provides the required EPA pamphlet before work starts, usually with the owner's help reaching each unit. Ask the contractor to confirm how and when notices will go out."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR; EPA RRP; MassDEP asbestos rules",
+  "derived": {
+    "426": "248 two-unit + 178 three- and four-unit homes",
+    "25": "100% minus 75% owner-occupied"
+  }
+}

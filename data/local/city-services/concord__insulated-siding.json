@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated siding in Concord, MA: what foam-backed vinyl can do for the 27% of homes on oil heat, where it helps, and how window trim must change.",
+  "answer": "About 27% of occupied Concord homes, roughly 1,791 households, heat with fuel oil, and another 13% use electricity. For those houses a re-side is a rare chance to add a continuous layer of foam over the studs, which is what insulated vinyl does, but only if the window and door trim is rebuilt to suit the thicker wall.",
+  "sections": [
+    {
+      "heading": "Why the heating fuel matters for this choice",
+      "paragraphs": [
+        "Oil heat tends to stay in houses that were never connected to a gas main, and if such a house is also old, its walls may hold little or no insulation. Every stud in those walls is a path for heat to leave, and foam-backed siding covers those paths from the outside. Electric homes, whether on baseboard or a newer heat pump, feel that kind of heat loss directly on the monthly bill.",
+        "Insulated vinyl is not a substitute for filling empty wall cavities. The usual sequence on a house with hollow walls is to have the cavities blown in first, from inside or through the sheathing once the old siding is off, and then close up with insulated panels."
+      ]
+    },
+    {
+      "heading": "The panel and its standard",
+      "paragraphs": [
+        "Insulated siding is covered by ASTM D7793, which sets a minimum R-value for the foam fused or attached to the panel. The foam also stiffens the vinyl, so walls look flatter and the panel resists dents better than a hollow one. It still moves with temperature like any vinyl, so slots and end gaps are handled the same way.",
+        "A good install still has housewrap and taped flashing behind it. The foam is shaped to the panel and is not an air barrier on its own."
+      ]
+    },
+    {
+      "heading": "Trim depth at windows and doors",
+      "paragraphs": [
+        "A thicker siding layer sits further out from the sheathing, so existing casings can end up nearly flush with the siding face or even behind it. That looks wrong and traps water. The answer is to build out the window and door trim, or install new casings with a deeper return, so the siding still dies into a proper pocket.",
+        "Ask any contractor quoting insulated siding to describe exactly how each window and door will be trimmed, and to include the flashing that goes with it."
+      ]
+    },
+    {
+      "heading": "When to choose differently",
+      "paragraphs": [
+        "Houses whose character depends on fine lap lines or wood shingles usually look better in another material. See [cedar shake siding in Concord](/massachusetts/concord/cedar-shake-siding) for that case, our [insulated siding page](/services/insulated-siding) for product details, and the [Concord town page](/massachusetts/concord) for local data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We heat with oil in Concord. Will insulated siding pay for itself?",
+      "a": "No one can promise a number. The effect depends on what is in the walls now, how leaky the house is and how you heat. An energy audit before re-siding gives a much better basis for that decision."
+    },
+    {
+      "q": "Can the walls be insulated while the siding is off?",
+      "a": "Often yes. With old siding removed, an insulation contractor can blow cellulose or similar material into empty cavities through small holes in the sheathing, which are then patched and covered with housewrap."
+    },
+    {
+      "q": "Does insulated siding change how the house looks from the street?",
+      "a": "Slightly. The panels look like standard lap vinyl but sit a little proud, and the trim around windows and doors is usually deeper than before."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); ASTM D7793",
+  "derived": {}
+}

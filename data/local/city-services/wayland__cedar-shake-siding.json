@@ -1,0 +1,49 @@
+{
+  "meta": "Cedar shake and shingle siding in Wayland, MA: 48 inches of yearly rain, antique Capes and first-period houses, and how to let cedar dry from behind.",
+  "answer": "Wayland gets about 48 inches of precipitation a year, and its historic inventory includes 26 buildings dated before 1800. Cedar suits those antique Capes and early houses, but only if each course can dry from the back: the shingles need a drainage gap behind them, stainless fasteners and a bottom course held clear of wet ground and roof runoff.",
+  "sections": [
+    {
+      "heading": "Old houses that were shingled to begin with",
+      "paragraphs": [
+        "The oldest dated building in the Massachusetts Historical Commission inventory for Wayland goes back to 1645, and much of the town's early stock was finished in split or sawn shingles. On an antique Cape, cedar is often the material that puts the house back to its original texture rather than an upgrade from something else.",
+        "Restoring that look means paying attention to exposure and coursing. Early walls often used a tight exposure with slightly irregular butts; a uniform machine-cut shingle at a wide reveal gives a newer feel. Decide which you want before the bundles are ordered, and match the corner treatment, woven or boarded, to the period of the house."
+      ]
+    },
+    {
+      "heading": "Giving the back of the shingle somewhere to dry",
+      "paragraphs": [
+        "Cedar fails from behind more often than from the front. In a town that averages 48 inches of rain and snowmelt a year, a shingle stapled tight to plain sheathing stays wet on its back face, cups, and splits along the grain. A drainage mat or thin furring strips under the courses leave a space where air moves and water drains to a screened bottom edge.",
+        "That gap sits over a continuous weather barrier, flashed into every window and door opening. The two layers work together: the barrier keeps water out of the wall, and the gap lets the wood dry between storms."
+      ]
+    },
+    {
+      "heading": "Nails, staining and the shaded side",
+      "paragraphs": [
+        "Cedar's natural oils react with ordinary steel, which leaves black streaks running down from each nail. Stainless steel fasteners, two per shingle and set just above the next course line, avoid that. Pre-staining or back-priming each piece before install seals all faces at once, which helps on walls that rarely see direct sun.",
+        "Wooded Wayland lots leave north walls damp much of the year, and that is where moss and mildew start. Trimming branches back from the house and keeping gutters clear do more for cedar there than any coating."
+      ]
+    },
+    {
+      "heading": "Working inside Wayland's review districts",
+      "paragraphs": [
+        "Houses in the Wayland Center or Bow Road local historic districts go through the town's commission before exterior changes, and cedar usually fits that review well because it matches the original material. The [cedar shake service page](/services/cedar-shake-siding) explains shakes versus shingles in depth, and the [Wayland page](/massachusetts/wayland) lists the town's historic districts and housing data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should the cedar on my antique Wayland house be stained or left to weather?",
+      "a": "Both are period-correct. Left alone, cedar turns silver gray within a few years, unevenly at first. A penetrating stain slows that and evens the color. Paint is possible but traps moisture unless the wood was back-primed and the wall drains well."
+    },
+    {
+      "q": "Why are the shingles on my north wall green and soft?",
+      "a": "That wall stays damp. Shade, overhanging trees and no drying gap behind the courses let moss and rot take hold. Replacement over a drainage layer, plus more light and air on that side, addresses the cause rather than just the surface."
+    },
+    {
+      "q": "Can only the damaged section of cedar be replaced?",
+      "a": "Often, yes. Individual shingles can be slipped out and new ones woven in, though fresh cedar will look lighter until it weathers. If the damage comes from trapped moisture, the underlying wall should be checked before patching."
+    }
+  ],
+  "sources": "NOAA RCC-ACIS / PRISM 1991-2020; MACRIS via MassGIS; cedar manufacturer guidance",
+  "derived": {}
+}

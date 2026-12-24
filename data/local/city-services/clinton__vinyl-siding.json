@@ -1,0 +1,49 @@
+{
+  "meta": "Vinyl siding in Clinton, MA: two- and three-family rentals, reflected sun from a neighbor's windows on close lots, and room for frost-season movement.",
+  "answer": "Only 55% of Clinton's homes are owner-occupied and 40% are single-family houses, so vinyl here is often a landlord's choice for a two- or three-family that has to look good with little upkeep. On lots this close together, the risks are specific: long side walls that move through as many as 157 frost nights in a cold year, and glare bounced off the house next door that can distort panels.",
+  "sections": [
+    {
+      "heading": "When the neighbor's window becomes a heat lamp",
+      "paragraphs": [
+        "Modern double-pane windows with low-emissivity coatings reflect a lot of sunlight. If one faces your wall a few yards away, it can focus a patch of heat on the vinyl on sunny afternoons, enough to make panels sag or ripple in a spot that does not match the rest of the wall. In a compact town with houses side by side, that is worth checking before you choose a color.",
+        "Look at the side walls in the afternoon and note any bright reflections. Options include a lighter color on that elevation, a heat-resistant panel, or a different material for the affected section. The panel maker's literature usually addresses reflected sunlight directly."
+      ]
+    },
+    {
+      "heading": "Long walls and the frost calendar",
+      "paragraphs": [
+        "A three-story side wall with no windows is one of the hardest places to keep vinyl flat. Panels run the full length in long courses, and each one shifts noticeably between a hot August afternoon and a January night. Clinton's frost-night count ranges from 114 to 157 a year in NOAA's records, so that cycle repeats constantly from fall to spring.",
+        "Nails belong in the center of the slot, set with a little play, and panel ends stop short in each channel. Overlaps should face away from the street and the main entry so laps are less visible."
+      ]
+    },
+    {
+      "heading": "Choosing panels for a rental",
+      "paragraphs": [
+        "A thicker panel certified to ASTM D3679 resists dents from bikes, recycling bins and snow shovels in a shared driveway. Lighter colors show less fading on walls that get full sun. Soffit and fascia in matching vinyl or aluminum reduce the painting schedule to almost nothing, which matters for landlords.",
+        "A proposal worth signing lists tear-off and lead-safe handling for pre-1978 walls, the barrier and window flashing, J-channel and corner posts, and how outdoor lights, mailboxes and electric meters will be remounted."
+      ]
+    },
+    {
+      "heading": "Where to look next",
+      "paragraphs": [
+        "For a heavier, paintable alternative, see [fiber cement in Clinton](/massachusetts/clinton/hardie-plank-siding). The [vinyl siding service page](/services/vinyl-siding) explains panel grades, and the [Clinton town page](/massachusetts/clinton) has the ownership and climate data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "A patch of vinyl on our Clinton two-family warped in one spot. What happened?",
+      "a": "If it is a small, oval-shaped area, reflected sunlight from a neighbor's window is a likely cause. Replacing the damaged panels and choosing a heat-resistant or lighter panel for that wall usually prevents it from coming back."
+    },
+    {
+      "q": "Can I re-side one side of my two-family while the other owner waits?",
+      "a": "It is possible, but the new panels will not match the faded ones. Agree on a color and product together, or plan the line between the two sides at a corner where the change looks intentional."
+    },
+    {
+      "q": "How do tenants deal with re-siding work?",
+      "a": "They usually stay in place. Give them notice of start dates and which walls will be worked on, and keep walkways and entries clear each day."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25003, B25024); NOAA RCC-ACIS 1991-2020; ASTM D3679",
+  "derived": {}
+}

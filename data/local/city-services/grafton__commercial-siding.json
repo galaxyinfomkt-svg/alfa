@@ -1,0 +1,51 @@
+{
+  "meta": "Commercial and multi-family siding in Grafton, MA: apartment and condo buildings, rentals built before 1978, phasing by elevation and the permit file.",
+  "answer": "Grafton counts 930 homes in buildings with five or more units, and 27% of its occupied homes are rented, so commercial re-siding here usually means a condo complex, an apartment building or a mixed-use block with people living inside during the work. The job is planned elevation by elevation under a building permit, with tenant notices, lead-safe rules for older buildings and a staging plan that keeps entrances and parking open.",
+  "sections": [
+    {
+      "heading": "Who is inside while the walls are open",
+      "paragraphs": [
+        "Apartment and condo buildings rarely empty out for a re-side. Each elevation gets stripped, wrapped, flashed and closed before the next one opens, so no face of the building sits exposed overnight to rain. Residents need notice of which side is active, when windows on that side should stay shut, and where the safe path to the door runs that week.",
+        "For a condo association, the board usually signs the contract, but owners need the schedule too. Ask the contractor for a written phasing plan that the manager can forward to every unit."
+      ]
+    },
+    {
+      "heading": "Older rentals, old coatings",
+      "paragraphs": [
+        "Any housing built before 1978 falls under federal lead-safe rules, and in a rental the tenants, not the owner, live with whatever dust escapes. Practically that means containment set up at each elevation, cleanup at the end of every day and records kept by the certified renovator on the crew, which a landlord should ask to see.",
+        "Mid-century buildings sometimes hide asbestos-cement shingles under later cladding; MassDEP rules require that layer to come off with proper handling before the new wall goes on, so a test sample at the estimate stage avoids surprises."
+      ]
+    },
+    {
+      "heading": "Permit, code and the building department",
+      "paragraphs": [
+        "A re-side of a multi-family or commercial building runs under a permit per the state building code (780 CMR), and the contractor pulling it must hold a Home Improvement Contractor registration for residential work. The building department may ask about fire separation near property lines, the cladding's fire rating and how the wall drains. Fiber cement is often chosen on larger buildings because it does not burn.",
+        "Grafton's design wind speed is 119 mph, and taller walls see higher pressures near corners and the roofline, so fastening schedules for big elevations come straight from the manufacturer's tables."
+      ]
+    },
+    {
+      "heading": "Staging and access on a working site",
+      "paragraphs": [
+        "Lifts and pump jacks need firm ground and space that does not block fire lanes or parking. Dumpsters should sit where trucks can reach them without crossing walkways. The [commercial siding service page](/services/commercial-siding) covers material choices for larger buildings, our [commercial siding project](/projects/commercial-siding-massachusetts) shows one completed re-clad, and the [Grafton town page](/massachusetts/grafton) lists the town's housing mix."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can our Grafton condo association re-side one building per year?",
+      "a": "Yes, many do. Pick one product line and color and document it, so later buildings match. Order a little extra material for future repairs, since colors change over time."
+    },
+    {
+      "q": "Our Grafton building has parking right against one wall. How is that handled?",
+      "a": "Those spaces are usually closed for the days that elevation is active, with lifts or staging in their place. Ask for the dates per wall so the manager can reassign spaces and post notices ahead of time."
+    },
+    {
+      "q": "Should a mixed-use building get the same siding on the storefront level?",
+      "a": "Not always. Many owners use a tougher material or a trim band at street level, where carts and bikes hit the wall, and lap siding above. The transition needs flashing so water from the upper wall clears the lower one."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR 10th ed.; EPA RRP; MassDEP 310 CMR 7.15",
+  "derived": {
+    "27": "100% minus 73% owner-occupied"
+  }
+}

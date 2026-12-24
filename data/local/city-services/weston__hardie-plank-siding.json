@@ -1,0 +1,48 @@
+{
+  "meta": "HardiePlank in Weston, MA: fastening for a 119 mph design wind, clearance where roof snow sits, long wall layouts and dust control while cutting.",
+  "answer": "Weston's design wind speed under the state building code is 119 mph, and its ground snow load is 40 psf. For HardiePlank those two figures show up in the nailing and in the clearances: planks fastened into framing on the schedule James Hardie publishes for that wind, and a gap kept above every roof line where snow rests against the wall all winter.",
+  "sections": [
+    {
+      "heading": "Nailing for a 119 mph design wind",
+      "paragraphs": [
+        "Fiber cement planks are heavy, rigid and do not flex back if a fastener lets go, so the nail pattern carries more weight than it does with vinyl. Hardie's instructions tie the fastener type, spacing and whether a plank is blind nailed or face nailed to the wind speed and exposure of the site. On a tall two-and-a-half-story Colonial, the pressure is highest near corners and along the edges of each wall, and those zones are where a rushed crew tends to skip nails.",
+        "Nails should land in studs or in sheathing rated for the purpose, driven flush rather than countersunk. An overdriven head breaks the face of the board and leaves a weak spot that wind and water find later.",
+        "For the full material story, see our [HardiePlank page](/services/hardie-plank-siding). Housing figures and districts are on the [Weston town page](/massachusetts/weston)."
+      ]
+    },
+    {
+      "heading": "Where roof snow meets the lowest plank",
+      "paragraphs": [
+        "With a flat roof snow load of 35 psf in the town's code tables, porch roofs, dormer cheeks and the low roofs of additions can hold snow against siding for weeks. Fiber cement must stop an inch or two above any roof surface, with step flashing behind it and a kick-out where the roof edge meets the wall, so melt water is thrown clear instead of soaking the bottom plank. The same thinking applies at decks and paved paths."
+      ]
+    },
+    {
+      "heading": "Long elevations and the joints between planks",
+      "paragraphs": [
+        "Weston's larger houses often have walls too long for a single plank, which means butt joints on almost every course. Each joint needs a piece of flashing behind it, and joints should stagger so they never stack in a vertical line. Laying the courses out on paper first, from the water table up to the frieze, keeps the reveal even above and below windows. The [James Hardie whole-home installation in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma) shows what a finished wall with that layout looks like."
+      ]
+    },
+    {
+      "heading": "Cutting it without dusting the property",
+      "paragraphs": [
+        "Cut fiber cement releases crystalline silica. Crews should score and snap or use shears, or run a saw connected to a dust-collecting vacuum, and keep the cutting station downwind and away from open windows, gardens and pools. Ask how dust will be handled before the first bundle arrives."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is fiber cement too heavy for the walls of an older Weston house?",
+      "a": "Ordinary stud walls carry it without trouble. The real issue on older houses is fastening: board sheathing and framing that is out of line need studs located and marked before planks go up, and a badly bowed wall may need furring first."
+    },
+    {
+      "q": "Can HardiePlank be used in the Crescent Street Historic District?",
+      "a": "Material choices on visible walls inside a local historic district are reviewed by the local commission. Ask the commission before ordering, and bring a sample of the plank profile and the trim detail you plan to use."
+    },
+    {
+      "q": "How close can fiber cement come to my deck?",
+      "a": "It should stop short of the deck surface, with flashing behind the ledger and an open gap so the bottom edge can dry after snow or rain. Hardie lists the exact clearances; ask that the estimate follow them."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); ASTM C1186; James Hardie installation instructions",
+  "derived": {}
+}

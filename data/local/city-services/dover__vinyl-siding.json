@@ -1,0 +1,50 @@
+{
+  "meta": "Vinyl siding in Dover, MA: panels near the sidewall vents of propane and oil boilers, cold-weather installation and the details behind the panel.",
+  "answer": "181 Dover homes burn bottled propane and far more burn oil, so many houses have boilers, water heaters or furnaces that vent straight through a side wall. Vinyl siding near those vents can soften and sag from hot exhaust. Placing vents correctly, using heat-resistant trim around them and keeping the right clearance is a big part of a vinyl job here.",
+  "sections": [
+    {
+      "heading": "Hot exhaust and soft panels",
+      "paragraphs": [
+        "Direct-vent and power-vent appliances push combustion gas through a pipe in the wall. The gas leaving that pipe can be hot enough to distort vinyl a short distance away. Manufacturers of both the appliance and the siding specify clearances and heat shields; a vent block made for the purpose gives the siding a solid, flat place to stop.",
+        "Before new siding goes on, every vent on the house should be checked: where it terminates, how far it sits from windows and corners, and whether the appliance maker calls for a shield. Moving a vent is easier while the siding is off than after."
+      ]
+    },
+    {
+      "heading": "Frost, cold days and panel movement",
+      "paragraphs": [
+        "Dover sees about 24 days a year when the temperature never climbs above freezing and roughly 3 nights at or below zero, and the frost season can run anywhere from 111 to 154 nights. Vinyl contracts in the cold and grows in the sun, so each panel is hung loose: nails centered in the slots, heads not driven tight, and ends stopped short of the channel. A panel installed in January needs room to grow, while one hung in July has already expanded."
+      ]
+    },
+    {
+      "heading": "Behind and around the panel",
+      "paragraphs": [
+        "Vinyl sheds most rain, but water still reaches the wall. A weather-resistive barrier lapped like shingles, flashing tape at window heads and sills, and a level starter strip at the bottom keep the wall dry. J-channel around windows and corner posts should allow for panel movement without gaps.",
+        "Ask for panels certified to ASTM D3679. The estimate should list the wrap, the flashing, the trim and the vent blocks as well as the panel style and color. Our [vinyl siding page](/services/vinyl-siding) covers panel grades, and the [Dover town page](/massachusetts/dover) has housing figures."
+      ]
+    },
+    {
+      "heading": "Matching vinyl to a 1970s or 1980s colonial",
+      "paragraphs": [
+        "About 23% of Dover homes were built in the 1970s and 1980s, many of them Colonial in form. On those houses, a vinyl clapboard profile with a moderate reveal and wide corner posts keeps the proportions close to the original wood. Very narrow or very wide profiles change the look of the house more than most owners expect."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "The vinyl near my Dover propane water heater vent is warped. What happened?",
+      "a": "The exhaust from the vent is likely hitting the siding. The fix is a vent block and heat shield, or relocating the termination, plus replacing the warped panels. Check the appliance manual for its required clearance."
+    },
+    {
+      "q": "Can vinyl siding be installed on a Dover house in winter?",
+      "a": "It can, with panels stored warm before installation and cut by scoring. On very cold days, many crews pause to avoid cracking panels."
+    },
+    {
+      "q": "How thick should vinyl siding be for a Dover house?",
+      "a": "Thicker panels resist dents and stay straighter over long walls. Compare thickness and profile depth between products, and make sure each meets ASTM D3679."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040, B25034); NOAA PRISM 1991-2020; ASTM D3679; appliance venting instructions",
+  "derived": {
+    "23": "10 + 13 (% built in the 1970s and 1980s)"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Clapboard siding in Bolton, MA: exposure and trim for Federal, Greek Revival and Colonial Revival houses, materials, and repair versus full re-siding.",
+  "answer": "Bolton's state inventory records more Federal-style buildings than any other style, 50 of them, followed by 31 Greek Revival and 25 Colonial Revival. Each of those periods used clapboard with its own exposure, corner treatment and trim, so new clapboard on an older Bolton house looks right only when the layout copies the period instead of a standard modern reveal.",
+  "sections": [
+    {
+      "heading": "Reading the house before choosing a reveal",
+      "paragraphs": [
+        "Federal houses from the decades after the Revolution often carry fairly narrow clapboards and slim corner boards, with the wall reading as a smooth, finely lined surface. Greek Revival work, common through the middle of the 1800s, frames the same wall with wide corner pilasters and a deep frieze board under the eaves. Colonial Revival houses from around the turn of the century tend toward a slightly wider exposure and heavier window casings. The state inventory dates 235 Bolton buildings to the 1800s and 144 to the first half of the 1900s, so all three patterns turn up on the same roads.",
+        "Before any board comes off, measure the existing exposure on each wall, photograph the corners and casings, and note whether the reveal changes from the first floor to the second. Some older houses do exactly that, and copying it keeps the facade honest."
+      ]
+    },
+    {
+      "heading": "Material choices for a lap profile",
+      "paragraphs": [
+        "Clapboard can be cedar, fiber cement, engineered wood or vinyl. On an antique house, painted cedar or smooth-finish fiber cement comes closest to the original, because both can be laid at a narrow exposure with a crisp shadow line. Engineered wood offers a similar look with lighter boards. Vinyl clapboard keeps maintenance low, though its thicker butt and wider standard reveals are harder to match on a Federal facade.",
+        "Whatever the material, the trim decides the result. Corner boards, frieze, window casings and the water table at the base should be sized to the house, not taken from a stock kit."
+      ]
+    },
+    {
+      "heading": "Joints, butts and the water table",
+      "paragraphs": [
+        "Each butt joint between two clapboards gets a flashing piece behind it, and joints are staggered from course to course. At the bottom, a water table board with a drip cap sheds water away from the foundation, a detail Federal and Greek Revival builders used and many later re-sidings dropped. Restoring it protects the sill and restores the proportions of the base."
+      ]
+    },
+    {
+      "heading": "Old paint and local review",
+      "paragraphs": [
+        "Painted clapboard on a house built before 1978 is presumed to carry lead paint, so removal follows EPA lead-safe practices. Bolton's historic areas, including the Bolton Center and East End districts, are on the National Register. Ask the town building department whether anything beyond the building permit applies to your address before ordering material. The [clapboard service page](/services/clapboard-siding) explains profiles further, and the [Bolton town page](/massachusetts/bolton) has the local records."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we replace only the rotten clapboards on our Bolton farmhouse?",
+      "a": "Often yes. Individual boards can be cut out and new ones woven in at the same exposure. If the wall has several old repairs, inconsistent reveals or failing paint over large areas, a full re-side of that elevation may give a straighter result."
+    },
+    {
+      "q": "What exposure should new clapboard have on a Greek Revival house?",
+      "a": "Match what is there. Measure the existing reveal on each floor and wall, since it can vary. A contractor should lay out the courses so they align with window sills and heads rather than ending in thin slivers."
+    },
+    {
+      "q": "Is fiber cement clapboard appropriate for an antique Bolton house?",
+      "a": "Smooth fiber cement at the original exposure can look very close to painted wood from the street. On a house in a historic area, check with the town first, and keep the original trim proportions."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (styles, dates, districts); ASTM C1186; ASTM D3679; EPA RRP",
+  "derived": {}
+}

@@ -1,0 +1,54 @@
+{
+  "meta": "Board and batten siding in Dover, MA: vertical cladding on homes built since 2010 and on gables of older houses, with blocking, breaks and layout.",
+  "answer": "About 12% of Dover's homes were built in 2010 or later, years when vertical board and batten became a popular design choice for a full exterior or for gables and wings. Whether the wall is new or decades old, vertical seams send rain straight down, so the framing needs cross nailing and every horizontal interruption needs its own flashing.",
+  "sections": [
+    {
+      "heading": "Something to nail into",
+      "paragraphs": [
+        "Studs run up and down, and so do the boards, which leaves vertical siding with nothing solid to hit between studs. New houses solve that with rows of blocking framed in before sheathing. On an existing Dover house, rows of furring fastened through the sheathing into the framing do the same job and add a thin air space for drainage. Decide which approach applies at the estimate, since it changes wall thickness at every window."
+      ]
+    },
+    {
+      "heading": "Mixing vertical and lap on one house",
+      "paragraphs": [
+        "Owners of older homes sometimes put board and batten only on a gable, a garage or an addition. The switch looks deliberate when it lines up with something real in the architecture, such as the floor line, the eave or the corner where a wing meets the main block. A trim band with metal tucked behind the boards above throws rain clear of the lap courses beneath."
+      ]
+    },
+    {
+      "heading": "Tops of windows and other interruptions",
+      "paragraphs": [
+        "Any window head, trim band or change of material interrupts the vertical drainage path. Tape the window flange, set a drip cap over the head trim, and lap the housewrap from above so each layer drains outward onto the next. Short gaps in horizontal furring let trapped water pass down instead of pooling on a strip."
+      ]
+    },
+    {
+      "heading": "Planning the spacing",
+      "paragraphs": [
+        "Set out battens from the middle of each wall toward its corners so both ends finish with equal boards and no thin slivers next to trim. Close spacing feels contemporary, wider spacing more rural. On a big elevation, a mockup on a few feet of wall settles the question before material is ordered. The [new construction board and batten job](/projects/board-batten-siding-new-construction-ma) shows a completed layout."
+      ]
+    },
+    {
+      "heading": "Fiber cement, SmartSide or vinyl",
+      "paragraphs": [
+        "Fiber cement panels and battens resist fire and hold paint. LP SmartSide weighs less and cuts with ordinary saws, as long as every cut edge gets sealed. Vinyl is the low-upkeep option, with shallower battens and a lighter shadow. Our [board and batten service page](/services/board-and-batten-siding) goes deeper, and the [Dover town page](/massachusetts/dover) lists the housing figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can vertical siding cover our old Dover siding without a tear-off?",
+      "a": "It should not. Covering old cladding hides rot, blocks proper flashing and makes every window look recessed. Strip to sheathing, then build the furring."
+    },
+    {
+      "q": "Will vertical boards suit the main walls of a Dover Colonial?",
+      "a": "They change the character a lot. Most Colonials look right with them only on secondary parts such as a gable, ell or garage."
+    },
+    {
+      "q": "Do battens need to land on studs?",
+      "a": "Battens fasten through the board into the blocking or furring behind it, so stud location matters less than having continuous solid backing at each row."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); manufacturer installation guides",
+  "derived": {
+    "12": "11 + 1 (% built in the 2010s and 2020s)"
+  }
+}

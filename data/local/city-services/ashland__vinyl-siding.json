@@ -1,0 +1,49 @@
+{
+  "meta": "Vinyl siding in Ashland, MA: matching color and profile on attached and cluster homes, panel movement over 138 frost nights, and what to ask first.",
+  "answer": "Ashland has 1,204 homes in attached buildings, many of them townhouse rows and cluster units where one owner re-sides while the neighbors keep their old vinyl. In that setting the hard part of a vinyl job is matching profile, color and trim lines across a shared facade, and leaving the panels free to move through about 138 frost nights a year.",
+  "sections": [
+    {
+      "heading": "One unit in a row of vinyl",
+      "paragraphs": [
+        "Vinyl fades unevenly. A wall that has faced south for twenty years is lighter than the same color on the north side, and a brand-new panel next to it will look darker even if the color name is identical. Before ordering, it helps to pull one old panel from a hidden spot, read any stamp on the back, and hold samples against the sunniest wall of the row.",
+        "Profile matters as much as color. Double 4, Double 5, Dutch lap and beaded panels throw different shadows, and the butt height must line up at the shared corner or the break will be obvious from the parking lot. Where an exact match does not exist, a vertical trim board at the property line gives the change a reason to happen."
+      ]
+    },
+    {
+      "heading": "Association rules and paperwork",
+      "paragraphs": [
+        "Condominium and cluster associations often list approved colors and profiles, and some require the board to sign off before any exterior work. Ashland also has rental owners in the mix, since about a quarter of occupied homes are rented. Collecting the approval letter, the product sheet and the building permit before the crew arrives avoids a stopped job with the old siding already off.",
+        "If the whole building is being done at once, the job looks more like the phased work described on the [Ashland commercial and multi-family siding page](/massachusetts/ashland/commercial-siding)."
+      ]
+    },
+    {
+      "heading": "Letting the panels move",
+      "paragraphs": [
+        "Ashland's frost season ranges from about 120 to 158 nights depending on the winter, and a summer wall in full sun gets hot enough to stretch a panel noticeably. Vinyl that is nailed tight buckles in July and pulls out of its locks in January. Fasteners belong in the center of each slot, left proud enough that the panel slides, and every panel end should stop short of the bottom of its channel.",
+        "Under the panels, the barrier and window flashing do the real work. ASTM D3679 certifies the panel itself; it says nothing about the water behind it. Our [vinyl siding service page](/services/vinyl-siding) explains the system in full, and the [Ashland town page](/massachusetts/ashland) has the local housing numbers."
+      ]
+    },
+    {
+      "heading": "Small repairs on attached homes",
+      "paragraphs": [
+        "Not every problem calls for a full re-side. A cracked panel from a snowblower or a loose course after a storm can often be unlocked with a zip tool and replaced alone, as long as a matching panel can be found. Keeping a few spare panels from the original order is cheap insurance on a shared facade."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "My Ashland townhouse neighbor has older vinyl. Will mine look mismatched?",
+      "a": "New and weathered vinyl rarely match perfectly. Picking the same profile and butt height, testing samples on the sunny wall and placing a trim board at the shared corner make the difference much less noticeable."
+    },
+    {
+      "q": "Do I need association approval to replace vinyl on a cluster home?",
+      "a": "Check the master deed and rules. Many associations control exterior color and profile, and some require written approval before work starts. Ashland's building permit is a separate step."
+    },
+    {
+      "q": "Should I keep extra panels after the job?",
+      "a": "Yes. A carton or a few leftover panels from the same production run make later repairs far easier, since colors and profiles get discontinued."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); NOAA RCC-ACIS / PRISM 1991-2020; ASTM D3679",
+  "derived": {}
+}

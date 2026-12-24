@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Clinton, MA: straightening pre-1940 walls, board sheathing and balloon framing, lead-safe tear-off and the layers found underneath.",
+  "answer": "The median Clinton home was built in 1956 and 37% predate 1940, so most siding replacements here start on a wall that has settled, been patched and been covered more than once. The new cladding only looks straight if the crew deals with an out-of-plumb wall, gapped board sheathing and open framing first, and those steps belong in the estimate before anyone talks about colors.",
+  "sections": [
+    {
+      "heading": "Old walls are rarely flat",
+      "paragraphs": [
+        "A house framed a century ago has had time to move. Sills compress, corners drift and a wall that was true when the frame went up may now bow outward between floors. New siding follows whatever is behind it, so a long straight panel or a crisp lap line will show every hollow. Crews correct that with shims at the studs, furring strips planed to a string line, or in bad spots new sheathing over the old.",
+        "The first thing to ask at the estimate is how the contractor plans to check for plumb, and what the written price includes if a wall needs furring across its whole face."
+      ]
+    },
+    {
+      "heading": "Boards, gaps and open stud bays",
+      "paragraphs": [
+        "Before plywood became common, houses were sheathed with boards, often laid diagonally, with gaps between them. That sheathing is usually solid, but fasteners must land in wood, not air, and a few boards around windows tend to be rotted where leaks went unnoticed for years. Replacing those with plywood of matching thickness keeps the plane of the wall even.",
+        "Many houses of that age were balloon framed, with studs running from the sill to the roof and nothing stopping air or fire inside the bays. Opening the wall is a chance to add fire blocking at the floor lines and to air-seal around penetrations, a small cost compared with doing it later from inside."
+      ]
+    },
+    {
+      "heading": "Layers and what they mean",
+      "paragraphs": [
+        "Tearing off a Clinton wall can turn up wood clapboard, then asphalt shingles printed to look like brick, then aluminum or early vinyl on top. Each layer adds weight and traps moisture against the next. Before 1978 almost every wood surface was painted with lead, so removal follows EPA lead-safe practice: containment on the ground, misting, bagging and a certified renovator present.",
+        "Hard, flat gray shingles in the stack may be asbestos-cement, which MassDEP requires to be removed intact by a properly trained crew; a sample tested before the job sets the plan."
+      ]
+    },
+    {
+      "heading": "Choosing what goes back",
+      "paragraphs": [
+        "Once the wall is straight and dry, the choice is between [fiber cement in Clinton](/massachusetts/clinton/hardie-plank-siding), vinyl, insulated vinyl, cedar or engineered wood. Our [siding replacement service page](/services/siding) explains how a complete tear-off proceeds, and the [Clinton town page](/massachusetts/clinton) gives the housing data behind this page."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Clinton house bows out between floors. Will new siding hide it?",
+      "a": "No, it usually makes it more visible. A crew can fur or shim the wall to a straight line before the barrier goes on. Ask for that step to be priced separately in the estimate."
+    },
+    {
+      "q": "Is the old board sheathing good enough to keep?",
+      "a": "Usually yes, once rotted boards are replaced and loose ones renailed. A barrier and flashing go over it like any other sheathing. The written proposal should describe how bad boards will be identified."
+    },
+    {
+      "q": "Why does tearing off three layers take longer than one?",
+      "a": "Each layer has its own fasteners, debris and sometimes its own disposal rules. Lead and asbestos layers need extra handling. A realistic estimate separates tear-off from installation so you can see that cost."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); EPA RRP; MassDEP 310 CMR 7.15",
+  "derived": {}
+}

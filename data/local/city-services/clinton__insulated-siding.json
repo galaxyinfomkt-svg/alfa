@@ -1,0 +1,51 @@
+{
+  "meta": "Insulated vinyl siding in Clinton, MA: electric and propane heated homes, uninsulated pre-1940 walls, Victorian window trim and drainage behind the foam.",
+  "answer": "About 1,510 Clinton homes heat with electricity and 472 with bottled gas, together roughly three in ten occupied homes; propane and electric baseboard are both costly per unit of heat. On houses like these, foam-backed vinyl built to ASTM D7793 puts a layer across the face of the framing and trims the heat that leaks out through it, especially on the older walls that were built with nothing inside them.",
+  "sections": [
+    {
+      "heading": "Empty walls in an old house",
+      "paragraphs": [
+        "With 37% of Clinton homes built before 1940, many walls were framed without any insulation, and some still have none. Insulated siding alone will not fix that; the foam backer is a thin layer. The bigger gain often comes from filling the stud bays with dense-pack cellulose or similar, through holes drilled in the sheathing while the old siding is off. That work belongs to an insulation contractor and should be scheduled before the barrier goes on.",
+        "With the cavities filled and the foam-backed panels on the outside, the wall gets both a full cavity and a continuous outer layer across the studs."
+      ]
+    },
+    {
+      "heading": "Window casings on Victorian houses",
+      "paragraphs": [
+        "Older Clinton houses often have thick window casings and hoods that stand out from the wall. Insulated siding is deeper than plain vinyl, so the new face of the wall moves outward and can come close to the face of those casings. If the casings are kept, the siding has to tuck neatly into deeper J-channel; if they are replaced, new trim can be built out to keep the right shadow.",
+        "Decide which approach to take before the order goes in, because it affects the look of every window and how much trim work the job includes."
+      ]
+    },
+    {
+      "heading": "Drainage grooves and the wrap",
+      "paragraphs": [
+        "Grooves molded into the foam let any rain that slips past a panel run down to the bottom. They only help if the house wrap underneath is unbroken and overlapped like shingles, the windows are taped around their flanges, and each roof edge that dies into a wall has a kick-out.",
+        "The usual vinyl rules still hold: nail in the middle of each slot, leave the head loose and give panel ends space to move."
+      ]
+    },
+    {
+      "heading": "Electric meters, propane lines and fixtures",
+      "paragraphs": [
+        "Thicker siding means new mounting blocks for lights, outlets and vents. Leave working room around the National Grid meter and any propane regulator; relocating either is for the utility or a gas fitter. Compare options on the [insulated siding page](/services/insulated-siding), look at [vinyl in Clinton](/massachusetts/clinton/vinyl-siding), or find the fuel mix on the [Clinton town page](/massachusetts/clinton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We have electric heat in our Clinton house. Does foam-backed vinyl pay off?",
+      "a": "If the heat comes from electric baseboards, every lost unit is expensive, so reducing loss through the framing matters more than with cheaper fuels. Pair it with cavity insulation if the walls are empty for the larger gain."
+    },
+    {
+      "q": "Will insulated siding cover our old Victorian window trim?",
+      "a": "It can come close. Keep the trim and use deeper channel, or build out new trim to sit proud of the siding. Have one window finished first so you can judge it before the rest."
+    },
+    {
+      "q": "Can the propane tank line stay where it is?",
+      "a": "Usually, if the siding is cut around it with clearance. If the line or regulator must move, the propane supplier or a gas fitter handles it before siding begins."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040, B25034); ASTM D7793",
+  "derived": {
+    "29": "22% electric + 7% bottled gas"
+  }
+}

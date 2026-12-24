@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Concord, MA: what changes when the house is a 1960s or 1970s build, from plywood panel walls to missing sheathing and lead paint.",
+  "answer": "The median Concord home was built in 1969, and 29% of the town's housing went up during the 1960s and 1970s. Replacing siding on one of those houses often means dealing with grooved plywood panels or vertical boards that were nailed straight to the studs, so the job includes building a proper sheathed, wrapped wall before any new cladding is chosen.",
+  "sections": [
+    {
+      "heading": "Panel siding that doubles as the wall",
+      "paragraphs": [
+        "Many Concord contemporaries, Garrisons and split-levels from that era were finished in rough-sawn plywood panels with vertical grooves, or in cedar and redwood boards run up and down. On a good share of them the panel was the only skin: no sheathing underneath, sometimes no paper, with the plywood itself bracing the frame against racking.",
+        "Pulling that siding off a full wall at once can leave the frame without its bracing. A careful crew opens one elevation, installs structural sheathing sheet by sheet as the panels come off, and closes it before moving around the corner. A written estimate for this kind of house should state whether new sheathing is included and over how many square feet."
+      ]
+    },
+    {
+      "heading": "Rot patterns typical of a mid-century Concord wall",
+      "paragraphs": [
+        "Grooved plywood takes water in at its bottom edge and at the horizontal joints where one panel sits on another. The damage tends to show at the sill plate, under windows that were installed without head flashing, and where a deck ledger was bolted through the siding. Snow banked against the foundation each winter keeps those spots damp well into spring.",
+        "Expect the sill and the lowest course of sheathing to need the most attention on the downhill side of the house, and plan for a few stud ends to be sistered. Nobody can measure this before the wall is open, which is why unit pricing for rot repair belongs in the written proposal rather than a single guess."
+      ]
+    },
+    {
+      "heading": "Lead and the order of the tear-off",
+      "paragraphs": [
+        "65% of homes in town predate 1980, and any painted or stained surface on a house built before 1978 is presumed to carry lead unless a test says otherwise. Federal EPA rules then require lead-safe setup: ground sheeting, misting, sealed debris bags and cleanup checks at the end of each day.",
+        "Old siding from these decades sometimes hides an earlier layer of asbestos-cement shingle on an addition or garage wall. If one turns up, removal follows MassDEP 310 CMR 7.15, which has its own notice and handling steps."
+      ]
+    },
+    {
+      "heading": "Choosing what goes back on",
+      "paragraphs": [
+        "Once the wall is flat, sheathed and wrapped, the material choice opens up. Owners who liked the vertical look often move to [board and batten in Concord](/massachusetts/concord/board-and-batten-siding); others switch to lap. Our [siding replacement overview](/services/siding) compares the materials, and the [Concord town page](/massachusetts/concord) covers permits and the historic districts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our 1970s Concord contemporary has grooved plywood siding. Can new siding go right over it?",
+      "a": "Usually it should not. Plywood panels that have soaked up water for decades give a poor nailing base, and covering them hides rot at the sill. Removing them and adding real sheathing costs more up front but gives the new cladding a sound wall."
+    },
+    {
+      "q": "Why would a siding crew add sheathing to our house?",
+      "a": "On houses where the panel siding was nailed directly to studs, that panel was also the bracing. Take it away and the wall needs structural sheathing to stay square, plus a surface the housewrap and new siding can fasten to."
+    },
+    {
+      "q": "How long does one side of a Concord house stay open during the work?",
+      "a": "Ask the contractor to plan so that every opened wall is sheathed and wrapped before the crew leaves for the day. That way a late storm meets housewrap, not bare studs or plywood edges."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); NOAA 1991-2020; EPA RRP; MassDEP 310 CMR 7.15",
+  "derived": {"29": "1960s 15% + 1970s 14%"}
+}

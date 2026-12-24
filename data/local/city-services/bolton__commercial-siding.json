@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial siding in Bolton, MA: condo and apartment buildings, farm and agricultural business buildings, permits under 780 CMR, snow and wind loads.",
+  "answer": "Bolton is mostly single-family, but the census counts 90 homes in buildings of five or more units and 67 attached homes, and the town's working farms and orchards keep barns, farm stands and event buildings in use. Re-siding any of them is a permitted job under 780 CMR, planned around people using the building and around Bolton's code loads of 50 psf ground snow and 117 mph wind.",
+  "sections": [
+    {
+      "heading": "The non-residential and multi-unit buildings here",
+      "paragraphs": [
+        "Multi-unit buildings and attached condominiums in Bolton are usually managed by an association or owner who needs the whole complex done in a predictable order, with notices to residents before each building or elevation opens. Agricultural businesses, from the orchards to Nashoba Valley Winery on the hilltop property once known as Upland Farm, have a different constraint: their busy seasons. A siding job on a farm stand or function building should be scheduled outside harvest and event weekends, and each elevation closed before the next opens.",
+        "Barns and outbuildings converted to retail or event use often have tall, open walls with little sheathing, which affects how cladding is fastened and how the weather barrier is supported."
+      ]
+    },
+    {
+      "heading": "Code loads that change the details",
+      "paragraphs": [
+        "The state code assigns Bolton a ground snow load of 50 psf and a flat roof snow load of 35 psf. On a commercial building that matters where a taller wall rises above a lower roof: drifts build against it and stay there. The cladding on that wall should end above the roofing with counterflashing tucked behind it, and every roof edge that dies into the wall gets a kick-out. Drains that pass through a parapet are wrapped and flashed individually.",
+        "The design wind speed of 117 mph governs fastening. Fiber cement and commercial-grade vinyl both publish fastening schedules for higher wind exposures, and an open site on a hill is exactly where the tighter schedule belongs."
+      ]
+    },
+    {
+      "heading": "Permit, fire separation and access",
+      "paragraphs": [
+        "A commercial or multi-family re-side needs a building permit. Expect the inspector to look at how units are separated, how the chosen cladding behaves in a fire when it sits close to a lot line, and how the barrier is lapped and taped. Because fiber cement does not burn, choosing it answers part of that review up front. Buildings from before 1978 that have painted surfaces fall under the EPA lead rule when that paint is disturbed.",
+        "Staging and lifts need firm, level ground. On a farm property or a gravel lot, plan where equipment will stand after rain, and protect any septic area or leach field from heavy machinery."
+      ]
+    },
+    {
+      "heading": "Starting the conversation",
+      "paragraphs": [
+        "A written proposal should list each elevation, the removal and disposal of old cladding, the barrier and flashing details, the new material and its fastening, and the permit. Our [commercial siding service page](/services/commercial-siding) explains how we phase work on occupied buildings, the [Bolton town page](/massachusetts/bolton) has local building data, and the [commercial re-clad project](/projects/commercial-siding-windows-massachusetts) shows a finished building."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can our Bolton condo association re-side one building per year?",
+      "a": "Yes, as long as each building is completed and closed with its own flashing and trim. Ask the contractor to keep the same material, color and trim details across phases, and to note the product lines so later phases can match."
+    },
+    {
+      "q": "Can a barn used for events get fiber cement siding?",
+      "a": "Often yes, but tall barn walls may need sheathing or strapping added first so the panels have something solid to fasten into. The building department will tell you what the change of use requires."
+    },
+    {
+      "q": "What does the building department usually ask for on a commercial re-side?",
+      "a": "Expect questions about the material and its fire performance, separation between units, the weather barrier, and who is doing the work. A contractor familiar with 780 CMR should prepare that information with the permit application."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); 780 CMR 10th ed., Table 301.2(2); EPA RRP",
+  "derived": {}
+}

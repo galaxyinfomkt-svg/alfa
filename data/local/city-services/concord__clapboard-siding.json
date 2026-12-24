@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Concord, MA: setting the reveal and trim for Colonial Revival, Italianate and Greek Revival houses, and choosing the board.",
+  "answer": "Colonial Revival is the style the state inventory records most often in Concord, 412 buildings, followed by Italianate at 144 and Greek Revival at 119. Each one carries clapboard a little differently, so new lap siding in Concord starts with the reveal, the corner treatment and the trim depth that the house's style calls for, and only then with the choice of board.",
+  "sections": [
+    {
+      "heading": "Three styles, three ways of wearing clapboard",
+      "paragraphs": [
+        "Colonial Revival houses from the early twentieth century usually show a narrow, even reveal with plain corner boards and modest casings. Italianate houses tend to use the same narrow lap but frame it with deep, bracketed cornices and heavier window hoods, so the siding has to tuck neatly under projecting trim. Greek Revival houses often have wide pilaster corner boards and a full entablature at the eaves, which set the top and side edges of every course.",
+        "Getting these right matters more than the brand of board. A reveal that is too wide makes a Colonial Revival look like a new subdivision house; corner boards that are too narrow flatten a Greek Revival front."
+      ]
+    },
+    {
+      "heading": "Laying out the courses",
+      "paragraphs": [
+        "On an old Concord wall the original carpenter often varied the reveal slightly so courses lined up with window heads and sills. A new layout should do the same: a story pole marked at each opening, the reveal adjusted within a narrow range, and courses kept level from corner to corner even when the sill below is not.",
+        "Butt joints are staggered so no two line up within a few courses, and each one gets a flashing piece behind it. Where a course meets a window casing, the end is sealed and the gap left at the size the board maker asks for."
+      ]
+    },
+    {
+      "heading": "Picking the board for the house",
+      "paragraphs": [
+        "Cedar clapboard matches what is already on most older houses and takes paint well if it is primed on all faces. Fiber cement meeting ASTM C1186 and engineered wood come in smooth lap profiles close to a planed board, with fewer repaint cycles. For a house within a local historic district, the material decision may need review by the Historic Districts Commission before ordering.",
+        "The inventory dates 698 buildings to the nineteenth century alone, so many clapboard jobs here remove layers of old paint; on any house built before 1978, that removal follows lead-safe rules."
+      ]
+    },
+    {
+      "heading": "Where to read more",
+      "paragraphs": [
+        "Our [clapboard siding page](/services/clapboard-siding) explains profiles and joints in general, the [Concord town page](/massachusetts/concord) covers districts and housing, and [HardiePlank in Concord](/massachusetts/concord/hardie-plank-siding) goes into fiber cement on local walls."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What reveal suits a Colonial Revival house in Concord?",
+      "a": "Measure the original first. Most houses of that style use a narrow, consistent lap, and matching what the house already shows usually looks right. A wider reveal changes the scale of the whole front."
+    },
+    {
+      "q": "Our Greek Revival has wide corner pilasters. Do they come off during re-siding?",
+      "a": "Usually they stay or are rebuilt to the same width. The clapboard ends against them, so their condition is checked first and rotted sections are replaced with matching stock."
+    },
+    {
+      "q": "Can clapboard be run under the brackets of an Italianate cornice without removing them?",
+      "a": "Often yes, with careful trimming at the top course. If brackets are loose or rotted, it is a good time to repair them while the wall below is open."
+    }
+  ],
+  "sources": "MACRIS (Mass. Historical Commission) via MassGIS; ASTM C1186",
+  "derived": {}
+}

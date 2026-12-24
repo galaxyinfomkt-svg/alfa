@@ -1,0 +1,49 @@
+{
+  "meta": "HardiePlank fiber cement in Clinton, MA: tall three-family walls on tight lots, silica dust next door, staging and fastening for 117 mph design wind.",
+  "answer": "Clinton has 1,067 homes in three- and four-unit buildings and many more in two-families, often standing a driveway's width from the next house. Putting HardiePlank on those walls is a question of handling a heavy board three stories up, controlling the silica dust that cutting creates next to a neighbor's windows, and fastening for the state code's 117 mph design wind.",
+  "sections": [
+    {
+      "heading": "Working a narrow side yard",
+      "paragraphs": [
+        "Many Clinton lots leave only a few feet between a three-family and the house next door. Pump jacks or a narrow scaffold are often the only way to reach the side walls, and the neighbor's permission may be needed to set a ladder foot or a staging plank on their side. Talk to them before the start date, and ask the contractor how the side yard will be protected from falling debris.",
+        "Long planks bend if carried flat, and a tall wall means many trips up. Crews usually hoist bundles to the staging and cut there, which keeps the boards from snapping at the ladder."
+      ]
+    },
+    {
+      "heading": "Silica dust where houses are close",
+      "paragraphs": [
+        "Fiber cement contains crystalline silica, and a dry abrasive blade turns it into fine dust. With a neighbor's window a short distance away, how cuts are made matters a great deal. Fiber cement shears, a saw with a dust-collecting shroud hooked to a vacuum, and a cutting station placed where wind carries dust away from occupied buildings should all be part of the plan. Ask for it in writing.",
+        "Cleanup with a HEPA vacuum at the end of each day keeps dust from tracking into a shared driveway or a porch used by tenants."
+      ]
+    },
+    {
+      "heading": "Fastening for wind on a tall wall",
+      "paragraphs": [
+        "The design wind speed for Clinton under the state code is 117 mph, and the top floor of a triple-decker catches more of it than a cape does. James Hardie's fastening tables set nail type and spacing by wind exposure and framing, and the corners and upper edges of a tall wall carry the highest loads. Planks should be face-nailed or blind-nailed as the table allows, into studs, with nails flush rather than overdriven.",
+        "A continuous barrier, flashing at every window head and a kick-out where porch roofs meet the wall keep rain driven by that wind out of the sheathing."
+      ]
+    },
+    {
+      "heading": "Factory color on a multi-family",
+      "paragraphs": [
+        "Repainting a three-story wall means staging again, so many owners of Clinton multi-families choose ColorPlus boards with a baked finish. Primed plank allows any color but needs paint on site soon after installation. More detail is on the [fiber cement service page](/services/hardie-plank-siding), and the [Clinton town page](/massachusetts/clinton) has the building-type data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Clinton three-family is three feet from the next house. Can fiber cement still go on?",
+      "a": "Yes, with narrow staging and cuts made away from that gap. Agree with the neighbor ahead of time on access, debris protection and any planks that might need to rest on their side."
+    },
+    {
+      "q": "Is fiber cement too heavy for an old balloon-framed wall?",
+      "a": "The framing carries it fine if studs are sound and nails land in them. Rotted sheathing or studs found during tear-off should be repaired first, which the estimate should allow for."
+    },
+    {
+      "q": "Do tenants need to keep windows closed during cutting?",
+      "a": "On the side being cut, it is wise. Ask the crew to tell tenants which wall is active each day and to keep the cutting station away from open windows."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); 780 CMR 10th ed. Table 301.2(2); ASTM C1186; OSHA silica guidance",
+  "derived": {}
+}

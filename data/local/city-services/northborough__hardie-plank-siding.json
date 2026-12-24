@@ -1,0 +1,49 @@
+{
+  "meta": "HardiePlank fiber cement in Northborough, MA: fastening for a 118 mph design wind, heavy boards on older framing, silica dust control and quote checks.",
+  "answer": "Two local facts shape a HardiePlank job in Northborough. The state code assigns the town a 118 mph design wind, which decides which fastening pattern from the manufacturer's charts the installer may use, and 27% of homes here were framed before 1960, old enough that a rigid cement board will expose every bowed stud and leaning corner unless the walls are trued first.",
+  "sections": [
+    {
+      "heading": "Picking a nailing pattern for this wind zone",
+      "paragraphs": [
+        "Cement lap siding has no interlock; the nails carry the whole load when gusts pull at a wall. The manufacturer's published charts pair each plank width with a nail size, a spacing between studs, and either blind nailing through the top edge or face nailing near the bottom. In Northborough's wind zone, a wide plank blind nailed on an exposed gable can fall outside the allowed pressure, so the crew may switch to a narrower plank, face nail, or add fasteners.",
+        "Nails must hit studs or qualifying sheathing, so lines marking each stud are drawn on the wrap before siding starts. Heads should sit flush with the board face. A nail gun set too deep breaks the surface and the board loses grip. It is fair to ask, before signing, which pattern from the chart the crew plans to follow on each wall."
+      ]
+    },
+    {
+      "heading": "Heavy boards on walls from before 1960",
+      "paragraphs": [
+        "A course of HardiePlank is several times heavier than a vinyl panel the same length, and it does not bend. On a Northborough house framed before 1960, corners may be out of plumb and long walls can belly between floors. Vinyl forgives a little of that; fiber cement turns it into a wavy shadow line. Running a straightedge along each wall before work starts shows whether shims, furring or sheathing repair belong in the scope.",
+        "These older walls often carry plank sheathing rather than plywood. Plank works for fastening if it is sound, but any split boards near windows need replacement before a heavy cladding is hung on them."
+      ]
+    },
+    {
+      "heading": "Cutting outdoors without the dust",
+      "paragraphs": [
+        "Sawing these boards dry throws off fine silica dust that nobody should breathe. Shears, score-and-snap knives, or a saw fitted with a dust-collecting shroud keep it down, and the cutting table belongs downwind of the house and well away from the neighbor's yard. On a small Northborough lot, agree on where that table goes and how the ground will be swept each evening."
+      ]
+    },
+    {
+      "heading": "Northborough specifics worth asking about",
+      "paragraphs": [
+        "Snow piles against the lowest course every winter, so the bottom board needs the manufacturer's clearance above grade and above any roof line where an addition meets the main wall. Each butt joint is backed with a small piece of flashing, and every field-cut end gets primer or sealant before it goes on the wall.",
+        "For how fiber cement compares to other options, see our [HardiePlank siding overview](/services/hardie-plank-siding). The [Northborough town page](/massachusetts/northborough) lists the housing and code figures used here, and the [Carlisle whole-house Hardie job](/projects/james-hardie-whole-home-siding-carlisle-ma) shows the finished result on a full house."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will the wind rating in Northborough change how my Hardie boards are nailed?",
+      "a": "It can. The installer looks up your plank width and stud spacing in the manufacturer's chart for this wind zone. Some combinations still allow hidden nails at the top edge; others call for visible nails near the bottom or tighter spacing on exposed walls. The written estimate should say which one applies."
+    },
+    {
+      "q": "My Northborough Colonial has wavy walls. Will fiber cement make that worse?",
+      "a": "It will make it more visible, since rigid boards follow the framing exactly. Checking each wall with a straightedge before installation lets the crew shim or fur out low spots so the lines read straight."
+    },
+    {
+      "q": "Is HardiePlank too heavy for an older house?",
+      "a": "A typical house frame carries it without trouble. Solid sheathing and accurate fastening into studs matter more. Rotted plank boards and soft areas around windows should be repaired before the new cladding goes on."
+    }
+  ],
+  "sources": "780 CMR 10th ed. Table 301.2(2); Census ACS 2020-24 (B25034); ASTM C1186; James Hardie installation instructions",
+  "derived": {}
+}

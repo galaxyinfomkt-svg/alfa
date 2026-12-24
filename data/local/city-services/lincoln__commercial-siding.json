@@ -1,0 +1,51 @@
+{
+  "meta": "Commercial and multi-family siding in Lincoln, MA: condo complexes, apartment buildings and rentals, permits, phasing and working around residents.",
+  "answer": "Lincoln looks rural, yet 43% of its homes are rented, and the census counts 304 dwellings in structures with five or more units, 354 in three- and four-family structures and 525 attached homes. Re-cladding those complexes is permitted work under the state building code, sequenced so that residents, a condo board or a landlord can plan around it and no unit is left exposed to weather.",
+  "sections": [
+    {
+      "heading": "The multi-unit side of Lincoln",
+      "paragraphs": [
+        "Condominium clusters, townhouse rows and rental apartment buildings each answer to someone different. A condo board votes on budget and sequence and has to explain the plan to owners at a meeting. A landlord has to keep units habitable and warn tenants before crews reach their side of the building. In both cases the proposal is easier to approve when it is priced building by building and wall by wall, so the work can be authorized and paid for in steps.",
+        "On a complex with shared paths, parking courts and common plantings, staging, dumpsters and material deliveries need agreed spots that keep walkways open and protect the grounds."
+      ]
+    },
+    {
+      "heading": "Sequencing a complex wall by wall",
+      "paragraphs": [
+        "Each wall follows the same cycle: old cladding off, sheathing inspected and repaired, wrap and flashing on, new boards and trim up, then the crew moves to the next wall. Nothing stays open to the weather overnight without a tarp or temporary wrap. With a finished section to look at between steps, the board or landlord can ask for adjustments before the next building begins.",
+        "Consistency across years is the hidden risk. Write down the manufacturer, profile, texture and color name used on the first building, keep spare boxes in storage, and require later steps to match that record exactly."
+      ]
+    },
+    {
+      "heading": "Code and permit questions to expect",
+      "paragraphs": [
+        "Expect a building permit and questions from the inspector about separation between dwelling units, how the cladding performs in a fire close to a lot line, and how the wrap is lapped and taped. Choosing a board that does not burn, such as fiber cement, settles part of that review. Lincoln's opt-in energy code took effect at the start of 2024; ask the building department whether the scope triggers any energy requirement, particularly if windows change too.",
+        "About 64% of Lincoln's housing predates 1980, so older painted surfaces may contain lead. The EPA renovation rule covers rental housing as well as owner-occupied homes, and a lead-safe setup around an occupied building needs to keep chips out of entries, play areas and parking."
+      ]
+    },
+    {
+      "heading": "Cladding suited to a shared building",
+      "paragraphs": [
+        "For a building with many owners or tenants, the material choice is often driven by how little upkeep it will need between assessments. Fiber cement holds paint for a long time and resists fire; heavier-gauge vinyl needs no painting at all. Both come in lap and vertical profiles. Our [commercial siding page](/services/commercial-siding) describes how occupied-building jobs are organized, the [Lincoln town overview](/massachusetts/lincoln) lists the local housing counts, and a completed multi-unit facade appears in [this commercial project](/projects/commercial-siding-massachusetts)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Lincoln condo association has several buildings. Should we re-side them all at once?",
+      "a": "Not necessarily. Many associations phase by building over more than one season. What matters is a fixed product and detail standard for every phase, and a written plan the owners can vote on."
+    },
+    {
+      "q": "Do tenants need to move out while their building is re-clad?",
+      "a": "Usually not. Crews work around the outside one wall at a time. Tenants should be told in advance when the crew reaches their side, and entries, windows used for egress and parking spaces need a plan."
+    },
+    {
+      "q": "What should a proposal for a Lincoln condo or apartment complex spell out?",
+      "a": "The scope for each building and wall, how old cladding is removed and hauled away, how damaged sheathing is handled, the wrap and flashing at openings, the new material and color, who pulls the permit, any lead-safe measures, and how lawns, paths and cars are protected."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25003, B25024); 780 CMR 10th ed.; Mass. DOER; EPA RRP",
+  "derived": {
+    "43": "100 - 57 owner-occupied"
+  }
+}

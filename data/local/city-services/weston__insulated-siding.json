@@ -1,0 +1,48 @@
+{
+  "meta": "Insulated siding in Weston, MA: what it adds on the 741 oil-heated and 394 electric-heated homes, window depth, drainage and where it falls short.",
+  "answer": "About 20% of occupied homes in Weston, 741 of them, heat with fuel oil, and another 10% use electricity. For those owners, insulated vinyl appeals because the foam backer adds a continuous layer over the studs. It is a modest improvement, and the trade-off is a thicker wall face that changes every window and door detail.",
+  "sections": [
+    {
+      "heading": "What the foam does on an oil-heated house",
+      "paragraphs": [
+        "Wood studs conduct heat faster than the insulation between them, so a wall loses heat in stripes. A foam backer laid continuously over the studs cuts that loss. Insulated vinyl meeting ASTM D7793 has a tested minimum R-value for the backer. The change is real but small compared with dense-pack insulation inside the wall cavity, which is often the bigger win when the siding is already off.",
+        "Owners who pay for oil by the delivery often notice drafts more than R-values. Sealing gaps at the sill plate, around penetrations and at window rough openings while the wall is open does as much for comfort as the foam itself."
+      ]
+    },
+    {
+      "heading": "A thicker wall at every opening",
+      "paragraphs": [
+        "Insulated panels sit further out from the sheathing than standard vinyl. Window and door casings that sat flush with the old siding may now look recessed. Window trim usually needs to be built out, with extension jambs or wider J-channel, so the casing still covers the edge of the panel and flashing laps correctly. Outlets, hose bibs, dryer vents and lights need mounting blocks of the new depth.",
+        "On Weston's large Colonial Revival houses with many windows, that detailing adds up. Ask that the estimate count every opening and say how each one is handled."
+      ]
+    },
+    {
+      "heading": "Water still has to get out",
+      "paragraphs": [
+        "Foam-backed panels are still vinyl, which means water gets behind them. Housewrap lapped over the sheathing, flashing tape at window heads and sills, and drainage grooves on the foam keep it moving down and out. Without them, water sits against the sheathing where nobody sees it until the wood fails."
+      ]
+    },
+    {
+      "heading": "Movement and the electric-heated home",
+      "paragraphs": [
+        "Insulated panels expand with heat like any vinyl, so nails go in the center of slots and are left loose. On the 394 electric-heated homes in town, where every saved unit shows on the Eversource bill, combining the siding with air sealing gives the most noticeable gain. Our [insulated siding page](/services/insulated-siding) explains the product in depth, and the [Weston town page](/massachusetts/weston) has the heating data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is insulated siding enough to fix a cold room in my Weston house?",
+      "a": "Rarely on its own. A cold room is usually caused by air leaks, empty cavities or poor windows. Insulated siding helps once those are addressed, and the re-side is a good moment to fix them."
+    },
+    {
+      "q": "Will insulated siding make my windows look sunk in?",
+      "a": "It can if the trim is not adjusted. Building out the window casings to the new wall depth keeps them proud of the siding. Ask the contractor to show the trim detail before work starts."
+    },
+    {
+      "q": "Should the walls be insulated inside before insulated siding goes on?",
+      "a": "If the cavities are empty or half full, yes. With the old siding off, insulation can be blown in through small holes in the sheathing, then sealed and wrapped. The foam panels then add to a wall that is already filled."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); ASTM D7793; MassGIS utility layers",
+  "derived": {}
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Dover, MA: Greek Revival and Federal houses, corner pilasters, frieze boards, reveal and how to keep the proportions on a re-side.",
+  "answer": "Beyond Colonial Revival, the styles MACRIS records most often in Dover are Greek Revival with 17 buildings and Federal with 14. Both were clapboarded with a narrow, even reveal and framed by wide trim: corner pilasters and deep friezes on Greek Revival, slim corner boards and delicate cornices on Federal. New clapboard on these houses has to respect that trim as much as the boards.",
+  "sections": [
+    {
+      "heading": "Greek Revival: boards inside a frame",
+      "paragraphs": [
+        "Greek Revival houses, built mostly in the decades before the Civil War, often turn the gable end toward the street and treat the corners as pilasters, with a wide frieze board under the eaves. The clapboard fills the panels between those elements. When the house is re-sided, the pilasters and frieze should come back at the same width and projection. Thinner stock trim makes the house look flat.",
+        "The clapboards themselves were usually narrow in reveal, set straight and even from sill to frieze. A layout drawn before work starts keeps each course aligned with window heads and the bottom of the frieze."
+      ]
+    },
+    {
+      "heading": "Federal: lighter lines",
+      "paragraphs": [
+        "Federal houses are more restrained. Corner boards are narrow, window casings slim, and the cornice carries the detail. The clapboard reveal on Federal houses is often tighter than on later work. On a Federal house, an oversized modern profile is the quickest way to lose the original look."
+      ]
+    },
+    {
+      "heading": "Materials and their limits",
+      "paragraphs": [
+        "Wood clapboard in cedar or pine, primed on all faces, gives the truest result on early houses. Fiber cement (ASTM C1186) and engineered wood hold paint well and can be set to a narrow reveal within the maker's limits. Vinyl (ASTM D3679) needs the least upkeep but has a deeper butt and wider standard profiles, which changes the shadow line.",
+        "Every material goes over a weather barrier, with flashing at windows, at the water table and behind each butt joint. Joints should stagger and fall on studs. Prime every cut end on site before the board goes up, since the ends are where paint fails first on any clapboard."
+      ]
+    },
+    {
+      "heading": "Saving the trim and planning the job",
+      "paragraphs": [
+        "On early Dover houses, original trim is often worth repairing rather than replacing. Pilasters and friezes can be consolidated, patched with matching wood and repainted. A written estimate should separate trim repair, trim replacement and clapboard work so you can choose.",
+        "Our [clapboard siding page](/services/clapboard-siding) covers profile and material choices. The [Dover town page](/massachusetts/dover) lists the local styles. For a broader view of what a full tear-off may find, see [siding replacement in Dover](/massachusetts/dover/siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Dover Greek Revival has thin corner boards from a past re-side. Can wider pilasters come back?",
+      "a": "Yes. Pilasters can be rebuilt from flat stock and moldings to match photos or neighboring houses of the same style. The siding is then cut to meet them."
+    },
+    {
+      "q": "Is there a historic commission review for clapboard work in Dover?",
+      "a": "MACRIS lists no local historic district in Dover, so local design review is not usually required. National Register listing alone usually does not restrict privately funded work."
+    },
+    {
+      "q": "How narrow can a fiber cement reveal be on a Federal house?",
+      "a": "Manufacturers set a minimum overlap, which limits how narrow the reveal can go. Ask for a mockup on one section of wall before ordering."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; ASTM C1186, D3679; manufacturer installation instructions",
+  "derived": {}
+}

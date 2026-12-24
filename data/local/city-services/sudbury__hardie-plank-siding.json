@@ -1,0 +1,49 @@
+{
+  "meta": "Hardie plank siding in Sudbury, MA: fiber cement layout on large detached homes, tall gables and long walls, roof clearances and what to get in writing.",
+  "answer": "Census counts show 5,446 detached houses in Sudbury, 84% of the housing is single-family, and many sit on big lots with long, uninterrupted walls and tall gables. HardiePlank on houses of that size is mostly a layout problem: where the butt joints fall on a long run, how the planks are moved up two or three stories, and how each roof line is flashed.",
+  "sections": [
+    {
+      "heading": "Long walls and where the joints land",
+      "paragraphs": [
+        "Fiber cement planks come in fixed lengths, so a long elevation needs butt joints. Joints should be staggered across courses, fall over framing or be set with a joint flashing behind them, and never line up in a vertical stripe. On a wall that is wider than several planks, a crew that lays out joints on paper first avoids a pattern that catches the eye from the driveway.",
+        "Corners are another decision. Hardie trim boards at outside corners keep the look crisp and allow a little movement. Some owners ask for metal corners for a mitered look; either way, the detail should be named in the quote."
+      ]
+    },
+    {
+      "heading": "Gables, staging and handling",
+      "paragraphs": [
+        "Tall gable ends on large colonials and contemporaries cannot be reached safely from ladders. Pump jacks, scaffold or a lift go up first, and the planks travel on edge so they do not snap under their own weight. Fiber cement is heavy; moving a full house of it on a big lot, from the delivery spot to the back elevation, is part of the labor and part of the schedule.",
+        "Cutting creates silica dust, which OSHA regulates. Shears or a fiber cement blade with a vacuum shroud at a station set away from open windows keep it under control. On Sudbury's spread-out lots, the station can usually sit well away from the house."
+      ]
+    },
+    {
+      "heading": "Roof lines and the 118 mph rating",
+      "paragraphs": [
+        "Sudbury's design wind speed under 780 CMR is 118 mph. James Hardie's fastening tables relate that figure and the wall height to nail type and spacing, so a three-story gable may need a different pattern than a one-story wing. Large houses also have more roof-to-wall intersections, each needing step flashing, a kick-out and a gap between the plank and the shingles of about 1 to 2 inches as Hardie specifies.",
+        "Our [HardiePlank service page](/services/hardie-plank-siding) explains the product, and the [whole-home James Hardie installation in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma) shows the system on a full house."
+      ]
+    },
+    {
+      "heading": "Matching colors across additions",
+      "paragraphs": [
+        "Large homes often have wings, garages and additions built at different times. Factory-finished ColorPlus gives a single consistent finish across all of them. Primed plank is painted on site, which allows any color but adds a paint step. Local figures are on the [Sudbury town page](/massachusetts/sudbury)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How are butt joints handled on a long Sudbury wall?",
+      "a": "Joints are staggered from course to course, backed with flashing and kept from lining up. The layout is planned before installation so no visible pattern forms."
+    },
+    {
+      "q": "Does a tall gable need different nailing?",
+      "a": "It may. Hardie's tables tie the fastening pattern to the design wind speed and wall height. The installer should state the pattern used on each elevation."
+    },
+    {
+      "q": "How much clearance should HardiePlank have above a roof?",
+      "a": "James Hardie specifies a gap above roof surfaces, commonly 1 to 2 inches, plus step and kick-out flashing. Exact figures are in the current installation instructions."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); 780 CMR 10th ed., Table 301.2(2); ASTM C1186; James Hardie installation instructions",
+  "derived": {}
+}

@@ -1,0 +1,50 @@
+{
+  "meta": "Board and batten siding in Acton, MA: replacing worn vertical plywood on contemporary homes, blocking, flashing breaks and batten layout.",
+  "answer": "Contemporaries stand beside colonials and garrisons as one of Acton's characteristic house types, and houses of that design were commonly clad in vertical grooved plywood or rough-sawn boards. When that sheet siding wears out, board and batten is the natural replacement because it keeps the vertical lines, but it needs horizontal blocking or furring and real flashing at every horizontal joint the old plywood often lacked.",
+  "sections": [
+    {
+      "heading": "What the old vertical siding usually hides",
+      "paragraphs": [
+        "Grooved plywood panels were popular on contemporary and modern designs from the 1960s through the 1980s, and Acton built more than a fifth of its current homes in the 1980s and 1990s alone. The panels were nailed straight to the studs, often with no sheathing behind and only a bead of caulk or a strip of Z-metal where two panel heights met. After decades, the bottom edges delaminate, the grooves hold water and the joint above each window becomes a leak.",
+        "Removing them exposes the framing directly, so expect to add sheathing, or at least new structural panels, before the weather barrier goes on. That changes the scope and the price, and a written estimate should say whether sheathing is included or carried as an allowance."
+      ]
+    },
+    {
+      "heading": "Blocking, furring and fastening",
+      "paragraphs": [
+        "Vertical panels run parallel to the studs, so there is nothing to nail into between them. On an open wall, horizontal blocking between the studs solves it; on a sheathed wall, horizontal furring strips over the wrap do the same and create a drainage gap. Spacing follows the panel maker's requirement, which tightens in higher wind zones; the state code sets Acton's design wind speed at 117 mph.",
+        "Fiber cement panels with fiber cement battens, LP SmartSide engineered wood and vinyl board and batten are all available. Fiber cement is heavy and needs silica dust control when cut; engineered wood is lighter and requires every cut edge sealed; vinyl is the easiest to maintain but shows its J-channel at windows."
+      ]
+    },
+    {
+      "heading": "The horizontal breaks",
+      "paragraphs": [
+        "Water runs straight down vertical siding, so every horizontal interruption is a place it can enter. Floor lines get a Z-flashing that laps under the upper panel and over the lower one. Window and door heads get a head flashing tucked under the wrap. Where board and batten meets lap siding or a different material, the joint is flashed rather than caulked. Clerestory windows and angled walls on contemporary houses multiply these spots, so they should be drawn or photographed and marked before work starts."
+      ]
+    },
+    {
+      "heading": "Laying out the battens",
+      "paragraphs": [
+        "Battens cover panel seams, but their spacing also sets the character of the wall. Narrow spacing reads formal and modern; wide spacing feels like a barn. On a contemporary with tall windows, the battens should line up with window edges where possible so the wall reads as one composition. Alfa's [board and batten new construction job](/projects/board-batten-siding-new-construction-ma) shows a finished layout, the [board and batten service page](/services/board-and-batten-siding) compares materials, and the [Acton town page](/massachusetts/acton) has the housing data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can new board and batten go over the old grooved plywood on our Acton contemporary?",
+      "a": "It is sometimes proposed, but the plywood is often wet or delaminated at the bottom and around windows, and covering it seals the damage in. Removing it lets the crew add sheathing, a proper weather barrier and flashing."
+    },
+    {
+      "q": "Will board and batten work on a contemporary with lots of angled walls?",
+      "a": "Yes, though angled walls take more cutting and more flashing. Battens on a sloped wall are usually kept vertical, not tilted with the roof, and the top of each panel needs flashing where it meets the rake trim."
+    },
+    {
+      "q": "Our contemporary has vertical siding on the main walls and shingles on one wing. Should it all match?",
+      "a": "Not necessarily. Many contemporaries mix textures on purpose. Keep the vertical siding where the design calls for it, choose a color that ties the two together, and flash the transition between them rather than relying on caulk."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed., Table 301.2(2); manufacturer installation guidance",
+  "derived": {
+    "22": "10% built in the 1980s + 12% in the 1990s"
+  }
+}
