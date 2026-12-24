@@ -1,0 +1,50 @@
+{
+  "meta": "HardiePlank in Melrose, MA: heavy fiber cement on prewar walls rated for 40 psf ground snow and 119 mph wind, plus dust control on close-set lots.",
+  "answer": "Melrose walls are rated in the state code for a 40 psf ground snow load and a 119 mph design wind, and most of them were framed before 1960. HardiePlank handles that weather well, but it is a dense, heavy board going onto old, often uneven framing, set on lots where the neighbor's windows may be a driveway away.",
+  "sections": [
+    {
+      "heading": "Heavy boards on framing that has settled",
+      "paragraphs": [
+        "Seven in ten Melrose homes were built before 1960. Walls of that age have usually drifted out of plane: a bulge where a stud bowed, a dip near a sagging sill, corners that are no longer quite square. Vinyl hides some of that because it hangs loosely. Fiber cement is rigid, so every hump and hollow telegraphs through a long straight course.",
+        "Good prep means checking each elevation with a long straightedge after tear-off, shimming or planing the worst spots and, where needed, adding furring so the face of the wall is true. HardiePlank also needs solid nailing. On old houses with irregular stud spacing, the crew should locate framing before fastening rather than trusting the sheathing alone."
+      ]
+    },
+    {
+      "heading": "Snow at the base and at every roof line",
+      "paragraphs": [
+        "A 40 psf ground snow value means drifts that sit against the bottom of walls and pile up where a porch roof or dormer meets the siding. James Hardie's instructions call for clearance between the lowest course and the ground, and a gap above any roof surface where the boards meet shingles. Those gaps keep the cut edges out of standing water and slush.",
+        "Kick-out flashing at each roof-to-wall intersection matters more on Queen Anne and Victorian houses, which carry many small roofs: porches, bays, turrets. Each one sends meltwater toward a wall corner."
+      ]
+    },
+    {
+      "heading": "Wind loads and fastening",
+      "paragraphs": [
+        "At 119 mph design wind, fastener type and spacing follow the manufacturer's table for the exposure. Blind nailing through the top of each plank, with a nail set flush rather than overdriven, keeps the board from cracking at the head. Butt joints get a flashing strip behind them so wind-driven rain cannot reach the barrier at the seam.",
+        "The base layer is a continuous weather-resistant barrier with taped laps, tied into every window flashing."
+      ]
+    },
+    {
+      "heading": "Cutting near the neighbors",
+      "paragraphs": [
+        "Fiber cement contains crystalline silica. Cutting it outdoors with a dust-collecting saw or shears limits respirable dust, and setting up the cutting station downwind of open windows matters on tight Melrose streets. Ask where the saw will sit and how dust is captured before work starts.",
+        "HardiePlank is certified to ASTM C1186 and is non-combustible. Factory ColorPlus finishes or field painting both work; field paint allows any color but needs repainting on a schedule. The [HardiePlank service page](/services/hardie-plank-siding) explains profiles and trim, and the [Melrose overview](/massachusetts/melrose) has the city's housing figures. A completed [whole-home Hardie job in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma) shows the finished detailing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will fiber cement look wavy on my old Melrose house?",
+      "a": "It can if the wall underneath is uneven. The fix is in the prep: straighten the wall plane with shims or furring after tear-off so the rigid boards have a flat surface to follow."
+    },
+    {
+      "q": "Is HardiePlank too heavy for a house built before 1940?",
+      "a": "Sound framing carries it without trouble. What matters is nailing into studs and repairing any rotted sheathing or sill first, since the boards need a solid base."
+    },
+    {
+      "q": "How should snow clearance be handled at our porch roof?",
+      "a": "The lowest course above a porch or bay roof should stop short of the shingles by the gap James Hardie specifies, with step flashing behind and a kick-out at the bottom edge."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); Census ACS 2020-24 (B25034); ASTM C1186; James Hardie installation instructions",
+  "derived": {}
+}

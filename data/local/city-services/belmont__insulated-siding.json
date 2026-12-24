@@ -1,0 +1,50 @@
+{
+  "meta": "Insulated siding in Belmont, MA: foam-backed vinyl on oil-heated prewar houses, open balloon-frame bays, and Belmont Light as the electric utility.",
+  "answer": "About 18% of Belmont's occupied homes, 1,921 of them, still burn oil for heat, and 57% of the town's homes predate 1940, an era when many walls were framed with stud bays open from sill to attic. Insulated vinyl adds a continuous foam layer and a stiffer panel, but on these houses the bigger gain comes from what is done to the open bays and the sill while the old siding is off.",
+  "sections": [
+    {
+      "heading": "Open bays in an older frame",
+      "paragraphs": [
+        "Many houses from the early 1900s were balloon framed, with studs running unbroken from the foundation sill to the roof. Each stud bay is a chimney: cold air enters at the sill, warms, rises and leaves through the attic. Adding foam outside does little if that air keeps moving inside the wall.",
+        "With the siding stripped, the crew can seal the sill joint from outside, and an insulation contractor can blow dense-pack cellulose or fiberglass into each bay through holes in the sheathing. Packed tightly, it slows both heat loss and that rising air. The holes are then plugged and covered by wrap."
+      ]
+    },
+    {
+      "heading": "What the foam backer adds",
+      "paragraphs": [
+        "Insulated vinyl is covered by ASTM D7793, which sets a minimum R-value for its contoured foam. That layer covers the studs, which otherwise conduct heat straight past the cavity insulation, and it gives the panel a firmer feel and a flatter look across a long wall.",
+        "It is modest insulation on its own. Its value is in completing a wall that has also been sealed and filled, which is why it pairs well with a full tear-off on an older Belmont house."
+      ]
+    },
+    {
+      "heading": "Window depth on a thicker wall",
+      "paragraphs": [
+        "The foam pushes the panel face outward, so standard J-channel will not cover the ends. Deeper receivers or built-out window surrounds are used, and on houses with wood casings the trim may need extension pieces. Every opening is still flashed before trim: sill pan, side tape lapped over it, head flashing on top.",
+        "Plan those details during estimating rather than on the wall, since they affect both the look of the front and the cost of the job."
+      ]
+    },
+    {
+      "heading": "Belmont Light and heating changes",
+      "paragraphs": [
+        "Belmont is one of the Massachusetts towns with its own municipal electric utility, Belmont Municipal Light Department, rather than an investor-owned company. Owners moving from oil to heat pumps should ask Belmont Light directly about any programs it offers, rather than assuming the statewide ones apply.",
+        "Compare the standard panel on our [Belmont vinyl siding page](/massachusetts/belmont/vinyl-siding). The [Belmont page](/massachusetts/belmont) has housing and code details, and the [insulated siding service page](/services/insulated-siding) explains the foam backer and its standard."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Belmont house is drafty and oil-heated. Is insulated siding enough?",
+      "a": "On its own it helps a little. Combined with sill sealing and dense-pack insulation in the wall bays during the same job, the improvement is much greater."
+    },
+    {
+      "q": "How do we know if our house is balloon framed?",
+      "a": "From the basement or attic you may see studs running past the floor levels. With the siding off, the crew can confirm it before insulation is planned."
+    },
+    {
+      "q": "Does insulated vinyl handle Belmont winters differently from regular vinyl?",
+      "a": "It still expands and contracts, so the same gap and loose-nailing rules apply. The foam makes the panel stiffer and harder to dent."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040, B25034); MassGIS utility layers; ASTM D7793",
+  "derived": {}
+}

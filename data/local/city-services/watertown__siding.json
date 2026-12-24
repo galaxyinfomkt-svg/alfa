@@ -1,0 +1,50 @@
+{
+  "meta": "Siding replacement in Watertown, MA: houses with a median build year of 1947, asbestos and lead layers, balloon framing and the estimate.",
+  "answer": "The median Watertown home was built in 1947, and 44% predate 1940, so stripping old siding here usually means peeling through two or three generations of cladding. Mid-century asbestos-cement shingles, aluminum or early vinyl laid over original wood clapboard are common finds, and each changes how removal is handled before new siding goes up.",
+  "sections": [
+    {
+      "heading": "Peeling back the layers on a prewar house",
+      "paragraphs": [
+        "Many Watertown houses started with painted wood clapboard or cedar shingles. In the 1940s and 1950s, owners often added asbestos-cement shingles straight over the wood; later decades brought aluminum or vinyl over that. Each layer hides the one below, and the original sheathing has often never been seen since the house went up.",
+        "A careful tear-off reveals soft wood at window sills, old porch roof lines, and patched openings from long-gone doors or bay windows. Expect some repair, and ask that the estimate show a separate allowance for sheathing and framing so surprises are priced in a predictable way."
+      ]
+    },
+    {
+      "heading": "Asbestos shingles and lead paint",
+      "paragraphs": [
+        "Asbestos-cement siding is regulated in Massachusetts under MassDEP 310 CMR 7.15, which sets notification and removal rules. It is usually taken off intact, wetted and wrapped, rather than broken up.",
+        "Under that layer, the original paint very likely contains lead. With 78% of local homes built before 1980, the EPA Renovation, Repair and Painting rule applies on most jobs: ground sheeting, contained scraping and thorough daily cleanup."
+      ]
+    },
+    {
+      "heading": "Balloon frames and tall walls",
+      "paragraphs": [
+        "Older two- and three-story Watertown houses were often balloon framed, with studs running from foundation to roof in one piece. Those long cavities lack fire blocking at floor lines and can carry air and moisture from basement to attic. With the siding off, it is worth asking whether blocking or air sealing at floor levels makes sense.",
+        "The walls are tall, so staging and ladders take more planning, and the barrier and window flashing need to be lapped carefully from bottom to top."
+      ]
+    },
+    {
+      "heading": "Code, district and material",
+      "paragraphs": [
+        "Since July 2023 Watertown has followed the state's opt-in municipal energy code, the strictest tier Massachusetts offers, which mostly governs new construction and major renovations. For a re-side, the main step is a building permit, pulled by a contractor registered under the Home Improvement Contractor program; Alfa's is HIC #192348.",
+        "Houses inside the Watertown Historic District may need design approval before a change of material. Our [siding replacement service page](/services/siding) compares materials, and the [Watertown town page](/massachusetts/watertown) has local housing data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do we know if our Watertown house has asbestos siding under the vinyl?",
+      "a": "Pull back a panel at a corner or below a window and look. Asbestos-cement shingles are hard, flat and often have a dimpled or wavy texture. A sample can be tested to confirm."
+    },
+    {
+      "q": "Can new siding go over old asbestos shingles to avoid removal?",
+      "a": "It is sometimes done, but it buries the old layer and makes proper flashing impossible. A full tear-off following state rules gives a dry, flat base and a cleaner long-term result."
+    },
+    {
+      "q": "What usually needs repair on a prewar Watertown wall?",
+      "a": "Sill plates and sheathing below windows, porch ledger areas and corners where water ran for decades. Original board sheathing is often sound overall but has scattered soft spots."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; EPA RRP; Mass. DOER",
+  "derived": {}
+}

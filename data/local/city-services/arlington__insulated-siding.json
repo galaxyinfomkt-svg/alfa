@@ -1,0 +1,50 @@
+{
+  "meta": "Insulated siding in Arlington, MA: foam-backed vinyl on oil-heated and electric-heated older houses, deeper window trim and the town's energy code.",
+  "answer": "In Arlington, 3,646 occupied homes still heat with oil and 3,608 with electricity, about 18% each, in a town where 86% of homes predate 1980 and many walls were built before modern insulation. Insulated vinyl adds a thin, continuous foam layer outside the studs, which helps a cold, drafty wall most when it is paired with a full tear-off and new air sealing, and it changes the trim at every window.",
+  "sections": [
+    {
+      "heading": "Which Arlington houses gain the most",
+      "paragraphs": [
+        "A house that burns oil or runs electric baseboard pays more for every unit of heat lost through the walls than one heated with gas, so improvements to the shell show up faster on the bill. Owners switching to heat pumps also benefit, because a tighter wall lets a smaller system keep up on the coldest nights.",
+        "The foam backer on insulated vinyl is not thick, and ASTM D7793 sets only a minimum R-value for it. Its real job is to cover the studs, which conduct heat straight through an insulated cavity, and to stiffen the panel. On walls with empty cavities, blowing insulation into the bays from outside while the siding is off does more than the backer alone."
+      ]
+    },
+    {
+      "heading": "Air sealing while the walls are bare",
+      "paragraphs": [
+        "Old Arlington houses leak most at the sill, around window frames and where porches and additions join the main body. With the siding off, those gaps are easy to reach: foam or caulk at the sill plate, tape over sheathing joints and sealant around each window frame before the new wrap goes on.",
+        "Housewrap seams are lapped shingle-style and taped, so wind cannot push air through the wall and any water that gets behind the siding runs down and out."
+      ]
+    },
+    {
+      "heading": "Deeper walls at doors and windows",
+      "paragraphs": [
+        "An insulated panel stands further off the wall than plain vinyl, so standard J-channel and window trim are too shallow. Wider receivers or built-up window surrounds are needed to keep the panel ends covered. On houses with original wood casings, the trim may need extension pieces so the window does not look sunken.",
+        "Each opening still gets a sill pan, side flashing and a head flashing before the trim goes on. Foam does not stop water, so the layers behind it still have to."
+      ]
+    },
+    {
+      "heading": "Code and utility questions",
+      "paragraphs": [
+        "Arlington adopted the stretch energy code in 2011 and its newest, strictest energy code tier on January 1, 2024. Those rules are aimed mainly at new buildings and large additions, but ask the building department whether your scope triggers any insulation requirement. Electric service here comes from Eversource, so check its current efficiency programs before signing.",
+        "Compare the plain panel on our [Arlington vinyl siding page](/massachusetts/arlington/vinyl-siding), and see the [Arlington page](/massachusetts/arlington) for local housing figures. The [insulated siding service page](/services/insulated-siding) explains the foam backer and its standard."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will insulated siding pay for itself on our oil-heated Arlington house?",
+      "a": "Savings depend on how leaky the house is now and what else is done during the job. The siding helps most combined with air sealing and cavity insulation while the walls are open."
+    },
+    {
+      "q": "Can we blow insulation into the walls during re-siding?",
+      "a": "Often, yes. Holes drilled through the bare sheathing let installers fill each bay, then the holes are plugged and covered by the new wrap and siding."
+    },
+    {
+      "q": "Does insulated vinyl need different window trim?",
+      "a": "Usually. The panel is thicker, so receivers and surrounds must be deeper, and old wood casings may need extensions to sit flush."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); Mass. DOER adoption list; ASTM D7793",
+  "derived": {}
+}

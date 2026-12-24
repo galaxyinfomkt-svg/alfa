@@ -1,0 +1,50 @@
+{
+  "meta": "Insulated siding in Stoughton, MA: about 24% of homes heat with oil, stretch code since 2015, foam-backed vinyl and deeper window trim.",
+  "answer": "Around 24% of occupied Stoughton homes, 2,763 of them, still burn heating oil, and the town has followed the Massachusetts stretch energy code since July 2015. Foam-backed vinyl wraps the framing in an unbroken insulating skin, which suits a drafty older wall, though it also makes the wall deeper and reshapes the trim at each opening.",
+  "sections": [
+    {
+      "heading": "What the foam covers that the batts do not",
+      "paragraphs": [
+        "Batts fill the bays, yet the wood between bays conducts warmth straight outside. The foam glued to each panel bridges that framing. It works alongside cavity insulation rather than standing in for it, but on a 1960s or 1970s Stoughton house with thin or settled batts it reduces the cold stripes that show up on a thermal image.",
+        "Under ASTM D7793 the foam must reach a minimum R-value. Ask for the rated value of the specific product being quoted."
+      ]
+    },
+    {
+      "heading": "Deeper trim around windows and doors",
+      "paragraphs": [
+        "These panels project more than plain vinyl. Casings, J-channel and corner posts need pockets deep enough to accept them, which on many houses calls for jamb extensions or wider trim, and that belongs on its own estimate line.",
+        "Exterior receptacles, spigots, dryer hoods and lamps likewise need new blocks built out to the finished plane, or a recessed fixture becomes a leak."
+      ]
+    },
+    {
+      "heading": "Keeping the drainage plane working",
+      "paragraphs": [
+        "Insulated siding still needs a continuous weather barrier beneath it. Grooves molded into the foam let any rain that slips past the lock drain toward the starter strip. Flashing at windows and at roof-wall intersections works the same way as with standard vinyl and matters just as much.",
+        "The panels expand and contract like any vinyl, so slot nailing and end gaps in the trim still apply."
+      ]
+    },
+    {
+      "heading": "Using the open wall",
+      "paragraphs": [
+        "With the wall stripped, it is the right moment to look at the sheathing, caulk or foam air leaks at pipes and wires and check for insulation voids. For homes on oil, trimming wall losses helps, though savings depend on the whole house. National Grid serves electricity in Stoughton, and a home energy assessment can show where walls rank among other upgrades.",
+        "The product itself is described under [insulated siding](/services/insulated-siding). For plain vinyl, see the [Stoughton vinyl siding page](/massachusetts/stoughton/vinyl-siding), and town data sits on the [Stoughton overview](/massachusetts/stoughton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Stoughton house runs on an oil furnace. Is foam-backed vinyl worth the extra cost over regular vinyl?",
+      "a": "It depends on the wall. On an older house with little insulation, the backer makes rooms noticeably less drafty. On a well-insulated newer home, the gain is smaller. Ask for both options priced side by side."
+    },
+    {
+      "q": "Does insulated siding look different from standard vinyl?",
+      "a": "It sits flatter, because the foam stiffens each panel and bridges small dips in the wall. From the street the profile looks the same, with a slightly deeper shadow at the trim."
+    },
+    {
+      "q": "Can foam-backed panels go right over our aluminum siding?",
+      "a": "It is not recommended. A full tear-off lets the crew inspect sheathing, install a proper barrier and flash windows, all of which the foam would otherwise cover."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25040); Mass. DOER stretch code list; ASTM D7793",
+  "derived": {}
+}

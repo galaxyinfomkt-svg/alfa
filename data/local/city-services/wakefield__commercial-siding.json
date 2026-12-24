@@ -1,0 +1,52 @@
+{
+  "meta": "Commercial siding in Wakefield, MA: 2,388 homes in buildings of five or more units, 811 three- and four-family buildings and how re-cladding is phased.",
+  "answer": "Wakefield counts 2,388 homes in properties of five or more units and 811 buildings holding three or four. Re-cladding one of them is permitted work under 780 CMR, and it moves face by face so residents keep living inside while each wall is stripped, rebuilt and closed.",
+  "sections": [
+    {
+      "heading": "Three- and four-family buildings",
+      "paragraphs": [
+        "Three- and four-unit buildings of this kind are commonly wood-framed, and many carry stacked porches on the front or rear. Re-siding them involves the same layers as a house but more height, more windows and more porch roofs meeting walls. Rear porches in particular hide rot at ledger boards and post bases.",
+        "Owners of these buildings often re-side in phases for budget reasons. Planning the full building's layout and material at the start ensures phases line up.",
+        "Stacked porches deserve their own line in the scope. Where a porch roof or deck frame meets the wall, the siding stops short, step flashing and a kick-out go in, and the ledger is checked for decay before it is covered again. On a three-story wall, getting that wrong sends water down through every floor below."
+      ]
+    },
+    {
+      "heading": "Garden complexes and condo boards",
+      "paragraphs": [
+        "Larger Wakefield properties run from low garden-style complexes to bigger blocks. When a condo association owns the walls, the trustees usually decide on cladding, color and timing, and some declarations require a vote of unit owners. A scope sheet broken out wall by wall, with the order of work, lets trustees compare bids on equal terms.",
+        "Posting a simple notice each week that names the wall under work, the staging location and the days to keep sashes shut saves a lot of calls from residents."
+      ]
+    },
+    {
+      "heading": "Code, wind and fire",
+      "paragraphs": [
+        "Wakefield's code wind value is 118 mph, and suction grows toward the top of a tall wall and around its corners. Fastener spacing for those zones comes from the cladding maker's published tables. Fiber cement meeting ASTM C1186 will not burn, which helps where units sit side by side under one roof. Heavier commercial vinyl that passes ASTM D3679 can suit a shorter frame building.",
+        "For anything older than 1978, EPA lead-safe rules apply as soon as old paint is cut or scraped.",
+        "Lead work on an occupied building means containment at each work zone, covered ground below the staging and daily cleanup, so a resident walking past the active elevation does not carry dust inside."
+      ]
+    },
+    {
+      "heading": "Utilities and access",
+      "paragraphs": [
+        "Wakefield Municipal Light Department supplies electricity in town. Multi-unit buildings often have banks of meters on one wall, and siding work around them should be coordinated with the department. Parking, dumpsters and lifts need space on lots that are often tight.",
+        "The [commercial siding service page](/services/commercial-siding) outlines materials; town figures are on the [Wakefield page](/massachusetts/wakefield), and a completed [commercial siding job](/projects/commercial-siding-massachusetts) shows the finished result."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Wakefield three-family be re-clad in stages?",
+      "a": "Yes. Doing one wall per stage is normal; buying the full order up front avoids color drift between batches."
+    },
+    {
+      "q": "What happens around the meter bank on our apartment building?",
+      "a": "Siding is fitted around the meters with trim blocks. Any work that touches the service should be coordinated with the light department first."
+    },
+    {
+      "q": "Does a multi-unit building have to use fiber cement?",
+      "a": "Not in every case. The rule depends on the construction type and how units are separated. Many owners pick fiber cement anyway because it is non-combustible."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); 780 CMR 10th ed.; ASTM C1186; ASTM D3679; EPA RRP; MassGIS utility layers",
+  "derived": {}
+}

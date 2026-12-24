@@ -1,0 +1,48 @@
+{
+  "meta": "Siding replacement in Reading, MA, sorted by house age: what a tear-off tends to uncover on prewar, postwar and 2010s homes.",
+  "answer": "In Reading, 27% of homes went up before 1940, another 48% in the four decades after that, and 10% in the 2010s. Each group hides a different wall under its cladding, so a full replacement here is planned around what the tear-off is likely to expose, not around the new product alone.",
+  "sections": [
+    {
+      "heading": "Prewar walls: boards first, then layers",
+      "paragraphs": [
+        "A Reading house older than 1940 was usually sheathed in solid boards, laid straight or on the diagonal, and the original wood clapboard is often still there under one or two newer coverings. Once that stack comes off, expect old nail holes, gaps where knots dropped out and soft wood near sills and under window stools. Rotted boards should be replaced at the same thickness so the finished wall stays in one plane.",
+        "None of these walls was built with a drainage layer. The re-side is the first time water that slips behind the cladding gets a planned way out, which is why the housewrap, the tape and metal at every window head and the detail at the bottom course matter more on this house than the choice of panel."
+      ]
+    },
+    {
+      "heading": "Capes, ranches and split-levels from the 1940s to the 1970s",
+      "paragraphs": [
+        "This is the largest slice of the town. Postwar framing is usually regular and close to plumb, so new siding goes on without much shimming. What sits on top varies: painted wood shingles, aluminum from a later decade, an early vinyl job, or gray cement shingles. Massachusetts treats asbestos-cement siding under 310 CMR 7.15, so anything suspect should be identified before demolition is scheduled.",
+        "Because 75% of Reading homes predate 1980, lead paint on trim and old clapboard is a real possibility. On a house built before 1978, federal RRP rules call for lead-safe practices: ground sheeting, contained scraping and a careful cleanup at the end of each day."
+      ]
+    },
+    {
+      "heading": "Newer houses with a narrower problem",
+      "paragraphs": [
+        "Homes from the 2010s generally have sound sheathing and a wrap already in place. When they leak, the cause tends to be one detail: a missing kick-out where a roof edge meets a wall, a J-channel sealed shut at the bottom, or a window installed before its flashing. Opening one wall and correcting that detail can be the right answer, and a fair estimate will say so instead of pricing the whole house."
+      ]
+    },
+    {
+      "heading": "How the written estimate should read",
+      "paragraphs": [
+        "Ask for line items you can compare: removal and disposal, a unit rate for replacing damaged sheathing, the weather barrier, flashing, trim and the cladding itself. Alfa Construction writes free, itemized estimates from its Bellingham office, about 37 miles from town, and the crew works in English and Portuguese. Material options are laid out on the [siding replacement page](/services/siding), local data is on the [Reading town page](/massachusetts/reading), and older homes may suit [clapboard profiles in Reading](/massachusetts/reading/clapboard-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Reading house went up well before 1940. Should the original clapboard stay under the new siding?",
+      "a": "In most cases it should come off. Removing it lets the crew see the sheathing, set a flat plane and tie the flashing into the new barrier. Leaving it buries any rot and makes window and door trim sit too deep."
+    },
+    {
+      "q": "Can we tell if a postwar house has hidden damage before the old siding is removed?",
+      "a": "Some clues show from inside: peeling paint on exterior walls, stains below windows, a musty closet on an outside wall. From outside, press on sills and lower trim boards. A small test opening on the worst wall settles the question."
+    },
+    {
+      "q": "Does a house from the 2010s ever need a full re-side?",
+      "a": "Rarely for age alone. If one elevation leaks or a color has faded unevenly, repair or partial replacement is usually enough. A full job makes sense when the original installation missed flashing on most openings."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); MassDEP 310 CMR 7.15; EPA RRP rule",
+  "derived": {"48": "9 + 15 + 13 + 11 (1940s through 1970s)"}
+}

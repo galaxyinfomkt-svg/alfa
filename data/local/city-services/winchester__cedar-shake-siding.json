@@ -1,0 +1,48 @@
+{
+  "meta": "Cedar shake siding in Winchester, MA: shingle grades, woven or boarded corners and a drying gap for Craftsman and Colonial Revival walls in 49 inches of rain.",
+  "answer": "Winchester's inventory counts 147 Craftsman houses and 488 Colonial Revival buildings, two styles in which sawn cedar shingles, rather than shakes, are a period finish. Replacing those walls well comes down to three choices made before ordering: the shingle grade, how the corners are turned, and how the back of each course is kept dry through roughly 49 inches of yearly precipitation.",
+  "sections": [
+    {
+      "heading": "Shingles, shakes and the straight-edged look",
+      "paragraphs": [
+        "Hand-split shakes are thick and rough, with an irregular butt line, and suit a rustic or Shingle Style house. Sawn shingles are thinner and flatter. The crispest version, rebutted and rejointed shingles, has edges machined square so courses read as sharp horizontal lines, a look that suits a Colonial Revival wall.",
+        "Grade matters too. A top grade shingle is cut from clear heartwood with vertical grain, which lies flat and resists splitting; lower grades carry knots and flat grain that cup sooner. Ask which grade is in the estimate, and look at a bundle before installation."
+      ]
+    },
+    {
+      "heading": "Turning the corner",
+      "paragraphs": [
+        "Corners on a shingled house are either woven, with shingles alternating from each wall and trimmed to a tight edge, or boarded, with vertical corner trim that the courses butt into. Woven corners are more work and more period-correct on Craftsman houses; boarded corners are simpler and common on Colonial Revival houses. Photograph the existing corners before tear-off, since mixing the two looks wrong from the street."
+      ]
+    },
+    {
+      "heading": "Giving the back of the shingle air",
+      "paragraphs": [
+        "Cedar that stays damp on its hidden face cups and checks. A rainscreen of drainable wrap or a thin ventilating mat between the sheathing and the courses lets moisture escape after storms. At the bottom, an insect-screened vent keeps the gap open without inviting wasps.",
+        "Each shingle takes two stainless steel fasteners, placed so the next course covers them. Galvanized or bright nails react with the wood and leave dark streaks within a season or two."
+      ]
+    },
+    {
+      "heading": "Stain, paint or leave it to weather",
+      "paragraphs": [
+        "Left bare, cedar turns silver gray, unevenly at first, faster on the weather side. A bleaching oil evens that out; a semi-transparent stain keeps a warmer tone; a solid stain or paint over factory primer suits a house with painted trim. Whatever finish is chosen, back-primed or pre-dipped shingles hold it longer. The [cedar shake service page](/services/cedar-shake-siding) shows both product types, and the [Winchester page](/massachusetts/winchester) has the style counts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Winchester Craftsman has woven corners. Can new shingles copy them?",
+      "a": "Yes. Woven corners take more time per course, so they should be priced as their own item, but they keep the original character of the house."
+    },
+    {
+      "q": "What grade of cedar shingle should a Winchester re-side use?",
+      "a": "For a long service life and flat courses, a clear, vertical-grain heartwood grade. Lower grades cost less but cup and split sooner in wet seasons."
+    },
+    {
+      "q": "Is a rainscreen gap really needed behind cedar shingles?",
+      "a": "It is the most reliable way to keep the hidden face dry. Without it, shingles over plain wrap stay damp longer after rain and wear out faster."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (styles); NOAA RCC-ACIS 1991-2020; Cedar Shake and Shingle Bureau guidance",
+  "derived": {}
+}

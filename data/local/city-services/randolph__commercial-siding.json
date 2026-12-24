@@ -1,0 +1,52 @@
+{
+  "meta": "Commercial siding in Randolph, MA: re-cladding the 2,481 homes in buildings of five or more units, rentals, lead rules, permits and phased work.",
+  "answer": "Randolph has 2,481 homes in apartment buildings of five or more units, and 29% of the town's households rent. With 70% of homes built before 1980, re-siding a Randolph apartment building usually means working on older, painted walls while tenants stay in place, which puts lead-safe practice and a clear phasing plan at the center of the job.",
+  "sections": [
+    {
+      "heading": "Older rentals and the paint on them",
+      "paragraphs": [
+        "With most of the town built before 1980, a good share of its rental buildings likely predate 1978, so painted trim and siding may contain lead. Federal RRP rules apply to rental housing just as to owner-occupied homes: containment at each active wall, no dry scraping or power sanding without collection, and a cleaning check before residents reuse the area. Property owners should confirm the firm's RRP certification before work begins.",
+        "Asbestos-cement siding, found on some older buildings, is handled under MassDEP 310 CMR 7.15 with notice and intact removal."
+      ]
+    },
+    {
+      "heading": "Working around tenants",
+      "paragraphs": [
+        "Residents need to know when their side of the building is active, which windows should stay closed, and when balconies and patios must be emptied. Post notices in common hallways and send them through the manager. Keep exits, fire lanes and accessible parking open, and place dumpsters and staging where they do not block deliveries.",
+        "Phasing by elevation keeps disruption short for each unit: one face is stripped, repaired, wrapped, flashed and clad before the next opens.",
+        "Dryer vents, bath fans and through-wall air conditioners on each unit have to be pulled, reset and sealed into the new cladding, so arrange access to apartments ahead of time rather than knocking on doors the same morning."
+      ]
+    },
+    {
+      "heading": "Permits and paperwork",
+      "paragraphs": [
+        "A building permit under 780 CMR covers the work, and for residential buildings the contractor should hold a Massachusetts Home Improvement Contractor registration. Ask what the building department needs on drawings or product data for a multi-unit re-clad. Owners should also check what their insurer expects from contractors on site.",
+        "A written proposal should list the material and color, the elevation order, how hidden damage will be priced, and who on each side approves changes."
+      ]
+    },
+    {
+      "heading": "Material choices for apartment buildings",
+      "paragraphs": [
+        "Fiber cement brings fire resistance and a painted look; commercial-grade vinyl brings lower upkeep and simple panel repairs. Either goes over a continuous weather barrier with flashed windows. Randolph sits 9 miles from the coast, and long walls on large buildings take the brunt of wind-driven rain, so detailing at every opening matters. Our [commercial siding project](/projects/commercial-siding-massachusetts) shows a finished building, the [commercial siding service page](/services/commercial-siding) outlines phasing, and the [Randolph page](/massachusetts/randolph) has housing data. For two-family homes, see [engineered wood in Randolph](/massachusetts/randolph/engineered-wood-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can tenants stay in our Randolph apartment building during re-siding?",
+      "a": "Yes. Work moves one elevation at a time, so each unit is affected only while its wall is active. Advance notice keeps balconies and windows clear."
+    },
+    {
+      "q": "Our building dates from the 1960s. What paperwork is required?",
+      "a": "A building permit, a contractor with a Home Improvement Contractor registration for residential work, and lead-safe procedures by an RRP-certified firm for disturbed paint."
+    },
+    {
+      "q": "Fiber cement or vinyl for a three-story apartment building?",
+      "a": "Fiber cement offers fire resistance and a painted finish; vinyl is lighter and easier to patch. Building code, budget and the look you want usually decide it."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003, B25034); 780 CMR; EPA RRP; MassDEP 310 CMR 7.15",
+  "derived": {
+    "29": "100% - 71% owner-occupied"
+  }
+}

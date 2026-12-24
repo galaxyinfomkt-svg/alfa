@@ -1,0 +1,50 @@
+{
+  "meta": "Insulated siding in Watertown, MA: strictest energy code tier since 2023, prewar balloon frames, heat pumps and foam-backed vinyl details.",
+  "answer": "Watertown opted into the state's strictest municipal energy code in July 2023, and 15% of its occupied homes already heat with electricity, a share that grows as owners switch to heat pumps. Insulated vinyl puts a layer of foam over the studs of a drafty prewar wall, and in a town where 44% of homes predate 1940, that extra layer often covers walls with little or no insulation inside.",
+  "sections": [
+    {
+      "heading": "Old walls and new heating systems",
+      "paragraphs": [
+        "A heat pump runs most efficiently when the house loses heat slowly. Many Watertown houses from before 1940 were built with empty stud bays or have insulation blown in decades later that has since settled. The framing itself conducts heat straight through.",
+        "Foam-backed vinyl, standardized under ASTM D7793 with a minimum R-value for the backer, adds a continuous layer outside that framing. It is a complement to filling the cavities, not a replacement, but when the siding is off anyway, it is the moment to do both."
+      ]
+    },
+    {
+      "heading": "Balloon framing and air leaks",
+      "paragraphs": [
+        "Older two- and three-story houses were often balloon framed, with studs running unbroken from the sill to the roof. Those tall cavities let air move freely between floors and the attic. While the wall is open from outside, gaps at floor lines, around pipes and at old window frames can be sealed.",
+        "Sealing first, then adding cavity insulation and finally the foam-backed siding gives a far better result than the siding alone."
+      ]
+    },
+    {
+      "heading": "Window depth on a tall facade",
+      "paragraphs": [
+        "Insulated panels sit thicker than standard vinyl, so window casings, door trim and corner posts must be deep enough to receive them. On a three-story house with many windows, extending every casing adds real labor; the estimate should list it clearly.",
+        "Light fixtures, outlets, meters and vents also need new mounting blocks set to the finished surface."
+      ]
+    },
+    {
+      "heading": "Water management and movement",
+      "paragraphs": [
+        "Underneath, a continuous weather barrier and flashed windows carry the water. The foam has small grooves that let moisture drain. Panels still expand and contract, so they are nailed through the slot centers and fitted with gaps at every channel.",
+        "Watertown gets about 48 inches of precipitation a year, so the barrier and flashing matter as much as the foam. Product details are on our [insulated siding service page](/services/insulated-siding). For standard panels, see the [Watertown vinyl siding page](/massachusetts/watertown/vinyl-siding); the [Watertown page](/massachusetts/watertown) has local heating figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We are switching our Watertown house to a heat pump. Should we add insulated siding?",
+      "a": "If the siding needs replacing anyway, it is worth comparing. Combined with air sealing and cavity insulation, the foam layer reduces heat loss and can let a smaller system keep up."
+    },
+    {
+      "q": "Does Watertown's 2023 energy code require insulated siding on a re-side?",
+      "a": "Not for a typical re-side. The code mainly governs new construction and major renovations, but the building department can confirm what applies to your project."
+    },
+    {
+      "q": "Our house still has oil heat. Does insulated siding help?",
+      "a": "About 13% of Watertown homes heat with oil. Any reduction in heat loss helps, though windows, attic and air leaks often matter more than the wall surface."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25040, B25034); Mass. DOER code list; ASTM D7793",
+  "derived": {}
+}

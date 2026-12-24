@@ -1,0 +1,52 @@
+{
+  "meta": "Board and batten in Braintree, MA: vertical accents on midcentury ranches and Capes, newer condos near the T, nailers behind the boards and flashed joints.",
+  "answer": "Most Braintree houses are midcentury, yet 14% date from the 2000s and 2010s, and the newer condominiums near the T often carry vertical cladding high on their walls. On an older ranch or Cape, the vertical pattern tends to appear on a garage face, a rear addition or the triangle under a roof peak, where it has to join the horizontal siding at a clean, flashed line.",
+  "sections": [
+    {
+      "heading": "Accents on ranches and Capes",
+      "paragraphs": [
+        "Owners often use vertical boards to freshen a low ranch without changing its footprint. The gable triangles, the front of an attached garage and new additions are the natural spots. It reads well when the vertical field has a firm edge, such as an eave, a trim band or an inside corner, instead of ending partway across a wall.",
+        "A finished vertical job on new framing is shown in our [new construction board and batten project](/projects/board-batten-siding-new-construction-ma)."
+      ]
+    },
+    {
+      "heading": "Nailers behind every board",
+      "paragraphs": [
+        "Because the panels and battens run up and down, like the studs, they never cross a stud to be fastened. The fix is horizontal: wood blocking set between studs before sheathing, or strips fastened across the sheathing at the spacing the panel maker requires. Strips also hold the cladding off the wrap, leaving an air space that lets shaded or north-facing walls dry.",
+        "That air space needs insect mesh at its open ends, and every window and door casing has to come out by the thickness of the strips so the vertical boards butt into trim, not into a step."
+      ]
+    },
+    {
+      "heading": "The joint between vertical and horizontal",
+      "paragraphs": [
+        "Nearly every Braintree job mixes the two. The usual detail is a flat trim band with a bent metal flashing over its upper edge; rain running down the vertical field drips off that flashing and lands outside the clapboard or lap beneath. The vertical boards stop just above it by the clearance the manufacturer lists.",
+        "Stacked condo units repeat this at each floor. When it is skipped, stains and soft sheathing appear under the band within a few seasons."
+      ]
+    },
+    {
+      "heading": "Choosing panels and battens",
+      "paragraphs": [
+        "Fiber cement sheet with cement battens, LP engineered wood and vinyl vertical panels are the usual options, and cut edges on the first two get sealed. The battens cover the seams between sheets, so their spacing has to land on those seams; closer battens give a farmhouse look, while wider ones suit a cleaner modern face.",
+        "For how the whole assembly fits together, read our [board and batten page](/services/board-and-batten-siding). The [Braintree page](/massachusetts/braintree) has the housing figures cited, and a free written estimate from Alfa prices strips, flashing and trim individually."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Braintree garage will get board and batten but the house stays clapboard. What joins them?",
+      "a": "Either the inside corner where the garage meets the house, or a horizontal trim band with metal flashing over it. Both give one clean break and keep water from the vertical side off the back of the clapboard."
+    },
+    {
+      "q": "Is vertical cladding risky on a shady north wall?",
+      "a": "Shaded walls stay damp longer, so the air space from the strips matters most there. With it, the boards dry from behind as well as from the face."
+    },
+    {
+      "q": "How are battens lined up with the sheet seams?",
+      "a": "Sheets are ordered and laid out so each seam lands under a batten. Planning the spacing on paper before ordering avoids a seam left exposed between two battens."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); manufacturer installation guides",
+  "derived": {
+    "14": "2000s 7 + 2010s 7"
+  }
+}

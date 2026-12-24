@@ -1,0 +1,50 @@
+{
+  "meta": "Clapboard siding in Watertown, MA: Colonial Revival, Greek Revival and Italianate houses, the local historic district, reveal and trim.",
+  "answer": "Colonial Revival is the most recorded style in Watertown's MACRIS inventory, with 237 entries, ahead of Greek Revival at 48 and Italianate at 38. On those houses the clapboard is the facade's main texture, so matching reveal, corner boards and window casings matters more than the choice between cedar, fiber cement or engineered wood.",
+  "sections": [
+    {
+      "heading": "What Colonial Revival clapboard looks like",
+      "paragraphs": [
+        "Colonial Revival houses, most of them from the first half of the 20th century in Watertown, typically used narrow, even clapboard with crisp corner boards and simple window casings. The reveal is often small, giving fine horizontal lines that fit the symmetrical front and gable roof.",
+        "Before removing any boards, measure the exposure on each floor and note how courses align with sills and heads. A new layout that changes the reveal, even slightly, will be visible from the sidewalk on a street lined with similar houses."
+      ]
+    },
+    {
+      "heading": "Greek Revival and Italianate details",
+      "paragraphs": [
+        "Greek Revival houses often have wide pilasters at the corners and a deep frieze below the eaves. Italianate houses add bracketed cornices and hooded windows. New clapboard has to butt neatly against each of these pieces, with flashing behind any trim that sits proud of the wall.",
+        "If the original trim is sound, it is usually worth repairing rather than replacing. Where it has rotted, new trim can be milled to match the old profile."
+      ]
+    },
+    {
+      "heading": "Review in the historic district",
+      "paragraphs": [
+        "Watertown has a local historic district, and the Watertown Arsenal and Charles River Reservation Parkways are listed on the National Register. Inside the local district, changes to exterior material may need approval. Ask the commission early, since they may prefer wood or accept fiber cement depending on the house.",
+        "Houses outside the district have no design review, but a building permit is still required for re-siding."
+      ]
+    },
+    {
+      "heading": "Joints and choosing the lap material",
+      "paragraphs": [
+        "Butt joints between boards are staggered across courses and backed with a strip of flashing, so water reaching a joint drains out instead of into the sheathing. Window heads get a drip cap; the bottom course starts on a level line above a water table.",
+        "Fiber cement (ASTM C1186) holds paint and edges well. LP SmartSide is lighter and cuts easily. Cedar matches original materials most closely. Vinyl (ASTM D3679) lowers maintenance but has a thicker butt. Our [clapboard siding page](/services/clapboard-siding) compares profiles, and the [Watertown page](/massachusetts/watertown) has local historic figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What reveal should a Watertown Colonial Revival house have?",
+      "a": "Measure the existing clapboard and match it. Colonial Revival houses usually have narrow, even exposures, and keeping that line is the main way to preserve the look."
+    },
+    {
+      "q": "Can we use fiber cement clapboard on a house inside the local historic district?",
+      "a": "Possibly. Approval depends on the commission and the house. Bring product samples and a description of trim details to the review."
+    },
+    {
+      "q": "Our original corner boards are cracked. Do they have to be replaced?",
+      "a": "Not always. Small cracks and soft spots can be repaired with epoxy or dutchman patches. Boards with deep rot are better replaced with new stock milled to the same width."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; National Register; ASTM C1186, D3679; 780 CMR",
+  "derived": {}
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated siding in Woburn, MA: foam-backed vinyl on homes heated by oil or electric baseboard, deeper walls at openings and drainage under the foam.",
+  "answer": "In Woburn 4,686 occupied homes burn fuel oil for heat and 2,723 more rely on electricity, together close to half the city. For those households, foam-backed vinyl certified to ASTM D7793 is one of the few siding choices that changes how a wall holds heat, provided the thicker panel is detailed around every opening.",
+  "sections": [
+    {
+      "heading": "Studs are the cold lines in the wall",
+      "paragraphs": [
+        "Cavity insulation fills the spaces between framing members, but each wood stud is a bridge from the warm room to the cold sheathing. On an infrared photo of a Woburn ranch in January those studs show up as stripes. A contoured foam backer glued to the vinyl covers those stripes from the outside and evens out the wall.",
+        "The gain is real but limited. The foam is thin, and its rated R-value sits on top of whatever the cavities already hold. Homes heated with baseboard electric or an oil boiler tend to notice it most on exposed north and west walls."
+      ]
+    },
+    {
+      "heading": "Filling empty bays while the wall is bare",
+      "paragraphs": [
+        "Houses built in the 1950s and 1960s, 30% of Woburn's stock, were often framed with little or no insulation. Once the old cladding is stripped, small holes drilled through the sheathing let an insulation crew dense-pack cellulose into each empty bay, and the holes are then patched and taped before the wrap goes back on. That step does more for comfort than the siding alone, and the timing only comes once."
+      ]
+    },
+    {
+      "heading": "The extra inch at windows, doors and fixtures",
+      "paragraphs": [
+        "A foam-backed panel sits noticeably proud of the sheathing compared with plain vinyl. Casings that once stood out from the old siding can end up almost buried. Before ordering, the crew should walk every opening and decide whether it gets a deeper receiver channel, a new PVC surround or extension jambs.",
+        "Exhaust hoods, outdoor outlets, the gas or electric meter and spigots each need a mounting block thick enough to reach the new face. Each block is flashed at its top edge so rain sheds over it."
+      ]
+    },
+    {
+      "heading": "Drainage, movement and code",
+      "paragraphs": [
+        "Rain that slips past a panel still needs a way down. A taped, shingle-lapped wrap under the foam and backers with built-in drainage grooves carry that water to the starter strip. The panels also grow and shrink like any vinyl, so they hang on loose nails with end gaps.",
+        "Woburn has been on the stretch energy code since 2012; ask the building inspector whether the permit for a re-side carries any energy requirement. The [insulated siding service page](/services/insulated-siding) explains the standard, and the [Woburn page](/massachusetts/woburn) has the heating breakdown."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We heat with electric baseboard in Woburn. Is foam-backed siding worth it?",
+      "a": "It can help, since every unit of heat lost through the studs is billed at electric rates. Pair it with air sealing and cavity insulation for a result you can feel."
+    },
+    {
+      "q": "Will the deeper siding make our windows look sunken?",
+      "a": "Only if the trim is ignored. Built-up surrounds or deeper channels bring each opening forward so the window still reads as framed from the street."
+    },
+    {
+      "q": "Does foam-backed vinyl dent less than regular panels?",
+      "a": "Yes. The backer fills the hollow behind the panel face, so balls, ladders and hail leave fewer marks, and long runs look straighter."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040, B25034); Mass. DOER stretch code list; ASTM D7793",
+  "derived": {"30": "1950s 19% + 1960s 11%"}
+}

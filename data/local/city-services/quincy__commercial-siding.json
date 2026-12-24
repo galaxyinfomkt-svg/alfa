@@ -1,0 +1,50 @@
+{
+  "meta": "Commercial and multi-family siding in Quincy, MA: condo boards, staging on dense lots, permits under 780 CMR and residents who stay home during the work.",
+  "answer": "Quincy has 19,464 homes in buildings with five or more units and another 5,050 in three- and four-unit buildings, so a large share of siding work here is on apartment and condominium buildings rather than single houses. Those jobs run under a building permit per 780 CMR, often with a condo board or property manager approving each step, and planning starts with access, parking and the residents who remain at home.",
+  "sections": [
+    {
+      "heading": "Who signs off on the exterior",
+      "paragraphs": [
+        "In most Quincy condominiums the siding is a common element, so the decision belongs to the association, not to the owner of a single unit. The board usually needs a vote, a budget and a scope written clearly enough that every owner understands what is being replaced and when.",
+        "A single point of contact on each side keeps questions from scattering: the board or manager speaks for the owners, and the contractor names one person for the job. Notices to residents should go out before each phase, with dates for any work near windows or balconies."
+      ]
+    },
+    {
+      "heading": "Lifts, staging and the parking lot",
+      "paragraphs": [
+        "Taller walls mean lifts or pipe staging, and both take space that dense Quincy lots rarely have to spare. Parking spaces may need to be closed in rotation, and work along a sidewalk can require a city permit to occupy it. Debris chutes or covered containers keep old siding off cars and landscaping.",
+        "A staging plan drawn on a site sketch, showing where equipment sits for each wall and which spaces close on which days, saves arguments later and lets residents plan around it."
+      ]
+    },
+    {
+      "heading": "Code questions that come with larger buildings",
+      "paragraphs": [
+        "Larger residential buildings can raise questions about exterior wall fire performance and the building's construction type. Fiber cement is non-combustible, which settles some of those questions; commercial-grade vinyl and other claddings may be limited on certain walls. The building official, and on bigger projects a design professional, decides what the wall must meet.",
+        "Older buildings can also hold lead paint on trim and asbestos in old shingles. EPA RRP lead-safe practices apply to pre-1978 rental housing, and asbestos-cement siding comes off under MassDEP 310 CMR 7.15."
+      ]
+    },
+    {
+      "heading": "Balconies, entries and the order of the walls",
+      "paragraphs": [
+        "Balcony ledgers and door thresholds are where water most often gets into a multi-family wall. Each ledger is flashed over the top and each sliding door gets a pan flashing before siding closes around it. Main entries stay open throughout, so the walls with doors are often scheduled when the weather is most settled.",
+        "A completed example is shown in our [commercial building re-clad project](/projects/commercial-siding-windows-massachusetts). The [commercial siding service page](/services/commercial-siding) explains how proposals are built, and the [Quincy page](/massachusetts/quincy) has the city's housing breakdown."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Quincy condo board wants three bids. How do we compare them?",
+      "a": "Send every bidder the same scope: material and thickness, flashing at windows, balconies and doors, staging method, debris handling and permit responsibility. Bids built on the same list can be compared line by line."
+    },
+    {
+      "q": "Do residents need to clear their balconies?",
+      "a": "Yes, for the days the crew works on that wall. Furniture, plants and grills are moved inside or to a spot the board designates, and the notice should give dates."
+    },
+    {
+      "q": "Is fiber cement required on a five-story building?",
+      "a": "Not automatically. It depends on the construction type and what the code allows for that wall. The building official or the project's design professional makes that call before materials are chosen."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); 780 CMR 10th ed.; EPA RRP; MassDEP 310 CMR 7.15",
+  "derived": {}
+}

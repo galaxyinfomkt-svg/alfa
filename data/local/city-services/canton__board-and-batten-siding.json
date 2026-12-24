@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten in Canton, MA: vertical accents on homes built since the 1990s, blocking over modern sheathing and flashing where it meets lap siding.",
+  "answer": "More than a third of Canton's homes were built in the 1990s, 2000s or 2010s, and those are the houses most often asking for vertical board and batten on a gable, garage or addition. On that modern framing, the job hinges on two things: something solid to nail the vertical boards into, and a clean flashed break wherever the vertical section meets horizontal lap.",
+  "sections": [
+    {
+      "heading": "Modern sheathing needs a nailing grid",
+      "paragraphs": [
+        "Houses from recent decades are usually sheathed in OSB or thin plywood over studs. Vertical boards have to be fastened across the studs, not along them, so without help many nails would land only in sheathing. Horizontal blocking installed between studs, or furring strips run across the wall over the housewrap, gives each board and batten a solid line to fasten into.",
+        "Furring has a second benefit: it creates a shallow gap behind the cladding so water that gets past a seam can run down and out. Leave the bottom of that gap open with an insect screen."
+      ]
+    },
+    {
+      "heading": "The horizontal break between two cladding styles",
+      "paragraphs": [
+        "A common Canton remodel keeps lap siding on the main body and adds vertical boards on the gable ends or over a garage. The line where they meet is the weak point. Vertical seams send water straight down, so a Z-shaped flashing or drip cap should sit under the bottom of every vertical section and lap over the top course of the siding below.",
+        "The same logic applies above windows and doors. A head flashing that tucks under the wrap and kicks out over the trim keeps water from running down the vertical joint into the opening."
+      ]
+    },
+    {
+      "heading": "Spacing the battens",
+      "paragraphs": [
+        "Batten spacing sets the look. Narrow spacing reads as a cottage or barn; wide spacing reads clean and contemporary. Lay the wall out so battens land symmetrically on each side of windows and finish at the corners with similar spaces, rather than ending in a narrow strip at one edge.",
+        "Fiber cement panels with fiber cement battens, LP SmartSide engineered wood and vinyl all come in vertical profiles. Each has its own nailing schedule and gap rules, so follow the instructions for the product you choose."
+      ]
+    },
+    {
+      "heading": "Seeing it on a finished house",
+      "paragraphs": [
+        "Our [board and batten new construction project](/projects/board-batten-siding-new-construction-ma) shows vertical siding on a full new build. The [board and batten service page](/services/board-and-batten-siding) explains materials and profiles, and the [Canton town page](/massachusetts/canton) gives the age breakdown of local housing. If you would rather keep the gable in lap, compare [engineered wood in Canton](/massachusetts/canton/engineered-wood-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We want vertical siding on the gable of our 2000s Colonial in Canton. Does the rest of the house need to change?",
+      "a": "No. Many owners keep the lap siding below and add vertical boards on the gables only. The key is a properly flashed break at the line where the two styles meet."
+    },
+    {
+      "q": "Can board and batten go over our existing OSB sheathing?",
+      "a": "Over the sheathing and a weather barrier, yes, but the vertical boards need blocking or horizontal furring to fasten into. OSB alone does not hold nails well enough for that orientation."
+    },
+    {
+      "q": "Does board and batten suit a garage or barn-style addition?",
+      "a": "It is a natural fit. On a detached garage or barn, the same blocking and flashing rules apply, and the batten spacing can echo the main house trim."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); manufacturer installation instructions",
+  "derived": {"37": "1990s 13% + 2000s 13% + 2010s 11%"}
+}

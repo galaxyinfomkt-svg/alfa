@@ -1,0 +1,50 @@
+{
+  "meta": "Commercial siding in Watertown, MA: 5,147 homes in large multi-unit buildings, mixed-use blocks, permits, occupied-building logistics.",
+  "answer": "Roughly 30% of Watertown's housing, 5,147 homes, sits in apartment and condominium buildings with five units or more, and the old Arsenal land now holds offices, shops and new residences too. Recladding that kind of property is a sequencing exercise: residents stay home, storefronts stay open, and the wall is opened in pieces small enough to close the same week.",
+  "sections": [
+    {
+      "heading": "Sequencing a big wall with people behind it",
+      "paragraphs": [
+        "No occupied building should have every side torn open together. Crews work one façade, or one bay of a long façade, from old cladding off to new trim on, and the next area waits until that one is sealed. Residents get a calendar showing when their windows face active work and when a balcony is off limits.",
+        "Where shops occupy the ground floor, a covered walkway or debris netting under the staging lets customers come and go, and the dumpster sits where it blocks neither deliveries nor a hydrant.",
+        "Old cladding on a large building tends to hide decades of patching: odd sheathing where windows were moved, dead vent holes and soft framing below leaky slider doors. A proposal that carries a per-sheet figure for sheathing replacement keeps those discoveries from being renegotiated wall by wall."
+      ]
+    },
+    {
+      "heading": "What the building department looks at",
+      "paragraphs": [
+        "Work on larger residential and commercial buildings runs under 780 CMR. Watertown opted into the state's strictest municipal energy code in July 2023, which can reach renovations that change the wall assembly, so it pays to ask early whether added exterior insulation is expected. Plan reviewers usually want the cladding, the water-resistive barrier and any foam listed on the application, and they may inspect the barrier before a face is covered.",
+        "Fiber cement certified to ASTM C1186 does not burn, which is why designers lean on it where units sit close together or separation distances are tight. Heavy-gauge vinyl still appears on smaller walk-ups where the code permits it."
+      ]
+    },
+    {
+      "heading": "Lead and asbestos in older apartment houses",
+      "paragraphs": [
+        "With 78% of local housing built before 1980, most older apartment buildings have pre-1978 paint somewhere on the trim. The EPA lead rule then calls for sheeting on the ground, wet or contained removal and a cleaned site at day's end; ask to see the firm's certification. Mid-century asbestos-cement shingles are handled under MassDEP 310 CMR 7.15, with notice and removal finished before carpenters begin."
+      ]
+    },
+    {
+      "heading": "Lifts, wind and tight sites",
+      "paragraphs": [
+        "Taller buildings need mast climbers, lifts or tube scaffold, all arranged so exits and fire lanes stay open. Dense lots leave almost no laydown room, so material is delivered in batches matched to the wall in progress. Watertown's code design wind speed is 119 mph, and upper stories follow the cladding maker's fastening table for that exposure, often with closer spacing near corners and eaves.",
+        "One comparable job is this [re-clad of a commercial building with new windows](/projects/commercial-siding-windows-massachusetts). Our [commercial siding page](/services/commercial-siding) lays out scope, and local housing counts are on the [Watertown page](/massachusetts/watertown)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do residents of a Watertown condo building need to move out while it is reclad?",
+      "a": "Normally not. They lose use of a balcony or need to keep certain windows shut while their section is active, and the calendar given at the start should tell them exactly when."
+    },
+    {
+      "q": "Fiber cement or vinyl for a mid-rise Watertown building?",
+      "a": "Fiber cement in most cases, since it is non-combustible and keeps paint for a long time. Heavier vinyl can fit a small walk-up where code allows and budget is tight."
+    },
+    {
+      "q": "Who arranges the permit and inspections?",
+      "a": "The contractor normally files the application and books inspections, listing materials, barrier and building details the town asks for. Owners or managers sign where the town requires."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25034); 780 CMR; Mass. DOER; ASTM C1186; 310 CMR 7.15",
+  "derived": {"30": "5147 / 17206"}
+}

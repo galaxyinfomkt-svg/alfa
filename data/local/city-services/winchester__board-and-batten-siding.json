@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Winchester, MA: vertical cladding on additions, garages and gables, nailing support, flashing and the 2025 code.",
+  "answer": "Only 14% of Winchester's homes were built in 1990 or later, and none in the census count date from the 2020s, so new board and batten here rarely covers a whole house. It shows up on rear additions, garages and studios behind prewar homes, where it has to sit well beside clapboard or shingles and be framed for vertical fastening from the start.",
+  "sections": [
+    {
+      "heading": "Vertical siding next to a Colonial Revival body",
+      "paragraphs": [
+        "A board and batten addition can read as a deliberate barn-like wing beside a Colonial Revival or Craftsman house. The key is to keep it subordinate: a narrower batten spacing, a color drawn from the main house trim, and a clean trim board where the new wing meets the old wall. Wide battens in a bold color on a small addition fight with the original lap siding.",
+        "Where vertical siding replaces shingles only in a gable, the change should begin at a natural line, such as the frieze or a belt course, never midway up a wall."
+      ]
+    },
+    {
+      "heading": "Framing for a vertical board",
+      "paragraphs": [
+        "Lap siding is nailed into studs. Vertical panels and battens cross the studs, so they need horizontal members to catch the nails. On an addition being framed new, blocking can be built in at set heights between the studs. On an existing wall, horizontal furring strips over the wrap do the same job and also create a vented gap behind the boards.",
+        "Each furring strip should be checked for level and straightness, since a wavy strip shows as a wavy batten."
+      ]
+    },
+    {
+      "heading": "Breaks, heads and the bottom edge",
+      "paragraphs": [
+        "Water runs down every seam of a vertical wall. At window heads, at each change of material and above any horizontal trim, a Z-flashing or drip cap sends it out. At the base, the boards stop above grade with an insect screen across the bottom of any vented gap. Winchester's 40 psf ground snow load means drifts against a garage wall can last for weeks, so that bottom clearance matters."
+      ]
+    },
+    {
+      "heading": "Additions under the newer energy code",
+      "paragraphs": [
+        "Winchester moved up to the state's strictest municipal opt-in energy code in July 2025, after being a stretch code town since 2011. An addition that adds conditioned space is held to the town's energy code, which can affect wall thickness, continuous insulation and how deep the window openings end up. Confirm the requirements with the building department before the cladding is chosen, since a thicker wall changes trim and batten details.",
+        "A finished example is Alfa's [new-construction board and batten project](/projects/board-batten-siding-new-construction-ma). The [board and batten service page](/services/board-and-batten-siding) covers profiles, and the [Winchester page](/massachusetts/winchester) has the town's code and housing data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will a board and batten addition look out of place on our Winchester Colonial?",
+      "a": "Not if it is scaled and colored to the main house. Narrow batten spacing, matching trim widths and a clear joint at the connection keep it looking intentional."
+    },
+    {
+      "q": "Can vertical siding go on a detached garage without furring?",
+      "a": "Only if the product allows fastening into the sheathing at its required spacing. Otherwise horizontal furring or blocking is needed, and the estimate should say which."
+    },
+    {
+      "q": "Does the energy code affect siding on our new Winchester addition?",
+      "a": "It can, because the wall assembly behind the siding must meet the code. If rigid insulation is added outside the sheathing, the batten, trim and window details all get deeper."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); Mass. DOER code adoption list; 780 CMR 10th ed.",
+  "derived": {"14": "1990s 6 + 2000s 4 + 2010s 4 + 2020s 0"}
+}

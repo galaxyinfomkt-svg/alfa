@@ -1,0 +1,50 @@
+{
+  "meta": "HardiePlank fiber cement in Braintree, MA: a 122 mph design wind and the nailing it calls for, long ranch walls, and Federal and Greek Revival trim.",
+  "answer": "The state building code gives Braintree a design wind speed of 122 mph and a ground snow load of 35 psf, and both feed into how HardiePlank is fastened and where it stops. James Hardie publishes nail type, spacing and blind or face nailing by wind exposure, so a Braintree estimate should name the fastening pattern, not just the board.",
+  "sections": [
+    {
+      "heading": "A 122 mph design wind and the nail schedule",
+      "paragraphs": [
+        "Lap fiber cement is usually blind nailed near the top edge, where the next course hides the nail. At higher wind speeds or exposures, the James Hardie tables may call for closer spacing, a heavier nail or face nailing through both courses. The house's position matters too: an open hilltop or a wall facing toward the coast, about 5 miles off, takes more wind than one sheltered by neighbors and trees.",
+        "Nails go into studs or into sheathing the instructions accept, driven flush, never countersunk. A pneumatic nailer set too hard cracks the board around the head, and that crack is where water starts."
+      ]
+    },
+    {
+      "heading": "Long ranch walls in fiber cement",
+      "paragraphs": [
+        "Braintree's postwar houses include many ranches with long, low walls. HardiePlank comes in 12-foot lengths, so a ranch wall has several butt joints in every course. Those joints are staggered from course to course and each gets a flashing piece behind it. Laid out carelessly, the joints form a visible staircase across the wall.",
+        "The snow figure matters at the bottom. Plowed and shoveled snow sits against ranch foundations, so the first plank stays above grade, paths and any roof below by the clearances in the installation guide. On many lots that means adjusting a planting bed or adding a trim board at the base."
+      ]
+    },
+    {
+      "heading": "Federal and Greek Revival houses near the center",
+      "paragraphs": [
+        "MACRIS lists 47 Federal and 42 Greek Revival buildings in Braintree. Federal houses usually have narrow, flat clapboard and slim trim; Greek Revival houses pair clapboard with wide corner boards and a deep frieze. A smooth plank at a reduced exposure, with fiber cement trim rebuilt at the original widths, keeps either style intact.",
+        "If the house sits inside the Braintree Town Center Historic District, ask the town about review before choosing the material."
+      ]
+    },
+    {
+      "heading": "Cutting and cleanup on a suburban lot",
+      "paragraphs": [
+        "Cutting fiber cement makes silica dust. Shears and score-and-snap tools handle straight cuts quietly; saws should carry a dust shroud and vacuum. Set the cutting area away from open windows, gardens and the neighbor's driveway, and sweep or vacuum it daily instead of hosing it into the lawn.",
+        "Our [HardiePlank service page](/services/hardie-plank-siding) covers the board, which meets ASTM C1186. Wind, snow and housing data for the town are on the [Braintree page](/massachusetts/braintree), and the free written estimate itemizes fasteners, flashing and trim."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Braintree's wind rating change how Hardie siding is nailed?",
+      "a": "It can. The manufacturer's tables list fastener type and spacing by design wind speed and exposure, and an exposed wall may need closer nailing or face nailing. Ask which table and pattern the quote is based on."
+    },
+    {
+      "q": "Can HardiePlank go on a Braintree Cape with low eaves?",
+      "a": "Yes. Low eaves leave little room above the windows, so the layout is planned so a full plank, not a sliver, sits under the soffit. Clearances at any porch roof are checked at the same time."
+    },
+    {
+      "q": "How do we keep fiber cement dust out of the house?",
+      "a": "Keep windows near the cutting area closed on cutting days and ask for dust-collecting tools. Most cuts can be made with shears, which produce chips instead of fine dust."
+    }
+  ],
+  "sources": "780 CMR 10th ed. Table 301.2(2); MACRIS via MassGIS; ASTM C1186",
+  "derived": {}
+}

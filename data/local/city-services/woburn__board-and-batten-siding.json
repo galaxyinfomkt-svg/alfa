@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Woburn, MA: vertical accents on houses and townhouses built since 1980, blocking behind the panels and flashing at each break.",
+  "answer": "About 38% of Woburn homes were built in 1980 or later, and the city also counts 1,552 single-family attached homes such as townhouses. On those newer houses board and batten usually appears as an accent on gables, bump-outs and entry bays, and every one of those spots needs nailing support and a flashing break that lap siding never asks for.",
+  "sections": [
+    {
+      "heading": "Accent walls on newer Woburn houses",
+      "paragraphs": [
+        "A colonial from the 1980s or a townhouse row from the 2000s often gets a refresh by switching the gables or a front projection to vertical panels while the main walls stay in lap siding. The contrast reads well from the street, but it creates a horizontal seam at every place where the two meet, and that seam is where water gets in if it is detailed poorly.",
+        "The usual answer is a Z-flashing at the transition, tucked under the house wrap above and lapped over the lap siding below, with a small gap so the panel ends can drain and dry."
+      ]
+    },
+    {
+      "heading": "Something to nail into",
+      "paragraphs": [
+        "Vertical boards and battens run across the studs rather than along them, so they need horizontal support. On a wall with plywood or OSB sheathing, some products allow nailing into the sheathing at set spacing; others call for horizontal furring strips or blocking between the studs at fixed heights. Check which applies to the panel being quoted.",
+        "Furring strips have a second benefit: they hold the panel off the wrap and leave a gap where water that gets behind the battens can drain to the bottom and out through an insect screen."
+      ]
+    },
+    {
+      "heading": "Shared walls and townhouse rows",
+      "paragraphs": [
+        "In an attached row, each unit's gable often meets the next one at a party wall or a trim board. If the association changes the look of one unit, the battens should line up with the neighbor's and the color has to be agreed by everyone. Fire separation details at those party walls follow the building code, so ask the contractor how the cladding stops and starts there.",
+        "Snow is the other factor: at 50 psf of ground snow, drifts pile against the low end of a gable bump-out, and the bottom of the vertical panels needs clearance above the roof and a kick-out at the eave."
+      ]
+    },
+    {
+      "heading": "Material and reference",
+      "paragraphs": [
+        "Fiber cement panels with matching battens, LP SmartSide and vinyl vertical panels are the common choices. Alfa's [new-construction board and batten project](/projects/board-batten-siding-new-construction-ma) shows a finished wall. The [board and batten service page](/services/board-and-batten-siding) explains spacing options, and the [Woburn page](/massachusetts/woburn) gives the housing figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we add board and batten only to the gables of our 1990s Woburn colonial?",
+      "a": "Yes, gables are a natural place for it. The transition between vertical and horizontal siding needs flashing and a drainage gap so the joint does not trap water."
+    },
+    {
+      "q": "Does vertical siding need furring on a newer house?",
+      "a": "It depends on the panel. Some can be nailed to the sheathing at close spacing; others require horizontal strips. The manufacturer's instructions decide, and the estimate should say which method is used."
+    },
+    {
+      "q": "Our townhouse association wants board and batten. Who decides the layout?",
+      "a": "Usually the association sets color and batten spacing for every unit, and the contractor lays it out to match across the party walls. Get that decision in writing before ordering."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024); 780 CMR 10th ed.; manufacturer installation instructions",
+  "derived": {"38": "1980s 14 + 1990s 10 + 2000s 5 + 2010s 6 + 2020s 3"}
+}

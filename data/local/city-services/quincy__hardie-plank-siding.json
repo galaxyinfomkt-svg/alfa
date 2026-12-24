@@ -1,0 +1,50 @@
+{
+  "meta": "HardiePlank fiber cement in Quincy, MA: cutting dust on close lots, snow at the bottom course and planks sized for Four-squares and Colonial Revival homes.",
+  "answer": "Fiber cement is a heavy, cement-based board that gives off fine silica dust when it is cut, and most Quincy houses stand close to their neighbors: only 15,717 homes in the city are detached single-family houses. A HardiePlank job here is planned around where the cutting happens, how the boards are carried and how the bottom course stays clear of winter snow.",
+  "sections": [
+    {
+      "heading": "Cutting fiber cement when the neighbor's window is close",
+      "paragraphs": [
+        "Dry-cutting fiber cement releases respirable crystalline silica. The usual controls are a saw fitted with a dust shroud and vacuum, shears or a score-and-snap knife for straight cuts, and a cutting station placed downwind of open windows and parked cars. On a two-family street with narrow driveways, where that station goes matters as much as the blade.",
+        "Quincy counts 5,170 homes in two-unit buildings and 2,415 attached single-family homes, so many jobs share a fence, a side path or a parking strip with someone else. Ask where cutting will take place, how the dust is captured and how the work area is cleaned at the end of each day."
+      ]
+    },
+    {
+      "heading": "Snow, grade and the first plank",
+      "paragraphs": [
+        "The state building code assigns Quincy a ground snow load of 40 psf. In practice, shovels and plows stack snow against foundations and porch steps for weeks, and fiber cement that sits in wet snow or soil draws water into its cut edges. James Hardie's instructions keep the siding a set distance above finished grade and above roofs, decks and walkways; the exact clearances are printed in the installation guide.",
+        "On older Quincy lots the grade has often crept up with new topsoil or pavement. The fix may be lowering a planting bed or cutting back a walk; on other houses it is a trim board or metal flashing at the base so the first plank starts high enough."
+      ]
+    },
+    {
+      "heading": "Planks that suit a Four-square or a Colonial Revival",
+      "paragraphs": [
+        "MACRIS records 501 Colonial Revival buildings in Quincy and 79 Four-squares, both styles first clad in lapped boards with plain, square trim. A smooth or lightly textured plank set at an exposure close to the original reads correctly on these houses, while a deep woodgrain at a wide reveal can look heavier than the street around it.",
+        "Corner boards, window casings and the frieze under the eaves can be rebuilt in fiber cement trim at their original widths. Every butt joint between planks gets a flashing piece behind it instead of a bead of caulk."
+      ]
+    },
+    {
+      "heading": "A heavy board on an old frame",
+      "paragraphs": [
+        "A fiber cement plank weighs much more than vinyl, and on a house built before 1940 the old board sheathing may not hold a nail the way plywood does. Studs are located and marked before the first course, and the nailing follows the manufacturer's schedule for the wall it is going on. Walls that lean or bow are shimmed or furred so the courses run straight; fiber cement does not bend to hide an uneven frame.",
+        "The board itself meets ASTM C1186; more on the product is on our [HardiePlank service page](/services/hardie-plank-siding). Housing and climate figures for the city are on the [Quincy page](/massachusetts/quincy), and the free written estimate lists trim, flashing and dust control as separate lines."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will the fiber cement cutting bother our Quincy neighbors?",
+      "a": "It should not if dust is controlled. Shears, a vacuum-equipped saw and a cutting spot away from open windows keep most of it out of the air."
+    },
+    {
+      "q": "Can HardiePlank go on just the front of our two-family?",
+      "a": "It can, though the line where it meets the old siding needs trim and flashing, and the two materials will age differently. Some owners start with the most exposed face and plan the other walls for a later season."
+    },
+    {
+      "q": "How wide should the trim be on a Quincy Four-square?",
+      "a": "Wide enough that the planks die into it cleanly and the original proportions survive. Measure the existing corner boards and casings before tear-off and rebuild them at the same size in fiber cement trim."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); 780 CMR 10th ed.; MACRIS via MassGIS; ASTM C1186",
+  "derived": {}
+}

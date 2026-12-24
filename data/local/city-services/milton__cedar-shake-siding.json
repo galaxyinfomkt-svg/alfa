@@ -1,0 +1,47 @@
+{
+  "meta": "Cedar shake siding in Milton, MA: shingled Craftsman walls, woven corners, a drying gap for 51 inches of rain and stain timed to the weather.",
+  "answer": "Milton's inventory records 306 Craftsman houses, and full re-sides in cedar shingle are common on the town's older homes. With about 51 inches of precipitation a year, a new cedar wall here holds up when it sits on a drainage gap and gets its stain in weather warm and dry enough for the finish to soak in.",
+  "sections": [
+    {
+      "heading": "Woven corners or corner boards",
+      "paragraphs": [
+        "Many shingled houses of the early 1900s have woven corners: each course alternates which wall's shingle runs past the other, so the corner reads as continuous cedar with no trim. It takes more time, because every shingle at the corner is trimmed and fitted, but on a Craftsman or Shingle-influenced house it is often the original detail. Corner boards are quicker and shed water well, and they are the norm on houses that had them from the start.",
+        "Look at the corners before the old shingles come off. Copying what is there keeps the house consistent, and a woven corner needs a strip of flashing or a folded membrane behind it because there is no trim to cover the joint."
+      ]
+    },
+    {
+      "heading": "Keeping long courses straight",
+      "paragraphs": [
+        "On a large wall, courses drift unless each one is set to a guide. A straight board tacked at the line, or a chalk line snapped course by course, keeps the butts level around the house. Side joints between shingles must be offset from the joints in the course below, and the gaps between shingles left open slightly so the wood can swell when wet without buckling."
+      ]
+    },
+    {
+      "heading": "A gap behind the cedar",
+      "paragraphs": [
+        "Wet cedar dries from both faces. When a shingle sits tight to the wrap, its back stays damp after a storm, and it cups, splits and grows mildew from behind. A drainable mat or thin ventilated strapping over the weather barrier leaves room for water to drain and air to move. Fasten with stainless steel nails or staples, two per shingle, placed high enough to be covered by the next course, so tannins in the wood do not streak around the heads."
+      ]
+    },
+    {
+      "heading": "Staining around Milton's cold spells",
+      "paragraphs": [
+        "The town averages 24 days a year that never rise above freezing, and most stains list a minimum surface temperature on the can. Shingles that go up in late fall may sit unfinished until spring. Factory-primed or pre-stained shingles avoid that wait and coat all faces, including the back. Bleaching oil or a natural weathering approach suits houses where gray cedar is the look. Our [cedar dormer re-side project](/projects/cedar-shake-siding-warren-ri) shows new shingles on a dormer, the [cedar shake service page](/services/cedar-shake-siding) compares shakes and shingles, and the [Milton page](/massachusetts/milton) lists the town's districts and styles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Hand-split shakes or sawn shingles for a Milton Craftsman?",
+      "a": "Most Craftsman houses originally wore sawn shingles with a fairly tight, even line. Hand-split shakes give a rougher, thicker wall that suits rustic outbuildings more than a period house, so check what remains on the original walls."
+    },
+    {
+      "q": "Our shingles are curling on the north side. Why?",
+      "a": "North walls stay damp longest. If the shingles sit directly on the wrap with no drying gap, or were only finished on the face, the backs stay wet and the shingles cup. A rainscreen gap and finish on all faces prevent that on the new wall."
+    },
+    {
+      "q": "Can new stained shingles match the weathered ones on our garage?",
+      "a": "Close enough with a gray-toned stain or a bleaching oil, applied to a sample first. Full matching usually happens over a few seasons as both surfaces weather together."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (styles); NOAA 1991-2020; cedar shingle installation guidance",
+  "derived": {}
+}

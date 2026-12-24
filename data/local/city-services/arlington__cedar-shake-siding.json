@@ -1,0 +1,50 @@
+{
+  "meta": "Cedar shake siding in Arlington, MA: rebuilding fancy-cut Queen Anne gables and Victorian shingle bands under about 48 inches of rain a year.",
+  "answer": "The state inventory records 128 Queen Anne and 98 Victorian Eclectic buildings in Arlington, and those are the houses where cedar shingles were cut into fish-scale, diamond and sawtooth patterns across gables and between floors. Cedar work here is often about rebuilding that pattern exactly while giving the wood a way to dry, since the town gets about 48 inches of precipitation in an average year.",
+  "sections": [
+    {
+      "heading": "Reading the pattern before anything comes down",
+      "paragraphs": [
+        "A Queen Anne gable can carry three or four shingle shapes in horizontal bands, each with its own exposure. Before stripping, photograph every elevation straight on, measure the height of each band and count the courses. Save a few intact shingles of each shape as templates.",
+        "Fancy-cut shingles can be ordered pre-cut in common shapes, but older houses sometimes used a width or curve that no stock product matches. In that case the shapes are cut from plain shingles on site using the saved originals, which takes time and belongs on the estimate as its own line."
+      ]
+    },
+    {
+      "heading": "Why the old gable shingles rotted first",
+      "paragraphs": [
+        "Gable walls sit under the roof edge, where wind-driven rain hits hardest and overhangs on many Victorian houses are shallow. Original shingles were usually nailed tight to board sheathing with no gap behind them, so water that got past the face stayed against the back of the wood.",
+        "Rebuilding the gable over housewrap and a drainage mat or thin battens lets the back of each shingle dry between storms. Each shingle gets two stainless steel nails set above the line of the next course, and a small gap between neighbors leaves room for the wood to swell when it is wet."
+      ]
+    },
+    {
+      "heading": "Trim, belt courses and the joint between materials",
+      "paragraphs": [
+        "Many Arlington Victorians switch from clapboard on the first floor to shingles above, with a belt course or flared skirt marking the change. That transition is a water trap: the clapboard below needs a drip cap and flashing tucked behind the shingle layer, so water running down the shingles is thrown clear rather than into the top of the clapboard.",
+        "Where a gable meets the roof, keep the bottom shingles clear of the roof surface and flash the joint with step or kick-out flashing. Shingles resting on shingles stay wet."
+      ]
+    },
+    {
+      "heading": "Finish: paint, stain or bare",
+      "paragraphs": [
+        "Patterned shingles on Victorian houses were usually painted, often in two or three colors to pick out each band. Priming all faces and edges before installation, including the back, slows cupping and helps paint last. A house in one of Arlington's local districts should check with the commission before changing the color scheme or letting the wood weather bare.",
+        "For district and housing figures, see the [Arlington page](/massachusetts/arlington). The [cedar shake service page](/services/cedar-shake-siding) compares hand-split shakes with sawn shingles and explains fastening and finishes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can only the fish-scale gable on our Arlington Queen Anne be replaced?",
+      "a": "Yes. A gable can be stripped and rebuilt on its own as long as the joint with the wall below is flashed properly. New wood will look different from the old until both are painted."
+    },
+    {
+      "q": "Are pre-cut fancy shingles the same as the hand-cut originals?",
+      "a": "Stock shapes are close for common patterns. If your house uses an unusual width or curve, cutting to the original templates is the way to match it."
+    },
+    {
+      "q": "Should we stain our new shingles or paint them?",
+      "a": "On a patterned Victorian gable, paint usually suits the house and highlights the shapes. Natural or stained cedar fits a plainer shingle wall better. Either way, back-priming before installation helps the finish last."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; Cedar Shake and Shingle Bureau guidance",
+  "derived": {}
+}

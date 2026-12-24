@@ -1,0 +1,50 @@
+{
+  "meta": "Board and batten siding in Arlington, MA: vertical panels on gables, dormers, rear additions and garages of a town built mostly before 1980.",
+  "answer": "Only about 14% of Arlington's homes were built in 1980 or later, so board and batten here rarely covers a whole house. It shows up on a new rear addition, a raised dormer, a garage or a gable end of an older home, which puts the hard part where the vertical boards meet the existing lap siding and the old framing behind it.",
+  "sections": [
+    {
+      "heading": "Vertical siding as an accent on an older house",
+      "paragraphs": [
+        "Used on one part of a house, board and batten looks right when it marks a real change in the building: the gable above the second floor, a dormer face or an addition that steps back from the main wall. Running it partway across a flat wall with no break tends to look like a patch.",
+        "Keep the batten spacing related to something on the house, such as the window widths or the centerline of a gable, so the vertical lines land symmetrically. Measure first and choose a spacing that ends with a full board at both edges."
+      ]
+    },
+    {
+      "heading": "The joint where vertical meets horizontal",
+      "paragraphs": [
+        "The line where a board-and-batten gable sits on top of a lap-sided wall is where water goes looking for a way in. Water runs down the vertical seams faster than it does on lapped boards, and at the bottom it reaches the top edge of the clapboard. A Z-flashing tucked under the housewrap above and lapped over the clapboard below sends that water outside.",
+        "A small trim board or drip cap over that flashing hides the metal and gives the change in material a clean line. Skip it, and the top courses of the old siding stay wet every time it rains."
+      ]
+    },
+    {
+      "heading": "Nailing into an old frame",
+      "paragraphs": [
+        "Vertical panels need solid backing for nails at intervals along their height, and the studs in an old wall run the wrong way to provide it. On houses with thick board sheathing, some manufacturers allow fastening into the sheathing; on thinner or patched sheathing, horizontal furring strips screwed to the studs give every row of nails something to bite.",
+        "Furring also creates a drainage gap behind the panels and lets the installer correct an uneven wall. Remember that it adds depth, so window and door trim on that section needs extension jambs or thicker casings."
+      ]
+    },
+    {
+      "heading": "Matching material to the rest of the house",
+      "paragraphs": [
+        "Fiber cement panels with matching battens pair well with fiber cement lap below; LP engineered wood is lighter and easier to handle on a dormer face; vinyl board and batten fits a house already sided in vinyl. Whichever is used, the paint or factory color should be chosen with the existing siding next to it.",
+        "For a whole-house example, see our [board and batten new construction project](/projects/board-batten-siding-new-construction-ma). The [Arlington page](/massachusetts/arlington) covers local housing and districts, and the [board and batten service page](/services/board-and-batten-siding) explains blocking and flashing details."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will board and batten on our addition look out of place next to the old clapboard?",
+      "a": "Not if it marks a clear change, such as a step back in the wall or a separate roof line, and shares trim width and color with the main house."
+    },
+    {
+      "q": "Do we need furring strips behind vertical siding on an old Arlington house?",
+      "a": "Often, yes. Old studs run vertically, so horizontal strips give the panels solid nailing and open a drainage gap behind them."
+    },
+    {
+      "q": "Is vertical siding allowed in Arlington's local historic districts?",
+      "a": "That decision belongs to the district commission. On a historic front wall it is unlikely; on a rear addition it may be considered. Ask before ordering."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); manufacturer installation instructions",
+  "derived": {"14": "1980s 4 + 1990s 2 + 2000s 3 + 2010s 4 + 2020s 1 (percent)"}
+}

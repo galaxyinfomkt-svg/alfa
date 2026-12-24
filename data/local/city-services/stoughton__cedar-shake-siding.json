@@ -1,0 +1,49 @@
+{
+  "meta": "Cedar shake siding in Stoughton, MA: 51 inches of yearly rain, 18th-century houses, drying gaps, stainless nails and finish choices.",
+  "answer": "Stoughton gets about 51 inches of rain and melted snow a year, and the state inventory lists 18 buildings dated before 1800, the oldest from 1732. Cedar handles that wet climate well only when each course can dry from behind, and on the town's oldest houses the shingle pattern often has to follow what is already there.",
+  "sections": [
+    {
+      "heading": "Why cedar needs air behind it",
+      "paragraphs": [
+        "Wood absorbs water through its face during a storm and gives it back as it dries. Shingles nailed tight against sheathing can only dry outward, so the back stays damp, cups and splits. A drainable housewrap or a thin mesh mat between the barrier and the shingles creates a path for water to drain and air to move.",
+        "On a Stoughton wall facing north or shaded by trees, that drying gap is the difference between shingles that stay flat for decades and ones that curl within a few seasons."
+      ]
+    },
+    {
+      "heading": "Fasteners and the black streak problem",
+      "paragraphs": [
+        "Cedar contains natural extractives that react with plain steel and leave dark streaks running down from each nail. Stainless steel fasteners avoid that and resist corrosion over the life of the wall. Two nails per shingle, placed above the next course's line so they stay hidden, is standard practice. Shingles also need a small gap between them so they can swell when wet without buckling."
+      ]
+    },
+    {
+      "heading": "Matching shingles on Federal and Colonial houses",
+      "paragraphs": [
+        "Federal style tops the MACRIS list for Stoughton with 14 entries, followed by Colonial with 12 and Greek Revival with 10. Many of these older houses carry clapboard on the front and shingles on the sides or rear ells. Replacing only one elevation means matching exposure, thickness and grain so the new section does not stand out.",
+        "Before 1978, paint and stain often contained lead, so prep on these houses follows EPA lead-safe work practices: containment on the ground and careful cleanup."
+      ]
+    },
+    {
+      "heading": "Stain, oil or let it weather",
+      "paragraphs": [
+        "Unfinished Western Red Cedar fades to silver gray, unevenly at first, faster on the sunny side. A semi-transparent stain keeps the color more uniform and slows weathering; solid stain hides grain but needs periodic renewal. Back-priming or dip-staining each shingle before installation adds protection to the face that sits against the wall.",
+        "For product details see the [cedar shake siding service page](/services/cedar-shake-siding). Local figures on housing age and climate are on the [Stoughton page](/massachusetts/stoughton). A related job with matched shingles is the [cedar shake porch addition in Webster](/projects/cedar-shake-siding-porch-addition-webster-ma)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we put cedar shingles on just the back of our Stoughton house?",
+      "a": "Yes. Many older houses mix clapboard and shingles by elevation. Match the exposure and finish to nearby walls and flash the transition where the two materials meet."
+    },
+    {
+      "q": "How do we stop moss on the shaded side?",
+      "a": "Trim back branches for more sun and air, keep gutters clear and make sure the shingles have a drying gap behind them. A cleaning with a cedar-safe product helps too."
+    },
+    {
+      "q": "Hand-split shakes or sawn shingles for an old Federal house?",
+      "a": "Sawn shingles usually suit Federal and Colonial houses better because they give a tighter, cleaner line. Hand-split shakes look rougher and fit rustic or newer designs."
+    }
+  ],
+  "sources": "NOAA PRISM 1991-2020; MACRIS via MassGIS; EPA RRP; cedar shingle bureau guidance",
+  "derived": {}
+}

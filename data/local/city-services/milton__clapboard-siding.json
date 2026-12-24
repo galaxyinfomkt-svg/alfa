@@ -1,0 +1,47 @@
+{
+  "meta": "Clapboard siding in Milton, MA: narrow and graduated reveals, Georgian trim and houses dated back to 1640, in cedar or smooth fiber cement.",
+  "answer": "Milton's oldest dated building goes back to 1640, and 70 recorded buildings predate 1800, from the period when Georgian houses were finished in narrow, hand-dressed clapboard. Replacing boards on walls like those starts with reading the original exposure, any graduation in the courses and the trim proportions, all before a single new board is ordered.",
+  "sections": [
+    {
+      "heading": "Narrow, graduated and sometimes beaded",
+      "paragraphs": [
+        "Early clapboards were split or sawn from logs and planed by hand, so they were often narrower than modern stock and set at a tighter exposure. Some builders graduated the reveal, keeping it smallest near the sill where splash is worst and widening it toward the eaves. A few boards carry a small bead along the lower edge, a detail that disappears entirely if the replacement is a plain board.",
+        "Measure on several walls and at several heights, and photograph the boards with a tape in frame. Repaired sections from the 1800s or 1900s often have a different exposure than the original and are a poor model."
+      ]
+    },
+    {
+      "heading": "Georgian proportions around the boards",
+      "paragraphs": [
+        "The clapboard is the background; the trim makes the house. Georgian and later Colonial Revival facades rely on a molded cornice, corner boards sized to the wall, a water table at the base and heavy window casings. If the cornice or water table is soft, rebuild it at the original profile before siding. Each board end where it meets trim needs a tight, sealed joint or a small flashing behind it, and the water table gets a drip cap."
+      ]
+    },
+    {
+      "heading": "Cedar, fiber cement or both",
+      "paragraphs": [
+        "Cedar clapboard primed on all faces and fastened with stainless ring-shank nails comes closest to the original, including the option of a narrow or beaded profile. Smooth fiber cement meeting ASTM C1186 holds paint longer and will not rot, though plank widths are fixed and the exposure can only be adjusted within the maker's range. Some owners use cedar on the street facade and fiber cement on the rear walls where weather is harder and visibility lower. Our [Milton HardiePlank page](/massachusetts/milton/hardie-plank-siding) covers the fiber cement side of that choice."
+      ]
+    },
+    {
+      "heading": "Milton Hill, Milton Centre and the Forbes House",
+      "paragraphs": [
+        "The National Register districts in town include Milton Hill and Milton Centre, and the Forbes House Museum, built in 1833 for the merchant Robert Bennet Forbes, preserves that family's history in town. The state inventory shows no local historic district in Milton, but confirm with the town whether any review applies. The [clapboard service page](/services/clapboard-siding) describes profiles, and the [Milton page](/massachusetts/milton) lists the town's districts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our old clapboards get wider toward the top of the wall. Should the new ones copy that?",
+      "a": "On a house where the graduation is original, yes. It is part of how the facade was designed to look, and cedar can be laid out to repeat it course by course."
+    },
+    {
+      "q": "Can sound original clapboards be reused on the front of the house?",
+      "a": "Often. Boards that come off whole can be stripped under lead-safe practices, repaired and reinstalled on the most visible wall, with new boards milled to match filling the less visible sides."
+    },
+    {
+      "q": "Which fiber cement profile comes closest to an old narrow clapboard?",
+      "a": "A smooth plank set at the smallest exposure the maker allows. It will not reproduce a bead or a graduated layout, so on a very early house cedar may be the closer match."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (dates, districts); ASTM C1186; cedar clapboard installation guidance",
+  "derived": {}
+}

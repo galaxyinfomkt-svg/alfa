@@ -1,0 +1,50 @@
+{
+  "meta": "HardiePlank in Arlington, MA: heavy fiber cement on older, out-of-plumb walls, a 119 mph design wind, and silica dust on tight two-family lots.",
+  "answer": "Arlington's building code sets a 119 mph design wind and a 40 psf ground snow load, and 65% of its homes were framed before 1960, often on walls that have drifted out of plumb. HardiePlank here comes down to fastening a heavy, rigid board into old studs that are not where a new house would put them, and keeping its cutting dust off the house next door.",
+  "sections": [
+    {
+      "heading": "A rigid board meets a wall that has moved",
+      "paragraphs": [
+        "Fiber cement does not flex the way vinyl or wood does. Lay a straight plank across a wall that bellies out near the second-floor line and every course will follow the bulge, with a visible shadow where the board bridges a hollow. On a house framed in the 1940s or earlier, it pays to run a long straightedge over each elevation before ordering.",
+        "Low spots can be shimmed or furred out; high spots sometimes need sheathing planed down. A rainscreen of vertical strips, installed to the manufacturer's spacing, both flattens the plane and opens a drainage gap behind the boards."
+      ]
+    },
+    {
+      "heading": "Finding framing in an old Arlington house",
+      "paragraphs": [
+        "Older framing was laid out by eye more than by tape. Studs can wander, and some walls have extra blocking where a window was moved or a porch was enclosed. James Hardie's instructions call for nailing into framing or into sheathing of a specified type and thickness, so the crew has to locate studs on each wall and mark them on the new wrap before hanging the first plank.",
+        "Wind matters here too. A design gust of 119 mph pulls on the top courses of a tall wall and on gable ends, so nail type, length and spacing should follow the instructions for that exposure rather than habit."
+      ]
+    },
+    {
+      "heading": "Silica dust on a shared driveway",
+      "paragraphs": [
+        "Arlington has 4,957 homes in two-unit buildings, and where two households share a lot and a driveway, a cutting station can send dust straight toward someone's windows. Cutting fiber cement with a dry abrasive blade releases crystalline silica. Shears, a dust-collecting saw with a fiber cement blade or a vacuum-shrouded setup keep that down.",
+        "Ask where the cutting station will stand and how it will be cleaned up each day. With cars parked in a shared driveway, that question saves an awkward conversation."
+      ]
+    },
+    {
+      "heading": "Weight on ladders and staging",
+      "paragraphs": [
+        "A long plank of fiber cement is heavy and floppy when carried flat, and it can snap if one end drops. Two people carry each board on edge. On the tall rear walls of many Arlington houses, pump jacks or staging give a steadier platform than ladders and let the crew set boards without forcing them into place.",
+        "For how this material compares with the other options in town, see the [Arlington page](/massachusetts/arlington). The [HardiePlank service page](/services/hardie-plank-siding) explains ASTM C1186, butt-joint flashing and the clearances at roofs and grade."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Arlington walls bow a little. Will HardiePlank make that more obvious?",
+      "a": "It can, because the board is stiff and long. Checking each wall with a straightedge and shimming or furring the low areas before installation keeps the courses straight."
+    },
+    {
+      "q": "Is fiber cement strong enough for a hilltop house that takes the wind?",
+      "a": "Yes, when it is fastened for that exposure. The instructions specify nail type and spacing for higher wind zones, and those rules matter most near corners, gables and the top courses."
+    },
+    {
+      "q": "Our neighbor has asthma. How is cutting dust controlled?",
+      "a": "Ask for shear cutting where possible and a vacuum-equipped saw for the rest, with the cutting station placed away from shared windows and cleaned daily. Dry grinding with an abrasive blade should not be on the plan."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); Census ACS 2020-24 (B25024, B25034); ASTM C1186",
+  "derived": {}
+}

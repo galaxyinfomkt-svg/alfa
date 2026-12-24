@@ -1,0 +1,48 @@
+{
+  "meta": "Commercial siding in Stoneham, MA: apartment and condo buildings with five or more units, phased elevations, lead rules and tenant notice.",
+  "answer": "After detached houses, the largest group of Stoneham homes is in buildings of five or more units, 3,055 of them, and 29% of households rent. Re-cladding those buildings is a sequencing job first, with fiber cement or commercial-grade vinyl chosen for how many owners or tenants will live with it, and under a permit filed per 780 CMR.",
+  "sections": [
+    {
+      "heading": "Planning by face, not by floor",
+      "paragraphs": [
+        "A multi-unit building is re-sided one elevation at a time. Each face is opened, inspected, repaired, wrapped and closed before the next one starts, so no more than one side of the building is exposed to weather at once. That approach also limits how many units are affected on a given day, which matters when residents work from home or have small children.",
+        "Lifts and staging need firm, level ground. On buildings with parking against the walls, cars may need to move for several days per elevation, and that schedule should be posted well in advance."
+      ]
+    },
+    {
+      "heading": "Older rentals and lead-safe work",
+      "paragraphs": [
+        "Seventy percent of Stoneham's housing predates 1980. When a rental building was built before 1978, disturbing painted surfaces brings in the EPA lead renovation rule: tenants get the required pamphlet, work areas are contained and cleanup is verified. Owners should keep records of that process with the project file."
+      ]
+    },
+    {
+      "heading": "Utilities, meters and the facade",
+      "paragraphs": [
+        "Apartment buildings often carry a bank of electric meters, gas meters and service lines on one wall. Siding around them needs mounting blocks and clearances the utilities require, and moving or pulling meters involves Eversource for electric and National Grid for gas. Identify these walls early, since that coordination can set the pace for a whole elevation.",
+        "Exposed corners and upper floors face Stoneham's 119 mph design wind, so fastening schedules follow the manufacturer's high-wind tables there."
+      ]
+    },
+    {
+      "heading": "Material for many residents",
+      "paragraphs": [
+        "Condo associations often choose prefinished fiber cement for a long repaint cycle and a consistent look across units. Commercial-grade vinyl costs less to maintain and suits buildings where painting at height would be difficult. Specify trim, soffit and vent covers once so every building matches. The [commercial siding service page](/services/commercial-siding) explains the approach, the [Stoneham page](/massachusetts/stoneham) has the housing mix, and our [commercial siding project](/projects/commercial-siding-massachusetts) shows a finished building."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long will each side of our Stoneham building be open?",
+      "a": "It depends on the wall size, repairs found and weather. Ask the contractor for a written sequence by elevation and how they protect an open wall overnight or in rain."
+    },
+    {
+      "q": "Who handles meter moves on an apartment building?",
+      "a": "The utility does the work on its equipment, and the owner or contractor schedules it. Eversource handles electric meters and National Grid handles gas service in Stoneham."
+    },
+    {
+      "q": "Should the association choose vinyl or fiber cement?",
+      "a": "Consider repaint cycles, budget and how hard the building is to reach. Fiber cement holds a crisp look and does not burn; commercial vinyl needs no paint. Samples on the actual building help the board decide."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR 10th ed.; EPA RRP rule; MassGIS utility layers",
+  "derived": {"29": "100% - 71% owner-occupied"}
+}

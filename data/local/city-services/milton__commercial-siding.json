@@ -1,0 +1,47 @@
+{
+  "meta": "Commercial siding in Milton, MA: small apartment, mixed-use and Lower Mills buildings where new cladding meets old brick and businesses stay open.",
+  "answer": "Milton is mostly single-family and owner-occupied, with 679 housing units in buildings of five or more, so commercial siding work here usually means small apartment blocks, mixed-use storefronts and buildings near the Dorchester-Milton Lower Mills Industrial District. On those jobs the difficult parts are where new cladding meets older masonry and how a storefront keeps its doors open while its walls are worked on.",
+  "sections": [
+    {
+      "heading": "Where cladding meets brick and stone",
+      "paragraphs": [
+        "Buildings near the old mill district can combine brick or stone lower floors with framed and sided upper floors, or a masonry building beside a sided addition. Each meeting line needs a through-wall or counter flashing that sends water out over the masonry, not down behind it. Brick and framed walls also move differently with moisture and temperature, so the joint between them should be a flexible sealant joint, not a rigid one.",
+        "Look closely at old masonry ledges. A sill or belt course that slopes toward the wall will feed water into the new siding above unless it is capped or reshaped first."
+      ]
+    },
+    {
+      "heading": "Storefront below, apartments above",
+      "paragraphs": [
+        "On a mixed-use building the ground floor has customers, deliveries and signs, and the upper floors have tenants. Work is planned around both: staging that leaves the entrance clear and covered, sidewalk protection where required, and noisy tear-off scheduled outside business hours where practical. Signs, awnings, lights and cameras come down, get stored and go back up on blocking set into the new wall."
+      ]
+    },
+    {
+      "heading": "Permit, code and the cladding choice",
+      "paragraphs": [
+        "Every commercial or multi-unit re-side runs under a building permit per 780 CMR. On larger or taller buildings the code can limit combustible cladding, which often points to fiber cement. Mixed-use buildings may also have fire separation requirements between the commercial and residential floors that affect what goes on the wall at the floor line. The building department confirms what applies before material is ordered."
+      ]
+    },
+    {
+      "heading": "Small rentals built before 1978",
+      "paragraphs": [
+        "Milton also counts 81 units in three- and four-family buildings and 1,070 homes in two-family buildings, and some of those are rentals. On rental buildings built before 1978 the EPA RRP rule applies, which requires lead-safe practices and the lead pamphlet for occupants before work. Our [commercial siding project](/projects/commercial-siding-massachusetts) shows a finished building, the [commercial siding service page](/services/commercial-siding) covers phasing and permits, and the [Milton page](/massachusetts/milton) lists the town's housing mix."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a mixed-use building stay open while its siding is replaced?",
+      "a": "Usually, yes. Work goes one elevation at a time, the entrance stays protected and usable, and the noisiest steps are timed around business hours where the schedule allows."
+    },
+    {
+      "q": "What happens to our signs and awnings during the work?",
+      "a": "They are removed, stored and reinstalled. New blocking goes into the wall behind each one so the fasteners land in solid material and the penetrations are flashed into the new barrier."
+    },
+    {
+      "q": "Is vinyl allowed on a small apartment building in Milton?",
+      "a": "It depends on the building's size, height and construction type. On many small buildings it is permitted; on larger ones the code may require a noncombustible option such as fiber cement. The building department gives the final answer."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); MACRIS (National Register districts); 780 CMR; EPA RRP rule",
+  "derived": {}
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Stoneham, MA for two-families and small multi-unit houses: shared decisions, older frames and tenants at home.",
+  "answer": "Only 54% of Stoneham's homes are single-family houses, and about 12% are in two- to four-unit buildings, including 785 two-families. Re-siding one of those means two owners or an owner and a tenant agreeing on one exterior, and usually an older frame with porches, stacked windows and several layers of past repairs.",
+  "sections": [
+    {
+      "heading": "One exterior, two households",
+      "paragraphs": [
+        "A two-family split into condominiums has two owners and often a short master deed that says little about siding. Before anyone collects bids, settle who signs the contract, how the cost divides and whether both units approve the color and material in writing. A contractor can price the building as a whole and break out porch or unit-specific trim if the owners want to share costs differently.",
+        "When one side is rented, the tenant needs notice about window access, noise and any days when the porch or back stairs will be blocked."
+      ]
+    },
+    {
+      "heading": "What older two-families tend to hide",
+      "paragraphs": [
+        "A quarter of Stoneham's housing was built before 1940. If your two-family is one of those, expect stacked front porches whose roofs tie into the wall, tall windows on both floors and balloon framing, where studs run from sill to roof without a floor plate in between. That framing lets air and fire travel up the wall cavity; the re-side is a chance to add blocking at the floor line while the sheathing is open.",
+        "Older porches often hide rot where the roof meets the wall. Plan for step flashing and new trim at each porch, and price repairs to porch ceilings and columns as separate items."
+      ]
+    },
+    {
+      "heading": "Layers from different decades",
+      "paragraphs": [
+        "On a house this old, the outside may be vinyl over aluminum over original clapboard, sometimes with cement shingles in between. Every layer adds weight and buries the condition of the sheathing. Tearing back to the boards lets the crew replace soft sections and build a flat base. If cement shingles turn up, state rules at 310 CMR 7.15 govern how they come off, so test before work begins.",
+        "With 70% of homes built before 1980, assume lead paint on the old clapboard and trim until a test says otherwise, and expect lead-safe practices for houses older than 1978."
+      ]
+    },
+    {
+      "heading": "Getting comparable bids",
+      "paragraphs": [
+        "Ask each contractor to list removal, sheathing repair by unit, weather barrier, flashing, porch work and new cladding as separate lines. Alfa Construction provides free written estimates itemized that way, and its office in Bellingham is about 34 miles away. Material comparisons are on the [siding replacement page](/services/siding), and the [Stoneham page](/massachusetts/stoneham) has housing and climate data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We own one unit of a Stoneham two-family. Can we re-side only our half?",
+      "a": "It is possible on a side-by-side layout, but on an up-and-down two-family every wall is shared. Most associations require matching material and color, so talk with the other owner before getting bids."
+    },
+    {
+      "q": "What is balloon framing, and why does it matter for new siding?",
+      "a": "It is an older method where studs run the full height of the house. With the siding off, fire blocking can be added at each floor and gaps sealed, which slows air leaks and improves safety."
+    },
+    {
+      "q": "Should the porches be rebuilt with the siding?",
+      "a": "Inspect them first. If the roof-to-wall joint or the columns are rotted, fixing them during the re-side avoids opening new siding later. Sound porches usually need only new flashing and trim."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25034); MassDEP 310 CMR 7.15; EPA RRP rule",
+  "derived": {}
+}

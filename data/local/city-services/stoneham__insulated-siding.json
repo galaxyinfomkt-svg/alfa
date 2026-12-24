@@ -1,0 +1,48 @@
+{
+  "meta": "Insulated siding in Stoneham, MA: 2,057 electrically heated homes, thin postwar walls, and the trim depth and drainage foam-backed vinyl needs.",
+  "answer": "About 21% of Stoneham households, 2,057 homes, heat with electricity, nearly half as many as use gas. For those owners heat lost through the walls shows up directly on the Eversource bill, and insulated vinyl built to ASTM D7793 adds a continuous foam layer over the framing while the house is already being re-sided.",
+  "sections": [
+    {
+      "heading": "Electric heat and the outside wall",
+      "paragraphs": [
+        "Baseboard and older electric heat warm the room from the edge, right next to the exterior wall. When that wall has thin or settled insulation, the heater works against a cold surface all winter. Stoneham averages 27 days a year that stay below freezing and 117 frost nights. Foam-backed panels cover the studs, which conduct heat out faster than the insulation between them, and that is where most of the gain comes from.",
+        "If the house has switched to a heat pump, a tighter wall helps it too, since the system can run at lower output on cold nights."
+      ]
+    },
+    {
+      "heading": "Check the cavities first",
+      "paragraphs": [
+        "Insulated siding adds to what is inside the wall; it does not fix an empty cavity. In many Capes and ranches from the 1950s and 1960s, cavity insulation is thin or has slumped. With the siding off, small holes in the sheathing allow dense-pack insulation to be blown in, then patched and covered by the weather barrier. An energy assessment can tell you whether this step pays off on your house."
+      ]
+    },
+    {
+      "heading": "Openings get deeper",
+      "paragraphs": [
+        "Foam-backed panels stand out farther from the wall than standard vinyl, so window and door casings may need extension jambs or new trim boxes. Each box is wrapped and flashed into the weather barrier at the head and sides. Outlets, lights, hose bibs and the electric meter need mounting blocks matched to the new depth; the meter in particular involves Eversource rules on clearances, so it is worth asking how it will be handled.",
+        "A house with many small windows has more of this trim work than one with a few large ones, and bids should reflect that."
+      ]
+    },
+    {
+      "heading": "Water still needs a path",
+      "paragraphs": [
+        "The foam is contoured to drain, and it goes over a continuous barrier. Head flashing laps over that barrier and the bottom course has an open exit. Like standard vinyl, panels are hung loose with room to move. The [insulated siding service page](/services/insulated-siding) explains the product, the [Stoneham page](/massachusetts/stoneham) lists heating data, and comparisons with standard panels are on [vinyl siding in Stoneham](/massachusetts/stoneham/vinyl-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We have electric baseboard heat in Stoneham. Will insulated siding lower our bills?",
+      "a": "It can help, especially on walls with exposed studs and little insulation. How much depends on the cavity insulation and air leaks. An energy assessment gives a realistic estimate."
+    },
+    {
+      "q": "Can insulated siding go on only the coldest walls?",
+      "a": "It can, but the deeper profile makes trim and corners differ between walls. Most owners choose one product for the whole house so lines match."
+    },
+    {
+      "q": "What happens to our electric meter during the re-side?",
+      "a": "It usually stays in place, with a mounting block around it sized for the thicker wall. If the meter needs to move or be pulled, the utility must be involved, so plan that step early."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25040); NOAA 1991-2020; ASTM D7793",
+  "derived": {}
+}

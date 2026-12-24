@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Canton, MA: reveals and trim for the town's Italianate, Federal, Greek Revival and Queen Anne houses, in wood, fiber cement or vinyl.",
+  "answer": "Italianate is the style recorded most often in Canton's historic inventory, 59 times, followed by Colonial Revival, Federal and Greek Revival. Each of those houses was built with lapped boards, and new clapboard only looks at home on them when the exposure, corner boards and eave trim follow the original period instead of a stock catalog size.",
+  "sections": [
+    {
+      "heading": "Italianate walls and their heavy trim",
+      "paragraphs": [
+        "Italianate, a style of the middle nineteenth century, pairs plain clapboard with bold trim: deep eaves on brackets, a wide frieze board, tall window hoods and sometimes quoined corners. The clapboard is a quiet background for all of that. When a re-side shrinks the frieze or swaps the window hoods for flat casing, the house loses its character even though the boards themselves are right.",
+        "Photograph every elevation before tear-off and measure the trim pieces, especially the frieze height and the projection of the hoods. Those numbers belong on the written scope."
+      ]
+    },
+    {
+      "heading": "Narrow reveals on Federal and Greek Revival houses",
+      "paragraphs": [
+        "The inventory lists 35 Federal and 33 Greek Revival buildings in town. Federal houses typically show a tight, fine reveal and slender corner boards, while Greek Revival houses widen the corners into pilasters and add a broad band under the roof. Measure the exposure on two or three walls, since rear ells and later additions often changed it.",
+        "Use a story pole to set the courses so a board edge lines up with window heads and sills. A thin sliver above a casing is the first thing a trained eye notices on an older house."
+      ]
+    },
+    {
+      "heading": "Queen Anne and mixed-material walls",
+      "paragraphs": [
+        "Queen Anne houses, 26 of them recorded in Canton, often change material from floor to floor: clapboard on the first story, shingles or patterned wood higher up, with a horizontal band at the change. That band needs its own flashing so water draining from the upper wall lands on the face of the lower clapboard, not behind it.",
+        "Where shaped shingles appear in gables, our [Canton cedar shake page](/massachusetts/canton/cedar-shake-siding) covers how those courses dry."
+      ]
+    },
+    {
+      "heading": "Which material carries the profile",
+      "paragraphs": [
+        "Primed cedar or pine gives the most authentic face on a period house. Smooth fiber cement meeting ASTM C1186 holds paint longer and resists rot, and vinyl certified to ASTM D3679 can mimic a narrow reveal on a later house. Whatever the board, every butt joint gets a flashing strip behind it and every board laps the one below. The [clapboard service page](/services/clapboard-siding) shows profiles, and the [Canton page](/massachusetts/canton) has the full inventory numbers."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Canton Italianate has wood clapboard rotting near the porch roof. Must the whole house be redone?",
+      "a": "Not necessarily. Rot near a roof line often comes from missing step or kick-out flashing. Replacing the affected boards with matching stock and fixing the flashing can be enough if the rest of the wall is sound."
+    },
+    {
+      "q": "Can fiber cement match the fine reveal of a Federal house?",
+      "a": "Close, by adjusting the lap within the maker's limits. Keep the original corner and eave trim proportions, which matter as much as the boards on a house of that period."
+    },
+    {
+      "q": "Should old clapboard be stripped and repainted or replaced?",
+      "a": "If most boards are sound, scraping and repainting with lead-safe methods preserves original wood. Replace only where boards are split, soft or missing, and match the exposure."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (styles and dates); ASTM C1186; ASTM D3679",
+  "derived": {}
+}

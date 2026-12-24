@@ -1,0 +1,51 @@
+{
+  "meta": "Cedar shingles in Wakefield, MA: 39 inventoried buildings from before 1800, Federal houses, and how new cedar should be laid on the town's oldest walls.",
+  "answer": "Wakefield's historic inventory includes 39 buildings dated before 1800 and 52 Federal-style houses, with the oldest dated entry from 1644. On walls that old, cedar shingles are often the original or the closest match, and new courses need to respect irregular framing, hand-planed trim and the drying that kept the old wood alive.",
+  "sections": [
+    {
+      "heading": "Shingles on First Period and Federal walls",
+      "paragraphs": [
+        "Early New England houses were commonly sheathed in boards and finished with split or sawn cedar shingles, especially on side and rear walls, with clapboard reserved for the front. Federal houses refined that approach with slim cornerboards and delicate window trim. Replacing shingles on such a house is less about the material, which is still cedar, and more about matching exposure, course lines and how the shingles meet narrow trim.",
+        "Before removal, photograph each wall and measure the old exposure in several places. Early walls often show slight variation that reflects hand work, and a perfectly uniform modern layout can look stiff by comparison."
+      ]
+    },
+    {
+      "heading": "Framing that is not square",
+      "paragraphs": [
+        "Walls raised in the eighteenth century or earlier have settled for centuries. Courses that follow a level line may drift away from the eaves or window heads. Experienced installers split the difference, adjusting exposure slightly over several courses so lines look right to the eye. This is one place where a snapped chalk line on every course matters.",
+        "Old sheathing boards may have gaps or rot. Repairs go in first, then a breathable barrier that lets moisture escape."
+      ]
+    },
+    {
+      "heading": "Keeping the back of the shingle dry",
+      "paragraphs": [
+        "Wakefield gets about 49 inches of precipitation a year and averages roughly 117 frost nights. Cedar holds up when it can dry from behind. A drainage mat or a ventilated wrap behind the courses provides that gap. Stainless steel nails, two per shingle, prevent the dark staining that ordinary nails cause in cedar.",
+        "Back-priming or using pre-treated shingles slows moisture uptake from the rear face.",
+        "Corners on early houses were often woven, with shingles alternating from one wall to the other, rather than finished with corner boards. If your house shows that detail, it can be copied with careful cutting and the same stainless fasteners."
+      ]
+    },
+    {
+      "heading": "Listed districts and review",
+      "paragraphs": [
+        "Wakefield has several National Register districts, including the Common Historic District and the Church and Lafayette Streets Historic District. National Register listing alone does not usually restrict private work, but properties may be subject to other local review. Check with the town before changing visible materials.",
+        "The [cedar shake service page](/services/cedar-shake-siding) explains grades and finishes, and the [Wakefield page](/massachusetts/wakefield) covers housing and climate. A [matched cedar shake addition in Webster](/projects/cedar-shake-siding-porch-addition-webster-ma) shows new shingles blended with old."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Wakefield house is older than 1800. Should the new shingles be hand-split?",
+      "a": "Sawn shingles are closer to what most such houses carried by the nineteenth century. Hand-split shakes give a rougher texture that may look out of place on a Federal facade."
+    },
+    {
+      "q": "Can we replace only the worst wall?",
+      "a": "Yes. New cedar will be lighter at first and weathers toward the old color, or can be stained to blend sooner."
+    },
+    {
+      "q": "Is National Register listing a barrier to re-siding?",
+      "a": "Usually not for private funding, but check with the town in case other review applies."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (dates, styles, districts); NOAA RCC-ACIS 1991-2020",
+  "derived": {}
+}

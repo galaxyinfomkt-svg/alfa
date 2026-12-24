@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial siding in Winchester, MA: re-cladding condo buildings, small apartment blocks and mixed-use storefronts near the center, permits and phasing.",
+  "answer": "Most of Winchester is single-family, but the town still has 1,203 homes in buildings of five or more units and 680 more in two- to four-unit buildings. Re-cladding one of those buildings, or a mixed-use block in the center, is a permitted job planned elevation by elevation so residents and shops stay open.",
+  "sections": [
+    {
+      "heading": "Condo boards and the decision to re-clad",
+      "paragraphs": [
+        "In a town where 82% of homes are owner-occupied, a multi-unit building may well be a condominium. If so, the re-side starts differently: the board usually needs a reserve study or a special assessment, a vote under the master deed, and a scope clear enough for every owner to understand. A written estimate broken down by elevation, with repair work priced per unit, makes that conversation easier.",
+        "It also helps to walk the building with the board and photograph the worst areas first, typically where roofs dump water onto walls or where balconies tie into the structure."
+      ]
+    },
+    {
+      "heading": "Storefronts in a National Register center",
+      "paragraphs": [
+        "The Winchester Center Historic District is listed on the National Register. That listing alone does not usually require design review for private work, and the state inventory shows no local historic district in town, but a mixed-use building facing the main streets is highly visible. Ask the building department early whether any review applies, and choose a cladding and trim scale that fits the neighboring facades.",
+        "Ground-floor tenants need their entrances, signs and display windows kept open. The work around storefronts can be scheduled for early hours or the slow day of the week."
+      ]
+    },
+    {
+      "heading": "Code, wind and the materials that qualify",
+      "paragraphs": [
+        "The project runs under a building permit per 780 CMR. Winchester's design wind is 119 mph, which sets fastener spacing on upper stories and corners. Fiber cement, non-combustible and made to ASTM C1186, is a frequent choice for multi-unit buildings; commercial-grade vinyl is used where the code allows it. Ask the building official about any fire separation details at shared walls or between floors."
+      ]
+    },
+    {
+      "heading": "Lead, staging and residents",
+      "paragraphs": [
+        "Buildings put up before 1978 fall under the EPA RRP rule, which adds containment, notices and cleaning checks to every opened area. Staging or lifts block parking, so plan the order of elevations around access to entrances and trash areas, and give residents a weekly notice of which side is open.",
+        "Alfa's [commercial building re-clad project](/projects/commercial-siding-windows-massachusetts) shows the scale of this work. The [commercial siding service page](/services/commercial-siding) lays out the scope, and the [Winchester page](/massachusetts/winchester) has the town's housing figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can our Winchester condo association re-side one building at a time?",
+      "a": "Yes. Many associations phase work by building or by elevation to spread the cost. Order enough material from one production run, or pick a color line that stays consistent between runs."
+    },
+    {
+      "q": "Do storefronts have to close while a mixed-use building is re-sided?",
+      "a": "Usually not. Access to doors is kept open with protected walkways, and the loudest work near entrances is scheduled outside busy hours."
+    },
+    {
+      "q": "What does a commercial siding estimate in Winchester include?",
+      "a": "Tear-off, sheathing repair as a unit price, wrap and flashing, cladding and trim by elevation, staging or lifts, permit, and lead-safe steps where they apply. Alfa provides this written and itemized at no cost."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); MACRIS via MassGIS (districts); 780 CMR 10th ed.; EPA RRP rule; ASTM C1186",
+  "derived": {"680": "527 two-unit + 153 three- or four-unit"}
+}

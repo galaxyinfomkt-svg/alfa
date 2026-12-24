@@ -1,0 +1,51 @@
+{
+  "meta": "Clapboard in Wakefield, MA: lap layout for Craftsman and Colonial Revival homes, National Register streets, and keeping joints dry.",
+  "answer": "Beyond its oldest houses, Wakefield's state inventory records 47 Colonial Revival and 30 Craftsman buildings, two styles that relied on lap siding and crisp trim. On those houses the clapboard reveal, the way it meets wide eaves and the trim around grouped windows set the character of the facade.",
+  "sections": [
+    {
+      "heading": "Craftsman walls and their trim",
+      "paragraphs": [
+        "Craftsman houses typically combine lap siding on the first floor with shingles above, deep eaves with exposed rafter tails, and windows set in pairs or threes under one head casing. Clapboard on these houses usually runs a moderate reveal, and course lines are planned to land cleanly at the shared sill and the band board between floors.",
+        "When a band board separates clapboard from shingles, a Z-flashing or drip cap above it keeps water from running behind the lower siding. This detail is often missing on older walls."
+      ]
+    },
+    {
+      "heading": "Colonial Revival symmetry",
+      "paragraphs": [
+        "Colonial Revival houses depend on symmetry: centered doors, evenly spaced windows and matching corner boards. A clapboard layout that ends with a thin sliver under one window and a full board under another breaks that order. Measuring window heights on every elevation and adjusting the reveal slightly so courses align at each opening keeps the facade balanced.",
+        "Corner boards on these houses are typically moderate in width. Keeping the original dimension preserves the proportions.",
+        "Colonial Revival houses also tend to carry a frieze board under the eaves and a water table board at the base. Both are places where clapboard terminates, and both need a drip edge or flashing so the top and bottom courses are protected rather than left to wick water."
+      ]
+    },
+    {
+      "heading": "Joints in a wet, freezing climate",
+      "paragraphs": [
+        "Wakefield sees about 27 days a year that stay below freezing and about 49 inches of precipitation. Water that enters a butt joint can freeze and push boards apart. Each joint needs a flashing piece behind it, joints in adjacent courses must be offset, and cut ends should be primed or sealed.",
+        "Fiber cement under ASTM C1186 and vinyl under ASTM D3679 both come in lap profiles. Cedar and engineered wood are also options. Each has different joint requirements, so follow the manufacturer's instructions for the material you choose."
+      ]
+    },
+    {
+      "heading": "District streets and permits",
+      "paragraphs": [
+        "Wakefield Park and Yale Avenue are listed on the National Register. Private work generally does not require federal review, but a building permit is required for re-siding, and a registered contractor should pull it. The [clapboard siding service page](/services/clapboard-siding) explains profiles and materials; the [Wakefield page](/massachusetts/wakefield) has housing and climate information. For heavier fiber cement on these houses, see our [Wakefield HardiePlank page](/massachusetts/wakefield/hardie-plank-siding).",
+        "A written estimate for clapboard work should name the profile, the reveal, the corner and casing widths and how butt joints are flashed, so two proposals can be compared line by line."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What reveal suits a Wakefield Craftsman?",
+      "a": "Measure the original boards where they survive. If they are gone, look at a similar house on the same street and match its exposure."
+    },
+    {
+      "q": "Should the band board between floors be replaced?",
+      "a": "If it is rotted, yes. Whether replaced or kept, a flashing above it should direct water outward."
+    },
+    {
+      "q": "Can vinyl clapboard work on a Colonial Revival house?",
+      "a": "It can, if the profile and trim widths are chosen carefully. Wide J-channels and thin corners look out of place on these facades."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (styles and districts); NOAA RCC-ACIS 1991-2020; ASTM C1186; ASTM D3679",
+  "derived": {}
+}

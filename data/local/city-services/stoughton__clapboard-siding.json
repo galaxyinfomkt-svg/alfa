@@ -1,0 +1,43 @@
+{
+  "meta": "Clapboard siding in Stoughton, MA: reveal and trim for Federal, Greek Revival, Queen Anne and Italianate houses, and lap material choices.",
+  "answer": "Stoughton has no local historic district, so owners of the 109 buildings in the state inventory choose their own clapboard. That freedom puts the burden on layout: the right reveal, corner board and window casing for a Federal, Greek Revival, Queen Anne or Italianate house is what keeps a re-side from flattening its character.",
+  "sections": [
+    {
+      "heading": "Reading the house before choosing an exposure",
+      "paragraphs": [
+        "Exposure is the amount of each board left visible below the one above. Narrow reveals read as older and finer, typical of Federal houses, which lead the MACRIS list for Stoughton with 14 entries. Greek Revival homes, with 10 recorded, often pair a similar narrow reveal with wide corner pilasters and a heavy frieze under the eaves. Queen Anne houses, 9 on the list, mix clapboard with shingle bands and trim at each floor line.",
+        "Measuring the existing boards before tear-off gives the crew a starting point. A new reveal that differs from the original by even a small amount changes how the whole facade reads from the street. Italianate houses, 5 in the inventory, add bracketed eaves and tall window hoods, and the clapboard has to die cleanly into each of those pieces without caulk-filled gaps."
+      ]
+    },
+    {
+      "heading": "Lining up courses with windows and corners",
+      "paragraphs": [
+        "Good layout plans each course so it lines up with the bottom of window sills and the top of head casings where possible. That avoids thin slivers of siding above or below openings, which look awkward and are harder to seal. The installer marks a story pole, then adjusts the reveal slightly across the wall to hit those points.",
+        "Corner boards, frieze boards and window trim on these older styles are often wider than modern stock. Ask whether the estimate includes building trim to the original width or substituting a standard size."
+      ]
+    },
+    {
+      "heading": "Lap material for a Stoughton clapboard wall",
+      "paragraphs": [
+        "Fiber cement (ASTM C1186) holds paint well and keeps a crisp edge. LP SmartSide engineered wood is lighter and cuts with regular tools. Cedar remains the traditional choice for an 18th or 19th century house; Stoughton's inventory includes 18 buildings dated before 1800. Vinyl (ASTM D3679) is the low-maintenance option, though its thicker butt edge looks different up close.",
+        "Whatever the material, butt joints between boards need a flashing piece behind them and should be staggered so no two line up in adjacent courses. Profiles and materials are compared on our [clapboard siding service page](/services/clapboard-siding), and the [Stoughton page](/massachusetts/stoughton) lists the town's housing ages and climate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do we need permission to change the clapboard on our Stoughton Federal house?",
+      "a": "No local historic district covers Stoughton, so there is no design review. A building permit is still needed for re-siding under the state building code."
+    },
+    {
+      "q": "Our Greek Revival house has wide corner pilasters. Can they be kept?",
+      "a": "Often yes, if the wood is sound. They can be repaired and painted, with new clapboard fitted against them. Rotted sections can be rebuilt to match the original profile."
+    },
+    {
+      "q": "What reveal should a Stoughton Queen Anne house get?",
+      "a": "Match what is there. Measure several existing boards on each floor, since Queen Anne houses sometimes changed exposure between stories or used shingle bands as a divider."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; ASTM C1186, D3679; 780 CMR",
+  "derived": {}
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Arlington, MA: what a tear-off uncovers on prewar and postwar houses, from asbestos shingles to bare board sheathing.",
+  "answer": "The typical Arlington home dates from about 1945, and 47% of the town's 20,746 homes were standing before 1940, so most siding replacements here peel back two or three generations of exterior work. Plan for original wood under a later cover, board sheathing instead of plywood, and paint old enough to bring lead-safe rules into the job.",
+  "sections": [
+    {
+      "heading": "Layer by layer on a prewar Arlington wall",
+      "paragraphs": [
+        "On a house from between the wars, the outer skin is often vinyl or aluminum added long after construction. Under it there is usually the first cladding, painted cedar clapboard or shingles, sometimes with furring strips nailed across them to flatten a wavy wall. Behind that sits diagonal or horizontal board sheathing, frequently with nothing over it except scraps of old building paper.",
+        "Each layer changes the plan. Keeping the original clapboard under new siding thickens the wall at every casing, hides soft wood and traps moisture between two claddings, so stripping back to the boards is usually the cleaner route. Once the sheathing is exposed, loose boards get renailed, rotten sections are cut out and patched, and the wall is wrapped and taped before the first new course."
+      ]
+    },
+    {
+      "heading": "Asbestos-cement shingles from the postwar build-out",
+      "paragraphs": [
+        "Roughly 6% of Arlington's homes were built in the 1940s and 12% in the 1950s, the years when rigid asbestos-cement shingles were sold as a cladding that never needed paint. They are hard, brittle and often have a ribbed or wood-grain face under later coats of paint. Their removal is covered by MassDEP regulation 310 CMR 7.15, so the material should be identified before anyone prices the job, and a written estimate should say who removes it and where it goes."
+      ]
+    },
+    {
+      "heading": "Old paint on most of the town's walls",
+      "paragraphs": [
+        "In Arlington, 86% of homes predate 1980, and nearly all of those fall before 1978, the cutoff for the federal lead renovation rule. Scraping trim, pulling clapboard or cutting painted sills on those houses means plastic sheeting on the ground, misting instead of dry sanding and a careful cleanup each evening.",
+        "On a two-family where both households share one yard, ask how the work area will be fenced off and when the ground cover comes up. Those details matter more to the neighbors than the brand of siding."
+      ]
+    },
+    {
+      "heading": "Picking the new material once the walls are open",
+      "paragraphs": [
+        "The material decision often gets easier after the first wall is stripped. If the sheathing is sound and flat, almost any cladding will sit well; if it bows, a heavier board will show it and a thicker panel may hide it. Houses inside one of the town's local districts go through commission review, which steers the profile and sometimes the material itself.",
+        "Outside those districts, owners usually weigh fiber cement against vinyl. Our [Arlington HardiePlank page](/massachusetts/arlington/hardie-plank-siding) covers the heavier option in detail. The [Arlington page](/massachusetts/arlington) lists the town's housing and district figures, and the [siding replacement service page](/services/siding) explains a complete tear-off from start to finish."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Arlington house has aluminum over the original clapboard. Does everything come off?",
+      "a": "In most cases, yes. Two old claddings stacked on each other hide rot and make the new wall too thick at the windows. Stripping to the sheathing shows what needs repair and gives the new weather barrier a flat, clean surface."
+    },
+    {
+      "q": "How do we find out whether our shingles contain asbestos before we collect quotes?",
+      "a": "Age and appearance are only clues. A small sample sent to an accredited lab gives a firm answer, and having that result in hand lets every contractor price the same scope instead of guessing."
+    },
+    {
+      "q": "Does old board sheathing have to be replaced with plywood?",
+      "a": "Rarely all of it. Sound boards stay and get extra nails; split or rotted pieces are cut out and patched. The new housewrap and taped seams handle air and water, so the boards only need to be solid enough to hold fasteners."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MassDEP 310 CMR 7.15; EPA RRP rule",
+  "derived": {}
+}

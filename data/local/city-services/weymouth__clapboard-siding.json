@@ -1,0 +1,48 @@
+{
+  "meta": "Clapboard siding in Weymouth, MA: laying out courses around tall Italianate windows and 1800s trim, in cedar, fiber cement or vinyl lap.",
+  "answer": "Of the 1,190 Weymouth buildings on the state historic inventory, 672 are dated to the 1800s, and Italianate houses, with tall narrow windows and bracketed eaves, account for 86 of the recorded styles. On walls like those the clapboard layout behaves like a puzzle, because the courses have to land cleanly at window heads and sills that sit far apart.",
+  "sections": [
+    {
+      "heading": "Long runs between head and sill",
+      "paragraphs": [
+        "An Italianate window can be nearly twice as tall as the one on a postwar Colonial, so a small error in the reveal multiplies over many courses. Mark a story pole with the sill and head heights of each window on the wall, then divide the space so a full board edge meets both. Adjusting the exposure by a fraction across the whole wall is far less visible than a thin sliver of board squeezed under a window crown.",
+        "Many of those windows carry a molded hood or a cap. Each one needs head flashing tucked behind the housewrap above it and lapped over the casing, with the first clapboard above the hood held off it so water drains instead of wicking into the end grain."
+      ]
+    },
+    {
+      "heading": "Brackets, friezes and where every board stops",
+      "paragraphs": [
+        "On an Italianate house the boards end against a deep frieze under the eaves, wide corner boards and heavy casings, and the brackets sit on that frieze. If any of that trim is soft, it gets rebuilt before the siding goes on, at its original depth, so the new clapboard has a proper edge to die into.",
+        "Every board end against trim needs a sealed joint or a small flashing behind it. A water table at the base, sloped and capped with a drip edge, keeps the lowest course from soaking up splash off the foundation."
+      ]
+    },
+    {
+      "heading": "Three materials and their edges",
+      "paragraphs": [
+        "Cedar clapboard, primed on all faces and fastened with stainless nails, matches the original most closely and takes paint the way the old boards did. Fiber cement meeting ASTM C1186 holds paint longer and will not rot, but it needs flashed butt joints and sealed cut ends. Vinyl lap meeting ASTM D3679 can mimic the reveal, though it relies on channels at each stop, and those channels thin out the look of heavy Italianate trim. Where the upper story carries shingles instead, our [Weymouth cedar shake page](/massachusetts/weymouth/cedar-shake-siding) covers that wall."
+      ]
+    },
+    {
+      "heading": "Colonial Revival homes and newer additions",
+      "paragraphs": [
+        "The inventory also records 132 Colonial Revival buildings, generally with lighter trim and a steadier reveal. On those houses the common trouble is an addition sided later with a different exposure, so the back wall never quite matches the front. Measuring both and picking one layout for the whole house fixes that. The [clapboard service page](/services/clapboard-siding) explains profiles, and the [Weymouth town page](/massachusetts/weymouth) lists the town's districts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Italianate still has its original clapboard under aluminum. Is it worth saving?",
+      "a": "Sometimes. If most boards are sound after the aluminum comes off, scraping, repairing and repainting them under lead-safe rules can keep the original wall. If rot runs along many courses, new cedar or fiber cement laid out to the old reveal is usually the more practical path."
+    },
+    {
+      "q": "Why do the new boards on our addition look wider than the old ones?",
+      "a": "The addition was probably sided with a stock exposure instead of the house's own. Matching means measuring the original reveal and setting the new courses to it, which fiber cement and cedar both allow."
+    },
+    {
+      "q": "Is vinyl lap acceptable in one of Weymouth's National Register districts?",
+      "a": "The state inventory lists no local historic district in Weymouth, and a National Register listing by itself rarely controls work on a private house. Confirm with the town before ordering, and weigh how vinyl trim will look on a detailed facade."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (dates, styles, districts); ASTM C1186; ASTM D3679",
+  "derived": {}
+}

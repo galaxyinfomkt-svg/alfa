@@ -1,0 +1,48 @@
+{
+  "meta": "Board and batten in Weymouth, MA: vertical siding on 1980s and 2010s houses and Union Point era builds, with furring, vented gaps and flashed breaks.",
+  "answer": "About 9% of Weymouth's homes went up in the 2010s and 11% in the 1980s, and newer houses like these, along with the redevelopment at Union Point on the former South Weymouth Naval Air Station, are where vertical board and batten tends to suit the street. The parts that decide how long it lasts sit behind the battens: something solid to nail into and a flashed break wherever the cladding changes direction.",
+  "sections": [
+    {
+      "heading": "Giving vertical boards something to hold",
+      "paragraphs": [
+        "Studs run up and down, and so do vertical panels, so the panel edges rarely land where a nail can find framing. Houses from the 1980s onward are usually sheathed in plywood or OSB, which helps, but most manufacturers still call for horizontal nailing at set heights. That means blocking between the studs or horizontal furring strips across the sheathing.",
+        "Solid horizontal furring creates a ledge that traps water running down the wrap. Vented or notched strips, or a two-layer grid with vertical strips first, leave a path for that water to drain to the bottom and for air to dry the back of the boards. Ask which method the estimate includes and how the bottom of the gap is screened from insects."
+      ]
+    },
+    {
+      "heading": "Every place the wall turns horizontal",
+      "paragraphs": [
+        "Water runs straight down the seams of vertical siding and stops at the first horizontal edge it meets: a window head, a belly band between floors, the line where a vertical gable sits above lap siding. Each of those needs a Z-flashing or head flashing lapped under the wrap above, with the boards above held clear of it so the end grain does not sit in a puddle.",
+        "On a mixed facade, plan where those breaks fall before ordering. A belly band that lines up with the second-floor window sills looks intentional and saves extra flashing."
+      ]
+    },
+    {
+      "heading": "Spacing battens on a modern facade",
+      "paragraphs": [
+        "Batten spacing sets the character. Close spacing reads traditional and barn-like; wide spacing reads modern. Whatever the rhythm, adjust it so battens land at window edges and corners instead of cutting into a casing. On a long wall, a hair of change per bay is invisible and avoids a narrow leftover strip at the end."
+      ]
+    },
+    {
+      "heading": "Picking the panel",
+      "paragraphs": [
+        "Fiber cement panels with matching battens resist fire and rot but are heavy for upper gables. Engineered wood is lighter and easier to handle on staging, and our [Weymouth engineered wood page](/massachusetts/weymouth/engineered-wood-siding) covers its clearances. Vinyl vertical panels cost less but have their own channels and expansion rules. Our [board and batten new construction project](/projects/board-batten-siding-new-construction-ma) shows a finished wall, the [board and batten service page](/services/board-and-batten-siding) compares materials, and the [Weymouth page](/massachusetts/weymouth) lists the town's housing figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we use board and batten only on our garage and gables?",
+      "a": "Yes, and it is a common mix. The gable or garage gets vertical panels, the main walls keep lap siding, and a flashed trim band separates the two so water from the vertical section drains over the lap below."
+    },
+    {
+      "q": "Our 1980s Colonial has plywood sheathing. Does it need anything extra before vertical siding?",
+      "a": "Usually horizontal furring or blocking at the spacing the panel maker lists, plus a new weather barrier. The plywood should be checked for soft spots at window corners, where older houses most often leaked."
+    },
+    {
+      "q": "Does meltwater behave differently at the bottom of vertical siding?",
+      "a": "It concentrates. Water travels the full height of each seam and exits at the base, so the bottom edge needs clearance above grade, a sealed cut edge and a starter or flashing that sends water out instead of under."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); manufacturer installation guides for vertical panels",
+  "derived": {}
+}

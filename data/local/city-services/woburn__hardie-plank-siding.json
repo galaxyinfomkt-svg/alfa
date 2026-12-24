@@ -1,0 +1,48 @@
+{
+  "meta": "HardiePlank in Woburn, MA: fastening heavy fiber cement for a 118 mph design wind and 50 psf ground snow, and cutting it safely on close lots.",
+  "answer": "Woburn's building code sets a 118 mph design wind and a 50 psf ground snow load for houses in the city. For HardiePlank that means the fastener schedule, the clearance above roofs and the condition of the wall behind each board matter as much as the color you pick.",
+  "sections": [
+    {
+      "heading": "Nailing for the wind figure in 780 CMR",
+      "paragraphs": [
+        "James Hardie publishes fastener tables tied to wind speed, stud spacing and sheathing type. At 118 mph the plank is blind nailed into studs at the spacing the table calls for, and on corners and gable ends, where suction is strongest, some installers face nail the bottom edge as the instructions allow. Ask which table the crew is working from and whether the studs will be marked on the wrap before the first course.",
+        "Nails should sit snug with the surface. An overdriven head breaks the face of the board and weakens its hold in a storm, so pneumatic tools need their depth set and checked on scrap first."
+      ]
+    },
+    {
+      "heading": "Snow at the roof line",
+      "paragraphs": [
+        "With 50 psf of ground snow in the code, drifts sit for weeks against the wall where a lower roof meets a second story. Fiber cement needs a gap above the shingles there and a kick-out flasher at the eave, so meltwater runs into the gutter instead of behind the boards. The bottom course also stays above grade and above deck boards by the distance in Hardie's instructions."
+      ]
+    },
+    {
+      "heading": "Heavy boards on older framing",
+      "paragraphs": [
+        "Forty-one percent of Woburn homes were built before 1960. Walls of that age can be out of plumb, with board sheathing that has shrunk and stud layouts that wander. A fiber cement plank weighs far more than vinyl and shows every dip, so the crew should check the wall with a long straightedge after tear-off and shim or pad out low spots before hanging the first row.",
+        "Butt joints get a strip of flashing behind them, and cut ends are sealed or primed as the manufacturer directs."
+      ]
+    },
+    {
+      "heading": "Dust on a tight lot",
+      "paragraphs": [
+        "Cutting fiber cement releases crystalline silica. On a street of houses a few yards apart, with neighbors' windows open in summer, that dust should be controlled at the saw: shears for most cuts, or a fiber cement blade on a saw connected to a vacuum, with the cutting station set away from the property line. HardiePlank itself is made to ASTM C1186, and the [fiber cement service page](/services/hardie-plank-siding) explains the board grades. For the city's other figures see the [Woburn page](/massachusetts/woburn)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a Woburn house need anything extra for fiber cement in high wind?",
+      "a": "It needs the manufacturer's high-wind nailing pattern followed exactly, with every fastener in a stud. Corners and gable walls take the most load, so those areas get the closest attention."
+    },
+    {
+      "q": "Will the neighbors get dust while the crew cuts HardiePlank?",
+      "a": "They should not if dust is controlled. Ask the contractor where the cutting station will be and whether they use shears or a vacuum-equipped saw for the boards."
+    },
+    {
+      "q": "Our Woburn colonial has wavy walls. Will fiber cement hide that?",
+      "a": "No, it tends to show it. The wall should be trued after tear-off, with shims or furring over the low spots, so the long straight planks read flat from the street."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); Census ACS 2020-24 (B25034); ASTM C1186; James Hardie installation instructions",
+  "derived": {}
+}

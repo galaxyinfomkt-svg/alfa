@@ -1,0 +1,48 @@
+{
+  "meta": "Vinyl siding in Weymouth, MA: panels for a 122 mph design wind near the shore, nail hems, full locks and edge details that keep courses on the wall.",
+  "answer": "Vinyl in Weymouth has to hang loose enough to expand and still stay on the wall when the code's 122 mph design wind reaches a house about 2 miles from salt water. ASTM D3679 tests panels for wind load, but that rating only holds on site when the nail hem, the lock between courses and the fastening into framing follow the manufacturer's printed instructions.",
+  "sections": [
+    {
+      "heading": "What the wind rating on the carton assumes",
+      "paragraphs": [
+        "A vinyl panel's wind rating comes from a lab assembly with a set nail spacing, a set nail size and a solid substrate behind it. Change any of those on the house and the number on the carton no longer describes the wall. Thin economy panels may meet the D3679 minimum, while thicker lines with a rolled or doubled nail hem carry higher ratings and grip the nail head better.",
+        "For a house facing open water, a marsh or a wide field, ask the estimate to name the product line and its tested rating, and compare that with the exposure of the lot. A house tucked among trees on an inland street behaves differently from one on a bluff above the water, so the right panel can vary from one side of town to the other."
+      ]
+    },
+    {
+      "heading": "Loose on the nail, locked to the course",
+      "paragraphs": [
+        "The movement rule and the wind rule work together. Each nail goes in the center of its slot with a small space left under the head so the panel can slide, and each panel is pushed up until its bottom lip locks fully into the course below before a single nail goes in. A panel that is nailed before it locks is the one that unzips first in a nor'easter.",
+        "End laps overlap by the amount the instructions call for and face away from the driveway or front walk. Nails land in studs or in sheathing thick enough to hold them, since a nail in soft fiberboard alone has little pull-out strength in a strong gust."
+      ]
+    },
+    {
+      "heading": "Gables, rakes and soffits catch the gusts",
+      "paragraphs": [
+        "Wind peels vinyl from its edges. On the gable ends of Weymouth's Capes and ranches, the cut panels under the rake need snap-lock punches and utility trim so they cannot slip out of the channel. Under windows the same trim holds the trimmed top course. Vented soffit panels should be fastened to the fascia and wall channels, not just resting in them, and corner posts nailed their full height."
+      ]
+    },
+    {
+      "heading": "A walk around after the first big storm",
+      "paragraphs": [
+        "After the first strong blow, look for a course with a gap at its lower lock, a corner cap that shifted or a length of channel that flaps. Each is a small repair when caught early. Keep a carton of spare panels from the original order, since colors shift between production runs. Insulated panels are stiffer still; see our [Weymouth insulated siding page](/massachusetts/weymouth/insulated-siding). The [vinyl siding service page](/services/vinyl-siding) explains grades and trim pieces, and the [Weymouth page](/massachusetts/weymouth) lists the town's code and climate figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is thicker vinyl worth considering for a Weymouth house close to the water?",
+      "a": "On exposed lots it usually is. A heavier panel with a reinforced hem resists pull-over at the nail and shows fewer waves on long walls. On a sheltered lot the gain is mostly appearance."
+    },
+    {
+      "q": "A whole run of vinyl blew off a neighbor's house. How does that happen?",
+      "a": "Usually a panel was nailed before it locked, nails were driven too tight or too far apart, or the edge at a gable was never secured. Once one course lets go, the wind lifts the ones above it."
+    },
+    {
+      "q": "Does dark vinyl behave differently on a sunny, windy south wall?",
+      "a": "Dark colors absorb more heat and move more, so they need a line rated for deep shades and careful end gaps. Wind does not change that, but a panel that is already strained by heat holds its lock less firmly."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; ASTM D3679; vinyl manufacturer installation instructions",
+  "derived": {}
+}

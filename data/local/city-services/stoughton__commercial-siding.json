@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial siding in Stoughton, MA: re-cladding apartment and condo buildings, three- and four-unit houses, permits, phasing and rentals.",
+  "answer": "Stoughton has 2,237 homes in buildings of five or more units and another 654 in three- and four-family buildings, along with mixed-use blocks in a growing downtown served by commuter rail. Re-siding any of them is planned one elevation at a time under a building permit, with access, tenant notice and lead-safe rules worked out before the scaffolding arrives.",
+  "sections": [
+    {
+      "heading": "Planning a multi-unit job face by face",
+      "paragraphs": [
+        "A building with occupied units cannot stand open on all sides. Each elevation is stripped, inspected, wrapped, flashed and clad before the next starts, so only one face is exposed to weather at any time. The schedule shows residents which side is active, when balconies or parking spaces nearby are closed, and where materials and dumpsters will sit.",
+        "Associations and owners should ask for a written phasing plan as part of the estimate. It is the document property managers use to notify tenants."
+      ]
+    },
+    {
+      "heading": "Code and fire separation",
+      "paragraphs": [
+        "Commercial and multi-family work in Massachusetts runs under 780 CMR, the state building code. Larger buildings may need cladding rated for fire performance, which favors fiber cement meeting ASTM C1186 since it is non-combustible. Commercial-grade vinyl is used on some low-rise buildings where code allows. The permit application should state the cladding and barrier being used, and inspectors may ask to see the barrier and window flashing on an elevation before it is closed in. Building that inspection into the phasing plan avoids a crew sitting idle while a face waits for sign-off."
+      ]
+    },
+    {
+      "heading": "Rental buildings and lead-safe work",
+      "paragraphs": [
+        "About 26% of Stoughton's homes are renter-occupied, and 71% of all homes in town predate 1980, so many rental buildings still carry paint from before 1978. On those, EPA lead-safe practices apply: ground containment, controlled removal and daily cleanup. Property owners should confirm the contractor's certification for that work before signing."
+      ]
+    },
+    {
+      "heading": "Staging, access and the people inside",
+      "paragraphs": [
+        "Three-story walls need staging or lifts, and both must be set up without blocking exits or emergency access. Windows that open onto the work area are closed off while crews are overhead. For mixed-use buildings, ground-floor businesses need clear entrances throughout.",
+        "Stoughton's design wind is 122 mph, so fastening schedules for taller walls follow the manufacturer's tables for exposure. Commercial references include our [commercial siding project](/projects/commercial-siding-massachusetts) and a [building re-clad with new windows](/projects/commercial-siding-windows-massachusetts).",
+        "Scope details are on the [commercial siding service page](/services/commercial-siding), and housing figures for town are on the [Stoughton page](/massachusetts/stoughton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Stoughton condo association re-side one building at a time?",
+      "a": "Yes. Many associations phase the work across buildings over several seasons. Match the color and product lot carefully, since slight variations between runs show when buildings sit side by side."
+    },
+    {
+      "q": "What should a multi-family siding proposal list?",
+      "a": "Elevation-by-elevation scope, tear-off and disposal, sheathing repair allowance, barrier and flashing, trim, staging, permit, and lead-safe practices. Each should be a separate line item."
+    },
+    {
+      "q": "How are residents kept safe during re-cladding?",
+      "a": "Through marked work zones, protected entrances, closed windows under active work and daily cleanup of nails and debris. The phasing plan should describe each of those steps."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR; ASTM C1186; EPA RRP",
+  "derived": {"26": "100% - 74% owner-occupied"}
+}

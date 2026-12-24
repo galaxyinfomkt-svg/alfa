@@ -1,0 +1,49 @@
+{
+  "meta": "HardiePlank in Winchester, MA: fiber cement on Craftsman and early 1900s houses, smooth boards, deep eaves, plank sheathing and paint or factory color.",
+  "answer": "Winchester's inventory records 728 buildings dated between 1900 and 1949, including 147 Craftsman houses. Fiber cement can suit those homes if the plank texture, the reveal and the heavy trim of the period are respected, and if the boards are fastened through old plank sheathing into studs rather than into the boards alone.",
+  "sections": [
+    {
+      "heading": "Smooth face or wood grain",
+      "paragraphs": [
+        "HardiePlank is sold with an embossed cedar grain and with a smooth face. Early twentieth century houses were built with planed boards that, once painted, show almost no grain, so the smooth version reads closer to the original from the sidewalk. The embossed board suits later houses and outbuildings where a rustic surface is not out of place.",
+        "Board width matters as much. Measure the old exposure on the front and on a side wall; Craftsman houses sometimes use a wider lap on the lower story and shingles above, and fiber cement can follow that split."
+      ]
+    },
+    {
+      "heading": "Craftsman eaves and the clearance above roofs",
+      "paragraphs": [
+        "Wide overhangs, exposed rafter tails and knee braces are the signature of the style. They keep rain off the upper wall, but where a porch roof or a shed dormer meets the siding, the plank still needs the gap above the shingles that James Hardie's instructions call for, plus a kick-out flasher. Old porch roofs often run the siding right into the shingles, and that joint is where fiber cement fails if it is copied.",
+        "Rafter tails and brackets are usually left in wood, repaired and painted, with the new plank fitted around them."
+      ]
+    },
+    {
+      "heading": "Finding studs through plank sheathing",
+      "paragraphs": [
+        "Board sheathing hides the stud layout, and on older Winchester houses the studs are not always on a regular center. Fiber cement is heavy and must be fastened into framing, so after tear-off the crew should locate each stud, mark the lines on the house wrap and confirm the spacing against the fastener table for a 119 mph design wind.",
+        "Any sheathing boards that are split or soft should be replaced first, since the plank will telegraph a soft spot as a dip in the course."
+      ]
+    },
+    {
+      "heading": "Paint or factory color",
+      "paragraphs": [
+        "Prefinished ColorPlus boards save a site paint job and hold their color, while primed boards let you pick any shade and touch up trim at the same time. Cut ends and butt joints are treated as the instructions require, and cutting is done with dust control because the board contains silica. HardiePlank meets ASTM C1186; the [fiber cement service page](/services/hardie-plank-siding) explains grades, and the [Winchester page](/massachusetts/winchester) holds the inventory data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will smooth HardiePlank look right on our Winchester Craftsman?",
+      "a": "Usually yes, especially when the reveal matches the original and the eave brackets, rafter tails and wide casings are kept or rebuilt at their original size."
+    },
+    {
+      "q": "Can fiber cement go on a house with old board sheathing?",
+      "a": "Yes. Damaged boards are replaced, a wrap is applied, and the plank is nailed through the sheathing into studs, located and marked before installation."
+    },
+    {
+      "q": "Should we paint fiber cement ourselves or order it prefinished?",
+      "a": "Prefinished boards come with a factory coating; primed boards need their finish paint applied on site. Choose primed if you want a custom color matched to the trim."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (dates, styles); 780 CMR 10th ed., Table 301.2(2); ASTM C1186; James Hardie installation instructions",
+  "derived": {}
+}

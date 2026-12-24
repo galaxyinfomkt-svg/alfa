@@ -1,0 +1,48 @@
+{
+  "meta": "Commercial siding in Reading, MA: re-cladding apartment buildings, condos and small rentals, with permits, lead rules and residents in place.",
+  "answer": "Reading has 1,856 homes in buildings of five or more units, plus about 700 in two- to four-unit houses, and roughly 18% of households rent. Re-cladding those buildings means working around people who stay home during the job, so the plan for access, noise, lead dust and daily cleanup counts as much as the choice between fiber cement and commercial-grade vinyl.",
+  "sections": [
+    {
+      "heading": "Sequencing a building with people inside",
+      "paragraphs": [
+        "A larger building is opened and closed one elevation at a time. Each face is stripped, inspected, wrapped, flashed and clad before the next starts, so the interior is never exposed to more than one side of weather at once. Residents should get notice before work reaches their side, with dates for when windows must stay closed and when balconies, patios or parking spots will be off limits.",
+        "Staging or lifts need clear ground, and in a dense lot that can mean moving cars or dumpsters for several days. A good proposal shows where equipment will stand on each elevation."
+      ]
+    },
+    {
+      "heading": "Lead and older rental buildings",
+      "paragraphs": [
+        "Three quarters of Reading's homes predate 1980. If a rental building went up before 1978, any disturbance of painted surfaces falls under the EPA lead renovation rule, and work in occupied units or common areas requires containment and cleanup that protects tenants. Landlords should keep the pamphlet acknowledgment and records the rule calls for."
+      ]
+    },
+    {
+      "heading": "Permit and code review",
+      "paragraphs": [
+        "Multi-family re-siding goes through the town building department under the state building code, 780 CMR. The application usually identifies the cladding, the weather barrier and any changes to trim or openings. On buildings with fire separation requirements between units or close to a lot line, the reviewer may ask how the exterior assembly meets them, and fiber cement's non-combustible rating can simplify that discussion.",
+        "Design values for Reading list a 118 mph wind, which affects fastening schedules on upper floors and exposed corners."
+      ]
+    },
+    {
+      "heading": "Picking cladding for many owners or one landlord",
+      "paragraphs": [
+        "Condo associations often prefer prefinished fiber cement for its long paint cycle and uniform look across units. A small landlord with a three-family house may weigh commercial-grade vinyl for lower upkeep. Either way, specify trim, soffit and vent covers so they match from building to building. The [commercial siding service page](/services/commercial-siding) explains the process, the [Reading town page](/massachusetts/reading) has the housing mix, and a finished example is the [commercial building re-clad](/projects/commercial-siding-windows-massachusetts)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do we keep Reading tenants informed during a re-side?",
+      "a": "Post a schedule by elevation, update it weekly and give at least a day's notice before work moves to a new side. Note which windows, balconies or parking areas will be affected and for how long."
+    },
+    {
+      "q": "Our condo association wants one contractor for several buildings. How is that usually priced?",
+      "a": "Ask for a per-building breakdown in a single written proposal, with unit rates for sheathing repairs. That lets the board approve buildings in phases while keeping materials and colors consistent."
+    },
+    {
+      "q": "Does a three-family house count as commercial work?",
+      "a": "Ask the building department how your building is classified, since that sets the paperwork. Either way the planning resembles a commercial job: tenants, lead rules if older than 1978, and coordinated access to each unit."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR 10th ed.; EPA RRP rule",
+  "derived": {"700": "377 two-unit + 323 three-to-four-unit homes", "18": "100% - 82% owner-occupied"}
+}

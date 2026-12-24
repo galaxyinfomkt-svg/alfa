@@ -1,0 +1,51 @@
+{
+  "meta": "Insulated siding in Wakefield, MA: a third of homes heat with oil, the town's own light department, and foam-backed vinyl around older windows.",
+  "answer": "One in three occupied Wakefield homes, 3,752 of them, heats with oil, and another 1,681 run on electricity. For those households a continuous foam layer over the studs trims a real winter cost, and insulated vinyl certified to ASTM D7793 is one way to add it during a full re-side.",
+  "sections": [
+    {
+      "heading": "Why oil heat changes the math",
+      "paragraphs": [
+        "Gas reaches 48% of Wakefield homes, oil 33% and electricity 15%. Oil delivered by truck tends to make owners watch every gallon, and the walls of a 1950s Cape or a prewar colonial often leak heat through studs and gaps. Insulated siding wraps the framing with a foam backer fused to each panel, which reduces the heat that bypasses the cavity insulation through the wood.",
+        "It is a supplement, not a replacement for cavity insulation. If the walls are empty, dense-pack cellulose blown in while the siding is off gives the largest gain.",
+        "For a house on oil, the order of operations matters: open the wall, fill or top up the cavities, air-seal the rim joist and window gaps, then hang the foam-backed panels. Each step reduces a different path of heat loss."
+      ]
+    },
+    {
+      "heading": "The light department and the meter",
+      "paragraphs": [
+        "Wakefield buys its electricity through the Wakefield Municipal Light Department rather than an investor-owned utility. Owners heating with electric baseboards or heat pumps may want to ask the department about efficiency programs before a re-side. Practically, any work around the electric meter and service entrance should be coordinated, since thicker siding moves the wall face outward and the meter base may need a build-out block.",
+        "Gas in town is supplied by the light department and by National Grid, so check which one serves your address before planning any change near the gas meter."
+      ]
+    },
+    {
+      "heading": "Openings on a thicker wall",
+      "paragraphs": [
+        "The foam adds depth. Window and door trim that sat comfortably above standard vinyl may now sit flush or behind the panel face. Trim extensions, wider receiving channels or new boxed casings fix that, and each window's sill and head flashing must be rebuilt so it drains outside the new surface.",
+        "Hose bibs, dryer vents, outlets and light fixtures also need mounting blocks sized to the new thickness.",
+        "Ask to see one finished window detail before the crew moves on to the rest of the house, so you can judge the trim depth with your own eyes."
+      ]
+    },
+    {
+      "heading": "Still vinyl, still moving",
+      "paragraphs": [
+        "Wakefield's frost season ranges from about 97 to 135 nights. The foam stiffens the panel and reduces waviness, but the vinyl still expands and contracts. Center-slot nailing and end gaps stay the same as standard vinyl. Read more on the [insulated siding service page](/services/insulated-siding), compare with our [Wakefield vinyl siding page](/massachusetts/wakefield/vinyl-siding), or see the [Wakefield page](/massachusetts/wakefield) for heating data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will insulated siding lower our oil bill in Wakefield?",
+      "a": "It reduces heat loss through the studs. The biggest savings come when it is paired with cavity insulation and air sealing during the same project."
+    },
+    {
+      "q": "Does the electric meter need to move?",
+      "a": "Usually not, but it may need a mounting block to sit flush with the thicker wall. Coordinate with the light department before touching the service."
+    },
+    {
+      "q": "Can insulated siding go over our old asbestos shingles?",
+      "a": "Covering them is sometimes done, but removal under state rules lets the wall be inspected, insulated and flashed properly."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); MassGIS utility layers; NOAA RCC-ACIS 1991-2020; ASTM D7793",
+  "derived": {}
+}

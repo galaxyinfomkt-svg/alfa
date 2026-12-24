@@ -1,0 +1,50 @@
+{
+  "meta": "Board and batten siding in Watertown, MA: vertical cladding on newer townhouses and infill, plus accents on Craftsman houses and garages.",
+  "answer": "Watertown has 1,764 single-family attached homes, from older row houses to recent townhouse infill, and that attached stock is a natural home for vertical board and batten. Building it right means horizontal strapping behind each panel and a metal drip at every floor line, because water runs straight down a vertical joint.",
+  "sections": [
+    {
+      "heading": "Townhouses, infill and the riverfront look",
+      "paragraphs": [
+        "About 12% of Watertown homes date from 2000 or later. The old Arsenal grounds, held by the Army from 1816 to 1995, have since been redeveloped with offices, housing, shops and the Arsenal Yards district. Newer multi-unit design of that era often mixes vertical board and batten with lap or flat panels to break up a long facade.",
+        "On a re-side of an existing townhouse row, keeping the original pattern matters for the association, since each unit owner sees the building as one."
+      ]
+    },
+    {
+      "heading": "Craftsman houses and garages",
+      "paragraphs": [
+        "Craftsman is the third most recorded style in town, with 65 entries in the state inventory. Those houses sometimes used vertical boards on gables or on detached garages. A board and batten gable over shingles or clapboard can suit a bungalow if the batten width and spacing stay modest.",
+        "On a detached garage, board and batten is a natural fit and an easy place to try the look before committing to more."
+      ]
+    },
+    {
+      "heading": "Strapping and drainage behind vertical panels",
+      "paragraphs": [
+        "Vertical panels need something to nail into at regular heights. Horizontal furring strips over the weather barrier, or blocking set during framing, provide that. Strapping also opens a small gap behind the panels so moisture can drain and dry.",
+        "The top and bottom of that gap need insect screen so wasps do not move in, and the bottom edge stays above grade, decking and roofs."
+      ]
+    },
+    {
+      "heading": "Floor lines and window heads",
+      "paragraphs": [
+        "On a three-story townhouse, panels rarely run the full height. Where one row ends and the next begins, a horizontal Z-flashing sends water out. Window heads get the same treatment. Missing this step is the most common source of rot in vertical siding.",
+        "Fiber cement panels with matching battens (ASTM C1186) are non-combustible and stiff; LP SmartSide is lighter. Read more on our [board and batten siding page](/services/board-and-batten-siding), and see local housing figures on the [Watertown page](/massachusetts/watertown)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Watertown townhouse association wants to update the look. Can we switch from lap to board and batten?",
+      "a": "Yes, if the whole building changes together and the association approves. The wall needs strapping and new flashing at every floor line, so it is a full re-side, not an overlay."
+    },
+    {
+      "q": "Does board and batten suit an older Watertown house?",
+      "a": "Usually only as an accent, such as on a gable or garage. On a Colonial Revival or Queen Anne, vertical siding on the main walls clashes with the original design."
+    },
+    {
+      "q": "How wide should the battens be?",
+      "a": "It depends on the look. Narrow battens at close spacing feel traditional; wider spacing reads more modern. Try a mockup on one wall before deciding."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25034); MACRIS; ASTM C1186",
+  "derived": {"12": "5% 2000s + 6% 2010s + 1% 2020s"}
+}

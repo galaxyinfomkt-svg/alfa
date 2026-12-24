@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Stoneham, MA on split-levels and raised ranches: where vertical panels go, horizontal breaks and backing.",
+  "answer": "Stoneham built about a quarter of its homes in the 1970s and 1980s, the era of the split-level and the raised ranch. Those houses have strong horizontal lines and a clear break between levels, which makes them good candidates for vertical board and batten on one zone, such as the upper story or a garage front, provided every break between zones is flashed.",
+  "sections": [
+    {
+      "heading": "Picking the zone for vertical siding",
+      "paragraphs": [
+        "On a raised ranch, the lower level is often partly below grade with a garage door, and the upper level carries the windows. Running board and batten on the upper level and lap or a darker panel below gives the house a more modern face. On a split-level, the taller section with its gable is the natural place for vertical panels, while the lower wing keeps horizontal lap.",
+        "Covering an entire split-level vertically can make the stepped roofline look choppy. Limiting it to one or two planes tends to look more deliberate."
+      ]
+    },
+    {
+      "heading": "The break between levels",
+      "paragraphs": [
+        "Every place the wall changes material, or where an upper floor overhangs a lower one, water collects at the joint. A Z-shaped metal flashing or a trim band with a drip cap above it sends that water out over the lower siding. On raised ranches with a slight cantilever, the underside of the overhang also needs proper trim so wind-driven rain does not blow into the joint.",
+        "Window heads in vertical siding get the same treatment, since a vertical seam feeds water straight down onto the casing."
+      ]
+    },
+    {
+      "heading": "Backing and wind",
+      "paragraphs": [
+        "Vertical panels need solid backing at regular heights. Houses from these decades were often sheathed with fiberboard or thin plywood, which does not hold nails well, so horizontal furring or blocking is added over the weather barrier. That furring creates a drainage space as well.",
+        "Stoneham's design wind is 119 mph. Battens should be fastened through into backing, not only into the panel, and upper-level walls exposed to the wind may need closer fastening under the product instructions."
+      ]
+    },
+    {
+      "heading": "Materials and links",
+      "paragraphs": [
+        "Fiber cement panels with matching battens, LP SmartSide engineered wood and vinyl board and batten are all available. Painted products let you set batten spacing and color freely. The [board and batten service page](/services/board-and-batten-siding) explains options, and the [Stoneham page](/massachusetts/stoneham) has the housing data. Owners choosing engineered wood for the zone can read [engineered wood in Stoneham](/massachusetts/stoneham/engineered-wood-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does board and batten suit a Stoneham raised ranch?",
+      "a": "It works well on the upper level or as a garage accent. Pair it with lap or a contrasting color below, and flash the line where the two meet."
+    },
+    {
+      "q": "Can vertical siding cover the overhang on our split-level?",
+      "a": "Yes, but the underside of the overhang needs soffit or trim and the joint above the lower wall needs flashing. That detail keeps water out of the floor framing."
+    },
+    {
+      "q": "How wide should the batten spacing be?",
+      "a": "It is mostly a style choice. Wider spacing reads as farmhouse, closer spacing as contemporary. A test section on the wall before ordering shows how it looks from the street."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed., Table 301.2(2)",
+  "derived": {"24": "12% 1970s + 12% 1980s"}
+}

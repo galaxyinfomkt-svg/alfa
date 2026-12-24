@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial siding in Canton, MA: re-cladding apartment and condo buildings, which hold 3,110 of the town's homes, with associations, phasing and permits.",
+  "answer": "Canton counts 3,110 homes in buildings of five or more units, close to a third of its housing, plus 651 single-family attached homes in townhouse rows. Re-siding those buildings is a coordination job before it is a carpentry job: boards, associations and residents all need a schedule, and the work has to advance one section at a time while people live inside.",
+  "sections": [
+    {
+      "heading": "Condo boards, managers and who signs",
+      "paragraphs": [
+        "In a condominium or townhouse association, the exterior usually belongs to everyone, so decisions on material, color and scope come from the board, often with a property manager in the middle. Before an estimate means anything, clarify who approves changes in the field and how hidden damage will be authorized once walls are open.",
+        "Associations also tend to set a standard look across many buildings. Matching a profile already installed on older phases, or deliberately replacing it everywhere over several years, is a choice that belongs in the plan from the start."
+      ]
+    },
+    {
+      "heading": "Phasing a large Canton building",
+      "paragraphs": [
+        "Large buildings are stripped and closed in sections: one elevation or one stack of units is opened, repaired, wrapped, flashed and clad before the next is touched. That way no wall stays exposed overnight in bad weather, and residents only lose a window view or a parking row for part of the job.",
+        "Notices to residents should say which side is active, when balconies must be cleared and where staging, dumpsters and material deliveries will sit. Fire lanes and accessible parking stay open."
+      ]
+    },
+    {
+      "heading": "Permits, code and older buildings",
+      "paragraphs": [
+        "Commercial and multifamily re-cladding runs under a building permit following the state building code, 780 CMR, and the contractor needs a Home Improvement Contractor registration for residential work. If a building predates 1978, lead-safe practices apply to the painted surfaces disturbed during tear-off, and asbestos-cement siding falls under MassDEP rules in 310 CMR 7.15.",
+        "Half of Canton's housing was built in 1980 or later, yet even a younger complex can hide trouble. Expect to find tired sheathing, partial or missing housewrap and windows that were never properly flashed when the old cladding comes off."
+      ]
+    },
+    {
+      "heading": "Picking a cladding that suits many owners",
+      "paragraphs": [
+        "Fiber cement and commercial-grade vinyl are the common choices: fiber cement for fire resistance and a painted finish, vinyl for low upkeep and simpler repairs. Our [commercial building re-clad project](/projects/commercial-siding-windows-massachusetts) shows the scope on a multi-unit building, and the [commercial siding service page](/services/commercial-siding) outlines materials and phasing. The [Canton page](/massachusetts/canton) lists the town's housing mix. For a single townhouse unit, see [HardiePlank in Canton](/massachusetts/canton/hardie-plank-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Canton condo association wants bids on re-siding several buildings. What should the request include?",
+      "a": "Elevation drawings or photos of each building, the material and color decision, how hidden damage will be priced, the phasing order and the hours work may run. Comparable bids depend on everyone pricing the same scope."
+    },
+    {
+      "q": "Can residents stay home while their building is re-sided?",
+      "a": "Yes. Work moves section by section, so residents may lose use of a balcony or a window view for a stretch, but their units stay occupied."
+    },
+    {
+      "q": "Do lead paint rules apply to a condo building?",
+      "a": "If it was built before 1978 and painted surfaces are disturbed, yes. The work area must be contained and cleaned using lead-safe methods by a certified firm."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); 780 CMR; MassDEP 310 CMR 7.15",
+  "derived": {}
+}

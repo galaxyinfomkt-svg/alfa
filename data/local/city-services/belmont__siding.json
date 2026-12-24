@@ -1,0 +1,50 @@
+{
+  "meta": "Siding replacement in Belmont, MA: re-siding prewar houses where clapboard or shingles meet brick, stucco and half-timbered English Revival walls.",
+  "answer": "The typical Belmont home was built around 1938, and the state inventory lists 91 English Revival buildings alongside its Colonial Revival and Craftsman houses. Many of these mix materials, with brick or stucco on the first floor and siding above, so a siding replacement here is often as much about the edges where siding meets masonry as about the boards themselves.",
+  "sections": [
+    {
+      "heading": "Houses that are only partly sided",
+      "paragraphs": [
+        "An English Revival or Tudor-influenced house may have a brick base, stucco with applied timbers in the gables and clapboard or shingles on a rear wing or dormers. Re-siding that house means working around surfaces that stay, so the estimate should be clear about what is replaced, what is protected and who repairs any stucco or mortar disturbed at the edges.",
+        "Before work starts, photograph and measure each transition. The original builders often hid the joint under a trim board or a projecting course, and the new siding should end the same way."
+      ]
+    },
+    {
+      "heading": "Where wood siding meets brick or stucco",
+      "paragraphs": [
+        "Water runs down the siding and lands on whatever sits below it. Where siding sits above brick, a through-wall or drip flashing at the top of the masonry carries that water outward instead of letting it soak into the brick. Where siding butts against stucco at the side, a backer rod and sealant joint, or a trim piece with flashing tucked behind the stucco edge, keeps water out of the crack.",
+        "Those details were often missing or rusted away on houses this age, which is why the bottom of an upper wall or the side of a dormer is commonly where soft sheathing turns up."
+      ]
+    },
+    {
+      "heading": "What a prewar Belmont wall hides",
+      "paragraphs": [
+        "Over half of Belmont's homes, 57%, were standing before 1940, and many have been re-sided once since. Under a later cover there is usually the original wood, then board sheathing with old felt paper. Some houses got asbestos-cement shingles mid-century; their removal is regulated under MassDEP 310 CMR 7.15 and should be confirmed by testing before quotes are compared.",
+        "Paint on these houses almost always predates 1978, so lead-safe practices apply whenever painted siding or trim is disturbed."
+      ]
+    },
+    {
+      "heading": "Choosing a cladding that suits the masonry",
+      "paragraphs": [
+        "On houses that pair siding with brick or stucco, plainer cladding tends to look right: smooth clapboard, straight-edged shingles or a simple vertical board on a gable. Color should be picked standing next to the masonry, not from a chip indoors. For a shingle option, see our [Belmont cedar shake page](/massachusetts/belmont/cedar-shake-siding).",
+        "The [Belmont page](/massachusetts/belmont) lists the town's historic districts and housing figures, and the [siding replacement service page](/services/siding) covers the full tear-off sequence."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Belmont house is brick on the first floor and shingles above. Can only the shingles be replaced?",
+      "a": "Yes. The upper wall can be stripped and re-sided on its own. The key detail is flashing at the top of the brick so water from the new siding is carried out over the masonry."
+    },
+    {
+      "q": "Who fixes the stucco if it cracks where the old siding is removed?",
+      "a": "Settle that before signing. A written estimate should say whether stucco patching is included or handled by a separate trade."
+    },
+    {
+      "q": "Is it worth testing our old shingles for asbestos before getting quotes?",
+      "a": "Yes. A lab result lets every contractor price the same scope, and removal of asbestos-cement siding has its own state rules."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; Census ACS 2020-24 (B25034, B25035); MassDEP 310 CMR 7.15",
+  "derived": {}
+}

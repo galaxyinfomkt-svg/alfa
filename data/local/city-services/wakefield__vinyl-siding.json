@@ -1,0 +1,50 @@
+{
+  "meta": "Vinyl siding in Wakefield, MA: a 118 mph design wind, hilltop and open exposures, and how panel lock, nail hem and fastening keep vinyl on the wall.",
+  "answer": "The state building code sets Wakefield's design wind speed at 118 mph, and houses on higher ground or facing open space catch the full gust. Vinyl that stays on the wall in those storms depends on a panel rated for wind load under ASTM D3679, a strong nail hem and fasteners placed at the spacing the manufacturer lists.",
+  "sections": [
+    {
+      "heading": "How vinyl lets go in a storm",
+      "paragraphs": [
+        "Vinyl panels hook onto the course below and are nailed through a hem at the top. In a strong gust, suction on the leeward side or at a corner can pull a panel's bottom lock free; once one course opens, the wind gets behind the next. The weak points are almost always the same: nails spaced too far apart, nails missing the framing, a lock that was never fully engaged, or a thin panel with a single-thickness hem.",
+        "Panels with a rolled or double nail hem and a deeper lock hold better. Many product lines publish a wind rating, and the written estimate should name the exact line so it can be compared."
+      ]
+    },
+    {
+      "heading": "Fastening for Wakefield's exposure",
+      "paragraphs": [
+        "Manufacturers set maximum nail spacing, nail length and penetration into framing or sheathing. In higher wind zones the spacing tightens. Nails still go in the center of the slot with room to slide, because the panel has to move through about 117 frost nights a year and summer heat on top of that. Tight is not the same as secure.",
+        "Corners and the edges of gable walls carry the highest suction. Extra attention at those zones, including the corner posts and the first panels off them, prevents the classic storm loss of a few courses near a corner.",
+        "Starter strip at the base matters more than it looks. It locks the first course securely, and if it is loose or poorly fastened, wind can catch the bottom of the wall and lift every course above it."
+      ]
+    },
+    {
+      "heading": "Elevation and open ground",
+      "paragraphs": [
+        "The town center sits about 102 feet above sea level, but the exposure that matters is the one at your own address. Homes on a rise, at the end of a long street or beside a large open space take wind more directly than those tucked among neighbors. Ask whether the panel and fastening schedule suit the exposure of your specific lot, not just the town's code value.",
+        "Soffit panels at the eaves also need secure fastening; a loose soffit lets wind pressurize the attic side of the wall."
+      ]
+    },
+    {
+      "heading": "The layer you will not see",
+      "paragraphs": [
+        "Wind-driven rain gets past every vinyl lap eventually. A continuous weather-resistant barrier and flashed windows handle that water. The [vinyl siding service page](/services/vinyl-siding) covers panel grades, and the [Wakefield page](/massachusetts/wakefield) has town climate data. For a foam-backed option that also stiffens the panel against wind, see our [Wakefield insulated siding page](/massachusetts/wakefield/insulated-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "A few panels blew off our Wakefield house in a storm. Do we need all new siding?",
+      "a": "Usually not. Missing panels can be replaced and the surrounding courses refastened. If it keeps happening, check the nail spacing and panel thickness across the whole wall."
+    },
+    {
+      "q": "Is thicker vinyl worth it for a house on a hill?",
+      "a": "Thicker panels with a reinforced hem resist wind and impact better. On exposed lots they are a sensible upgrade."
+    },
+    {
+      "q": "Should vinyl be nailed tighter to resist wind?",
+      "a": "No. Tight nailing causes buckling. Wind resistance comes from correct spacing, solid penetration and a fully locked panel."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); NOAA RCC-ACIS 1991-2020; ASTM D3679",
+  "derived": {}
+}

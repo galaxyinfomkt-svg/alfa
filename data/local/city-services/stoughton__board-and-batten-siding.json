@@ -1,0 +1,50 @@
+{
+  "meta": "Board and batten siding in Stoughton, MA: vertical accents on newer houses, gables and additions, blocking, flashing at breaks.",
+  "answer": "Roughly 28% of Stoughton's homes date from 1980 onward, and that newer stock, along with additions and garages on older ranches, is where board and batten tends to appear. Vertical siding needs horizontal backing to nail into and a drip detail wherever the wall changes plane, so it is planned differently from lap siding from the framing outward.",
+  "sections": [
+    {
+      "heading": "Where vertical siding shows up in town",
+      "paragraphs": [
+        "On a 1990s or 2000s Colonial in Stoughton, board and batten often dresses a gable, a bump-out or the front of an attached garage, while lap covers the rest of the house. Owners of older ranches and split-levels sometimes choose it for a new sunroom or mudroom wing to separate the new space visually from the original house.",
+        "The style looks most natural where there is a clear reason for the change in direction. A whole-house conversion to vertical siding on a small Cape can make it look taller and narrower than intended."
+      ]
+    },
+    {
+      "heading": "Blocking behind the panels",
+      "paragraphs": [
+        "Studs stand upright, and a lap board crosses several of them. A vertical panel lines up with the framing instead of crossing it, so between studs it has nothing solid to grab. New framing gets rows of blocking at set heights; when re-siding, the crew screws level strapping across the wall over the housewrap.",
+        "That strapping leaves a shallow cavity behind the boards where trapped moisture can drain and evaporate. Stoughton averages about 51 inches of precipitation a year, so that space earns its keep."
+      ]
+    },
+    {
+      "heading": "Every horizontal break needs a drip",
+      "paragraphs": [
+        "Water runs straight down vertical seams. Wherever that path is interrupted, over each window, at a floor line, or where the vertical section stops above lap, a bent metal flashing kicks the water out past the face. Without it, water collects on the top edge of the lower piece and soaks in.",
+        "Between a gable and the lap below, a flashed trim belt is the usual answer, and it doubles as a tidy line where two textures change."
+      ]
+    },
+    {
+      "heading": "Panel material and batten spacing",
+      "paragraphs": [
+        "Fiber cement panels meeting ASTM C1186 with matching battens are stiff and hold paint. LP SmartSide sheets weigh less, which helps when working high on a gable. Vinyl versions exist, though the battens read thin up close. Tight batten intervals feel farmhouse; wide ones feel contemporary.",
+        "For a finished example, see this [vertical siding on a newly built house](/projects/board-batten-siding-new-construction-ma). Panel choices are compared under [board and batten siding](/services/board-and-batten-siding), and the [Stoughton page](/massachusetts/stoughton) has local housing figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we add board and batten to just the gable of our Stoughton Colonial?",
+      "a": "Yes. Gable-only work is a frequent request, and the trim belt with metal flashing on top keeps water from getting behind the clapboards underneath."
+    },
+    {
+      "q": "Will the battens hide the seams between panels?",
+      "a": "That is part of their purpose. Battens cover panel joints and add the shadow lines that define the style, so their spacing has to match the panel layout."
+    },
+    {
+      "q": "Is vertical siding slower to put up than lap boards?",
+      "a": "Usually somewhat, because of furring, extra flashing at every break and batten layout. The difference depends on how many windows and transitions the wall has."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); NOAA 1991-2020; ASTM C1186",
+  "derived": {"28": "11% 1980s + 5% 1990s + 5% 2000s + 6% 2010s + 1% 2020s"}
+}

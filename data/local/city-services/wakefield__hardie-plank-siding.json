@@ -1,0 +1,51 @@
+{
+  "meta": "HardiePlank in Wakefield, MA: a 50 psf ground snow rating, drifts against low walls and how fiber cement clearances and flashing respond.",
+  "answer": "Wakefield's ground snow load in the state code is 50 psf, and snow that slides off roofs piles against the base of walls for weeks. For HardiePlank that puts the focus on two places: the gap above grade and the gap above every lower roof, where fiber cement edges must stay out of slush.",
+  "sections": [
+    {
+      "heading": "Snow banks against the bottom course",
+      "paragraphs": [
+        "Plowed driveways, shoveled walks and roof slides all push snow toward the foundation. On a ranch or Cape with low eaves, the drift can bury the bottom of the wall for much of the winter. James Hardie specifies a minimum clearance between the lowest plank and the ground, and a larger one above paved surfaces where water splashes back.",
+        "If the existing grade is too high, the fix is to lower soil or add a stone strip at the foundation, never to cut the siding closer. A starter strip at the base sets the first course at the right angle so the lap sheds water."
+      ]
+    },
+    {
+      "heading": "Roof lines, dormers and the garage wall",
+      "paragraphs": [
+        "Wakefield's Capes carry shed and gable dormers, and many ranches have an attached garage roof meeting a taller wall. Each intersection needs step flashing, a clearance gap between the planks and the shingles, and a kick-out at the bottom. Ice dams are common on low-slope sections, so the barrier behind the siding should run continuously and lap over the step flashing correctly.",
+        "Cut ends of fiber cement at those gaps are painted or sealed, since raw edges absorb water."
+      ]
+    },
+    {
+      "heading": "Joints, nails and a straight wall",
+      "paragraphs": [
+        "Butt joints are backed with a flashing strip and placed over studs. Nails are driven flush, never countersunk, and kept the specified distance from board ends. Overdriven nails crack the plank and lose holding power, which matters at Wakefield's 118 mph design wind.",
+        "Postwar walls are usually straighter than prewar ones, but sheathing should still be checked after tear-off. Fiber cement shows dips more than vinyl does."
+      ]
+    },
+    {
+      "heading": "Dust and finish",
+      "paragraphs": [
+        "Cutting fiber cement releases crystalline silica. Shears or saws with dust collection, set up away from open windows and neighboring yards, keep exposure down. Ask where cutting will happen.",
+        "HardiePlank meets ASTM C1186 and does not burn. Factory finishes come in a range of colors; field-painted boards can be any color. The [HardiePlank service page](/services/hardie-plank-siding) explains options, and the [Wakefield overview](/massachusetts/wakefield) gives local housing data. Our [Wakefield clapboard page](/massachusetts/wakefield/clapboard-siding) discusses lap layout on older homes in town.",
+        "A fiber cement estimate for a Wakefield home should list plank width and finish, trim material, the barrier product and how each roof-to-wall joint will be flashed. Those lines decide how the job handles the snow seasons ahead."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will HardiePlank hold up where snow piles against our house all winter?",
+      "a": "Yes, if the lowest board keeps its clearance above the ground and cut edges are sealed. The siding is durable; the risk comes from edges sitting in wet snow."
+    },
+    {
+      "q": "Do we need to change the grade around our ranch?",
+      "a": "Sometimes. If soil or mulch sits too close to the sill, lowering it or adding a gravel strip protects both the siding and the framing."
+    },
+    {
+      "q": "What happens at the garage roof where it meets the house?",
+      "a": "Step flashing goes under each course, the planks stop short of the shingles and a kick-out at the bottom sends water into the gutter."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); ASTM C1186; James Hardie installation instructions",
+  "derived": {}
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Randolph, MA: what sits under the cladding of a 1950s or 1960s house, asbestos shingles, missing wrap and the order of a full re-side.",
+  "answer": "The typical Randolph home was built around 1966, and more than a third of the town's houses date from the 1950s and 1960s building surge. A full re-side on one of them usually uncovers the same postwar wall: plank sheathing with no modern wrap, cement shingles or painted wood under a later skin, and window openings that were never flashed.",
+  "sections": [
+    {
+      "heading": "Anatomy of a postwar Randolph wall",
+      "paragraphs": [
+        "Houses framed in the 1950s and 1960s were often sheathed with solid boards, sometimes laid on a diagonal, then covered with felt paper and wood shingles or clapboard. Many later received aluminum or vinyl over the top. The felt, if any remains, is brittle and torn, and it was never meant to stand in for a continuous weather barrier.",
+        "Look for rows of round plugs in the sheathing. They mark an insulation retrofit where cellulose was blown into empty cavities, and the plugs should be sound and sealed before new wrap covers them."
+      ]
+    },
+    {
+      "heading": "Cement shingles and how they come off",
+      "paragraphs": [
+        "Some homes of this age still wear asbestos-cement shingles: stiff, gray-white tiles with a pressed grain, often painted over. Massachusetts regulates their removal under MassDEP 310 CMR 7.15, which requires notification and handling that keeps the shingles intact instead of breaking them on the ground. A written estimate should say who handles that step and when, because nothing else on the wall can start until it is done.",
+        "Painted wood from the same period very likely carries lead. On a pre-1978 house, federal RRP rules call for containment, no dry scraping and a careful cleanup."
+      ]
+    },
+    {
+      "heading": "Repairs the tear-off tends to reveal",
+      "paragraphs": [
+        "Plank sheathing usually holds up well, but boards under windowsills, at the bottom plate and below leaky gutters are often soft. On split-entry and ranch homes, check where the siding meets the foundation: a sill sitting too close to grade wicks water for decades. Replace damaged boards with plywood of matching thickness so the new face stays flat.",
+        "Original windows that were later swapped for replacement units often sit in openings with no pan or head flashing. Tape and flash each one as part of the re-side, not as an afterthought."
+      ]
+    },
+    {
+      "heading": "Building the new wall",
+      "paragraphs": [
+        "Over sound sheathing goes a continuous housewrap, lapped from the bottom up, with flashing at every window, door and roof-to-wall joint. Then comes the cladding: vinyl, fiber cement, engineered wood or cedar, each with its own nailing pattern. The [siding replacement service page](/services/siding) compares the materials, and the [Randolph town page](/massachusetts/randolph) has the housing age data. For a heavier board, see [HardiePlank in Randolph](/massachusetts/randolph/hardie-plank-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How can we tell if the shingles under our Randolph vinyl contain asbestos?",
+      "a": "Cement shingles are rigid and slightly brittle compared with wood. Only a lab test confirms asbestos, so have a sample checked before tear-off and the removal planned under state rules."
+    },
+    {
+      "q": "Should the plank sheathing on our 1960s house be replaced?",
+      "a": "Not if it is solid. Plank sheathing can carry new siding well. Replace only damaged sections and cover the whole wall with a continuous weather barrier."
+    },
+    {
+      "q": "We found insulation plugs in the old sheathing. Is that a problem?",
+      "a": "Usually not. They show the walls were filled at some point. Make sure the plugs are seated and sealed, and that the new wrap is taped over that area like the rest of the wall."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MassDEP 310 CMR 7.15; EPA RRP",
+  "derived": {"36": "1950s 17% + 1960s 19%"}
+}

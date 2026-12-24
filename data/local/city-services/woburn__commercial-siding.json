@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial siding in Woburn, MA: re-cladding apartment and condo buildings with five or more units, rental lead rules, permits and phasing.",
+  "answer": "Woburn has 4,254 homes in buildings with five or more units, about a quarter of its housing, and 44% of homes in the city are rented. Re-cladding one of those complexes means a building permit, phasing that keeps residents in their units, and lead-safe handling on anything built before 1978.",
+  "sections": [
+    {
+      "heading": "Apartment and condo complexes off the highways",
+      "paragraphs": [
+        "Woburn sits where I-93 crosses I-95/128, and its larger residential buildings share one trait with each other: every face was clad at the same moment, so the siding tends to wear out on all four sides together. A board deciding on one elevation this year will usually face the other three soon after.",
+        "For a property manager or condo board, the useful first step is a walkaround with the contractor to identify which elevation has the worst damage, usually the one facing weather or with the most roof runoff, and to price the work by elevation."
+      ]
+    },
+    {
+      "heading": "Permit and code on a larger building",
+      "paragraphs": [
+        "The work runs under a building permit filed under the state building code, 780 CMR, by a contractor registered as a Home Improvement Contractor where the law requires it. Buildings over a certain size or with mixed use may need the cladding to meet fire-related requirements, so the material and the house wrap should be confirmed with the building department before ordering.",
+        "Fiber cement and commercial-grade vinyl are the usual choices. At Woburn's 118 mph design wind, fastening on upper floors and corners follows the manufacturer's high-wind schedule."
+      ]
+    },
+    {
+      "heading": "Rentals built before 1978",
+      "paragraphs": [
+        "With 44% of homes rented and 63% of the city's housing built before 1980, any of these buildings put up before 1978 falls under the EPA lead rule for rentals. Disturbing old painted trim or siding requires a certified firm, containment, notice to occupants and cleaning checks before an area reopens. That affects staging and the schedule on each elevation."
+      ]
+    },
+    {
+      "heading": "Residents, parking and staging",
+      "paragraphs": [
+        "Each face of the building should be opened, repaired, wrapped, flashed and closed before the next one starts; ask for a schedule that never leaves an apartment wall open overnight. Parking spaces near the working elevation may need to be closed, and residents should get written notice of which side is being worked on each week.",
+        "Alfa's [commercial siding project](/projects/commercial-siding-massachusetts) shows a finished building. The [commercial siding service page](/services/commercial-siding) covers the scope in more detail, and the [Woburn page](/massachusetts/woburn) lists the city's housing mix."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can residents stay home while their Woburn building is re-sided?",
+      "a": "Yes, in most projects. Work goes one elevation at a time, with access to doors and walkways kept open and the noisy steps scheduled during the day."
+    },
+    {
+      "q": "Who should sign the contract for a condo building in Woburn?",
+      "a": "Usually the condo association, through its board or manager, since the exterior is a common element. Check the master deed and get the board's vote recorded before work begins."
+    },
+    {
+      "q": "How should an estimate for a Woburn apartment building be broken down?",
+      "a": "By elevation, with tear-off, sheathing repair as a unit price, wrap and flashing, cladding, trim, staging and permit as separate lines. Alfa provides that written breakdown at no charge."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003, B25034); 780 CMR 10th ed.; EPA RRP rule",
+  "derived": {"44": "100% minus 56% owner-occupied", "25": "4,254 of 17,045 homes"}
+}

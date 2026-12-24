@@ -1,0 +1,50 @@
+{
+  "meta": "Commercial siding in Melrose, MA: re-cladding the city's 3,526 apartment units in buildings of five or more, plus mixed-use blocks downtown.",
+  "answer": "Melrose has 3,526 homes in buildings of five or more units, a large share for a city of its size. Re-siding one of those buildings, or a mixed-use block near downtown, is planned face by face under a building permit so residents and businesses can stay put while each elevation is opened and closed.",
+  "sections": [
+    {
+      "heading": "Apartment buildings and condo complexes",
+      "paragraphs": [
+        "Larger residential buildings in Melrose range from older brick-and-frame blocks to postwar garden apartments and condo conversions. Each has a different wall structure. Frame buildings need the same tear-off, barrier and flashing work as a house, just on a larger scale, with many identical windows to detail consistently.",
+        "A condo association usually has to approve the material, color and schedule. Getting a written proposal that lists every elevation, the scope on each and the expected phasing makes the vote easier."
+      ]
+    },
+    {
+      "heading": "Phasing around residents",
+      "paragraphs": [
+        "Each elevation is stripped, wrapped, flashed and sided before the next is opened. That keeps any wall exposed for the shortest time and limits noise and dust to one side of the building at a time. Notices to residents about which side is active, where staging will stand and when windows should stay closed help everyone.", "Balconies, exterior stairs and dryer or bathroom vents add penetrations that each need a flashing detail. On older buildings, rotted framing around balcony ledgers is common and should be priced as a separate line so the association knows what is allowance and what is fixed.",
+        "Parking, dumpster placement and access routes need planning on tight urban lots. The city may require permits for staging in the street."
+      ]
+    },
+    {
+      "heading": "Wind and height",
+      "paragraphs": [
+        "Melrose's 780 CMR design wind speed is 119 mph. On taller buildings, wind pressure increases with height and at corners. Fastener schedules for fiber cement and vinyl change accordingly, and manufacturers publish tables for different exposures. Vinyl certified to ASTM D3679 is tested for wind load; fiber cement under ASTM C1186 is non-combustible, which matters on multi-family buildings.",
+        "Staging or lifts must reach eaves safely, and fall protection is required at height."
+      ]
+    },
+    {
+      "heading": "Downtown and older mixed-use blocks",
+      "paragraphs": [
+        "The Melrose Town Center Historic District includes commercial and mixed-use buildings. Work there may need review before exterior changes, so check with the city early. Older mixed-use blocks built before 1978 also fall under EPA lead-safe rules when painted surfaces are disturbed.",
+        "See the [commercial siding service page](/services/commercial-siding) for materials and process, the [Melrose city page](/massachusetts/melrose) for local data, and a [commercial building re-clad](/projects/commercial-siding-windows-massachusetts) for a finished example."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can our Melrose condo building be re-sided one side at a time over several seasons?",
+      "a": "Yes. Phasing by elevation works across seasons too. Ordering all material at once helps colors match between phases."
+    },
+    {
+      "q": "What material suits a five-story apartment building?",
+      "a": "Fiber cement is common because it is non-combustible and holds up well. Commercial-grade vinyl is an option on lower frame buildings. Code requirements depend on the building type."
+    },
+    {
+      "q": "Do tenants have to leave during the work?",
+      "a": "Usually not. Work happens outside, one elevation at a time. Residents may need to keep windows closed and move items away from walls."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); 780 CMR 10th ed.; ASTM C1186; ASTM D3679; EPA RRP",
+  "derived": {}
+}

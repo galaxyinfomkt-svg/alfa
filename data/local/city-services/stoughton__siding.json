@@ -1,0 +1,48 @@
+{
+  "meta": "Siding replacement in Stoughton, MA: what a tear-off finds on 1950s to 1970s houses, lead-safe rules before 1978, and how to read the estimate.",
+  "answer": "About 71% of Stoughton's 11,742 homes went up before 1980, and the 1950s and 1960s alone account for 28% of them, so a siding replacement here usually peels back a second or third skin on a postwar ranch or Cape. What sits under that skin, not the new product, decides how much repair the wall needs before anything new is hung.",
+  "sections": [
+    {
+      "heading": "Layers you can expect on a postwar Stoughton wall",
+      "paragraphs": [
+        "Houses framed in the 1950s and 1960s were usually sheathed in boards or early plywood and finished in cedar shingles or wood clapboard. Many were later covered with aluminum or first-generation vinyl, often nailed straight through the original cladding with no housewrap between them. Stripping to the sheathing exposes the whole story at once: old nail holes, patched window openings, and sometimes a band of soft wood under a sill where water ran for decades.",
+        "Ask any contractor how they will price that unknown. A written estimate should separate the tear-off, the sheathing repair allowance and the new cladding, so a rotted rim board found on day two does not turn into an argument."
+      ]
+    },
+    {
+      "heading": "Lead-safe work on pre-1978 paint",
+      "paragraphs": [
+        "Original paint on most of these houses predates 1978, which puts the job under the EPA Renovation, Repair and Painting rule. In practice that means plastic sheeting on the ground, controlled scraping and cleanup before the crew leaves each day. If an older layer turns out to be asbestos-cement shingle, removal follows MassDEP 310 CMR 7.15 and is handled separately from the carpentry."
+      ]
+    },
+    {
+      "heading": "Rebuilding the weather barrier properly",
+      "paragraphs": [
+        "Once the wall is bare, the order matters more than the brand of siding. A continuous water-resistive barrier goes on shingle fashion, with upper sheets lapped over lower ones. Windows get flashing tape at the sill first, then the sides, then the head, so water is always directed outward. Where a roof edge meets a wall, a kick-out flashing steers runoff away from the siding instead of into it.",
+        "Stoughton sits 234 feet above sea level and averages 51 inches of precipitation a year, which is plenty of water testing every lap. Corner posts, starter strips and trim go on before the field so each course has a straight line to follow."
+      ]
+    },
+    {
+      "heading": "Which material for which house",
+      "paragraphs": [
+        "The town's ranches and Capes take almost any cladding well. Fiber cement (ASTM C1186) gives a painted-wood look with more weight to handle; vinyl (ASTM D3679) is lighter and needs room to move; insulated vinyl adds a foam backer for colder rooms. The older Federal and Greek Revival houses recorded by the Massachusetts Historical Commission usually deserve a closer match to their original lap. The [Stoughton town page](/massachusetts/stoughton) has local housing figures, and our [siding replacement service page](/services/siding) explains each material in more depth."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Stoughton ranch has aluminum over wood clapboard. Does all of it have to come off?",
+      "a": "For a lasting job, yes. Leaving the old layers hides rot and makes it impossible to flash windows correctly. Removing both gives a flat, dry base for the new barrier and siding."
+    },
+    {
+      "q": "How can we tell before the job whether the sheathing is bad?",
+      "a": "Look for soft spots below windows, staining inside closets on outside walls and peeling paint near the ground. A contractor can pull a small section of siding during the estimate visit to check."
+    },
+    {
+      "q": "Does a full re-side in Stoughton need a building permit?",
+      "a": "Yes. Massachusetts requires a permit for re-siding under the state building code, and the contractor should hold a Home Improvement Contractor registration. Alfa's is HIC #192348."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); NOAA 1991-2020; MACRIS; EPA RRP; 310 CMR 7.15",
+  "derived": {"28": "12% 1950s + 16% 1960s"}
+}

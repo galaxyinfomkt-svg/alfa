@@ -1,0 +1,50 @@
+{
+  "meta": "Insulated vinyl in Braintree, MA: oil-heated postwar houses, a municipal light department, deeper trim at the oil fill pipe and drainage behind the foam.",
+  "answer": "Some 4,532 occupied Braintree homes, 31% of the total, still burn oil for heat, more than twice the share heated by electricity. For those houses every bit of warmth leaking out through the siding is fuel someone pays to deliver, and insulated vinyl, certified to ASTM D7793 with foam fused to each panel, is one way to slow that loss when the old cladding is already coming off.",
+  "sections": [
+    {
+      "heading": "Postwar walls with little inside",
+      "paragraphs": [
+        "Houses from the 1940s and 1950s make up a big part of Braintree, and many went up with empty or thinly filled wall cavities. Even after insulation is blown in, every stud and plate still conducts heat outward. A foam-backed panel wraps over that framing in one unbroken layer, a modest gain the original builder never provided.",
+        "The larger gain usually comes from the cavities. With the old siding stripped, an insulation crew can fill them by drilling the sheathing and plugging the holes before the new wrap goes on, so both improvements share a single opening of the wall."
+      ]
+    },
+    {
+      "heading": "BELD, heat pumps and the energy code",
+      "paragraphs": [
+        "Electricity in Braintree comes from the Braintree Electric Light Department, a municipal utility, and gas from National Grid. If the plan is to retire the oil burner for heat pumps, ask the light department what incentives it offers at the moment; a tighter shell reduces the size of system needed.",
+        "Braintree took up the state's stretch code in January 2021. Replacing siding alone may not pull in its insulation requirements, while an addition can; the town's building department answers that when you apply for the permit."
+      ]
+    },
+    {
+      "heading": "Oil pipes and other wall hardware",
+      "paragraphs": [
+        "An oil-heated house has a fill pipe and a tank vent on an outside wall, usually near the driveway. With thicker panels, both get trim rings or short extensions so the siding seals tight and the delivery driver can still connect. They must stay visible and easy to reach.",
+        "The added depth also reaches dryer vents, spigots, outlets and porch lights, which go back on deeper blocks, and window casings that may need jamb extensions so the panel ends have a channel to sit in."
+      ]
+    },
+    {
+      "heading": "Foam is not a water barrier",
+      "paragraphs": [
+        "Rain that slips behind a panel will not be stopped by the foam. The wrap, the taped flashing at each window and the diverters where roofs end against walls go on first, and grooved backers give any moisture a path out at the bottom. Vinyl still grows and shrinks, so nails sit loose in the middle of each slot and ends stop short in their channels.",
+        "The product is described on our [insulated vinyl page](/services/insulated-siding); the [Braintree page](/massachusetts/braintree) has the heating and housing figures quoted here. Alfa Construction's free estimate itemizes every extension and block so nothing turns up later."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our oil fill pipe comes through the wall. Is that a problem with thicker siding?",
+      "a": "No, but it needs a trim ring or an extension so the siding seals around it and the fill cap stays reachable. Point out both the fill and vent pipes to the crew before work starts."
+    },
+    {
+      "q": "We may replace the oil burner with heat pumps. Which comes first?",
+      "a": "Usually the walls. A shell that loses less heat can let the installer choose smaller equipment, so have the heat pump sized after the wall work."
+    },
+    {
+      "q": "Will insulated siding bring our house up to the stretch code?",
+      "a": "Not on its own, and a re-side often is not required to. Additions and bigger renovations are another matter; the Braintree building department will say what your permit needs."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25040); MassGIS utility layers; DOER stretch code adoption; ASTM D7793",
+  "derived": {}
+}

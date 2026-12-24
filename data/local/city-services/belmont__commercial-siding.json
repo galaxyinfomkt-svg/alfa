@@ -1,0 +1,54 @@
+{
+  "meta": "Commercial siding in Belmont, MA: condo associations, small apartment buildings and listed campuses, with board votes, permits and phased work.",
+  "answer": "Belmont has 1,125 homes in buildings of five or more units and 942 in three- and four-unit buildings, a modest share of a town with 10,881 homes. Buildings of that size are usually run by a condo board or a single landlord, and the planning starts with a vote, a reserve budget and a building permit under 780 CMR.",
+  "sections": [
+    {
+      "heading": "Working with a condo board",
+      "paragraphs": [
+        "In a condominium, siding is normally a common element, so the trustees decide on the work and how it is paid for under the master deed and bylaws. Boards that get comparable bids usually write a short scope first: material, profile, color, trim repairs, window flashing and how damaged sheathing will be priced if found.",
+        "A written estimate with unit prices for sheathing and trim repair lets the board approve surprises quickly instead of stopping the job for a meeting."
+      ]
+    },
+    {
+      "heading": "Phasing around residents",
+      "paragraphs": [
+        "Even a small building is closed one elevation at a time: strip, repair, wrap, flash, side, then move on. Residents on each side get notice before staging arrives, and entries stay open with protection overhead. Parking is often tight around these buildings, so dumpster and material placement should be planned with the board.",
+        "Rental units follow the same plan, with the landlord giving tenants notice."
+      ]
+    },
+    {
+      "heading": "Lead-safe work on older buildings",
+      "paragraphs": [
+        "In Belmont, 87% of homes predate 1980. The EPA renovation rule covers any rental or condo building from before 1978, so painted surfaces are disturbed with containment and cleaned up before residents use the area again. Ask who the certified renovator on the job is."
+      ]
+    },
+    {
+      "heading": "Listed campuses and institutional buildings",
+      "paragraphs": [
+        "Belmont's National Register list includes the McLean Hospital and Metropolitan State Hospital districts. Before any exterior change to a building in a listed area, the owner should confirm with the town and, where state or federal approvals are involved, with the Massachusetts Historical Commission what review applies."
+      ]
+    },
+    {
+      "heading": "Material choices for shared buildings",
+      "paragraphs": [
+        "Fiber cement meeting ASTM C1186 does not burn and holds paint for years, which suits buildings close to each other. Commercial-grade vinyl meeting ASTM D3679 needs little upkeep but must be detailed for expansion on long walls. The [Belmont page](/massachusetts/belmont) has local housing figures, the [commercial siding service page](/services/commercial-siding) explains permits and phasing, and our [commercial siding project](/projects/commercial-siding-massachusetts) shows a finished building."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Belmont condo board needs comparable bids. What should we send contractors?",
+      "a": "A one-page scope with material, profile, color, trim and flashing expectations, plus a request for unit prices on sheathing and trim repair. Then the bids can be compared line by line."
+    },
+    {
+      "q": "Can a small Belmont apartment building be re-sided in phases over two seasons?",
+      "a": "Yes, if each phase ends with complete elevations that are fully wrapped, flashed and sided. Leaving a wall half done over winter invites water damage."
+    },
+    {
+      "q": "Do lead rules apply if all our units are owner-occupied condos?",
+      "a": "Yes. The renovation rule covers housing built before 1978 whether owned or rented, so expect containment and cleaning on painted surfaces."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25034); National Register listings; 780 CMR; EPA RRP rule",
+  "derived": {}
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Siding replacement in Milton, MA: tearing off houses built around 1945, with plank sheathing, balloon framing and old paper behind the cladding.",
+  "answer": "The typical Milton home was built around 1945, and the state inventory dates 2,836 of the town's recorded buildings to the first half of the 1900s. Stripping the siding from a house of that age usually uncovers plank sheathing, thin old building paper or none at all, and sometimes open balloon-frame cavities, and each of those changes how the new wall is assembled.",
+  "sections": [
+    {
+      "heading": "Boards instead of plywood",
+      "paragraphs": [
+        "Before plywood became standard, walls were sheathed in sawn boards, laid horizontally or on a diagonal for bracing. After many decades those boards have shrunk, leaving gaps between them, and some have cupped or pulled loose from the studs. A tear-off is the moment to renail them, replace the rotted ones along the sill and at window corners, and decide whether the wall needs a layer of new sheathing to give the siding a flat, solid base.",
+        "Board sheathing also changes fastening. Many siding makers want nails in studs or in sheathing of a minimum thickness, so the crew needs to know where the framing actually sits, which on an older house is not always on a regular layout."
+      ]
+    },
+    {
+      "heading": "Balloon framing and open channels",
+      "paragraphs": [
+        "Many of the oldest Milton houses were balloon framed, with studs running unbroken from the sill to the roof. With the cladding and sheathing open, those bays form straight channels from the basement to the attic. That matters for drafts, for fire spread and for insulation, which can settle or be missing high in the wall. Asking whether fire blocking or insulation can be added while the bays are reachable from outside costs nothing and is far easier now than later."
+      ]
+    },
+    {
+      "heading": "What the old paper says about the house",
+      "paragraphs": [
+        "If any paper survives behind the original siding, its stains are a map of where water has been getting in: dark fans under window corners, streaks below a roof-to-wall joint, rot at a porch ledger. Those marks show which openings need the most careful flashing on the new wall.",
+        "The modern assembly replaces that paper with a continuous weather-resistant barrier lapped from the bottom up, taped window and door flashing and a kick-out at every roof edge that ends against a wall."
+      ]
+    },
+    {
+      "heading": "Rules that ride along with an older tear-off",
+      "paragraphs": [
+        "With 81% of homes built before 1980, lead paint is likely somewhere on most walls, so lead-safe work under the EPA RRP rule applies. Asbestos-cement shingles, common over earlier wood, fall under MassDEP 310 CMR 7.15. Milton adopted the state's stricter opt-in energy code in 2025, so ask the building department what a re-side permit now asks for. For adding foam during the job, see our [Milton insulated siding page](/massachusetts/milton/insulated-siding); the [siding replacement service page](/services/siding) compares materials and the [Milton page](/massachusetts/milton) lists local figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "The original cedar under our aluminum looks fine. Can it stay?",
+      "a": "Sometimes it can be restored instead of replaced, but it has to come into view first. Once the aluminum is off, sound boards can be repaired and painted under lead-safe practices; split or rotted areas are better replaced to match."
+    },
+    {
+      "q": "Will opening the walls let us add insulation to our 1940s house?",
+      "a": "Often, yes. Empty bays can be filled from outside through the sheathing before the barrier goes on, and continuous foam can be added on top, as long as the window and door trim is built out to the new depth."
+    },
+    {
+      "q": "Is the house left open overnight during a re-side?",
+      "a": "It should not be. Ask that each section stripped during the day be wrapped and flashed before the crew leaves, so an overnight storm meets a barrier and not bare boards."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MACRIS via MassGIS; Mass. DOER code adoption list",
+  "derived": {}
+}

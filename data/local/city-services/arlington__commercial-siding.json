@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial siding in Arlington, MA: re-cladding apartment buildings and Massachusetts Avenue mixed-use blocks with tenants and storefronts open.",
+  "answer": "Arlington has 5,170 homes in buildings with five or more units, a quarter of its housing, and about 38% of households rent. Re-siding an apartment building or a mixed-use block on Massachusetts Avenue means planning around people who live and work inside, a building permit under 780 CMR and, on most older buildings, lead-safe work practices for every painted surface.",
+  "sections": [
+    {
+      "heading": "Storefronts below, apartments above",
+      "paragraphs": [
+        "A typical mixed-use building along Massachusetts Avenue has shops at street level and apartments on the floors above, with signs, awnings and lights fixed to the facade. Each of those has an owner and often a tenant with a lease, so the schedule for the front elevation has to be agreed with them before the scaffold goes up.",
+        "Sidewalk protection, a covered walkway at entrances and clear signage keep the shops open. Work on the street face is often scheduled for the hours when foot traffic is lowest, and anything that blocks the public way needs town approval."
+      ]
+    },
+    {
+      "heading": "Working one elevation at a time",
+      "paragraphs": [
+        "Large buildings are stripped and closed one face at a time. The old cladding comes off, damaged sheathing is replaced, the weather barrier and flashing are installed, and new siding closes the wall before the next face opens. That keeps the building watertight if the weather turns and limits how many units have staging outside their windows at once.",
+        "Tenants should get written notice before work reaches their side, with the expected days and what to move away from the windows."
+      ]
+    },
+    {
+      "heading": "Lead and the rental rule",
+      "paragraphs": [
+        "In Arlington, 86% of homes predate 1980, and any apartment building from before 1978 falls under the EPA renovation rule, which covers rental housing just as it covers owner-occupied homes. Painted trim and old siding are disturbed with containment on the ground and on the scaffold, and cleanup is checked before units are reopened to residents. Ask the contractor for the certified renovator assigned to the job."
+      ]
+    },
+    {
+      "heading": "Picking a cladding for a multi-unit building",
+      "paragraphs": [
+        "Fiber cement meeting ASTM C1186 is non-combustible and holds paint for a long time, a good fit where buildings sit close together. Commercial-grade vinyl meeting ASTM D3679 costs less to install and needs little maintenance, but it needs careful expansion detailing on long walls and is not suited to every fire-separation condition. The building department and any fire-separation distances on the plans will narrow the choice.",
+        "Smaller buildings in the three- and four-unit range sit between house and commercial work; see the [Arlington page](/massachusetts/arlington) for the town's mix of housing. The [commercial siding service page](/services/commercial-siding) explains permits, phasing and materials, and our [commercial building re-clad project](/projects/commercial-siding-windows-massachusetts) shows siding and windows replaced together."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can our Massachusetts Avenue shop stay open while the building is re-sided?",
+      "a": "Usually, yes. A covered entry, sidewalk protection and work timed around busy hours keep customers coming in. Agree on the schedule for the front face before work starts."
+    },
+    {
+      "q": "Who pulls the permit for an apartment building re-side in Arlington?",
+      "a": "The contractor normally applies to the building department under 780 CMR, with the owner's authorization. The permit should be posted on site before tear-off."
+    },
+    {
+      "q": "Do residents have to leave during the work?",
+      "a": "No. Units stay occupied; residents get notice before work reaches their side and may need to keep windows closed and clear the sills on those days."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR; EPA RRP rule; ASTM C1186, D3679",
+  "derived": {"38": "100 - 62 owner-occupied (percent)", "25": "5170 / 20746 homes in 5+ unit buildings (percent)"}
+}

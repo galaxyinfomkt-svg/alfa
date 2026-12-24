@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Woburn, MA: lap profiles for houses dated from 1642 to the 1980s, settled walls, course layout and the right material for each era.",
+  "answer": "Woburn's state inventory reaches back to a building dated 1642 and counts 492 more from the 1800s, while 14% of the city's homes went up in the 1980s. All of them were built with horizontal lap boards, so new clapboard here is mostly a question of matching the board width and trim to the decade the house belongs to.",
+  "sections": [
+    {
+      "heading": "Four centuries of lap boards on one map",
+      "paragraphs": [
+        "Twenty-nine Woburn buildings on the inventory predate 1800. Houses of that age often carry narrow, hand-planed boards with a small exposure, nailed straight through the face with cut nails. The 1800s houses, including 68 Greek Revival examples, moved to milled boards and wider trim. Colonials built in the 1980s typically show a uniform exposure in vinyl or primed wood with stock corner boards.",
+        "Before choosing anything, measure the exposure on two or three walls and photograph the corners, the water table and the eave returns. Those details tell the installer what the new wall has to reproduce."
+      ]
+    },
+    {
+      "heading": "Laying out courses on a settled frame",
+      "paragraphs": [
+        "Older Woburn houses rarely stand perfectly square. Sills sag, window heads drift out of level, and the second floor may lean a little. A good layout starts with a story pole marked at every window sill and head on each wall, then adjusts the exposure within the product's allowed range so the courses land cleanly at the openings.",
+        "Where the frame has dropped more than the reveal can absorb, the crew can taper the first course or shim the low corner, rather than running a visibly crooked line across the facade."
+      ]
+    },
+    {
+      "heading": "Which board carries the profile",
+      "paragraphs": [
+        "On an 1800s house, the closest look comes from cedar clapboard or smooth fiber cement made to ASTM C1186, primed and painted. Fiber cement keeps a crisp edge but needs a straight wall; see the [Woburn HardiePlank page](/massachusetts/woburn/hardie-plank-siding) for how that weight is handled. On a 1980s colonial, vinyl to ASTM D3679 or LP engineered wood keeps the same line with less painting.",
+        "Whatever the board, each butt joint gets a flashing strip behind it, the bottom of each course overlaps the one beneath, and the window heads get a metal or membrane cap before the trim goes back."
+      ]
+    },
+    {
+      "heading": "The canal district and the old center",
+      "paragraphs": [
+        "The Middlesex Canal Historic and Archaeological District runs through Woburn and is on the National Register. Listing alone does not normally trigger review of a private re-side, but ask the building department before work starts. The [clapboard service page](/services/clapboard-siding) covers profiles and reveals, and the [Woburn page](/massachusetts/woburn) lists the inventory data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can new clapboard copy the narrow exposure on our early Woburn house?",
+      "a": "Usually. Cedar can be ordered or milled at a narrow width, and fiber cement can be lapped more within its limits. Bring a sample board or a clear measurement to the estimate."
+    },
+    {
+      "q": "Our Woburn colonial is from the 1980s. Does the trim need to change?",
+      "a": "Not necessarily. Rebuilding the corner boards and casings at their present widths in a low-maintenance material keeps the house looking the same from the street."
+    },
+    {
+      "q": "Why do the courses on our old house look crooked after a past repair?",
+      "a": "The earlier crew probably ran level lines on a frame that had settled. Laying courses from a story pole tied to the openings hides most of that movement."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (dates, styles, districts); Census ACS 2020-24 (B25034); ASTM C1186; ASTM D3679",
+  "derived": {}
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Clapboard siding in Winchester, MA: repairing or replacing lap boards on 1800s Italianate and Victorian houses, butt thickness and tall windows.",
+  "answer": "Winchester was set off from Woburn in 1850, yet the state inventory lists 691 local buildings dated to the 1800s and a few far older, so some of its clapboard walls are older than the town itself. On houses that old the first question is often whether a wall needs full replacement at all, or whether failed courses can be cut out and new boards woven into sound original ones.",
+  "sections": [
+    {
+      "heading": "Older than the town line",
+      "paragraphs": [
+        "Five inventoried buildings in Winchester predate 1800, with the oldest recorded at 1640, and the town center is itself listed on the National Register as the Winchester Center Historic District. Clapboard from that era was usually sawn from slow-grown pine or spruce, tapered from a thin top edge to a thick butt, and nailed through the face into the studs. Wood that dense can outlast several replacement products when it is kept painted."
+      ]
+    },
+    {
+      "heading": "Patch the wall or re-side the house",
+      "paragraphs": [
+        "If rot is confined to the lowest courses, the areas under windows and the corners where gutters overflow, a carpenter can remove those boards, repair the sheathing behind them and install new clapboard cut to the same butt thickness and exposure. Joints between old and new are staggered and backed with flashing so the repair disappears under paint.",
+        "When failure is spread across most walls, or the old boards are split and cupped everywhere, a full replacement makes more sense. Either way, every pre-1978 painted surface is treated under lead-safe rules."
+      ]
+    },
+    {
+      "heading": "Tall windows on Italianate and Victorian walls",
+      "paragraphs": [
+        "The inventory records 86 Italianate and 70 Victorian Eclectic buildings in town. Their tall windows, bracketed hoods and wide casings break the wall into narrow bays, so the courses have to be planned to land cleanly under each hood and over each sill. Every window head gets a cap flashing under the hood, and the clapboard below stops a small gap above it so water drains out instead of wicking back.",
+        "Brackets, hoods and corner boards on these houses are usually worth repairing rather than replacing, since stock parts rarely match their size."
+      ]
+    },
+    {
+      "heading": "Material for the new boards",
+      "paragraphs": [
+        "Primed cedar clapboard is the closest match where boards are mixed with originals. On a full re-side, smooth fiber cement to ASTM C1186 or engineered wood can hold the same line; the [Winchester HardiePlank page](/massachusetts/winchester/hardie-plank-siding) covers the fiber cement side. The [clapboard service page](/services/clapboard-siding) explains reveal and profile, and the [Winchester page](/massachusetts/winchester) lists the town's inventory and districts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can new clapboard be mixed with the original boards on our Winchester house?",
+      "a": "Yes, if the new boards match the butt thickness, taper and exposure of the old ones. Primed cedar is the usual choice for that kind of repair."
+    },
+    {
+      "q": "How do we know whether to repair or fully replace our clapboard?",
+      "a": "Probe the lowest courses, sills and corners with an awl. If damage is local and most boards are sound, repair. If splits and rot appear on every wall, replacement is usually the better use of the budget."
+    },
+    {
+      "q": "Why does paint keep failing on our 1800s clapboard?",
+      "a": "Moisture moving out through the wall, old layers losing adhesion or water entering at window heads. Fixing the flashing and the source of moisture matters more than the brand of paint."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (dates, styles, districts); town incorporation record; ASTM C1186; EPA RRP rule",
+  "derived": {}
+}

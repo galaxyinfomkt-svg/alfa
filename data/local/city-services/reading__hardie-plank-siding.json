@@ -1,0 +1,43 @@
+{
+  "meta": "Hardie plank siding in Reading, MA: how a 50 psf ground snow load and 118 mph design wind shape clearances, flashing and fastening.",
+  "answer": "Reading's building code figures call for a 50 psf ground snow load and a 118 mph design wind, so fiber cement here has to be detailed for snow that sits against walls for weeks and for gusts that test every fastener. HardiePlank, made to ASTM C1186, tolerates that wet contact better than wood, but only if the gaps James Hardie asks for at roofs, decks and grade are kept.",
+  "sections": [
+    {
+      "heading": "Snow that stays where the wall meets the roof",
+      "paragraphs": [
+        "On a Cape with dormers or a ranch with an attached garage, snow slides off one roof and settles against the wall above the next one. James Hardie wants a gap between the bottom plank and any roof surface, with step flashing behind and a kick-out at the eave so meltwater lands in the gutter, not inside the wall. When boards are run tight to shingles to look neat, the cut edge wicks water all winter and the paint lets go first in that corner.",
+        "The same logic applies at the foundation. Plowed and shoveled snow piles up along driveway walls, so the lowest course should sit high enough above soil and paving that a bank does not bury it, with the starter strip set level from that line."
+      ]
+    },
+    {
+      "heading": "Fastening for a 118 mph wall",
+      "paragraphs": [
+        "Design wind affects how planks are nailed, not only which product is chosen. Blind nailing through the top of each board is standard on sheltered walls; on an exposed gable the manufacturer's tables may call for face nailing or closer fastener spacing. Nails go into studs or into sheathing rated for the purpose, set flush, never countersunk, because an overdriven head loses holding power and can crack the board.",
+        "Butt joints get a flashing strip behind them so wind-driven rain has a path down and out. Caulking those joints closed instead is a common shortcut that fails within a few seasons."
+      ]
+    },
+    {
+      "heading": "Old frames and heavy boards",
+      "paragraphs": [
+        "Fiber cement weighs far more than vinyl, and half of Reading's houses are older than 1960. Before planks go up, the walls should be checked for bowed studs, sagging headers over wide windows and soft sheathing. A long straightedge on each elevation shows where shims or new sheathing are needed so the courses read straight from corner to corner.",
+        "Cutting happens outside, away from open windows, with a dust-reducing saw or shears. Crystalline silica in the dust is the reason; a responsible crew plans its cutting station before the first board comes off the truck. Profiles and trim choices are covered on the [HardiePlank service page](/services/hardie-plank-siding), and the [Reading page](/massachusetts/reading) lists the local code and climate figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does the paint on fiber cement fail first above our garage roof?",
+      "a": "That spot usually has planks touching the shingles. Snow and meltwater soak the unsealed cut edge, freeze, and push the coating off. Re-cutting the boards for the proper roof gap and adding a kick-out solves it."
+    },
+    {
+      "q": "Will HardiePlank hold up on the windiest side of our Reading house?",
+      "a": "Yes, when the fastening follows James Hardie's tables for the design wind. Ask the installer which nailing pattern will be used on exposed gables and whether any walls need face nailing."
+    },
+    {
+      "q": "Is our older Reading house strong enough for fiber cement?",
+      "a": "Most are. The usual work is local: straightening a bowed wall, replacing soft sheathing or reinforcing a header. Those items should appear on the estimate as separate lines so you can see them."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); ASTM C1186; James Hardie installation instructions",
+  "derived": {}
+}

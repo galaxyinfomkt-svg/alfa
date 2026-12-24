@@ -1,0 +1,50 @@
+{
+  "meta": "Board and batten siding in Belmont, MA: full-height vertical walls on houses built or rebuilt since 2010, with floor-line breaks and furring.",
+  "answer": "About 6% of Belmont's homes were built in the 2010s, more than the 1980s, 1990s and 2000s put together, and new houses and full rebuilds are where board and batten is most likely to cover whole walls rather than a gable. Covering two full stories in vertical siding means a panel joint at each floor line, a flashing detail at every break and a nailing base the panels can rely on top to bottom.",
+  "sections": [
+    {
+      "heading": "Two stories of vertical siding",
+      "paragraphs": [
+        "Vertical panels come in lengths that rarely cover a two-story wall in one piece, so the wall is broken at the floor line, usually with a horizontal trim band. That band is not only decoration. Behind it, a Z-flashing tucked under the housewrap above and lapped over the panels below catches water draining down the upper seams and sends it outside.",
+        "Set the band at the same height around the house, aligned with window heads or the floor framing, so it reads as part of the design rather than a patch line."
+      ]
+    },
+    {
+      "heading": "A nailing base on newer framing",
+      "paragraphs": [
+        "New houses are usually sheathed in plywood or OSB with studs on a regular layout, but vertical panels still need horizontal backing for fasteners at the spacing the manufacturer sets. Horizontal furring strips over the wrap, screwed into each stud, provide it and leave a drainage gap behind the panels.",
+        "On houses built to Belmont's newer energy rules with exterior foam, the furring also holds the foam in place and has to be fastened with screws long enough to reach the studs through it."
+      ]
+    },
+    {
+      "heading": "Spacing battens around windows",
+      "paragraphs": [
+        "A modern facade with large or grouped windows can leave odd widths of panel between openings. Lay the battens out from the center of the main window group so they fall symmetrically on both sides, then adjust the spacing slightly at the corners. A batten that lands a finger's width from a window trim looks like a mistake.",
+        "Window and door heads each get their own flashing above the trim; water running down a vertical seam reaches them faster than on lap siding."
+      ]
+    },
+    {
+      "heading": "Mixing vertical walls with Belmont's older houses",
+      "paragraphs": [
+        "Most of Belmont, 57%, was built before 1940, so a new board-and-batten house often stands beside Colonial Revival and Craftsman neighbors. Muted colors, trim widths similar to the street and a lap-sided base or porch can help it sit comfortably on an older block.",
+        "Fiber cement panels with matching battens, LP engineered wood and vinyl board and batten are all options. See our [board and batten new construction project](/projects/board-batten-siding-new-construction-ma) for a full vertical house, the [Belmont page](/massachusetts/belmont) for local housing figures, and the [board and batten service page](/services/board-and-batten-siding) for blocking and flashing details."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do we need a horizontal band between floors on a two-story Belmont house?",
+      "a": "Usually, because panels rarely run the full height. The band hides the joint, and the flashing behind it carries water out."
+    },
+    {
+      "q": "Can board and batten go over exterior foam on a new house?",
+      "a": "Yes, with furring strips screwed through the foam into the studs. The strips give the panels nailing and leave a drainage gap."
+    },
+    {
+      "q": "Which material keeps a vertical line straightest?",
+      "a": "Fiber cement and engineered wood stay straightest on long runs; vinyl can work but needs careful expansion gaps at the top and bottom of each panel."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); manufacturer installation instructions",
+  "derived": {}
+}

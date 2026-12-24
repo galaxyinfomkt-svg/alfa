@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten in Milton, MA: vertical siding on additions, garages and studios beside older houses, with blocking and flashed roof-to-wall joins.",
+  "answer": "With 69% of Milton's homes built before 1960, an addition, garage or studio usually goes up next to an older main house, and vertical board and batten is one way to let the new part read as new. The work concentrates at the joins: blocking behind the vertical boards, and flashing where an addition roof, sized for the town's 40 psf ground snow, meets the old wall.",
+  "sections": [
+    {
+      "heading": "Letting the new part look new",
+      "paragraphs": [
+        "Preservation guidance often recommends that an addition be compatible with the old house without copying it. Switching from lap siding on the main block to vertical boards on the addition does that quietly. Keep the color family, the trim width and the roof pitch related, and let the siding direction carry the difference.",
+        "Scale matters. Battens spaced too widely on a small ell can look out of proportion next to narrow clapboard, so mock up a few bays on a sheet of plywood and stand back from the street before deciding."
+      ]
+    },
+    {
+      "heading": "Blocking and a vented gap behind vertical boards",
+      "paragraphs": [
+        "Vertical panels need horizontal backing to nail into at the heights the maker specifies. On new framing, that is easiest as solid blocking between studs installed before sheathing, or as horizontal furring over the sheathing. Furring has a second job: it can hold the boards off the wrap so water drains and the back of each panel dries.",
+        "Solid horizontal strips stop that drainage, so use notched or vented furring, or a crossed grid with a vertical layer first. Screen the bottom and top of the gap so insects and wasps stay out."
+      ]
+    },
+    {
+      "heading": "Where the new roof meets the old wall",
+      "paragraphs": [
+        "Milton's flat-roof snow figure is 30 psf, and the joint where a lower addition roof meets the older wall holds snow and ice through the cold months. That joint needs step flashing woven with each course of roofing, counter flashing on the old wall, and a kick-out at the eave so meltwater goes into the gutter. Opening the old siding to flash this line correctly is part of the job, not an extra.",
+        "Board and batten on the addition itself needs its own clearance above that roof, and a Z-flashing wherever vertical boards sit above any horizontal trim."
+      ]
+    },
+    {
+      "heading": "Panels and battens",
+      "paragraphs": [
+        "Fiber cement panels with fiber cement battens, LP SmartSide or vinyl vertical panels all work; each has its own fastening and expansion rules. Our [board and batten new construction project](/projects/board-batten-siding-new-construction-ma) shows a finished wall. For an addition that should match a shingled main house instead, see our [Milton cedar shake page](/massachusetts/milton/cedar-shake-siding). The [board and batten service page](/services/board-and-batten-siding) compares materials, and the [Milton page](/massachusetts/milton) lists local code figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will board and batten on our addition clash with our clapboard house?",
+      "a": "Not if color, trim and roofline stay related. The change in direction marks the addition as newer, which many owners and reviewers prefer to a copy that blurs the original."
+    },
+    {
+      "q": "Our detached garage has plain plywood walls. Can board and batten go over it?",
+      "a": "Usually, after the plywood is checked and a weather barrier is added. Battens can sometimes be nailed directly over plywood seams, but vertical panels still need backing at the heights the maker lists."
+    },
+    {
+      "q": "Do the battens need to line up with the windows?",
+      "a": "They look intentional when they do. Lay out the spacing from the window edges and corners first, then adjust the rhythm slightly across each wall so no narrow leftover strip appears."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed. Table 301.2(2); manufacturer guides for vertical panels",
+  "derived": {}
+}

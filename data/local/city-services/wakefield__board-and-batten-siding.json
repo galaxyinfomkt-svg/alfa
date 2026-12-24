@@ -1,0 +1,53 @@
+{
+  "meta": "Board and batten in Wakefield, MA: newer homes from the 1980s to the 2010s, farmhouse-style re-sides and the furring and flashing vertical siding needs.",
+  "answer": "About 29% of Wakefield's homes were built in 1980 or later, and those houses are where full board and batten re-sides most often make sense. Vertical siding on any of them needs horizontal blocking or furring behind it and a flashed break at every window head and floor line.",
+  "sections": [
+    {
+      "heading": "Newer houses, simpler walls",
+      "paragraphs": [
+        "Homes from the 1980s, 2000s and 2010s, each decade around 8% of Wakefield's stock, usually have plywood or OSB sheathing, straight framing and fewer decorative details than a Victorian. Those flat, regular walls suit vertical siding well. Owners often pick board and batten to give a colonial or contemporary house a farmhouse look, sometimes on the whole house and sometimes only on the upper floor or gables.",
+        "Sheathing on newer homes is consistent, but the WRB behind original siding was not always installed with care. Tear-off reveals whether housewrap was taped, lapped correctly and tied into window flashing."
+      ]
+    },
+    {
+      "heading": "Nailing base for vertical boards",
+      "paragraphs": [
+        "Studs run vertically, so vertical panels need horizontal support. Horizontal furring strips over the barrier, spaced to the manufacturer's spacing, provide nailing and create a drainage cavity behind the boards. Blocking between studs is the alternative during new framing, but on a re-side furring is simpler and keeps the existing sheathing intact.",
+        "Furring thickens the wall slightly, so window and door trim has to be built out to stay proud of the new face.",
+        "On walls where furring is used, an insect screen or vented strip closes the bottom and top of the cavity. Air still moves through, but wasps and mice cannot nest behind the boards."
+      ]
+    },
+    {
+      "heading": "Floor lines and window heads",
+      "paragraphs": [
+        "Vertical panels rarely run the full height of a two-story wall in one piece. Where panels stack, a Z-flashing at the joint sheds water outward. Window heads get a head flashing that extends past the trim edges. With Wakefield's 117 average frost nights, water trapped at a horizontal seam can freeze and open the joint.",
+        "The bottom edge should sit above grade on a starter or drip piece, with cut edges sealed."
+      ]
+    },
+    {
+      "heading": "Which material, which batten spacing",
+      "paragraphs": [
+        "Fiber cement vertical panels with matching battens, LP SmartSide engineered wood and vinyl board and batten are all available. Engineered wood is easier to handle on tall walls. Fiber cement resists fire and insects. Vinyl costs less to maintain but shows a different shadow at the battens. Batten spacing of roughly a foot gives a traditional look; wider spacing reads more modern.",
+        "Explore options on the [board and batten service page](/services/board-and-batten-siding). The [Wakefield page](/massachusetts/wakefield) has local housing data, and the [Wakefield engineered wood page](/massachusetts/wakefield/engineered-wood-siding) covers LP boards in more depth."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can board and batten go on just the upper floor of our Wakefield colonial?",
+      "a": "Yes. A band board with a Z-flashing at the change from lap siding to vertical keeps the transition watertight and gives a clean line."
+    },
+    {
+      "q": "Will furring strips make our windows look sunk in?",
+      "a": "Only if trim is not adjusted. Window casings are built out so they stay proud of the new surface."
+    },
+    {
+      "q": "Which batten width works on a newer house?",
+      "a": "Narrow battens give a lighter look; wider ones read bolder. Look at samples on the actual wall before deciding."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); NOAA RCC-ACIS 1991-2020; manufacturer installation instructions",
+  "derived": {
+    "29": "1980s 8 + 1990s 4 + 2000s 8 + 2010s 8 + 2020s 1 (percent of homes)"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Insulated siding in Weymouth, MA: foam-backed vinyl for homes on electric heat, the stretch code question, and deeper trim at every opening.",
+  "answer": "Close to a quarter of Weymouth's occupied homes, 6,197 of them, heat with electricity, so heat leaking out through the wall framing shows up directly on a National Grid bill. Insulated vinyl, rated under ASTM D7793, lays a continuous foam layer over that framing during a re-side, though the extra thickness has to be absorbed at every window, door and fixture.",
+  "sections": [
+    {
+      "heading": "Studs are the cold stripes in the wall",
+      "paragraphs": [
+        "Wood framing conducts heat far more readily than the insulation between it, so even a well-filled wall loses heat in vertical stripes at every stud, header and corner. An infrared photo on a winter night shows those lines clearly. A foam backer fused to each siding panel runs across the studs and interrupts that path, which is why its effect is bigger than its modest thickness suggests.",
+        "D7793 sets a minimum R-value for the backer and tests that the foam stays bonded to the panel. Even so, the foam adds to the cavity insulation; it cannot replace it. If the tear-off shows empty bays, filling them while the wall is open is the larger gain."
+      ]
+    },
+    {
+      "heading": "Electric baseboard, heat pumps and wall losses",
+      "paragraphs": [
+        "Some electrically heated homes in town still run on baseboard resistance heat, others have switched to heat pumps. In both cases, a lower heat loss through the walls means less work for the system on the coldest nights, and for a heat pump it can affect how the equipment is sized. If a heat pump is planned, schedule the siding first or tell the installer what the walls will become.",
+        "Weymouth adopted the stretch energy code in 2016. A re-side is usually treated as an alteration, not new construction, so ask the building department what, if anything, the permit triggers for walls and windows."
+      ]
+    },
+    {
+      "heading": "Openings, vents and lights move outward",
+      "paragraphs": [
+        "Foam-backed panels stand further from the sheathing than standard vinyl. Window and door trim needs a deeper receiver channel or a built-out casing, and the head flashing over each opening must be taped to the new barrier, not to the old one. Dryer vents, hose bibs, outlets and exterior lights each need a mounting block sized for the thicker wall, or the fixture ends up recessed and the panel cut ragged around it."
+      ]
+    },
+    {
+      "heading": "Keeping water moving behind the foam",
+      "paragraphs": [
+        "The backer is shaped to the panel profile, and its back has to stay drained. A housewrap or other barrier goes on first, and the bottom of the wall is left open at the starter strip so water can exit. Expansion gaps and center-slot nailing follow the same rules as standard vinyl. Our [Weymouth vinyl siding page](/massachusetts/weymouth/vinyl-siding) covers fastening for wind, the [insulated siding service page](/services/insulated-siding) explains the product, and the [Weymouth page](/massachusetts/weymouth) lists the town's heating mix."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We heat with electric baseboard. Will insulated siding let us lower the bills?",
+      "a": "It reduces heat loss through the framing, but how much depends on the walls, the windows and the attic. An energy audit before the job gives a realistic picture, and it often points to air sealing at the same time."
+    },
+    {
+      "q": "Our dryer vent and outdoor lights sit flush with the old siding. What happens to them?",
+      "a": "Each one gets a new mounting block that matches the thicker panel, so the fixture sits on a flat surface and the siding tucks around it cleanly. Ask for those blocks to be listed in the estimate."
+    },
+    {
+      "q": "Does Weymouth's stretch energy code require insulated siding on a re-side?",
+      "a": "No code requires that particular product. The building department can tell you what the permit expects for a siding replacement, and insulated vinyl is one way to add some continuous insulation if you want it."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); Mass. DOER stretch code list; ASTM D7793",
+  "derived": {}
+}

@@ -1,0 +1,50 @@
+{
+  "meta": "Insulated siding in Melrose, MA: foam-backed vinyl for the 2,487 oil-heated homes, deep window trim on old houses and the strictest municipal energy code.",
+  "answer": "About 20% of occupied Melrose homes, 2,487 of them, still heat with oil, and another 1,755 use electricity, so a draft through old wall framing costs those households more each winter. Insulated vinyl adds a continuous foam layer outside the studs, but on Melrose's older houses it also changes every window and door opening.",
+  "sections": [
+    {
+      "heading": "Oil and electric households and the cold wall",
+      "paragraphs": [
+        "Gas heats 63% of Melrose homes, but owners who burn oil or run electric baseboards feel heat loss more directly. In a typical prewar wall, wood studs bridge from inside to outside every couple of feet, and older cavities may be empty or have settled insulation. A foam backer glued to each siding panel covers those studs with an unbroken layer.",
+        "Panels certified under ASTM D7793 meet a minimum R-value for that foam. The gain is modest compared with filling the cavities, so it pays off most alongside dense-pack insulation done while the walls are open."
+      ]
+    },
+    {
+      "heading": "Window boxes and the thicker wall",
+      "paragraphs": [
+        "Insulated panels stand farther off the wall than standard vinyl. On houses with deep, molded window casings, the new face can come close to or past the trim edge. Options include build-out extension jambs, wider J-channel pockets, or new trim boxes wrapped around each opening. Whichever approach is chosen, the sill flashing and head flashing must be rebuilt to the new depth so water exits on the outside of the siding.",
+        "Ask for a drawing or sample detail at one window before the whole house is ordered. It is the clearest way to see how the trim will look."
+      ]
+    },
+    {
+      "heading": "Melrose's energy code tier since 2024",
+      "paragraphs": [
+        "Melrose adopted the stretch energy code in 2011 and moved to the state's most demanding municipal code option on July 1, 2024. Those codes mainly govern new construction and major renovations, but a full re-side is still a good moment to improve the envelope. Air sealing at rim joists and around window rough openings, plus taped barrier seams, often helps as much as the foam itself.",
+        "National Grid serves both electricity and gas in Melrose. Its efficiency program may offer a home energy assessment that identifies where walls lose the most heat."
+      ]
+    },
+    {
+      "heading": "Movement is the same as standard vinyl",
+      "paragraphs": [
+        "The foam does not stop vinyl from expanding and contracting. Nailing in the center of slots, leaving room at the ends and keeping panels loose remain essential. The foam stiffens the panel, so walls look flatter, which suits older houses with slightly wavy sheathing.",
+        "Read more on the [insulated siding service page](/services/insulated-siding), compare with the [Melrose vinyl siding page](/massachusetts/melrose/vinyl-siding), or return to the [Melrose page](/massachusetts/melrose) for housing and heating data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much warmer will insulated siding make our oil-heated house?",
+      "a": "It reduces heat loss through the studs, but walls are only part of the picture. Combining it with cavity insulation and air sealing gives the noticeable improvement."
+    },
+    {
+      "q": "Will the window trim on our old house need to be replaced?",
+      "a": "Often it needs to be extended or boxed out to sit proud of the thicker siding. The flashing at each window must be adjusted to the new depth."
+    },
+    {
+      "q": "Can insulated siding go on just part of the house?",
+      "a": "Yes, but the thickness difference shows where it meets other siding. Ending it at a corner or a natural break keeps the transition clean."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); Mass. DOER energy code list; ASTM D7793; MassGIS utility layers",
+  "derived": {}
+}

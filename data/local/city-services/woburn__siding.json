@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Woburn, MA: what a tear-off finds on a house from the 1960s or 1970s, and what a written scope should cover before new cladding.",
+  "answer": "The typical Woburn home dates from 1968, and 63% of the city's 17,045 homes were standing before 1980. On a house of that age a full replacement usually uncovers a second or third layer of cladding, sheathing that has never had a modern water barrier, and paint old enough to fall under federal lead rules.",
+  "sections": [
+    {
+      "heading": "Layers you find on a Woburn house built around 1968",
+      "paragraphs": [
+        "Houses from the 1960s and 1970s, about 21% of the city's stock between them, were often clad in wood clapboard or cedar shingles and then covered later. Aluminum went over many of them in the following decades, and early vinyl over others. When the crew pulls the outer skin, the original boards are frequently still underneath, nailed through with the newer layer.",
+        "Removing everything down to the sheathing is the only way to see what the wall actually needs. Stacking new panels over two old layers hides rot, pushes the face of the wall out past the window trim, and gives nails a poor bite."
+      ]
+    },
+    {
+      "heading": "Paint and shingles that change the rules",
+      "paragraphs": [
+        "Any house built before 1978 is presumed to carry lead paint on its old trim and boards, so the tear-off has to follow the EPA's lead-safe work practices: ground covers, containment and careful cleanup. Ask the contractor for the firm's RRP certification in writing.",
+        "Some mid-century Woburn houses wear gray or white mineral shingles made of asbestos cement. Those are handled under MassDEP's 310 CMR 7.15, which sets notice and removal steps before anyone pries them loose. A sample tested before the estimate avoids a stop in the middle of the job."
+      ]
+    },
+    {
+      "heading": "Sheathing, wrap and flashing on the open wall",
+      "paragraphs": [
+        "Once the old cladding is off, look at the boards or panels beneath. Soft spots under windows, at inside corners and along the bottom course are common, and they get cut out and replaced before anything else goes up. Then a continuous house wrap goes on, lapped shingle fashion, with flashing tape at every window and a kick-out where a roof edge meets a wall.",
+        "Woburn's code wind speed is 118 mph, so fastener spacing should follow the manufacturer's high-wind schedule rather than the minimum. That detail is cheap on day one and hard to add later."
+      ]
+    },
+    {
+      "heading": "Picking the new skin",
+      "paragraphs": [
+        "For a ranch or split-level, vinyl and fiber cement are the usual candidates; the [Woburn vinyl siding page](/massachusetts/woburn/vinyl-siding) covers the first. The [siding service page](/services/siding) compares all five materials, and the [Woburn city page](/massachusetts/woburn) has the housing and climate figures behind this one."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our 1970s Woburn split-level has aluminum siding. Is there wood underneath?",
+      "a": "Very often, yes. Aluminum was usually applied over the original clapboard or shingles. A contractor can lift one piece at a low corner during the walkthrough to confirm before writing the scope."
+    },
+    {
+      "q": "Should the old layers come off even if they look solid?",
+      "a": "In most cases. A full tear-off lets the sheathing be inspected, keeps window and door trim at the right depth, and gives the new fasteners solid wood to grip instead of hollow layers."
+    },
+    {
+      "q": "What should a Woburn siding estimate list?",
+      "a": "Tear-off and disposal, any lead-safe or asbestos steps, sheathing repair as a unit price, house wrap and flashing, the cladding line and color, trim, and the building permit. Alfa writes each of these as its own line, free of charge."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed.; EPA RRP rule; MassDEP 310 CMR 7.15",
+  "derived": {"21": "1960s 11% + 1970s 10%"}
+}

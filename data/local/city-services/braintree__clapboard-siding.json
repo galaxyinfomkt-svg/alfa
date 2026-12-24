@@ -1,0 +1,50 @@
+{
+  "meta": "Clapboard siding in Braintree, MA: Federal, Greek Revival, Queen Anne and Colonial Revival houses, with reveals and trim matched to each period.",
+  "answer": "Braintree's historic inventory leans toward clapboard styles: MACRIS lists 162 Colonial Revival buildings, 47 Federal and 42 Greek Revival, along with 313 recorded from the 1800s. For these, exposure, corner trim and frieze give away the period, so a new clapboard wall gets laid out from measurements of the old one before any board is ordered.",
+  "sections": [
+    {
+      "heading": "Federal houses: thin boards, flat trim",
+      "paragraphs": [
+        "Federal-era houses usually carry narrow clapboard with a small exposure, flat casings and slim corner boards. Some have graduated exposure, with tighter courses near the foundation that widen toward the eaves. That detail is easy to lose in a re-side and hard to notice until the house looks slightly off.",
+        "Measuring the old boards on several walls and transferring those heights to a marked layout stick preserves both the reveal and the way the courses meet the window heads."
+      ]
+    },
+    {
+      "heading": "Greek Revival: wide trim around plain boards",
+      "paragraphs": [
+        "On a Greek Revival house the trim is almost as important as the clapboard. Wide corner boards stand in for pilasters, a deep frieze runs under the eaves and gable returns finish the roof edge. If these pieces are replaced with stock sizes, the house loses its proportions even if the boards are perfect.",
+        "Every trim piece is measured before tear-off and rebuilt at full size, with a metal drip edge over the water table and flashing tucked over each window head."
+      ]
+    },
+    {
+      "heading": "Queen Anne and Colonial Revival: mixed walls",
+      "paragraphs": [
+        "MACRIS counts 71 Queen Anne buildings in town. These and many Colonial Revival houses mix clapboard on the lower floors with shingles above, separated by a belt course. That transition needs a flashing on top of the band so water from the upper wall lands outside the clapboard, not behind it.",
+        "The Colonial Revival group, the largest in the inventory, uses lighter trim than Greek Revival, but its corners still need to be wide enough for the exposure, with crisp returns where the eaves end."
+      ]
+    },
+    {
+      "heading": "Wood, cement, strand or vinyl",
+      "paragraphs": [
+        "Wood clapboard, sealed with primer on its back and edges as well as the face, remains the historic choice. Smooth fiber cement (ASTM C1186) and engineered wood keep a paint finish for more years and can be set at tight exposures inside each maker's range. Vinyl (ASTM D3679) is sold in slim profiles as well, although its thick bottom edge and channels give it away at close range. For shingled upper floors, see our [Braintree cedar shake page](/massachusetts/braintree/cedar-shake-siding).",
+        "Inside the Braintree Town Center Historic District, a change of material may need the town's review, so ask before ordering. Profiles are compared on our [clapboard siding page](/services/clapboard-siding), and the [Braintree page](/massachusetts/braintree) has the town's housing and history data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Federal-era house has narrower boards near the ground. Should the new clapboard copy that?",
+      "a": "Yes, if it is original. Graduated exposure was a deliberate choice, and a uniform layout will flatten the look of the facade. Measure each course height before removal."
+    },
+    {
+      "q": "Can fiber cement clapboard work on a Greek Revival house in Braintree?",
+      "a": "It can look right, provided the wide trim is rebuilt at its original size and a smooth board is chosen. For a house inside the Town Center district, talk to the commission before deciding."
+    },
+    {
+      "q": "What happens to the old trim when the clapboard is replaced?",
+      "a": "Each piece is checked. Sound trim can stay and be repainted; rotted pieces are replaced in kind, matching width and profile, so the frame around the boards keeps its proportions."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; ASTM C1186; ASTM D3679",
+  "derived": {}
+}

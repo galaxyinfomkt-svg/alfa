@@ -1,0 +1,48 @@
+{
+  "meta": "HardiePlank in Weymouth, MA: fastening fiber cement for a 122 mph design wind and 35 psf ground snow, with clearances, dust control and flat walls.",
+  "answer": "Weymouth's building code figures are a 122 mph design wind and 35 pounds per square foot of ground snow, and the town center sits about 2 miles from open water. For HardiePlank that moves the attention to fastening and edges: the nail type, length and spacing James Hardie lists for the wind exposure, and the gaps where snow piles against the wall.",
+  "sections": [
+    {
+      "heading": "The wind table decides the nailing",
+      "paragraphs": [
+        "James Hardie's installation instructions include fastening tables keyed to design wind speed, framing spacing and exposure category. A house with open ground, a marsh or water upwind sits in a harsher exposure than one sheltered by neighbors and mature trees, and the table can call for a heavier nail or a tighter pattern on that house even when the plank is the same.",
+        "Two methods are common. Blind nailing hides the fastener under the next course and looks cleaner, while face nailing goes through both overlapping boards and resists more uplift. On a windward gable or a tall rear wall the tables sometimes require the second. A written estimate should name the method, the fastener and whether the nails land in studs or in sheathing alone, because those details are what the wind rating depends on."
+      ]
+    },
+    {
+      "heading": "Where snow sits against fiber cement",
+      "paragraphs": [
+        "Weymouth's flat-roof snow figure is 30 psf, and low roofs over porches, attached garages and the lower level of a raised ranch hold that snow right against the siding above them. Hardie requires a gap between the bottom edge of the plank and any roof surface, plus step flashing and a kick-out at the eave, so meltwater runs into the gutter and not behind the boards.",
+        "The ground line matters as much. Snow shoveled off a walk or pushed aside by a plow can rest against the bottom course for weeks. Keep at least the clearance to grade that Hardie specifies, a bit more on the driveway side, and make sure every field-cut bottom edge is sealed before the plank goes up."
+      ]
+    },
+    {
+      "heading": "Cutting outdoors on close lots",
+      "paragraphs": [
+        "Fiber cement contains crystalline silica, and dry cutting with an ordinary blade sends a fine dust across the yard. Shears, a fiber cement blade on a saw connected to a vacuum, and a cutting station set downwind of open windows keep that dust out of the house and away from the next lot, which in Weymouth's older village streets is often close by."
+      ]
+    },
+    {
+      "heading": "Flat walls under a stiff board",
+      "paragraphs": [
+        "With 46% of the town's homes built before 1960, many walls have settled or bowed. Vinyl hides some of that; a rigid plank telegraphs it as wavy shadow lines. Checking each wall with a string line after tear-off and shimming the low spots is ordinary prep for this material. Our [whole-home James Hardie project](/projects/james-hardie-whole-home-siding-carlisle-ma) shows the finished look, the [HardiePlank service page](/services/hardie-plank-siding) covers ASTM C1186 and the product line, and the [Weymouth page](/massachusetts/weymouth) has the town's climate data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will HardiePlank hold on the windiest side of our Weymouth house?",
+      "a": "It holds when it is fastened to the table for that exposure. Ask which wind speed and exposure category the crew used to pick the nailing, and whether the windward walls get a different pattern from the sheltered ones."
+    },
+    {
+      "q": "Our ranch has a long, low roof over the garage. What happens where the siding meets it?",
+      "a": "The plank stops short of the shingles by the gap Hardie lists, step flashing runs up under it, and a kick-out at the bottom of the roof edge throws water into the gutter. That corner is where snowmelt does damage when the detail is skipped."
+    },
+    {
+      "q": "Can face-nailed fiber cement still look clean?",
+      "a": "Yes, if the nails are set flush, never countersunk, and lined up on the studs. Once painted, a straight row of flush heads reads as part of the board."
+    }
+  ],
+  "sources": "780 CMR 10th ed. Table 301.2(2); ASTM C1186; James Hardie installation instructions",
+  "derived": {}
+}

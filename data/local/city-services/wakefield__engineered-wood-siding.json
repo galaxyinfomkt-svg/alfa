@@ -1,0 +1,53 @@
+{
+  "meta": "LP SmartSide in Wakefield, MA: replacing worn plywood panel siding on 1960s and 1970s homes and raised ranches with sealed, properly gapped engineered wood.",
+  "answer": "About 14% of Wakefield's homes were built in the 1960s and 1970s, the years when grooved plywood panel siding went onto split-levels, raised ranches and garages. Much of that siding is now delaminating at its bottom edges, and LP SmartSide engineered wood is a common replacement that keeps a wood look while resisting rot.",
+  "sections": [
+    {
+      "heading": "What fails on a 1960s or 1970s wall",
+      "paragraphs": [
+        "Grooved plywood panels were quick to install: one sheet served as both sheathing and siding on many houses. After decades, the bottom edges absorb water, the face veneers peel and the grooves hold moisture. Because the panel often doubles as the structural layer, replacing it may mean adding new sheathing before any siding goes on.",
+        "Tear-off on these houses tends to reveal rot at the lower few feet of wall, at the joint between the upper and lower levels of a raised ranch and around sliding doors.",
+        "Raised ranches add a specific detail: the joint where the upper level overhangs the lower foundation wall. That ledge collects water and needs a drip cap or flashing so runoff falls clear instead of soaking the band of siding below it."
+      ]
+    },
+    {
+      "heading": "Clearances on split-levels and raised ranches",
+      "paragraphs": [
+        "Split-levels have short walls meeting lower roofs, and raised ranches have siding that runs close to driveways and walks. LP requires specific gaps between the siding and any roof surface, deck, patio or grade. On a raised ranch the lower level often sits partly below grade, so the bottom course must start high enough to stay clear.",
+        "Kick-out flashing at each lower roof edge and a clean Z-flashing where materials change keep runoff off the boards."
+      ]
+    },
+    {
+      "heading": "Sealed ends and correct nailing",
+      "paragraphs": [
+        "LP SmartSide uses resin-bonded wood strands treated with zinc borate through LP's SmartGuard process. Factory edges are sealed, but every cut end is not. Priming or sealing each cut before or right after installation is part of LP's instructions. Nails should be driven snug, not countersunk, since overdriven nails break the surface and let water in.",
+        "Wakefield averages roughly 27 days a year that stay below freezing, so a cut end left unsealed can take in water that later freezes and swells the board."
+      ]
+    },
+    {
+      "heading": "Choosing a profile",
+      "paragraphs": [
+        "LP makes lap siding, panel siding with grooves, shakes and trim. Some owners keep a vertical grooved look for a mid-century house; others switch to lap for a more traditional appearance. Either way, the boards arrive primed or prefinished and can be painted on site.",
+        "See the [engineered wood service page](/services/engineered-wood-siding) for product details and the [Wakefield page](/massachusetts/wakefield) for local data. If you are thinking about vertical siding on a newer home, our [Wakefield board and batten page](/massachusetts/wakefield/board-and-batten-siding) goes into detail."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Wakefield raised ranch has grooved plywood siding. Can LP go right over it?",
+      "a": "It is better to remove it. The old panels often have hidden rot, and the wall needs a proper barrier and flashing before new siding goes on."
+    },
+    {
+      "q": "Does LP SmartSide resist insects?",
+      "a": "The zinc borate treatment is designed to resist termites and fungal decay. Keeping the boards dry and clear of soil also helps."
+    },
+    {
+      "q": "Can we keep a vertical look with engineered wood?",
+      "a": "Yes. LP offers grooved panel siding and board and batten formats as well as lap."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); NOAA RCC-ACIS 1991-2020; LP SmartSide installation instructions",
+  "derived": {
+    "14": "1960s 8 + 1970s 6 (percent of homes)"
+  }
+}

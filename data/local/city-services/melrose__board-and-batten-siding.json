@@ -1,0 +1,52 @@
+{
+  "meta": "Board and batten in Melrose, MA: vertical siding on additions, garages and gables of older homes, with blocking and flashing done right.",
+  "answer": "Only about 10% of Melrose homes date from 1990 or later, so most board and batten here is added to older houses rather than built new: a rear addition, a detached garage, a gable accent above lap siding. On those jobs the vertical boards need horizontal blocking for nailing and a flashed break where they meet existing walls.",
+  "sections": [
+    {
+      "heading": "Where vertical siding fits on an old Melrose lot",
+      "paragraphs": [
+        "Board and batten suits secondary buildings and new wings, letting them read as distinct from the main house without competing with it. A Queen Anne or Colonial Revival front facade generally keeps its lap or shingle siding, while a back addition, mudroom or garage takes vertical boards. Gable ends are another common spot, where a short run of battens breaks up a large triangle of wall.",
+        "Because most Melrose homes are prewar, new board and batten often has to align with old window heights, trim widths and roof lines. Planning that tie-in before ordering material avoids awkward joints where new meets old."
+      ]
+    },
+    {
+      "heading": "Blocking behind the boards",
+      "paragraphs": [
+        "Vertical panels and battens need horizontal backing to receive nails. Standard stud framing runs vertically, which leaves vertical siding with too few fastening points. Horizontal blocking between studs, or horizontal furring strips over the sheathing, solves this. Furring also creates a gap behind the siding that lets water drain and the back of the boards dry.",
+        "On older walls framed with irregular stud spacing, furring is usually the more reliable option. It also gives the crew a chance to straighten the wall plane before the boards go up."
+      ]
+    },
+    {
+      "heading": "Breaks, heads and the bottom edge",
+      "paragraphs": [
+        "Water runs straight down the seams of vertical siding. Every window head needs a flashing that throws water out past the boards, and any horizontal break in the wall, such as a band between floors or where vertical meets lap siding, needs a Z-flashing or drip cap. The bottom edge of the boards should stay clear of grade, with a starter or drip edge underneath.",
+        "Melrose averages 26 days a year that never rise above freezing. Water trapped at a horizontal joint can freeze and widen gaps, so those details cannot be skipped."
+      ]
+    },
+    {
+      "heading": "Materials and batten spacing",
+      "paragraphs": [
+        "Fiber cement panels with fiber cement battens, LP SmartSide engineered wood and vinyl all come in vertical formats. Batten spacing changes the look: narrow spacing feels more rustic, wider spacing more modern. Matching spacing between an addition and an outbuilding ties them together visually.",
+        "See the [board and batten service page](/services/board-and-batten-siding) for material options, the [Melrose overview](/massachusetts/melrose) for local data, and a completed [board and batten new construction project](/projects/board-batten-siding-new-construction-ma) for a finished example."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can board and batten go on our addition while the main house keeps clapboard?",
+      "a": "Yes, that is a common and effective mix. The transition between the two should be flashed and trimmed so water cannot enter at the joint."
+    },
+    {
+      "q": "Do we need furring strips on an old wall?",
+      "a": "On most prewar walls, yes. Furring gives solid nailing for vertical boards, straightens the surface and leaves a drainage gap behind the siding."
+    },
+    {
+      "q": "Which material works for a detached garage?",
+      "a": "Engineered wood and fiber cement both work well. Engineered wood is lighter and easier to cut, and fiber cement resists fire and pests. Either needs proper clearance above the ground."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); NOAA RCC-ACIS 1991-2020; manufacturer installation instructions",
+  "derived": {
+    "10": "1990s 2 + 2000s 3 + 2010s 4 + 2020s 1 (percent of homes, ACS B25034)"
+  }
+}

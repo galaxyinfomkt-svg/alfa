@@ -1,0 +1,50 @@
+{
+  "meta": "Siding replacement in Wakefield, MA: postwar Capes and ranches from the 1940s and 1950s, what sits under their siding and how to scope a full tear-off.",
+  "answer": "The median Wakefield home was built in 1956, and a quarter of the housing stock went up in the 1940s and 1950s alone. On those postwar Capes and ranches a siding replacement usually means stripping a second or third layer, often over cement shingles or boards from the original build, and repairing what decades of patching left behind.",
+  "sections": [
+    {
+      "heading": "The postwar house under the vinyl",
+      "paragraphs": [
+        "Builders in the late 1940s and the 1950s worked fast with whatever was available. Many Wakefield Capes and ranches were sheathed in boards, covered with felt paper and finished with wood clapboard or shingles. Over the next decades owners added mineral shingles, aluminum or vinyl on top, sometimes nailing straight through the old layer without new flashing.",
+        "When those layers come off, the wall frequently shows gaps in the felt, window openings with no head flashing at all and boards darkened below sills. Pricing a tear-off honestly means leaving room for sheathing and trim repairs that only become visible once the wall is bare."
+      ]
+    },
+    {
+      "heading": "Cement shingles and lead paint",
+      "paragraphs": [
+        "Asbestos-cement shingles were a common siding choice in the same years that 16% of Wakefield's homes were built. Removing them falls under MassDEP regulation 310 CMR 7.15, which sets notification and handling rules before the work begins. A sample sent to a lab settles whether that rule applies.",
+        "Paint is the other concern. Seventy-one percent of Wakefield homes predate 1980, and anything from before 1978 is treated as lead-painted. EPA RRP rules call for containment and lead-safe cleanup whenever painted trim or clapboard is cut, scraped or torn off."
+      ]
+    },
+    {
+      "heading": "Rebuilding the layers the original builder skipped",
+      "paragraphs": [
+        "A postwar wall stripped to the sheathing can be brought up to current practice in one pass: a continuous weather-resistant barrier with lapped and taped seams, sill pans or flashing tape under each window, a head flashing above, and kick-outs where roofs meet walls. Ranches with low eaves and attached garages have several of those roof junctions that were never flashed.",
+        "Wakefield's design wind speed is 118 mph and the town sits 9 miles from the ocean, so wind-driven rain tests every lap. The [siding service page](/services/siding) walks through material choices once the wall is sound."
+      ]
+    },
+    {
+      "heading": "Small houses, simple roofs, fewer surprises up high",
+      "paragraphs": [
+        "One advantage of the postwar Cape or ranch is scale. Single-story walls and simple gables make staging easier and keep most of the work within reach. Problems tend to concentrate low: at sills near grade, at the bottom of walls behind shrubs and where a deck ledger was bolted on without flashing.",
+        "Alfa Construction Inc, MA HIC #192348, has worked from Bellingham since 2006, about 36 miles from Wakefield. The [Wakefield page](/massachusetts/wakefield) covers local housing and climate figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Wakefield ranch has vinyl over something gray and hard. What is it?",
+      "a": "On a house from the 1950s it is often asbestos-cement shingle. A lab test confirms it before removal, since state rules govern how it comes off."
+    },
+    {
+      "q": "Why does a postwar house need new window flashing?",
+      "a": "Many were built with little or none. A re-side is the one time each opening is fully exposed and can be flashed properly."
+    },
+    {
+      "q": "Where do these houses usually hide rot?",
+      "a": "Low on the walls: sills close to the ground, deck ledgers and corners where downspouts dumped water for years."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed.; MassDEP 310 CMR 7.15; EPA RRP",
+  "derived": {"25": "1940s 9 + 1950s 16 (percent of homes)"}
+}

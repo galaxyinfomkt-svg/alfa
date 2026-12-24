@@ -1,0 +1,49 @@
+{
+  "meta": "Hardie Plank in Stoughton, MA: fastening fiber cement for a 122 mph design wind, heavy boards on older walls, and dust control on the job.",
+  "answer": "The state building code assigns Stoughton a 122 mph design wind and a 35 psf ground snow load, so HardiePlank here is nailed for uplift as much as for looks. Since 35% of the town's homes predate 1960, the heavier fiber cement board often lands on framing that needs straightening and solid nailing before the first course goes up.",
+  "sections": [
+    {
+      "heading": "Nailing pattern decides how the boards ride out a storm",
+      "paragraphs": [
+        "Fiber cement does not flex the way vinyl does. It stays put because of where the fasteners land, so every plank needs nails driven into studs or approved sheathing at the spacing James Hardie's instructions give for the wind zone. Blind nailing, hidden under the next course, is common on lap boards; face nailing is used where higher wind pressure or a wider plank calls for it.",
+        "Nail heads should sit snug on the surface, not countersunk. A head driven below the face breaks the board's skin and weakens the hold, which is exactly where a gust starts working at a corner. Ask the estimator which method they plan for each elevation, especially the side facing open ground or a wide yard."
+      ]
+    },
+    {
+      "heading": "Older studs, heavier cladding",
+      "paragraphs": [
+        "A square of HardiePlank weighs several times what vinyl does. On a 1940s or 1950s Stoughton house, walls are often slightly out of plumb, sheathing may be plank boards with gaps, and old window openings were framed by eye. Fiber cement shows every one of those waves because the board is stiff.",
+        "Good prep means locating each stud, shimming or furring low spots, and replacing soft sheathing so the nails have something solid to bite. That labor belongs on its own line of a written estimate, because it changes from house to house."
+      ]
+    },
+    {
+      "heading": "Silica dust on a neighborhood street",
+      "paragraphs": [
+        "Cutting fiber cement releases crystalline silica. Crews should use shears or a saw with a dust-collection shroud and vacuum, and do most cutting at a station away from open windows. On streets with houses close together and kids in nearby yards, that setup matters as much as the boards themselves."
+      ]
+    },
+    {
+      "heading": "Snow, roofs and the bottom course",
+      "paragraphs": [
+        "Snow piles against foundation walls and slides onto lower roofs over porches and garages. The bottom course and any board meeting a roofline need the clearance James Hardie specifies, a cut edge that is sealed, and step flashing behind. Where a gutter dumps against a sidewall, a kick-out flashing keeps that water off the plank ends.",
+        "Planks meeting C1186 will not rot, but the sheathing behind them can if water gets in at those points. More on the product is on our [Hardie Plank siding page](/services/hardie-plank-siding), and the [Stoughton page](/massachusetts/stoughton) covers local housing and climate figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will Hardie hold up better than vinyl in a Stoughton nor'easter?",
+      "a": "Correctly fastened, both meet the code's wind demand. Fiber cement is more rigid and resists impact from flying debris better, while vinyl relies on its locking hem and loose nailing."
+    },
+    {
+      "q": "Our 1950s Cape has wavy walls. Will fiber cement make that obvious?",
+      "a": "It can. Stiff boards follow the framing, so a crew should check the walls with a straightedge and fur out low areas before installing. Ask how that prep is priced."
+    },
+    {
+      "q": "Do we need to paint factory-finished Hardie after installation?",
+      "a": "Not right away. Factory finishes arrive painted. Cut edges are sealed and touch-up paint covers nail heads or scuffs, applied with the matching kit from the same color."
+    }
+  ],
+  "sources": "780 CMR 10th ed. Table 301.2(2); Census ACS 2020-24; ASTM C1186; James Hardie install guide",
+  "derived": {}
+}

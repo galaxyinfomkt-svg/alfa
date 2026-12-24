@@ -1,0 +1,52 @@
+{
+  "meta": "Board and batten siding in Quincy, MA: newer townhouses, gables and rear additions, with blocking, flashed breaks and batten spacing that suit vertical walls.",
+  "answer": "About 17% of Quincy's homes were built in 2000 or later, and that newer stock, together with dormers and rear additions on older houses, is where board and batten usually turns up in the city. Vertical boards need solid nailing up the full height of the wall and a flashed break wherever the wall changes plane, details the lap siding next door never asks for.",
+  "sections": [
+    {
+      "heading": "Where vertical siding shows up in Quincy",
+      "paragraphs": [
+        "The 2010s alone added 9% of Quincy's housing, much of it townhouses and small multi-unit buildings that use vertical siding on upper floors or end walls. On older two- and three-families, board and batten more often marks a rear addition, a dormer face or a gable that the owner wants to set apart from the clapboard below.",
+        "For a sense of the finished look on a new build, see the [board and batten new construction project](/projects/board-batten-siding-new-construction-ma). The details that keep it dry are the same whether the wall is new or added onto a house that is a century old."
+      ]
+    },
+    {
+      "heading": "Something solid to nail into",
+      "paragraphs": [
+        "Studs run up and down, and so do the boards, which means the boards cross no studs at all. The wall needs horizontal blocking between the studs or horizontal furring strips over the sheathing, spaced to the panel maker's instructions. Nailing only into sheathing is rarely enough for vertical siding.",
+        "Furring strips do a second job: they hold the boards off the wrap and leave a drainage gap. Screen at the top and bottom keeps insects out of that space, and window and door trim has to be built out to the new depth."
+      ]
+    },
+    {
+      "heading": "The break at each floor line and window head",
+      "paragraphs": [
+        "Water runs straight down a vertical wall, along every seam. Wherever one panel stacks on another, or a window head interrupts the boards, a Z-flashing or head flashing sends that water back out to the face. Caulk alone at a horizontal joint will open within a few winters.",
+        "On a Quincy addition that sits below the main roof, the roof-to-wall line gets step flashing and a kick-out at the bottom. The vertical boards stop above the roof surface by the clearance the manufacturer lists, never buried in the shingles."
+      ]
+    },
+    {
+      "heading": "Batten spacing and material",
+      "paragraphs": [
+        "Fiber cement panels with fiber cement battens, LP SmartSide engineered wood and vertical vinyl are the common choices. Battens hide the panel joints, so their spacing is tied to panel width. Narrow spacing reads traditional and suits small walls; wider spacing looks more modern on a large, plain facade.",
+        "Our [board and batten service page](/services/board-and-batten-siding) explains the system in more depth, and the [Quincy page](/massachusetts/quincy) has the housing figures quoted here. A written estimate should list blocking or furring, flashing and trim depth as separate items."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we put board and batten on just the gable of our Quincy two-family?",
+      "a": "Yes. The joint between lap siding below and vertical siding above is usually a belly band with a Z-flashing on top, so water from the gable lands on the face of the band instead of behind it."
+    },
+    {
+      "q": "Our newer Quincy townhouse has vertical siding staining below the windows. Why?",
+      "a": "The usual causes are a missing or short head flashing, or water tracking behind battens that were sealed at the top. Both can be checked by removing a few pieces under one window."
+    },
+    {
+      "q": "What batten spacing looks right on a small rear addition?",
+      "a": "Tighter spacing usually suits a small wall better than a wide modern layout. Taping out two options on the sheathing before ordering is a quick way to see them at full size."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed.; manufacturer installation guides",
+  "derived": {
+    "17": "2000s 6 + 2010s 9 + 2020s 2"
+  }
+}
