@@ -1,0 +1,48 @@
+{
+  "meta": "Clapboard siding in Walpole, MA: Federal, Greek Revival and Italianate houses back to 1685, and how trim, reveal and joints keep each style intact.",
+  "answer": "Walpole's inventory reaches back to 1685, with 34 buildings dated before 1800, and its older styles go beyond Colonial Revival: Federal and Greek Revival are each recorded 24 times and Italianate 17. Each of those styles used clapboard differently, so a re-side here starts by reading the trim and reveal of the specific house before choosing a profile.",
+  "sections": [
+    {
+      "heading": "Federal houses: a fine line and quiet trim",
+      "paragraphs": [
+        "Federal houses, built mostly in the decades after the Revolution, use a narrow, regular clapboard exposure with slim corner boards and delicate window casings. The front is flat and symmetrical, so any wave in the courses is obvious. A smooth board at the original narrow exposure, fastened to straightened furring where the old wall has settled, keeps that refined look."
+      ]
+    },
+    {
+      "heading": "Greek Revival: wide boards around the clapboard",
+      "paragraphs": [
+        "Greek Revival houses, popular through the middle decades of the nineteenth century, often turn the gable toward the street and frame the clapboard with wide corner pilasters and a deep frieze board. The siding sits inside a heavy frame. Replacing the clapboard while shrinking the trim is the most common mistake, and it makes the house look stripped.",
+        "Measure the pilasters and frieze before demolition and rebuild them at the same width."
+      ]
+    },
+    {
+      "heading": "Italianate and Victorian walls",
+      "paragraphs": [
+        "Italianate houses add bracketed cornices and tall windows with hooded heads, and Walpole's 43 Victorian Eclectic buildings mix clapboard with shingle bands and decorative trim. Every horizontal band, bay and window hood interrupts the courses, so the clapboard must be flashed at each transition. A head flashing over each hood and a water table at each band keep water from running behind the boards."
+      ]
+    },
+    {
+      "heading": "The oldest walls",
+      "paragraphs": [
+        "On a house from the seventeenth or eighteenth century, framing is often hand-hewn, studs may be irregular and sheathing is wide boards. Original clapboards, if still present, may be hand-split and nailed with wrought or cut nails. Where they survive in good shape, repair and lead-safe repainting can preserve more than replacement. When new boards are needed, quartersawn wood or smooth fiber cement (ASTM C1186) at the measured exposure are the closest match.",
+        "Vinyl lap (ASTM D3679) and engineered wood also work on newer houses. The [clapboard service page](/services/clapboard-siding) shows profiles, the [Walpole page](/massachusetts/walpole) covers the town, and [HardiePlank in Walpole](/massachusetts/walpole/hardie-plank-siding) discusses fiber cement on Victorian walls."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What clapboard exposure suits a Federal house in Walpole?",
+      "a": "A narrow, consistent reveal measured from the original boards. If no originals remain, a protected wall under a porch or behind a later addition often keeps a sample."
+    },
+    {
+      "q": "Our Greek Revival has very wide corner boards. Do they have to stay?",
+      "a": "They define the style. Keeping or rebuilding them at the same width preserves the look, whatever material the clapboard is."
+    },
+    {
+      "q": "Can vinyl work on an Italianate house?",
+      "a": "It is allowed in Walpole, which has no local historic district. To keep the character, choose a narrow smooth profile and leave the brackets, cornice and window hoods intact."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (styles, dates); EPA RRP; ASTM C1186; ASTM D3679",
+  "derived": {}
+}

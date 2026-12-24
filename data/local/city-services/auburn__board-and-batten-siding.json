@@ -1,0 +1,48 @@
+{
+  "meta": "Board and batten siding in Auburn, MA: accent gables in the newer southern subdivisions, ranch updates, blocking behind panels and flashed breaks.",
+  "answer": "About 18% of Auburn's homes went up from the 1990s onward, many of them in the newer subdivisions in the south of town, and those houses are where vertical board and batten is most often added, usually on gables, garages and bump-outs beside lap siding. The work is less about the look than about what holds the boards and where water goes at each horizontal seam.",
+  "sections": [
+    {
+      "heading": "Newer framing and what vertical panels need from it",
+      "paragraphs": [
+        "A house framed in the 1990s or 2000s usually has OSB or plywood sheathing over studs. Lap siding nails through that sheathing into the studs. Vertical panels run parallel to the studs instead, so their nails need horizontal wood to bite: blocking set between studs, or horizontal furring strips laid over the barrier. Most panel instructions do not accept sheathing alone.",
+        "Furring brings a second benefit, a drainage space behind the panels, which earns its keep in a town that sees about 49 inches of precipitation a year."
+      ]
+    },
+    {
+      "heading": "The horizontal line where most leaks begin",
+      "paragraphs": [
+        "Board and batten on a gable above lap siding creates a horizontal break across the wall. A Z-flashing or drip cap at that line must tuck under the barrier above and lap over the siding below. Window heads need the same care, because water runs straight down vertical seams, faster than it travels across lap courses.", "Gable vents, exterior lights and hose bibs that pierce a vertical wall each need a mounting block and their own flashing. Planning their position before the battens are laid out avoids cutting a batten in half around a fixture."
+      ]
+    },
+    {
+      "heading": "Batten spacing on a ranch versus a two-story",
+      "paragraphs": [
+        "On a long, low ranch or split-level from the 1970s and 1980s, wider batten spacing stretches the wall and keeps it low, while narrow spacing adds height. On a two-story Colonial in a newer subdivision, vertical siding confined to the gable often looks more natural than a full wall. Layout starts from a centerline so the battens frame the windows evenly.",
+        "Battens stop slightly above window caps and horizontal trim, with the gap left open so water drains rather than soaking end grain."
+      ]
+    },
+    {
+      "heading": "Materials that hold up standing on end",
+      "paragraphs": [
+        "Fiber cement panels with fiber cement battens, LP SmartSide engineered wood and vertical vinyl are all made for this orientation. Cut ends of fiber cement and engineered wood are sealed or primed before they go up. The [board and batten service page](/services/board-and-batten-siding) explains each option, the [Auburn town page](/massachusetts/auburn) breaks housing down by decade, and our [new-construction board and batten project](/projects/board-batten-siding-new-construction-ma) shows the finished detail."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I add board and batten only to the gable of my Auburn Colonial?",
+      "a": "Yes, and that is the most common approach. What matters is a flashed transition where the vertical section meets the lap siding below it."
+    },
+    {
+      "q": "How do I keep a board and batten garage from clashing with the house?",
+      "a": "Match the color and the trim widths so the change in direction reads as a deliberate choice. Staying in the same material family also keeps both surfaces aging at the same rate."
+    },
+    {
+      "q": "Does vertical siding need a different weather barrier?",
+      "a": "The barrier can be the same housewrap. A drainage gap behind the panels is worth more on vertical work, since water at each seam travels straight down to the next break."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); NOAA 1991-2020",
+  "derived": {"18": "1990s 9 + 2000s 5 + 2010s 3 + 2020s 1"}
+}

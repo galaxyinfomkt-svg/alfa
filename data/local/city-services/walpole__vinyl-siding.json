@@ -1,0 +1,48 @@
+{
+  "meta": "Vinyl siding in Walpole, MA: long walls on 1980s and 1990s Colonials, 817 attached townhouse units, and panel movement over 129 frost nights.",
+  "answer": "About 31% of Walpole's homes were built in the 1980s and 1990s, many of them two-story Colonials with long, uninterrupted walls, and another 817 are attached townhouse units. Vinyl on those walls has to travel a long way end to end across about 129 frost nights a year, so lap placement, fastening and the joints between neighboring units matter as much as the panel itself.",
+  "sections": [
+    {
+      "heading": "Long walls move more",
+      "paragraphs": [
+        "A panel expands and contracts along its length. On a long Colonial side wall, the total movement across a row of panels is considerable between a frosty February morning and an August afternoon. Panels hung with the nail centered in the slot and a slight gap under the head can slide freely; panels pinned tight to the wall cannot, and they ripple.",
+        "Walpole's frost nights range from 109 to 147 a year depending on the winter, so the cycling never really stops between November and April."
+      ]
+    },
+    {
+      "heading": "Where the laps land",
+      "paragraphs": [
+        "On a wide wall, the overlaps between panels are visible from an angle. Stagger them so no two line up in adjacent courses, and face each lap away from the driveway and the front walk. Longer panels reduce the number of laps on a big facade, although they also need larger end gaps at the trim."
+      ]
+    },
+    {
+      "heading": "Townhouse rows and shared walls",
+      "paragraphs": [
+        "In an attached row, one unit's exterior wall continues straight into the next. If owners re-side at different times, the new siding has to stop at a clean break, usually a vertical trim piece at the party wall line, so the panels on each side can move independently. Colors from different years rarely match, which is why associations often choose to re-side a whole building at once.",
+        "Fire separation at party walls is set by the building code, and the trim detail at that line should not compromise it. The building official can confirm what applies."
+      ]
+    },
+    {
+      "heading": "Trim pieces that make or break the job",
+      "paragraphs": [
+        "Starter strip set level around the house, J-channel around each window with the top piece lapped over the sides, and corner posts plumb from foundation to eave hold the whole system together. Each piece is fastened loosely so it can move with the panels. Panels meeting ASTM D3679 carry tested wind and impact performance, relevant at a design wind of 121 mph. The [vinyl siding service page](/services/vinyl-siding) lists options, and the [Walpole page](/massachusetts/walpole) covers the town."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Walpole townhouse association wants to re-side one unit at a time. Is that a problem?",
+      "a": "It can be done with a trim break at each party wall, but color differences between years will show. Many associations re-side a whole building in one phase for that reason."
+    },
+    {
+      "q": "Why do the seams on our Colonial's side wall look so obvious?",
+      "a": "Usually the laps line up course after course or face the street. Re-hanging panels with staggered laps that face away from the main view hides them."
+    },
+    {
+      "q": "Is thicker vinyl worth it on a big two-story wall?",
+      "a": "Thicker panels resist wind and impact better and sag less across long runs, so on large flat walls they generally look straighter over time."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024); NOAA RCC-ACIS 1991-2020; 780 CMR; ASTM D3679",
+  "derived": {"31": "17% (1980s) + 14% (1990s)"}
+}

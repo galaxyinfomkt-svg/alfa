@@ -1,0 +1,48 @@
+{
+  "meta": "Insulated siding in Lynn, MA: why electric-heated homes look at foam-backed vinyl, the stretch code since 2020, and window depth on tall multi-family walls.",
+  "answer": "About 22% of Lynn's occupied homes, 7,834 of them, heat with electricity, and every hour a baseboard runs to make up for a cold wall shows on the National Grid bill. Insulated vinyl, rated under ASTM D7793, adds a thin foam layer over the framing during a re-side. It will not turn an empty pre-war wall into a new one, but it slows heat loss through the studs and stiffens the panel on tall walls.",
+  "sections": [
+    {
+      "heading": "Electric heat and the studs nobody insulated",
+      "paragraphs": [
+        "Wood studs carry heat out of a house faster than the cavities between them, even when those cavities are filled. A continuous foam layer on the outside covers the studs too, which is why insulated siding helps more than its modest rating suggests on a house with electric baseboards or older electric systems.",
+        "Many Lynn houses built before the war have little or nothing in the wall cavities. The tear-off is the easiest moment to find out: once the old siding is off, a few holes in the sheathing show whether the cavities are empty, and blown insulation can be added before the wrap goes on. Ask National Grid what home energy assessment options are available before work starts."
+      ]
+    },
+    {
+      "heading": "Window depth on two- and three-family buildings",
+      "paragraphs": [
+        "Foam-backed panels sit farther from the sheathing than standard vinyl. On a triple-decker with many windows per wall, each opening needs either a deeper receiving channel or a built-out trim surround, otherwise the window looks sunk into the wall and the casing loses its shadow.",
+        "Decide on the trim approach for the whole building at once. Mixing deep channel on one side and built-out casings on another is obvious from the street, and the window head flashing must reach past the new, thicker face on every opening."
+      ]
+    },
+    {
+      "heading": "What Lynn's energy code adds to the conversation",
+      "paragraphs": [
+        "Lynn adopted the stretch energy code in 2020 and has not adopted the opt-in energy code. Requirements depend on the scope of work, so ask the building department whether a re-side on your address triggers any wall insulation requirement before settling on a product. Even when nothing is required, insulated siding is one of the few wall upgrades that fits inside a siding job without opening the interior."
+      ]
+    },
+    {
+      "heading": "Keeping water moving behind the foam",
+      "paragraphs": [
+        "The foam is shaped with channels on the back so water that gets past the panel can run down and out. It goes over a continuous water-resistive barrier, never directly on bare sheathing, and the same expansion gaps as standard vinyl apply. Panel options are on the [insulated siding page](/services/insulated-siding), and the city's heating figures are on the [Lynn page](/massachusetts/lynn)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We heat with electric baseboards in Lynn. Is insulated siding worth considering?",
+      "a": "It is a reasonable part of the plan, especially if the walls are being stripped anyway. Air sealing, attic insulation and filling empty wall cavities usually come first in effect, and the siding adds to them."
+    },
+    {
+      "q": "Will the thicker panels make our window trim look buried?",
+      "a": "Only if the openings are not adjusted. Deeper channel or built-out casings bring the trim forward to match the new wall surface."
+    },
+    {
+      "q": "Does Lynn require insulation when siding is replaced?",
+      "a": "It depends on the project. Lynn follows the stretch energy code, so confirm with the building department for your specific scope before choosing a product."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25040); Mass. DOER adoption list; ASTM D7793; MassGIS utilities",
+  "derived": {}
+}

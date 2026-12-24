@@ -1,0 +1,49 @@
+{
+  "meta": "HardiePlank in Beverly, MA: a 50 psf ground snow load, 25 days a year below freezing, and the roof, deck and grade clearances fiber cement needs.",
+  "answer": "Beverly's building code assigns a ground snow load of 50 pounds per square foot, and the city averages 25 days a year when the temperature never gets above freezing, so snow banks against lower walls and sits on porch, garage and dormer roofs for weeks at a time. HardiePlank does not rot, but its cut bottom edge will wick water, which makes James Hardie's clearances above roofs, decks and soil the first thing to check on a Beverly house.",
+  "sections": [
+    {
+      "heading": "Plow piles and the bottom course",
+      "paragraphs": [
+        "Along a driveway, plowed and shoveled snow can stay heaped against the siding for most of a winter. Fiber cement that touches that pile, or sits in the soil and mulch beneath it, draws moisture into its lowest edge and cycles it through freeze and thaw. James Hardie's instructions set a minimum gap between the bottom of the board and finished grade, and a larger one above paved surfaces that hold water.",
+        "If the bed along the foundation has risen over the years, lower it before the new siding goes on rather than cutting the clearance short. A starter strip and a painted, sealed bottom edge finish the course."
+      ]
+    },
+    {
+      "heading": "Where roofs meet walls",
+      "paragraphs": [
+        "Dormers, porch roofs and attached garages all create a line where shingles run into siding. On those lines the plank stops above the roofing by the gap the maker specifies, with step flashing and a kick-out behind it, so meltwater running down the roof never soaks the cut ends.",
+        "Ice dams are the Beverly complication. Water backed up behind ice can climb under the shingles and reach the wall. Extending a self-adhered membrane up the sheathing behind the barrier at each roof-to-wall line gives that water no seam to follow."
+      ]
+    },
+    {
+      "heading": "Working fiber cement in cold months",
+      "paragraphs": [
+        "The plank itself can be cut and hung in cold weather, but caulk, primer and paint each have a minimum application temperature on their labels. A fall or winter job should plan touch-up and any field painting for a day that meets those limits, or use factory-finished ColorPlus boards so only cut edges and nail heads need attention on site.",
+        "Silica dust from cutting is a year-round concern. Shears or dust-collecting saws keep it down, and cuts should happen away from open windows and doors."
+      ]
+    },
+    {
+      "heading": "Heavier boards, older frames",
+      "paragraphs": [
+        "Fiber cement weighs more than vinyl or engineered wood, and on houses with long spans between studs or soft sheathing, the nailing has to reach solid framing. The [Beverly city page](/massachusetts/beverly) covers shoreline exposure and the city's housing ages, and the [HardiePlank service page](/services/hardie-plank-siding) explains finishes and trim."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can HardiePlank touch the roof shingles on our dormer?",
+      "a": "No. The bottom edge stays above the roofing by the gap James Hardie specifies, with step flashing and a kick-out at the eave. Boards that sit on the shingles stay wet and the cut end swells and flakes."
+    },
+    {
+      "q": "Is it a problem to install fiber cement during a Beverly winter?",
+      "a": "The boards can go up in cold weather. Sealants and paint cannot always, so the schedule should leave room for touch-up on a warmer day or use factory-finished planks."
+    },
+    {
+      "q": "How do we protect the siding along the driveway from snow?",
+      "a": "Keep the required clearance above the pavement, pile snow away from the wall where you can, and consider a trim board or a different base detail where plows push snow against the house every storm."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); NOAA RCC-ACIS 1991-2020; ASTM C1186",
+  "derived": {}
+}

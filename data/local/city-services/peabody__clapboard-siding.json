@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Peabody, MA: Greek Revival and Italianate houses, the Washington Street district, and keeping reveal, corner boards and cornice intact.",
+  "answer": "Most of Peabody's inventoried historic buildings are nineteenth-century: 238 of the 334 in the state record, led by 67 Greek Revival and 50 Italianate examples, from the century in which South Danvers became Peabody, in 1868. Those houses were built in painted clapboard, and a re-side keeps their character only if the reveal, corner boards and cornice survive the change.",
+  "sections": [
+    {
+      "heading": "Two styles, two kinds of wall",
+      "paragraphs": [
+        "A Greek Revival house usually turns its gable toward the street, wraps the corners in wide flat pilasters and runs a broad frieze board under the eaves. The clapboard stops cleanly against that heavy trim, and the proportions depend on its width staying the same after a re-side.",
+        "Italianate houses, the second most recorded style in the city, push the drama higher: deep eaves on paired brackets, tall windows with molded caps, sometimes a cupola. Clapboard on these walls has to finish neatly beneath the bracket line, and brackets loosened during tear-off should be numbered and reset in their own positions. The city's 15 recorded Second Empire houses add a mansard roof, where the siding meets the slope at a curb that needs careful flashing."
+      ]
+    },
+    {
+      "heading": "National Register listing without a local commission",
+      "paragraphs": [
+        "Peabody has two National Register districts, Peabody Civic Center and the Washington Street Historic District, and the state record lists no local historic district. National Register status alone generally does not put a private owner's re-side under design review; local districts are what typically do. Owners using public money or tax credits may face review, so it is worth a call to the building department before ordering material."
+      ]
+    },
+    {
+      "heading": "Laying out courses on an old wall",
+      "paragraphs": [
+        "Start with a story pole marked from the sill to the frieze so a board edge lands at each window head and sill. If the old exposure varied, measure it in several places and decide whether to repeat it or average it.",
+        "Butt joints should be staggered from course to course, backed with a small flashing piece and never stacked above one another. On walls framed before indoor plumbing, expect board sheathing with gaps, uneven studs and spots where a nail finds nothing solid, so extra blocking may be needed."
+      ]
+    },
+    {
+      "heading": "Picking the board",
+      "paragraphs": [
+        "Primed wood clapboard is closest to the original and should be back-primed before it goes up. Smooth fiber cement meeting ASTM C1186 and engineered wood hold paint well and resist rot, and vinyl meeting ASTM D3679 is the lowest-maintenance choice, though its reveal and corner trim read differently from wood. Paint on trim dating before 1978 calls for EPA RRP lead-safe handling.",
+        "The [clapboard service page](/services/clapboard-siding) shows profiles, and the [Peabody city page](/massachusetts/peabody) has the housing figures behind these notes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our house is in the Washington Street Historic District. Who approves new clapboard?",
+      "a": "With no local district in the state record, a building permit is normally the main requirement. Confirm with the building department for your address, and check whether any grant or tax credit adds review."
+    },
+    {
+      "q": "Can we keep the original clapboard on the front and replace the sides?",
+      "a": "Yes. Many owners repair and repaint the street face and replace the secondary walls. The reveal and paint color should match so the change is not obvious at the corners."
+    },
+    {
+      "q": "Is a smooth or woodgrain face more correct on an Italianate house?",
+      "a": "Smooth. Original clapboard was planed, and a heavy embossed grain looks out of place on a nineteenth-century facade, especially up close."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (styles, dates, districts); ASTM C1186; ASTM D3679; EPA RRP",
+  "derived": {}
+}

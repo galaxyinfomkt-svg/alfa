@@ -1,0 +1,48 @@
+{
+  "meta": "Commercial and multi-family siding in Sharon, MA: condo complexes, townhouses and small multi-unit buildings re-sided one building at a time.",
+  "answer": "Most of Sharon is single houses, yet 622 homes sit in buildings with five or more units, and another 522 are in townhouses or two- to four-unit buildings. In a town where 88% of homes are owner-occupied, many of those buildings answer to several owners at once, so a re-side is usually spread across several buildings and seasons with one plan for color, profile and detailing.",
+  "sections": [
+    {
+      "heading": "Planning a complex in stages",
+      "paragraphs": [
+        "A complex of several buildings rarely gets re-sided in one season. Budgets are drawn from reserves, and owners want a steady pace instead of a whole campus under staging at once. The practical approach is a master scope written once, then carried out building by building, so the third building gets the same wrap, flashing and trim as the first.",
+        "That scope should name the exact product line, profile, exposure, trim sizes and color, plus the flashing method at each window, door and deck. Later phases then follow the same document instead of a new negotiation."
+      ]
+    },
+    {
+      "heading": "Keeping color consistent across years",
+      "paragraphs": [
+        "Siding colors vary slightly from one production run to the next, and older walls fade. When a complex is phased, consider ordering enough material for a full building at a time and keeping a labeled sample board from each batch. Placing a phase break at an inside corner or a change in plane hides small differences better than a joint in the middle of a wall."
+      ]
+    },
+    {
+      "heading": "Wooded sites and close neighbors",
+      "paragraphs": [
+        "Multi-unit sites in Sharon are often set among trees, with parking lots close to the buildings and walkways between them. Lifts and staging need firm ground, and access may run across lawns or between units. Shaded walls dry slowly, which is one more reason to keep a continuous barrier and good flashing behind any cladding.",
+        "Residents need notice before work starts near their windows, patios and parking spaces, and the schedule should leave one clear path to each entry."
+      ]
+    },
+    {
+      "heading": "Permits and rules for older buildings",
+      "paragraphs": [
+        "Work on multi-unit buildings runs under a building permit per 780 CMR. Buildings put up before 1978 call for EPA RRP lead-safe practices during removal, and cement-asbestos siding comes off under MassDEP 310 CMR 7.15. Larger buildings can also raise fire performance questions that the building official settles before materials are ordered. The [commercial siding service page](/services/commercial-siding) shows how proposals are built, the [Sharon page](/massachusetts/sharon) has the housing data, and the [commercial siding project](/projects/commercial-siding-massachusetts) shows a finished building."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Sharon complex can only fund two buildings this year. Will later buildings match?",
+      "a": "They can, if the scope fixes product, color and details from the start and samples from each batch are kept. Phase breaks placed at corners hide small shade differences."
+    },
+    {
+      "q": "Is a two-family house in Sharon handled as commercial work?",
+      "a": "It is still residential under the code, but with two owners or a landlord and tenant involved, the scheduling and notices look more like a multi-unit job."
+    },
+    {
+      "q": "Who applies for the permit on a condo building?",
+      "a": "Usually the registered contractor files it on behalf of the association, with the association named as owner. Ask to see the permit before work begins."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR; EPA RRP; MassDEP 310 CMR 7.15",
+  "derived": {"522": "194 attached + 168 two-unit + 160 three- or four-unit"}
+}

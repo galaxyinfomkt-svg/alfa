@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Salem, MA: what a tear-off finds where the median home dates to 1938, from board sheathing and old shingles to lead paint.",
+  "answer": "Fifty-one percent of Salem's 21,492 homes were built before 1940, and the median construction year is 1938, so a re-side here usually strips a wall that predates house wrap, plywood and taped window flashing. What turns up under the old cladding, often board sheathing, buried layers of earlier siding and lead-painted trim, sets the real scope more than the new material does.",
+  "sections": [
+    {
+      "heading": "Layers stacked on an interwar wall",
+      "paragraphs": [
+        "A Salem house built between the world wars tends to carry its history in strata: the original wood clapboard or shingle, then asbestos-cement shingles or aluminum added around midcentury, then sometimes vinyl over everything. Each round was nailed through the one beneath it, and the boards behind have not seen daylight in decades. Taking all of it off at once is the only honest way to learn whether the sheathing is sound and where water has been finding its way in.",
+        "Those grey, stiff asbestos-cement shingles come off under MassDEP 310 CMR 7.15, which controls how they are wetted, removed without breaking and bagged. Plan that removal as its own line on the estimate, scheduled ahead of everything else."
+      ]
+    },
+    {
+      "heading": "What the open wall usually shows",
+      "paragraphs": [
+        "Before plywood, sheathing was solid boards run across the studs, and dry boards hold siding nails well. Trouble concentrates where a gutter overflowed for years or a porch roof died into the wall with no flashing: the boards go soft, and the stud ends and sill behind them may be decayed. In a city whose center sits 14 feet above sea level, the bottom of every wall deserves a probe with an awl before anything new is fastened over it.",
+        "Many houses of this age are balloon framed, with studs running unbroken from sill to rafters. Those open channels carry air from cellar to attic, so the tear-off is a good moment to block them at each floor line while the cavities are reachable from outside."
+      ]
+    },
+    {
+      "heading": "Trim, paint and the 1978 cutoff",
+      "paragraphs": [
+        "With 76 percent of Salem homes built before 1980, treat every casing, sill, corner board and frieze on an older house as lead-painted until a test says otherwise. EPA RRP rules apply to pre-1978 housing: plastic on the ground, containment around the work and a documented cleanup. A written estimate should say which trim stays and gets scraped and primed and which is replaced outright."
+      ]
+    },
+    {
+      "heading": "Rebuild the wall, then pick its face",
+      "paragraphs": [
+        "Once sheathing repairs are done, a continuous weather-resistant barrier covers the whole wall, each window gets taped flashing at sill, jambs and head, and a kick-out diverter goes wherever a roof edge ends against the siding. Only at that point does the cladding question come up. Inside the local historic districts, the Salem Historical Commission generally steers owners toward traditional wood clapboard; elsewhere, fiber cement, vinyl and engineered wood are all on the table.",
+        "The [Salem city page](/massachusetts/salem) explains the districts and the housing mix, the [siding replacement service](/services/siding) describes a complete tear-off, and [clapboard in Salem](/massachusetts/salem/clapboard-siding) looks at profiles for the city's period houses."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How can we tell if there is asbestos siding under the vinyl on our Salem house?",
+      "a": "Lift a panel where nobody will see, such as behind a downspout, and look for rigid grey or white shingles with a dimpled or ribbed face. If you find them, have a sample tested before the estimate is final, so removal is priced up front under MassDEP rules instead of discovered halfway through."
+    },
+    {
+      "q": "Do all the old sheathing boards have to come out?",
+      "a": "Usually not. Damaged lengths are cut out and replaced flush with the boards around them. Ask the estimate to state how repairs are counted, by the board or by the sheet, so hidden rot already has an agreed price."
+    },
+    {
+      "q": "Is the tear-off a good time to insulate our old walls?",
+      "a": "On a wall with empty cavities, often yes. Insulation can be blown in through the open sheathing before the barrier goes on, or rigid foam can be added over it, though foam thickens the wall and changes the trim at every window."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MassDEP 310 CMR 7.15; EPA RRP",
+  "derived": {}
+}

@@ -1,0 +1,50 @@
+{
+  "meta": "Siding replacement in Webster, MA: layered siding on mill-era houses, 1960s ranches, and what a full tear-off uncovers in a town built around 1962.",
+  "answer": "Webster's typical home dates to about 1962, but 30% of its houses predate 1940, many of them mill-era homes that have been re-sided more than once. A full replacement here often means peeling back two or three generations of cladding before reaching the original wall, and the plan should account for each layer.",
+  "sections": [
+    {
+      "heading": "Peeling back mill-era layers",
+      "paragraphs": [
+        "Houses built for Webster's mill workers usually started with wood clapboard. Over the decades many received asbestos-cement shingles, then aluminum or vinyl on top. Each layer was nailed through the one below, which means the original clapboard may be split and full of nail holes by the time it is exposed.",
+        "Asbestos-cement shingles have to be removed under MassDEP 310 CMR 7.15, with wetting and careful handling rather than breaking. Identifying them early, from a corner or behind a downspout, keeps the schedule and the budget realistic."
+      ]
+    },
+    {
+      "heading": "Balloon frames and what they reveal",
+      "paragraphs": [
+        "Many pre-1940 houses were balloon-framed, with studs running from the foundation to the roof without a break at each floor. Once the siding is off, those open stud bays can act as chimneys for air and, in a fire, for flame. Adding fire blocking at floor lines while the wall is open is a sensible repair, and a building inspector may ask about it.",
+        "Board sheathing on these frames is usually sound but uneven. Low spots and bowed studs show up once the cladding is gone and may need shimming before new siding can run straight."
+      ]
+    },
+    {
+      "heading": "1950s and 1960s ranches and Capes",
+      "paragraphs": [
+        "Webster added a large share of its housing between 1950 and 1970. These houses typically have plywood or board sheathing and modest wall insulation. Their original siding was often wood shingles or clapboard later covered in aluminum. Behind it, look for water damage under windows and at the bottom of walls near grade.",
+        "Windows on houses from this period have often been replaced with inserts, and the old exterior casings may be rotted. A tear-off is the moment to rebuild them, flash them properly and decide whether to wrap them in new trim."
+      ]
+    },
+    {
+      "heading": "Lead, permits and the order of work",
+      "paragraphs": [
+        "With 66% of Webster homes built before 1980, lead paint on trim and old siding is likely. EPA RRP lead-safe practices, including ground cover and containment, apply during demolition. A building permit and a contractor with a Home Improvement Contractor registration are required for a re-side.",
+        "The [siding replacement service page](/services/siding) compares the materials that go back on, and the [Webster town page](/massachusetts/webster) has the full housing profile. For mill-era multi-family buildings, see [commercial siding in Webster](/massachusetts/webster/commercial-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many layers of siding can I expect on an older Webster house?",
+      "a": "Two or three is common on mill-era homes. A small test opening at a corner shows the layers before bids are finalized, so every contractor prices the same removal."
+    },
+    {
+      "q": "Can the original clapboard stay under the new siding?",
+      "a": "It can stay if it is sound and flat, with new house wrap over it. If it is split or uneven, removing it gives a better base and a chance to inspect the sheathing."
+    },
+    {
+      "q": "What happens if rot is found in the framing?",
+      "a": "The estimate should list a unit price for sill, stud and sheathing repair. That way hidden damage is priced by an agreed rule rather than negotiated mid-job."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MassDEP 310 CMR 7.15; EPA RRP; 780 CMR",
+  "derived": {}
+}

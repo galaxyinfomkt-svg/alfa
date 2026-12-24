@@ -1,0 +1,50 @@
+{
+  "meta": "HardiePlank in Peabody, MA: fiber cement on townhouse rows and wind-exposed walls, a 119 mph design wind, and the fastening and clearance details to check.",
+  "answer": "Peabody's design wind speed under the state building code is 119 mph and the city lies about 3 miles from salt water, so fiber cement here is judged first by how it is held to the wall: nail type, nail spacing from James Hardie's wind tables, and face or blind nailing on exposed elevations. It is also a sensible board for the city's 1,120 attached single-family homes, where a cladding that will not burn sits right beside the line between units.",
+  "sections": [
+    {
+      "heading": "Nailing schedules for a 119 mph city",
+      "paragraphs": [
+        "James Hardie publishes fastener schedules that change with design wind speed and exposure. At Peabody's figure, an open wall facing a parking lot or a slope may call for tighter spacing or face nailing where a sheltered street would allow blind nailing under the lap. The nails go into studs, or into sheathing only where the manufacturer's tables permit it.",
+        "Every head should sit snug and flush. An overdriven nail breaks the face of the board and loses much of its grip, and a gust that would never move a correctly fastened plank can start working one loose. With salt carried inland on storm winds, stainless or hot-dipped galvanized fasteners are worth asking about by name on the estimate."
+      ]
+    },
+    {
+      "heading": "Townhouse rows and the unit next door",
+      "paragraphs": [
+        "Re-siding one townhouse in a row raises questions a detached house never does. The association may control color and profile, the end of the new work has to stop at a corner or trim board rather than mid-wall, and the neighbor's old siding meets the new board along a joint that needs its own flashing.",
+        "Fiber cement is classed as non-combustible, a property that can matter on attached buildings. Whether a particular wall needs a specific fire-rated assembly is a question for the building official, and it should be settled before material is ordered."
+      ]
+    },
+    {
+      "heading": "A heavy board on older framing",
+      "paragraphs": [
+        "Some 40% of Peabody homes were built before 1960. Their walls often bow between studs or lean slightly, and a rigid fiber cement plank telegraphs every dip that a flexible vinyl panel would hide. Shimming or furring the low spots before the barrier goes on keeps the courses straight.",
+        "Cutting produces crystalline silica dust. Shears, a dust-collecting saw and a cutting station set downwind of open windows keep it out of the house and off the neighbor's car."
+      ]
+    },
+    {
+      "heading": "Where snow sits against the boards",
+      "paragraphs": [
+        "Peabody's ground snow load is 50 pounds per square foot, and snow sliding off a roof often piles against the wall below. Hardie requires a gap between the board and any roof surface, deck or grade, plus kick-out flashing where a roof edge dies into a wall, so meltwater runs into the gutter instead of behind the siding.",
+        "Read the [HardiePlank service page](/services/hardie-plank-siding) for profiles and finishes, the [Peabody city page](/massachusetts/peabody) for local housing figures, and our [whole-home James Hardie plank installation](/projects/james-hardie-whole-home-siding-carlisle-ma) for a finished example."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Peabody townhouse association wants every unit in fiber cement. Can units be done one at a time?",
+      "a": "Yes, if the board fixes the color, profile and trim details at the start. Each unit then ends at a corner or vertical trim, and the joint to the next unit is flashed so the old and new walls shed water independently."
+    },
+    {
+      "q": "Does living about 3 miles from the coast change the nails?",
+      "a": "It is a good reason to ask. Hardie's instructions allow galvanized or stainless fasteners, and many owners near salt air choose stainless. The estimate should name the fastener, not just the board."
+    },
+    {
+      "q": "Can primed HardiePlank wait until next season for paint?",
+      "a": "Only within the period James Hardie sets for primed product. Past that window the primer degrades and adhesion suffers, so the paint schedule should be agreed before installation starts."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); Census ACS 2020-24 (B25024, B25034); ASTM C1186",
+  "derived": {}
+}

@@ -1,0 +1,50 @@
+{
+  "meta": "Board and batten siding in Oxford, MA: farm outbuildings, post-1980 houses and additions, and the blocking vertical siding needs on a rural lot.",
+  "answer": "About 35% of Oxford's homes were built in the 1980s, 1990s and 2000s, and the town keeps a rural feel with farmsteads, barns and garages on larger lots. Board and batten fits that setting well, on gables, additions and outbuildings, provided the wall behind it gets horizontal nailers and a flashing at every break.",
+  "sections": [
+    {
+      "heading": "A farm look on a newer house",
+      "paragraphs": [
+        "Vertical siding echoes the barns that still stand on Oxford farmsteads, which is why owners of 1980s and 1990s Colonials and ranches often ask for it on a gable or a garage. Used across a whole two-story wall it can look heavy; used on the upper gable above lap siding, or on a single-story wing, it adds texture without overwhelming the house.",
+        "Batten spacing sets the tone. Wider spacing reads rustic and agricultural; narrow spacing looks crisper and more modern. A mockup on one wall before ordering is a simple way to decide."
+      ]
+    },
+    {
+      "heading": "Nailers behind a vertical wall",
+      "paragraphs": [
+        "Lap siding nails into studs that run vertically. Vertical panels need the opposite: horizontal blocking between studs or furring strips across them, at the spacing the panel maker requires. On a house from these decades the sheathing is usually plywood or OSB, but sheathing alone rarely meets the nailing requirement for vertical panels.",
+        "Furring strips over the house wrap also create a drainage space behind the panels. Insect screen at the top and bottom of that gap keeps wasps and mice out."
+      ]
+    },
+    {
+      "heading": "Wind and water on open ground",
+      "paragraphs": [
+        "Oxford's design wind speed in the state code is 119 mph, and a gable that faces open fields catches the full force of it. Panels and battens fastened into solid nailers hold; battens nailed only to the panel edges can loosen and rattle over time.",
+        "Water runs straight down vertical seams. Every horizontal interruption, whether a window head, a belly band between floors or the line where board and batten meets lap siding, needs a Z-flashing that kicks water out to the face. Without it, water collects on top of the lower trim and soaks into the wall."
+      ]
+    },
+    {
+      "heading": "Barns, sheds and detached garages",
+      "paragraphs": [
+        "Many outbuildings are pole-framed or have wide stud spacing, so new girts or blocking may be needed before any panel goes up. Keep the bottom edge of the siding clear of the slab or ground. Engineered wood and fiber cement panels both need sealed cut ends where they sit near grade.",
+        "A new-construction example is the [board and batten project](/projects/board-batten-siding-new-construction-ma). The [board and batten service page](/services/board-and-batten-siding) explains panel and batten options, and the [Oxford town page](/massachusetts/oxford) has the housing figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I put board and batten on just the gables of my Oxford Colonial?",
+      "a": "Yes, and it is a common mix. A trim band with a flashing on top separates the vertical gable from the lap siding below."
+    },
+    {
+      "q": "Does vertical siding suit a ranch house?",
+      "a": "It can, especially on a garage wall or entry bump-out. On a long, low ranch, using it on one section rather than the whole house keeps the proportions balanced."
+    },
+    {
+      "q": "What should the estimate say about nailers?",
+      "a": "It should state whether blocking or furring will be added, at what spacing and on which walls, since that labor depends on what the framing looks like once the old siding is off."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed. wind",
+  "derived": {"35": "18% built 1980s + 11% 1990s + 6% 2000s"}
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Commercial and multi-family siding in Walpole, MA: 1,304 apartment units, townhouse rows with shared walls, tenants at home, and code and lead rules.",
+  "answer": "Walpole has 1,304 homes in buildings of five or more units, about one in eight of its housing, plus 817 attached townhouse units, and 16% of all homes are rented. That mix brings two kinds of siding job: apartment buildings where tenants stay in place while each face is stripped and closed, and townhouse rows where the work has to respect the walls shared between neighbors.",
+  "sections": [
+    {
+      "heading": "Apartment buildings with people inside",
+      "paragraphs": [
+        "In a rental building, tenants keep living there while the siding comes off. Work goes one elevation at a time, with each wall opened, repaired, wrapped and closed before the next one begins, so no apartment is exposed overnight. Windows on the active wall stay shut, and residents get written notice of dates and of any days when balconies or patios must be cleared.",
+        "Building owners should confirm who answers tenant questions on site, and whether any units need special access for elderly or disabled residents."
+      ]
+    },
+    {
+      "heading": "Lead and asbestos in rental housing",
+      "paragraphs": [
+        "Rental buildings built before 1978 fall under EPA RRP rules, which require lead-safe work practices when painted siding and trim are disturbed. If old cement-asbestos shingles are found, MassDEP 310 CMR 7.15 governs their removal. Both steps change the schedule and the containment setup, so testing early helps set a realistic plan."
+      ]
+    },
+    {
+      "heading": "Townhouse rows and party walls",
+      "paragraphs": [
+        "Attached townhouses share walls between units, and the exterior siding runs right across those lines. The building code requires fire separation at party walls, and the exterior detail where two units meet must keep that separation intact. On older rows, the original builder may have used a vertical trim board at each party wall, which also gives a natural break if units are re-sided at different times.",
+        "Associations often prefer to re-side a full row together to keep color and profile uniform."
+      ]
+    },
+    {
+      "heading": "Wind, snow and the building's exposure",
+      "paragraphs": [
+        "Walpole's design wind is 121 mph, and larger buildings with tall flat walls feel that load more than a house. Fastening schedules, panel choice and trim attachment follow the manufacturer's instructions for the building height. With a 40 psf ground snow load, roof edges and parapets also need flashing that holds up to heavy drifts. The [commercial siding service page](/services/commercial-siding) shows how proposals are built, the [Walpole page](/massachusetts/walpole) covers the housing breakdown, and the [commercial building re-clad project](/projects/commercial-siding-windows-massachusetts) shows a completed job."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do tenants in our Walpole building need to move out during re-siding?",
+      "a": "No. Working one elevation at a time lets residents stay. They need notice before work on their side and should keep windows closed on active walls."
+    },
+    {
+      "q": "Our townhouse association wants one unit done first as a test. Is that wise?",
+      "a": "It can show the look before committing, but the trim break at the party wall and future color matching need to be planned from the start."
+    },
+    {
+      "q": "Who decides whether fiber cement is required on a larger building?",
+      "a": "The building official, based on the building's construction type and code requirements, sometimes with input from a design professional."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR 10th ed.; EPA RRP; MassDEP 310 CMR 7.15",
+  "derived": {"13": "1,304 / 9,801 = 13.3%", "16": "100% - 84% owner-occupied"}
+}

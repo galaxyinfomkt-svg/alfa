@@ -1,0 +1,51 @@
+{
+  "meta": "Commercial siding in Danvers, MA: multi-building apartment complexes, retail and medical properties, phased re-cladding and holding color across phases.",
+  "answer": "Danvers has 2,759 homes in buildings of five or more units, about 24% of its housing, and where those units sit in a complex of several buildings on one property, re-siding becomes a phased program, one building at a time, so the board or owner has to lock the material, color and details at the start and hold them through every phase.",
+  "sections": [
+    {
+      "heading": "Running a multi-building program",
+      "paragraphs": [
+        "When a complex is re-sided over more than one season, the biggest risk is drift. Color batches vary slightly between production runs, a profile can be discontinued, and a detail improvised on the first building may not be repeated on the third. Settling these at the start avoids a property that looks patched together.",
+        "Some boards buy all the siding for the job at once and store it on site; others order per phase from the same color lot. A written specification, a set of detail drawings and a mockup wall approved by the board give every phase the same reference."
+      ]
+    },
+    {
+      "heading": "Mockup walls and sign-off",
+      "paragraphs": [
+        "A mockup is a small section of finished wall, often at an inconspicuous corner, showing the cladding, trim, window flashing and corner treatment. The board or owner inspects it, approves it in writing, and it becomes the standard each later building is checked against. It also settles disagreements about color under real daylight before thousands of square feet go up."
+      ]
+    },
+    {
+      "heading": "Retail strips and medical offices",
+      "paragraphs": [
+        "Danvers has a strong retail base and several healthcare facilities, and both need their doors open. Work on an entry facade can be scheduled for early hours or closed days, with overhead protection and an accessible route kept clear. For medical offices, noisy work near exam rooms may need to fit around patient schedules.",
+        "Signs, lights and awnings are removed, labeled and remounted on blocking set behind the new cladding."
+      ]
+    },
+    {
+      "heading": "A National Register campus and other permits",
+      "paragraphs": [
+        "The State Lunatic Hospital at Danvers is listed as a National Register district. Work on buildings there, or any project using public funds or tax credits, may involve historic review. Elsewhere, a building permit under 780 CMR applies, and pre-1978 rental buildings fall under EPA RRP lead-safe rules.",
+        "Fiber cement and commercial-grade vinyl are the usual choices; the building official decides whether a wall needs non-combustible cladding. Our [commercial building re-clad project](/projects/commercial-siding-windows-massachusetts) shows a finished job, the [commercial siding service page](/services/commercial-siding) explains proposals, and the [Danvers town page](/massachusetts/danvers) has the housing mix."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Danvers complex has several buildings. Should we buy all the siding at once?",
+      "a": "If storage space allows, buying from one color lot avoids shade differences between phases. Otherwise, specify the lot and a mockup standard so later orders can be checked against it."
+    },
+    {
+      "q": "What does a mockup wall actually prove?",
+      "a": "That the color, trim, flashing and corners look and perform as specified. Once approved in writing, it is the yardstick for every building that follows."
+    },
+    {
+      "q": "Can work be planned around a medical office's patient hours?",
+      "a": "Yes. Loud cutting and tear-off on that face can be moved to early mornings or closed days, with quieter tasks during appointments."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); MACRIS via MassGIS; 780 CMR 10th ed.; EPA RRP",
+  "derived": {
+    "24": "2759 / 11536 = 23.9%"
+  }
+}

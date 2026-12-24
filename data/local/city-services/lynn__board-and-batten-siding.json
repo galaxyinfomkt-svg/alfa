@@ -1,0 +1,43 @@
+{
+  "meta": "Board and batten siding in Lynn, MA: additions, dormers and 1980s gables, a 40 psf ground snow load, and the bottom edge where vertical siding fails.",
+  "answer": "Board and batten in Lynn usually covers part of a building rather than all of it: a rear addition, a dormer, a garage, or the gables of a house from the 1980s, the decade that produced 10% of the city's homes. Vertical seams send water straight down, so the bottom of each panel is where these walls fail, and Lynn's 40 psf ground snow load in the state code means that bottom edge can sit in a drift for weeks.",
+  "sections": [
+    {
+      "heading": "The bottom edge in a snowbank",
+      "paragraphs": [
+        "On lap siding, the lower edge of each board is a drip edge. On vertical siding, the lower edge is end grain or a cut panel face pointing at the ground, and it wicks water like a straw. Lynn winters pile snow against walls next to driveways, under roof edges and on flat porch roofs, which the code rates at 30 psf, and that snow melts slowly against the siding.",
+        "Three details protect it. Keep the clearance above grade and above any roof surface that the panel maker lists. Seal or prime every bottom cut before the panel goes up. Finish the base with a drip cap or Z-flashing over a water table board so runoff is thrown clear of the foundation instead of tracking back behind the wall."
+      ]
+    },
+    {
+      "heading": "Something to nail into",
+      "paragraphs": [
+        "Studs run vertically, so vertical panels and battens need horizontal backing. On a new addition, blocking between studs at regular heights does the job. On an older Lynn house, where a rear ell may be balloon framed with plank sheathing, horizontal furring strips over the weather barrier are usually simpler, and they also create a drainage gap behind the panels.",
+        "Furring adds depth, so window and door trim must be extended to match, with head flashing that reaches out over the new face. Skipping that step leaves windows recessed in a pocket that collects water."
+      ]
+    },
+    {
+      "heading": "Vertical meets horizontal on one building",
+      "paragraphs": [
+        "Mixed walls are common here: a two-family with clapboard on the main body and board and batten on an enclosed back porch, or a 1980s Colonial with lap below and vertical gables above. Wherever the vertical section stands above lap courses, a belt board with a metal cap, or a single bent flashing run end to end, has to catch what drains from the seams before it reaches the clapboard.",
+        "Battens look planned when the openings drive the layout: work outward from each window so the strips frame it symmetrically, instead of letting the panel width dictate where they fall. Our [board and batten new construction project](/projects/board-batten-siding-new-construction-ma) shows a finished vertical layout. See [board and batten siding](/services/board-and-batten-siding) for panel options and the [Lynn page](/massachusetts/lynn) for the city's housing ages."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a 1980s Colonial in Lynn be sided entirely in board and batten?",
+      "a": "It can, and it changes the look considerably. Many owners keep lap siding on the main walls and use vertical siding on gables or a garage, which reads as a deliberate accent rather than a full style change."
+    },
+    {
+      "q": "Which material holds up for vertical siding close to the ground?",
+      "a": "Fiber cement panels and LP SmartSide both work when bottom edges are sealed and clearances are kept. Vinyl board and batten does not absorb water but needs the same flashing at transitions."
+    },
+    {
+      "q": "Do the battens have to land on studs?",
+      "a": "They have to land on something solid: studs, blocking or furring. Nailed only into the panel, battens loosen and let water into the seam they are supposed to cover."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed., Table 301.2(2)",
+  "derived": {}
+}

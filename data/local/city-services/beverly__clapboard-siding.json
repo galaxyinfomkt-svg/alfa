@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Beverly, MA: Colonial Revival, Greek Revival and Federal houses near Beverly Center and the Depot, and reveals sized to each style.",
+  "answer": "Beverly's state inventory dates 534 buildings to the 1800s and records Colonial Revival 158 times, Greek Revival 92, Federal 78 and Italianate 73, so clapboard here covers several generations of trim and proportion. Many of those houses stand in the Beverly Center and Beverly Depot - Odell Park National Register districts, where listing honors the buildings but does not on its own require review of a private re-side.",
+  "sections": [
+    {
+      "heading": "Measure before anything comes down",
+      "paragraphs": [
+        "The look of a clapboard house rests on a few dimensions that are easy to lose: the exposure of each board, the width of corner boards and window casings, the depth of the frieze and the height of the water table at the base. Write them down for each elevation, photograph a tape against them, and attach the list to the contract.",
+        "A wall that keeps those numbers can change material without changing character. A wall that loses them looks remodeled from the sidewalk, however good the workmanship."
+      ]
+    },
+    {
+      "heading": "Federal and Greek Revival frames",
+      "paragraphs": [
+        "Federal houses, common in Beverly's older neighborhoods, pair narrow, flat casings and slim corner boards with a fine, tight exposure. Greek Revival houses go the other way: broad corner pilasters, a wide frieze and heavier casings around the same kind of clapboard. Getting the trim wrong is the fastest way to misdate a house.",
+        "Both styles usually sit on a water table board, a wide horizontal piece above the foundation with a drip cap on top. It throws water clear of the sill and gives the first course a straight line to start from. Rebuild it rather than replacing it with a starter strip alone."
+      ]
+    },
+    {
+      "heading": "Downtown, the Depot and Fish Flake Hill",
+      "paragraphs": [
+        "Of the districts in Beverly, only Fish Flake Hill is a local historic district with design review. Beverly Center and Beverly Depot - Odell Park are National Register districts, a recognition rather than a permit step. Owners there choose their material, though a building permit is still required, and many prefer to keep wood or a close match out of respect for the street."
+      ]
+    },
+    {
+      "heading": "Choosing a board that holds the line",
+      "paragraphs": [
+        "Primed wood clapboard, ideally vertical-grain, is the traditional answer. Smooth fiber cement or engineered wood at a narrow reveal comes close and needs less paint, and vinyl clapboard in a narrow profile works when upkeep comes first. Flash every butt joint and lay courses with a story pole so they meet window heads and sills cleanly.",
+        "The [Beverly city page](/massachusetts/beverly) has the inventory figures, the [clapboard siding service page](/services/clapboard-siding) shows profiles, and [HardiePlank in Beverly](/massachusetts/beverly/hardie-plank-siding) covers fiber cement in snow country."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a house in the Beverly Depot - Odell Park district need approval for new clapboard?",
+      "a": "National Register listing alone does not require design review for private work. A building permit is still needed, and Fish Flake Hill, the city's local district, is the area with its own review."
+    },
+    {
+      "q": "Can a Federal house switch from wood to fiber cement clapboard?",
+      "a": "Outside the local district, yes. Choose a smooth face and match the original exposure and trim widths, and the change is hard to spot from the street."
+    },
+    {
+      "q": "Our old clapboard is wider at the top of the wall than at the bottom. Should the new boards match?",
+      "a": "Graduated exposure was a deliberate choice on some early houses. Measure it on a sheltered wall and repeat the progression with a story pole."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (dates, styles, districts); ASTM C1186; ASTM D3679",
+  "derived": {}
+}

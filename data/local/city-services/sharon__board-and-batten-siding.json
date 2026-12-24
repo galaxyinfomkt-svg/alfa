@@ -1,0 +1,48 @@
+{
+  "meta": "Board and batten siding in Sharon, MA: replacing grooved plywood on 1970s to 1990s contemporaries, with blocking, flashed breaks and batten layout.",
+  "answer": "Homes built in the 1970s, 1980s and 1990s make up 42% of Sharon's housing, and the town's contemporaries from those years often went up with vertical grooved plywood or rough-sawn boards. Board and batten is a natural replacement on those houses, provided the wall gets horizontal blocking or furring to nail into and a flashed break at every floor line and window head.",
+  "sections": [
+    {
+      "heading": "Sharon's contemporaries and their vertical sheets",
+      "paragraphs": [
+        "Many houses of that period in town were clad in large plywood panels with vertical grooves, nailed directly over the studs with no wrap behind them. Decades later, the bottom edges have usually delaminated, the grooves hold water and the panel ends at each floor line have swollen where water ran down and stopped.",
+        "Removing those sheets often exposes framing that was never sheathed separately, because the panels served as both siding and sheathing. In that case new structural sheathing goes on before any wrap, which keeps the wall braced and gives the new cladding something solid behind it."
+      ]
+    },
+    {
+      "heading": "Blocking and furring behind the panels",
+      "paragraphs": [
+        "Vertical boards and fiber cement or LP SmartSide panels need horizontal backing at regular intervals, since studs run the same direction as the boards. Horizontal furring strips over the wrap provide that backing and also leave a drainage gap. On a tall contemporary wall, the furring has to stay in plane so the battens line up without twisting."
+      ]
+    },
+    {
+      "heading": "Where the wall changes direction",
+      "paragraphs": [
+        "Water runs straight down the seams of vertical siding, so every horizontal interruption becomes a place to collect it. At each floor line, a Z-flashing or a sloped water table sends that water out over the course below. Window heads get the same treatment, and the bottom edge of every panel is sealed and kept well clear of decks, roofs and soil.",
+        "Contemporaries in Sharon often have clerestory windows, shed roofs and decks tied to the house, each one a horizontal break that needs its own flashing detail."
+      ]
+    },
+    {
+      "heading": "Batten rhythm on a tall facade",
+      "paragraphs": [
+        "Battens can sit tight together for a dense, rustic look or wide apart for a cleaner one. On a two-story wall, a slightly wider spacing usually reads better than a narrow rhythm that turns busy from the street. Lay out the battens so they land evenly at both corners and center on the windows where possible. The [board and batten service page](/services/board-and-batten-siding) explains materials, the [Sharon page](/massachusetts/sharon) covers the town, and a finished example is the [board and batten new construction project](/projects/board-batten-siding-new-construction-ma)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our 1980s Sharon contemporary has grooved plywood siding. Can board and batten replace it?",
+      "a": "Yes. The plywood comes off, the framing is sheathed if needed, and a wrap, furring and flashing go on before the new vertical panels and battens."
+    },
+    {
+      "q": "Do the battens need to hit studs?",
+      "a": "Battens are fastened through the panel into the furring or blocking behind it, so they can sit wherever the layout calls for them, as long as that backing is there."
+    },
+    {
+      "q": "Could we use board and batten on just the gables of a Sharon Cape?",
+      "a": "It is a common mix. A flashed break between the lap below and the vertical gable keeps water from getting behind the change in material."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); manufacturer installation guides",
+  "derived": {"42": "13% (1970s) + 15% (1980s) + 14% (1990s)"}
+}

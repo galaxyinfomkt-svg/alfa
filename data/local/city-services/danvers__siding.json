@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Danvers, MA: tear-off on houses mostly built before 1980, testing old shingles and paint first, and what the opened wall tends to show.",
+  "answer": "Seven of every ten Danvers homes were built before 1980, so a full re-side here usually means disturbing paint that may contain lead and, on many mid-century houses, cement shingles that may contain asbestos. Testing those materials before the job is priced decides the removal method, the disposal plan and how the first days on site are run.",
+  "sections": [
+    {
+      "heading": "Samples before a single nail is pulled",
+      "paragraphs": [
+        "A paint chip from a window casing and a corner of an old shingle, sent to a lab, answer two questions that shape the whole contract. Owners sometimes skip this because the house already has vinyl on it. The vinyl, though, was often installed right over the original cladding, and the tear-off will disturb whatever lies beneath.",
+        "With results in hand, a Danvers estimate can show removal and disposal as their own line items instead of a vague allowance, and the schedule can include any notice period the rules require."
+      ]
+    },
+    {
+      "heading": "If the shingles test positive for asbestos",
+      "paragraphs": [
+        "Asbestos-cement siding is removed under MassDEP 310 CMR 7.15. The shingles are kept wet, taken off whole rather than broken, wrapped and sent to a facility permitted to accept them. Breaking them with a pry bar or dropping them into an open dumpster is exactly what the rule is written to prevent.",
+        "That work comes off first, and the regular tear-off of trim and sheathing repairs follows once the wall is clear."
+      ]
+    },
+    {
+      "heading": "Lead-safe practice on painted trim",
+      "paragraphs": [
+        "On any home built before 1978, the EPA RRP rule applies when painted surfaces are cut, scraped or removed. In practice that means plastic sheeting on the ground along each wall, no open-flame stripping, shrouded or wet methods for sanding, daily cleanup with a HEPA vacuum and a final check before the sheeting comes up. Gardens, play areas and the neighbor's driveway are protected the same way."
+      ]
+    },
+    {
+      "heading": "What a 1963 Danvers wall usually reveals",
+      "paragraphs": [
+        "The typical Danvers home dates to 1963. Under the siding of that era, expect board or early plywood sheathing, tar paper instead of modern wrap, and window heads with no metal flashing at all. Sills near grade and the band under old roof valleys are where soft wood turns up most often. On the quarter of homes built before 1940, framing may be balloon style and the sheathing wide boards with gaps between them.",
+        "Repairs priced per sheet or per linear foot in the estimate mean the final bill follows what the wall actually needed. The [siding replacement service page](/services/siding) compares materials, our [full re-side with new windows](/projects/siding-window-installation-massachusetts) shows a tear-off carried through, and the [Danvers town page](/massachusetts/danvers) gives the housing picture."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Danvers house has vinyl. Do we still need testing before replacing it?",
+      "a": "If the vinyl was installed over older siding, yes. The tear-off disturbs everything underneath, and a quick lab test of a hidden sample tells you whether asbestos or lead rules apply."
+    },
+    {
+      "q": "Can we stay home while asbestos shingles are removed?",
+      "a": "Most families do, with windows on the work side kept closed. The shingles are wetted and removed whole, so the work is controlled, but keep children and pets away from that side of the house."
+    },
+    {
+      "q": "Should gutters and trim be replaced during the re-side?",
+      "a": "Often it makes sense. Gutters come off anyway to reach the top courses, and rotted fascia or rake boards are easier to replace while the wall is open and the crew is staged."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MassDEP 310 CMR 7.15; EPA RRP",
+  "derived": {}
+}

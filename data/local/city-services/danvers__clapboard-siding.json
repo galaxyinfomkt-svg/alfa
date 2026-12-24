@@ -1,0 +1,50 @@
+{
+  "meta": "Clapboard siding in Danvers, MA: Italianate, Federal and Victorian Eclectic houses, matching reveal and trim, and repairing or replacing 1800s walls.",
+  "answer": "Of the 643 Danvers buildings in the state inventory, 425 are dated to the 1800s, and after Greek Revival the styles recorded most are Italianate with 81, Federal with 33 and Victorian Eclectic with 31. Each hangs its clapboard a little differently, so reveal, trim depth and joint layout should be measured from the house itself before a new board is ordered.",
+  "sections": [
+    {
+      "heading": "Federal houses: flat, quiet walls",
+      "paragraphs": [
+        "Federal houses, built in the decades around the turn of the nineteenth century, keep their surfaces restrained. Clapboards are narrow, corner boards are thin, and window casings sit nearly flush. A wide modern reveal or chunky corner trim on one of these looks wrong from across the street even when every board is straight.",
+        "Measure the existing exposure in several places, top and bottom, and match it. If the original boards are mostly sound, careful repair keeps more of the house's value than full replacement."
+      ]
+    },
+    {
+      "heading": "Italianate and Victorian Eclectic: deep trim and busy eaves",
+      "paragraphs": [
+        "Italianate houses carry deep overhangs on carved brackets, tall windows with molded hoods and wide frieze boards. The clapboard ends below all that ornament, and brackets disturbed during tear-off should be numbered, stored and reset where they came from.",
+        "Victorian Eclectic houses mix textures: clapboard on the body, shingles in the gables, decorative bands between floors. Each change of material needs its own flashing so water from the upper surface does not slip behind the lower one."
+      ]
+    },
+    {
+      "heading": "Repair or replace an 1800s wall",
+      "paragraphs": [
+        "Old-growth clapboard often outlasts its paint. Where boards are sound, scraping with lead-safe methods, filling splits, priming and repainting keeps the original wall. Because paint from before 1978 is presumed to contain lead, the EPA RRP rule sets the containment.",
+        "Where replacement is needed, vertical-grain wood holds paint longest. Back-prime every board, flash behind each butt joint, and stagger joints so none stack in adjacent courses."
+      ]
+    },
+    {
+      "heading": "Modern boards that keep the line",
+      "paragraphs": [
+        "Smooth fiber cement meeting ASTM C1186 and primed engineered wood can match a narrow historic reveal closely. Vinyl meeting ASTM D3679 comes in lap profiles too, though its J-channel at windows changes the trim detail. Inside a local historic district, any change of material may need commission review; our [Danvers cedar shake page](/massachusetts/danvers/cedar-shake-siding) explains the districts.",
+        "The [clapboard service page](/services/clapboard-siding) shows profiles, and the [Danvers town page](/massachusetts/danvers) has the inventory figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Danvers Italianate has brackets under the eaves. Do they come off during re-siding?",
+      "a": "Only if they are attached through the siding or need repair. If they come off, each one is labeled, stored flat and reinstalled in its original spot so the spacing stays true."
+    },
+    {
+      "q": "Can new and old clapboard share the same house?",
+      "a": "Yes. Matching the reveal, board thickness and paint makes the transition hard to spot. Ending new work at a corner or window casing helps hide the change."
+    },
+    {
+      "q": "What reveal fits a Federal house?",
+      "a": "Whatever the original shows. Federal clapboard is usually narrow, so measure an untouched wall and repeat that exposure rather than using a standard modern width."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (styles, dates, districts); ASTM C1186; ASTM D3679; EPA RRP",
+  "derived": {}
+}

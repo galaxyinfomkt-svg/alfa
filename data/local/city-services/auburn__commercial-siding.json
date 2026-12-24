@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial and apartment siding in Auburn, MA: 622 units in buildings of five or more, wind on long exposed walls, and phasing around tenants.",
+  "answer": "Auburn is mostly owner-occupied single houses, so its 622 homes in buildings of five or more units, plus 409 in three- and four-unit buildings, are concentrated in a limited number of apartment and condominium properties. Add the commercial buildings along the town's highway corridors, and a commercial re-side here usually means one large building with people living or working inside the whole time.",
+  "sections": [
+    {
+      "heading": "One owner, many neighbors",
+      "paragraphs": [
+        "A house has one decision-maker. A commercial or apartment building has an owner, a manager and occupants, each with different questions. A property manager typically wants a schedule by elevation, a notice template for tenants or customers and one contact on site. Agree on who answers complaints before the first panel comes off.",
+        "In condominiums the exterior is usually a common element, so the association's vote and budget come before any contract."
+      ]
+    },
+    {
+      "heading": "Wind on long, tall walls",
+      "paragraphs": [
+        "The design wind speed for Auburn under 780 CMR is 118 mph, and at 610 feet some buildings stand on open, exposed ground. Long flat walls, parapets and corners take the highest pressures, so fastening in those zones is closer than in the middle of the wall. Fiber cement and commercial vinyl each publish fastening tables, and the permit set should name the one being used.", "Snow matters on these buildings too. Auburn carries a 50 psf ground snow load, and drifts collect along low roofs, canopies and the base of walls beside plowed lots. Cladding should stop above grade and above any roof it meets, with flashing that sends meltwater away from entrances where ice would build up."
+      ]
+    },
+    {
+      "heading": "Keeping a business open through the work",
+      "paragraphs": [
+        "For an office or retail building, entrances and signs are the constraints. Work near doors can be scheduled after hours or on a quiet weekday, and covered walkways protect customers whenever staging is overhead. Signs are taken down and rehung on blocking set behind the new cladding, and that blocking should be written into the scope.",
+        "Debris containers placed away from parking stalls keep the lot usable, and a daily sweep for nails protects tires."
+      ]
+    },
+    {
+      "heading": "Choosing the cladding and handling the paperwork",
+      "paragraphs": [
+        "Fiber cement is non-combustible, which simplifies some code questions on larger buildings; commercial-grade vinyl is lighter and faster to hang. The building official decides what each wall must meet. Older apartment buildings may carry lead paint on trim, and pre-1978 rental housing falls under EPA RRP lead-safe rules.",
+        "The [commercial siding service page](/services/commercial-siding) describes how proposals are built, the [Auburn page](/massachusetts/auburn) gives the building-type breakdown, and our [commercial siding project](/projects/commercial-siding-massachusetts) shows a finished building."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a business in Auburn stay open while its building is re-sided?",
+      "a": "Usually, yes. Entrances stay clear, work near them is timed around business hours, and staging is arranged so customers walk under protection instead of through the work zone."
+    },
+    {
+      "q": "Who applies for the permit on an apartment building re-side?",
+      "a": "The contractor normally applies with the owner's authorization. Larger buildings may need drawings or input from a design professional; the Auburn building department says what it needs for each address."
+    },
+    {
+      "q": "What happens to exterior lights and signs?",
+      "a": "They come down before tear-off, are stored, and go back up on blocking installed behind the new siding. Any wiring at fixtures is handled by an electrician."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR 10th ed.; EPA RRP",
+  "derived": {}
+}

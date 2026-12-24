@@ -1,0 +1,49 @@
+{
+  "meta": "Vinyl siding in Oxford, MA: 32 days a year that stay below freezing, nights at zero, and how cold-weather handling changes a vinyl job.",
+  "answer": "In an average Oxford winter, 32 days never climb above freezing and about 6 nights drop to zero or below. Vinyl siding becomes stiff and brittle in that cold, so how panels are stored, cut and fastened on a January job matters as much as the panel grade, which should meet ASTM D3679.",
+  "sections": [
+    {
+      "heading": "Handling panels in a deep freeze",
+      "paragraphs": [
+        "A cold vinyl panel can crack if it is dropped, bent sharply or struck with a hammer. On winter jobs, keep bundles flat and off frozen ground, cut with a fine-tooth blade run backward or with snips, and avoid forcing a panel into a tight lock. A crack hidden under the lap of the course above can open into a split by spring.",
+        "Stiff panels also hide a mistake that shows months later: nails driven tight. When the vinyl is cold it has already shrunk, so a nail that pins it now leaves no room for the panel to lengthen when it warms. Leave a small gap under each nail head and keep nails centered in the slots."
+      ]
+    },
+    {
+      "heading": "Gaps set for the temperature of the day",
+      "paragraphs": [
+        "Every panel end needs space inside its J-channel or corner post, and that space depends on the air temperature at installation. On a freezing day the panel is at its shortest, so the gap is set wider than on a summer job. Installers who use the manufacturer's temperature chart avoid panels that buckle on the first hot afternoon in May.",
+        "Long walls without a break are where this matters most. On a ranch with a long, unbroken front wall, the courses run far between corners, and overlaps should be staggered so no two joints line up in neighboring rows."
+      ]
+    },
+    {
+      "heading": "Freeze, thaw and the bottom of the wall",
+      "paragraphs": [
+        "Oxford's frost count swings from about 117 to 163 nights depending on the year, with plenty of thawing in between. Ice that forms at the base of a wall pushes against the starter strip and the first course. Keep the starter above grade and above the mulch line, and slope soil away from the house so meltwater does not pond against the panels.",
+        "Weep holes along the bottom edge of each panel let water out; they should stay open, not caulked or painted shut."
+      ]
+    },
+    {
+      "heading": "Color and sun on open lots",
+      "paragraphs": [
+        "Many Oxford houses sit on larger lots with full southern sun. Dark vinyl colors absorb more heat and move more, so choose a panel rated for darker shades if you want them. Lighter colors forgive more on a sunny wall. The [vinyl siding service page](/services/vinyl-siding) lists profiles and grades, and the [Oxford town page](/massachusetts/oxford) has local housing and climate data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is it a bad idea to install vinyl siding in Oxford in January?",
+      "a": "It can be done well with careful handling, wider end gaps and loose nailing. Very cold days slow the work, so expect weather days on the schedule."
+    },
+    {
+      "q": "Why do I hear popping from my vinyl on a sunny winter morning?",
+      "a": "Panels lengthen as the sun warms them. If nails are tight, the panel catches and releases with a snap. Proper loose nailing usually stops the noise."
+    },
+    {
+      "q": "Can cracked panels be replaced one at a time?",
+      "a": "Yes. A zip tool unlocks the course above so a single panel can be swapped. Keep a few spare panels from the original order, since colors vary between production runs."
+    }
+  ],
+  "sources": "NOAA RCC-ACIS 1991-2020 (frost, freezing days); ASTM D3679",
+  "derived": {}
+}

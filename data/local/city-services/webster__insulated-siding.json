@@ -1,0 +1,50 @@
+{
+  "meta": "Insulated siding in Webster, MA: homes split between oil, gas and electric heat, drafty pre-1940 walls, and what foam-backed vinyl can and cannot fix.",
+  "answer": "Webster homes are split almost evenly among three heat sources: 36% oil, 29% gas and 28% electricity. That spread means insulated vinyl siding, made to ASTM D7793, pays back very differently from one house to the next, and on the town's older walls air sealing often matters more than the foam itself.",
+  "sections": [
+    {
+      "heading": "Same siding, different fuel bills",
+      "paragraphs": [
+        "The foam backer reduces heat flowing out through the studs by the same amount on any house. What that saving is worth depends on what the heat costs. A house on electric resistance heat or oil usually sees more value from each unit of heat kept indoors than one on piped gas. Before paying the premium over standard vinyl, compare it against the fuel the house actually burns.",
+        "Houses with heat pumps behave differently again, since the same wall improvement reduces a smaller electric load. An energy assessment helps rank the options."
+      ]
+    },
+    {
+      "heading": "Old walls leak air, not just heat",
+      "paragraphs": [
+        "About 30% of Webster's homes predate 1940, and many have walls with open stud bays running between floors and into the attic. Cold air moving through those bays carries heat away no matter what is on the outside. Insulated siding does not stop that airflow. Sealing the bays at floor and attic lines, and filling empty cavities with dense-pack insulation, does more for comfort on these houses.",
+        "With the old siding off, the wall is open for exactly that work. Plan it before the new panels go on rather than after."
+      ]
+    },
+    {
+      "heading": "Trim depth on older window casings",
+      "paragraphs": [
+        "Older houses often have wide wood casings that sit proud of the original siding. With the extra thickness of foam-backed panels, those casings can end up nearly flush or even recessed. Window and door trim may need to be built out so the siding still tucks behind it with a drip cap above.",
+        "Meter boxes, hose bibs and exterior lights also need new mounting blocks matched to the thicker wall."
+      ]
+    },
+    {
+      "heading": "Code and utilities",
+      "paragraphs": [
+        "Webster adopted the stretch energy code in 2018. A re-side alone usually does not bring a whole house under new energy rules, but the building department can confirm for your project. National Grid serves both the town's electricity and gas, which simplifies scheduling an assessment that covers the whole house.",
+        "The [insulated siding service page](/services/insulated-siding) explains the panel and its R-value standard. Heating and housing data are on the [Webster town page](/massachusetts/webster), and the [vinyl siding in Webster](/massachusetts/webster/vinyl-siding) page covers standard panels."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Webster house heats with gas. Is insulated siding still worth it?",
+      "a": "It improves comfort and makes walls look flatter, but the fuel savings are usually smaller than with oil or electric heat. Air sealing and attic insulation are often a better first step."
+    },
+    {
+      "q": "Can insulated siding stop drafts in a balloon-framed house?",
+      "a": "Not on its own. Drafts come through open bays and gaps inside the wall. Blocking and sealing those paths, and then adding insulated siding, deals with both losses."
+    },
+    {
+      "q": "Does insulated siding hold up better than regular vinyl?",
+      "a": "The foam backing makes the panel stiffer, so it resists dents and lies flatter on the wall. It still needs the same expansion gaps and loose nailing as standard vinyl."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25040, B25034); Mass. DOER stretch code list; ASTM D7793",
+  "derived": {}
+}

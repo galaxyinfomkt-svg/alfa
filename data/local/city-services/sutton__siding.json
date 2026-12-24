@@ -1,0 +1,50 @@
+{
+  "meta": "Siding replacement in Sutton, MA: what a tear-off tends to uncover on the town's 1980s and 2000s houses, and how the wall is rebuilt before new cladding.",
+  "answer": "Sutton is pictured as farmhouse country, yet the census puts the typical home's construction year at 1981, with 22 percent of houses from the 1980s and 17 percent from the 2000s. A siding replacement here is most often the first one the house has ever had, so the real question is how well the original builder's paper, flashing and sheathing have held up behind it.",
+  "sections": [
+    {
+      "heading": "First-generation cladding on 1980s capes and colonials",
+      "paragraphs": [
+        "Houses framed in that decade usually came with wood clapboard, cedar shingles or early vinyl nailed over plywood or a first-generation OSB. Behind it, the weather layer is often asphalt felt, sometimes torn or missing where trim was installed, and window flanges were commonly sealed with caulk alone rather than lapped tape.",
+        "When those panels come off, look for dark stains running down from the lower corners of windows, soft sheathing under the sills and rusted nails along the bottom course. Those spots tell you where water has been entering for years, and they need repair before any new material goes up."
+      ]
+    },
+    {
+      "heading": "The newer houses in wooded subdivisions",
+      "paragraphs": [
+        "A Sutton house from the 2000s generally has housewrap, but the details are uneven. Common findings include wrap that laps the wrong way at a window head, no kick-out flashing where a roof edge dies into a sidewall, and OSB that has swollen at the base of a wall where leaves and snow sit against it all winter.",
+        "Shaded lots add to the problem. Walls facing the tree line dry slowly, so a small leak that a sunny wall would forgive can rot sheathing in a few seasons."
+      ]
+    },
+    {
+      "heading": "Pre-war walls and the layers on top of them",
+      "paragraphs": [
+        "About 13 percent of Sutton's homes were built before 1940, and on these a tear-off can reveal two or three generations of siding. Asbestos-cement shingles must be removed under MassDEP 310 CMR 7.15, and houses built before 1978 call for lead-safe work under the EPA RRP rule when painted trim is disturbed.",
+        "Old plank sheathing and walls that have settled out of plumb mean furring or shimming may be needed so new courses run straight."
+      ]
+    },
+    {
+      "heading": "Putting the wall back together in sequence",
+      "paragraphs": [
+        "Once the old cladding is off, the order matters more than the product: replace damaged sheathing, apply a continuous weather-resistant barrier lapped shingle-style, tape and flash every window and door, install kick-outs at roof-wall intersections, then set starter strips and corner trim. Only after that does the chosen material go on, whether fiber cement, vinyl, engineered wood or cedar, each described on the [siding service page](/services/siding).",
+        "A written estimate should separate the tear-off, the repairs found behind it and the new cladding, so you can see what each part covers. Alfa Construction works from Bellingham, about 15 miles east, and the [Sutton town page](/massachusetts/sutton) covers local climate and building data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "My Sutton house still has the siding it was built with in the 1980s. How do I know if it is time?",
+      "a": "Check for paint that will not stay on wood, split or cupped boards, faded vinyl that has turned brittle, and soft spots below windows. If two or more of those show up on several walls, a full replacement usually makes more sense than patching."
+    },
+    {
+      "q": "What happens if the crew finds rotten sheathing during the tear-off?",
+      "a": "It gets cut out and replaced before the barrier goes on. Ask that the estimate list how sheathing repairs are counted, by sheet or by area, so there are no surprises once the wall is open."
+    },
+    {
+      "q": "Does the lead rule apply to my house?",
+      "a": "Nearly half of Sutton's homes were built before 1980, so many fall under the pre-1978 cutoff. If yours does and the job disturbs painted surfaces, the work must follow lead-safe practices."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); EPA RRP; MassDEP 310 CMR 7.15",
+  "derived": {}
+}

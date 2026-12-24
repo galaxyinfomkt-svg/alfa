@@ -1,0 +1,43 @@
+{
+  "meta": "Commercial siding in Lynn, MA: mixed-use blocks with shops below apartments, 10,728 homes in 5+ unit buildings, permits, sidewalks and occupied units.",
+  "answer": "Lynn has 10,728 homes in buildings of five or more units, more than in all its two-family houses, plus mixed-use blocks where stores sit under apartments. Commercial siding work here often means re-cladding the wood-framed side or rear walls of a building whose street face is masonry, while the shop stays open and residents upstairs keep coming and going.",
+  "sections": [
+    {
+      "heading": "Shops below, tenants above",
+      "paragraphs": [
+        "On a mixed-use building the ground floor sets the schedule. Store entrances stay usable, so any wall with a door gets overhead protection and a clear path while work goes on above it. Tenants need notice before work reaches their windows, and fire escapes and rear stairs must stay passable every evening.",
+        "Work along a public sidewalk usually requires a separate city permit to occupy it, and the staging or lift footprint has to leave room for pedestrians. Mark those areas on a site sketch early, because they often decide which wall is done first."
+      ]
+    },
+    {
+      "heading": "Downtown buildings from the shoe era",
+      "paragraphs": [
+        "From about 1870 to 1920 Lynn produced more shoes than any other city in the country, and that boom left a downtown of large commercial and residential blocks. The Central Square Historic District is on the National Register. For a building inside it, ask early whether any review applies to your project, particularly if public funding or historic tax credits are part of the financing.",
+        "Older walls of that period hide layers. Lead paint is expected on trim of any rental building from before 1978, so EPA RRP lead-safe methods apply, and cement shingles of that age are tested and, if positive, removed under MassDEP 310 CMR 7.15."
+      ]
+    },
+    {
+      "heading": "Walls close to the lot line",
+      "paragraphs": [
+        "Dense blocks put exterior walls a few feet from the property line or the neighboring building. Those walls can carry fire-resistance requirements under 780 CMR that limit which cladding is allowed. Fiber cement does not burn, which settles many of those questions; commercial-grade vinyl may be restricted on some walls. The building official, and on larger projects a design professional, makes that call before the material order goes in.",
+        "A finished example of multi-unit work is our [commercial siding project](/projects/commercial-siding-massachusetts). Scope and proposal structure are on the [commercial siding service page](/services/commercial-siding), and the city's building mix is on the [Lynn page](/massachusetts/lynn)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can our Lynn storefront stay open while the wall above is re-clad?",
+      "a": "In most cases, yes. The entrance gets overhead protection, the work zone is fenced off from customers, and noisy tear-off can be scheduled for hours that suit the business."
+    },
+    {
+      "q": "What should a property manager send before asking for a bid?",
+      "a": "Photos of each wall, the number of units, access limits such as alleys or parking, any past asbestos or lead test results, and a list of what is attached to the walls: signs, lights, fire escapes and utility meters."
+    },
+    {
+      "q": "Who applies for the permit on a mixed-use building?",
+      "a": "The contractor normally applies for the building permit under 780 CMR, and any sidewalk permit is filed with the city. Confirm whose name is on each permit before work begins."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); MACRIS; 780 CMR 10th ed.; EPA RRP; MassDEP 310 CMR 7.15",
+  "derived": {}
+}

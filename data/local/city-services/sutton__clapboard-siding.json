@@ -1,0 +1,50 @@
+{
+  "meta": "Clapboard siding in Sutton, MA: Greek Revival, Federal and Victorian Eclectic houses in the state inventory, reveals, trim and choosing a lap material.",
+  "answer": "The state inventory records 607 buildings in Sutton, and Greek Revival is the style it lists most often at 72, ahead of Federal at 31 and Victorian Eclectic at 27. Each of those styles wears clapboard differently, so a re-side here starts by reading the trim and the reveal on the house you have, not by picking a product.",
+  "sections": [
+    {
+      "heading": "Three nineteenth-century styles, three ways of trimming a lap wall",
+      "paragraphs": [
+        "Federal houses, the oldest of the three, tend to have flat, restrained trim, slim corner boards and a fairly narrow clapboard exposure that keeps the facade calm. Greek Revival houses swing the other way: wide corner pilasters, a deep frieze board under the eaves and often a gable facing the road like a temple front.",
+        "Victorian Eclectic houses mix textures. Clapboard may cover the first floor while shingles, patterned boards or decorative bands fill gables and porches. Replacing everything with one uniform lap erases that layering, so the scope should note where each pattern starts and stops."
+      ]
+    },
+    {
+      "heading": "Clapboard on eighteenth-century frames",
+      "paragraphs": [
+        "Sutton has 67 inventoried buildings dated before 1800, the oldest to 1719. Clapboards on houses that old may be hand-split or planed, fastened with cut nails and set at a reveal that narrows toward the sill. Where most boards are sound, repair and repainting can preserve more of the house than replacement, using lead-safe methods on pre-1978 paint.",
+        "Five areas in town are listed on the National Register, among them Manchaug Village and West Sutton. A listing by itself does not usually add a local design review, but owners in those areas often choose to keep profiles close to the original."
+      ]
+    },
+    {
+      "heading": "Laying out the reveal before the first board",
+      "paragraphs": [
+        "A story pole marked at each window head and sill lets the installer adjust exposure slightly so a full board edge lands at those lines. Courses should run level from corner to corner, and butt joints should be staggered and backed with flashing so no two joints stack in nearby rows.",
+        "Corner boards and window casings go on before the clapboards. Their width is part of the house's character and should be measured from the existing trim, not chosen from a stock size."
+      ]
+    },
+    {
+      "heading": "Choosing the material for the profile",
+      "paragraphs": [
+        "Smooth fiber cement (ASTM C1186) and primed engineered wood paint well and hold a crisp line. Vinyl meeting ASTM D3679 is lower upkeep but rarely matches a narrow historic reveal. Wood remains the closest match on a period house when the owner will keep it painted.",
+        "Material details are on the [clapboard service page](/services/clapboard-siding). For walls finished in shingles instead, see [cedar shake siding in Sutton](/massachusetts/sutton/cedar-shake-siding), and the [Sutton page](/massachusetts/sutton) lists the inventory figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How wide should the clapboard reveal be on my Sutton Federal house?",
+      "a": "Measure a sound section of the original wall at several heights. Many early houses use a narrow exposure, sometimes graduated, and repeating it keeps the proportions intact."
+    },
+    {
+      "q": "Can I keep my Greek Revival corner pilasters and replace only the clapboards?",
+      "a": "Usually, yes. Sound pilasters and frieze boards can be repaired and flashed in place while new clapboards are fitted between them."
+    },
+    {
+      "q": "My Victorian has shingles in the gables. Should those match the new clapboard?",
+      "a": "Keeping the contrast is usually the more faithful choice. The shingle gables and lap walls were designed to read as separate textures."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (styles, dates, National Register districts); ASTM C1186; ASTM D3679",
+  "derived": {}
+}

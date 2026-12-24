@@ -1,0 +1,49 @@
+{
+  "meta": "HardiePlank in Danvers, MA: heavy fiber cement on pre-1960 walls, snow at roof lines, a 118 mph design wind and keeping silica dust off a close lot.",
+  "answer": "43% of Danvers homes were standing before 1960, and fiber cement asks a lot of walls that age: each plank is far heavier than a vinyl panel and needs flat, solid framing to look straight. Add a 50 psf ground snow load and a 118 mph design wind, and a Danvers HardiePlank job comes down to straightening old walls, fastening by the manufacturer's tables and keeping the boards out of the snow.",
+  "sections": [
+    {
+      "heading": "Straightening the wall first",
+      "paragraphs": [
+        "On a house from the 1940s or 1950s the studs are rarely uniform. Some bow out, some sit back, and decades of settling leave corners slightly out of plumb. Vinyl flexes over those faults; a rigid cement plank does the opposite and shows every one as a shadow line along the courses.",
+        "The fix happens before the barrier goes on. Low spots are shimmed, high studs are planed, and where a whole wall leans, furring strips bring the face back into one plane. It is slow, unglamorous work that decides how the finished house looks in raking afternoon light."
+      ]
+    },
+    {
+      "heading": "Roof lines, decks and winter",
+      "paragraphs": [
+        "Danvers sees an average of 116 frost nights a year, and snow that slides off a main roof often lands against a lower wall or a porch roof below. James Hardie requires a gap between the plank and any roof surface, so step flashing does the work along that line and the board's cut edge never sits in melting slush. A kick-out at each eave end turns water into the gutter.",
+        "The same logic applies at decks and at grade. Plowed snow along a driveway can bury the bottom course for weeks; leaving the specified clearance and painting cut edges protects the plank where it is most exposed."
+      ]
+    },
+    {
+      "heading": "Fastening for a 118 mph design wind",
+      "paragraphs": [
+        "Hardie's instructions tie nail type and spacing to design wind speed and exposure category. In Danvers, an open elevation may call for face nailing or closer spacing than a sheltered one. Nails must hit framing, sit flush and never be overdriven, since a crushed face loses holding power. Ask which wind table the estimate follows, and confirm the fastener is hot-dipped galvanized or stainless."
+      ]
+    },
+    {
+      "heading": "Dust control on a close lot",
+      "paragraphs": [
+        "Cutting fiber cement releases respirable crystalline silica. Shears for most cuts, a saw with a fiber cement blade and vacuum shroud for the rest, and a cutting station set downwind of open windows keep the dust contained. On Danvers lots where houses sit close together, that setup matters as much to the neighbors as to the crew.",
+        "The [HardiePlank service page](/services/hardie-plank-siding) covers profiles and finishes, our [whole-home James Hardie plank installation](/projects/james-hardie-whole-home-siding-carlisle-ma) shows a completed house, and the [Danvers town page](/massachusetts/danvers) has local figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Danvers house leans a bit. Will fiber cement make that obvious?",
+      "a": "It will if the wall is not trued first. Shimming and furring before the barrier goes on bring the face into line so the courses read straight, even when the frame behind has moved."
+    },
+    {
+      "q": "Can fiber cement butt right up to the roof shingles?",
+      "a": "No. Hardie requires a gap above the roof surface, with step flashing behind the siding. A board sitting in the shingles wicks water and fails at the bottom edge."
+    },
+    {
+      "q": "How dusty is cutting fiber cement?",
+      "a": "Uncontrolled, very. With shears, vacuum-equipped saws and a cutting area placed away from doors and windows, the dust is kept to the work zone."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); Census ACS 2020-24 (B25034); NOAA 1991-2020; ASTM C1186",
+  "derived": {}
+}

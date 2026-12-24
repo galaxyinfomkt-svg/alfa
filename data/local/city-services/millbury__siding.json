@@ -1,0 +1,50 @@
+{
+  "meta": "Siding replacement in Millbury, MA: mill-era houses from before 1940 and 1960s ranches, what each one hides under its siding and how tear-off differs.",
+  "answer": "Millbury's housing splits into two big layers: 26% of homes were built before 1940, many of them mill-era houses near the town center, and the 1960s added another 15%, the largest single postwar decade. A full re-side opens a different wall on each type, from plank sheathing over balloon framing to thin sheathing that never had a weather barrier at all.",
+  "sections": [
+    {
+      "heading": "Under the siding of a pre-1940 house",
+      "paragraphs": [
+        "A Millbury house from before 1940 is often balloon-framed, with studs running unbroken from sill to rafters and wide boards nailed across them as sheathing. Those boards have gaps between them, and the original clapboard or shingle may still be there under one or two later layers. Lead paint is close to certain, so EPA RRP lead-safe practices apply from the first pry bar.",
+        "Balloon framing also leaves open channels inside the wall from the basement to the attic. With the siding off, it is a sensible time to have a carpenter look at fire blocking, since those channels move both air and flame."
+      ]
+    },
+    {
+      "heading": "Under the siding of a 1960s ranch",
+      "paragraphs": [
+        "A ranch from the 1960s usually has thinner plywood or fiberboard sheathing and was first sided in wood, then later covered with aluminum or vinyl. Fiberboard that got wet crumbles to the touch, so replacement in those spots should be expected and priced per sheet.",
+        "Gray mineral shingles on either kind of house may contain asbestos. MassDEP 310 CMR 7.15 governs how they come off, and a written estimate should say who tests them and how they are handled."
+      ]
+    },
+    {
+      "heading": "The same sequence whatever the age",
+      "paragraphs": [
+        "Old house or newer, the order does not change: strip to the sheathing, repair, wrap in a continuous barrier, flash every window and door, then hang trim and siding. Leaving out the barrier because the house never had one is the most common shortcut on older Millbury re-sides. With about 48 inches of precipitation a year, a wall without it depends entirely on the outer layer to stay dry.",
+        "Sill plates and the lowest sheathing course deserve a close look on both types, because snow sits against them through a winter that brings around 30 days when the temperature never climbs above freezing."
+      ]
+    },
+    {
+      "heading": "Matching the new material to the house",
+      "paragraphs": [
+        "The [siding replacement service](/services/siding) page lays out the options. Mill-era houses tend to look right in narrow clapboard or shingle, while 1960s ranches suit vinyl or fiber cement lap. The [Millbury town page](/massachusetts/millbury) has the full decade breakdown, and the [clapboard page for Millbury](/massachusetts/millbury/clapboard-siding) covers the town's older styles.",
+        "Alfa Construction's office in Bellingham is 17 miles from Millbury, and its estimates are free, written and itemized, so repairs and new siding appear on separate lines."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is balloon framing a problem for new siding?",
+      "a": "Not for the siding itself. It matters mostly for air leakage and fire spread inside the wall, both of which can be addressed while the exterior is open."
+    },
+    {
+      "q": "My 1960s Millbury ranch has fiberboard under the aluminum. Does all of it have to go?",
+      "a": "Only the sections that are soft or crumbling. Sound fiberboard can stay under a new barrier, but some siding instructions require a solid nail base, so ask how each fastener will be anchored."
+    },
+    {
+      "q": "Can I re-side one side of the house now and the rest later?",
+      "a": "You can, but matching color and course lines later is harder, and the barrier has to lap correctly where old meets new. Doing the whole house at once avoids that seam."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); NOAA 1991-2020; MassDEP 310 CMR 7.15",
+  "derived": {}
+}

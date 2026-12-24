@@ -1,0 +1,50 @@
+{
+  "meta": "Engineered wood siding in Webster, MA: LP SmartSide on 1950s and 1960s ranches and Capes, deck clearances on lake houses, and sealing every cut.",
+  "answer": "Webster built 23% of its homes in the 1950s and 1960s, many of them ranches and Capes with low walls close to decks, patios and lawns. LP SmartSide engineered wood works on those houses, and on lake homes with large decks, as long as every board keeps its clearance above the walking surface and the ground.",
+  "sections": [
+    {
+      "heading": "Low walls on postwar houses",
+      "paragraphs": [
+        "A ranch or Cape has short walls and long eaves, so much of the siding sits within a few feet of the ground. That is where splashback, snow and lawn equipment hit hardest. Engineered wood takes impact better than vinyl and is lighter than fiber cement, which makes it a practical fit for these houses if the bottom course stays clear of soil and mulch.",
+        "Behind the old siding on houses of this age there is often board or early plywood sheathing in decent shape, but window sills and the bottom plates on the weather side deserve a close look once the wall is open."
+      ]
+    },
+    {
+      "heading": "Decks, docks and lake houses",
+      "paragraphs": [
+        "Many lake houses have large decks attached to the wall. Where deck boards meet the house, water pools and snow sits, and siding that runs down to the deck surface stays wet. LP lists a minimum gap between the siding and a deck, and that gap needs a flashing at the ledger so water drains out instead of into the rim joist.",
+        "Wind-driven rain off the water hits the shore side of lake houses harder. A rainscreen gap behind the boards helps those walls dry between storms."
+      ]
+    },
+    {
+      "heading": "Sealing and painting",
+      "paragraphs": [
+        "The factory treatment protects the board, but every field cut exposes raw strands. Each cut is sealed or primed before installation, especially at the bottom of boards and around windows. Nails are set flush rather than countersunk, since a broken surface lets water into the strands.",
+        "The boards arrive primed and need a top coat within the period the manufacturer specifies. Lighter colors hold up better on walls that face open water and full sun."
+      ]
+    },
+    {
+      "heading": "Planning the job",
+      "paragraphs": [
+        "Older Webster houses may have lead paint on trim and siding, so lead-safe practices apply when removing them. On lake properties with limited access from the street, ask how materials will be staged and where the dumpster will sit. Steep lots down to the water may need extra planning for ladders and staging.",
+        "The [engineered wood service page](/services/engineered-wood-siding) explains the product and its limits, and the [Webster town page](/massachusetts/webster) lists the housing figures. The [blue siding re-side with new deck](/projects/deck-siding-remodel-massachusetts) shows siding detailed around a deck."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will engineered wood swell near our Webster lake deck?",
+      "a": "Not if it keeps LP's clearance above the deck surface and the cut ends are sealed. Swelling usually starts where boards touch standing water or snow."
+    },
+    {
+      "q": "Can engineered wood go on a ranch with very low eaves?",
+      "a": "Yes. The short walls actually make installation simpler. The key is keeping the bottom course above the ground and away from garden beds."
+    },
+    {
+      "q": "How does engineered wood compare to vinyl on a 1960s Cape?",
+      "a": "It looks closer to painted wood and resists dents better, but it needs paint on a regular cycle. Vinyl needs no painting but shows impact damage more easily."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024); LP SmartSide installation instructions",
+  "derived": {"23": "11% built 1950s + 12% 1960s"}
+}

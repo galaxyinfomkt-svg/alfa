@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated vinyl siding in Peabody, MA: electric-heat homes on the municipal light plant, oil-heated houses, and what a foam-backed panel can do.",
+  "answer": "One Peabody household in five heats with electricity, 4,370 homes drawing power from the Peabody Municipal Light Plant, and another 5,377 burn oil. For those owners, insulated vinyl siding, panels with a contoured foam backer tested under ASTM D7793, adds an unbroken layer over the studs during a re-side, provided nobody expects it to replace the insulation inside the wall.",
+  "sections": [
+    {
+      "heading": "Baseboard heat and a cold exterior wall",
+      "paragraphs": [
+        "In a house warmed by electric baseboard, occupants feel every cold surface. The coldest lines on an exterior wall are the studs, headers and rim joist, solid wood that conducts heat out faster than the insulated bays beside them. A foam backer laid over the whole face covers those lines, so the wall surface inside runs a little warmer and more even.",
+        "How much that shows up on a bill depends on the existing insulation, air leaks at windows and the attic, and how the household heats. Before the wall is closed, ask the light plant what home energy programs it offers, since a municipal utility sets its own."
+      ]
+    },
+    {
+      "heading": "Filling the cavity while the wall is open",
+      "paragraphs": [
+        "Much of Peabody's housing went up in the 1950s and 1960s, when wall cavities were often left empty or given thin batts. With the old siding stripped, an insulation crew can drill the sheathing and dense-pack cellulose into each bay, then the holes are plugged and the barrier goes over them. Doing that first and then adding the foam-backed panel treats both the bays and the framing."
+      ]
+    },
+    {
+      "heading": "A deeper wall at every opening",
+      "paragraphs": [
+        "Foam-backed panels stand farther from the sheathing than standard vinyl. Window and door trim must be deep enough to receive them, which usually means wider J-channel or built-out casings. Outdoor outlets, hose bibs, dryer vents, light fixtures and the electric meter base all need mounting blocks sized for the new depth, or the panel ends up crushed around them.",
+        "Behind the foam, a continuous house wrap and flashed openings still do the water management. Most backers are grooved so anything that gets past the panel drains down and out."
+      ]
+    },
+    {
+      "heading": "When a different choice fits better",
+      "paragraphs": [
+        "On a Greek Revival or Italianate house where the clapboard line matters, insulated vinyl changes the look more than owners expect, and painted clapboard over exterior foam board may serve better. For tall multi-family walls, standard panels are covered on our [vinyl siding page for Peabody](/massachusetts/peabody/vinyl-siding).",
+        "The [insulated siding service page](/services/insulated-siding) explains the product line, and the [Peabody city page](/massachusetts/peabody) lists how the city heats."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We heat with electric baseboard. Will insulated siding lower our light plant bill?",
+      "a": "It can help, but no one can promise a figure without knowing the attic, windows and wall cavities. Pairing the siding with cavity insulation and air sealing gives the clearest improvement."
+    },
+    {
+      "q": "Does the foam backer trap moisture inside the wall?",
+      "a": "Not when the system is installed correctly. The house wrap stays in place behind the panels, openings are flashed, and the grooved foam lets water drain. The foam is not meant to be the water barrier."
+    },
+    {
+      "q": "How are outlets and the dryer vent handled on a thicker wall?",
+      "a": "Each one gets a mounting block or extension sized for the foam-backed panel. The estimate should list them, because a missed block means a panel cut and crushed around a fixture."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040, B25034); MassGIS utility layers; ASTM D7793",
+  "derived": {}
+}

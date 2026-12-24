@@ -1,0 +1,49 @@
+{
+  "meta": "HardiePlank fiber cement in Salem, MA: a 119 mph design wind, salt air near the harbor, and heavy boards carried up tall three- and four-unit walls.",
+  "answer": "Salem's building code sets a design wind speed of 119 mph, and the city center lies about 2 miles from open water. For HardiePlank, that puts the weight of the job on nailing into framing, corrosion-resistant fasteners and flashing, and on moving long, heavy boards safely up the tall walls of the 4,417 Salem homes that sit in three- and four-unit buildings.",
+  "sections": [
+    {
+      "heading": "Nailing for a coastal wind zone",
+      "paragraphs": [
+        "James Hardie's installation instructions tie nail type, nail spacing and the choice between blind nailing and face nailing to the design wind speed and the stud spacing behind the board. At 119 mph, some walls fall into the range where face nailing or closer spacing is called for, especially near corners and on the upper stories of a three-decker, where wind pressure on cladding runs highest.",
+        "On an older Salem house the studs are rarely where a modern layout expects them. Board sheathing hides irregular spacing, so the crew should find and snap a line on every stud before the first plank goes up. A plank fastened only into old boards may feel tight on day one and loosen after a few winters of gusts off the harbor."
+      ]
+    },
+    {
+      "heading": "Salt air and the metal in the wall",
+      "paragraphs": [
+        "Fiber cement shrugs off salt, but the steel and aluminum around it do not. Use hot-dipped galvanized or stainless nails as the manufacturer lists them, and ask which flashing material is specified at window heads and trim, since some bare metals corrode when they sit against damp cementitious board. Rust streaks below nail heads are a sign the wrong fastener was used, and they are far easier to prevent than to clean.",
+        "Factory-finished planks carry their coating to the edges that left the plant, but every field cut exposes raw core. Touch-up on those cuts, kept off the face, protects the board along the butt joints that take the most wind-driven rain."
+      ]
+    },
+    {
+      "heading": "Twelve-foot boards on a narrow lot",
+      "paragraphs": [
+        "A full-length HardiePlank is twelve feet long, heavy, and floppy enough to crack if one person lifts it flat. On a Salem multi-family with a driveway barely wider than a car, staging, a cutting station and material storage all compete for the same strip of ground. Planks should be carried on edge by two people and stored flat and dry, off the pavement.",
+        "Cutting releases crystalline silica dust, so blades and shears should be dust-controlled, and the saw belongs downwind of the neighbor's open windows a few feet away. A written estimate should say where cutting happens and how dust is handled."
+      ]
+    },
+    {
+      "heading": "Where review comes first",
+      "paragraphs": [
+        "Inside a local historic district, any change of material needs Salem Historical Commission review, and wood clapboard is the usual outcome there. Outside the districts, smooth HardiePlank at a narrow reveal is a common way to keep a period look without repainting wood every few years. The [Salem city page](/massachusetts/salem) lists the districts, and the [HardiePlank service page](/services/hardie-plank-siding) covers trim and color choices."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Salem's wind rating change how HardiePlank is fastened?",
+      "a": "It can. The installation instructions match nail spacing and method to design wind speed and framing, and at 119 mph some walls need face nailing or tighter spacing. A proposal should name the method instead of saying installed to code."
+    },
+    {
+      "q": "Can we put fiber cement on just the street side of our two-family?",
+      "a": "Yes, as long as the change of material lands at a corner or a trim break and the transition is flashed. Mixing materials mid-wall rarely looks right, and the reveal on the new side should match the old."
+    },
+    {
+      "q": "Will fiber cement corrode or stain this close to the harbor?",
+      "a": "The board itself will not rot or rust. Staining near the coast usually comes from fasteners or flashing that were not rated for the exposure, which is why the nail and flashing spec matters as much as the plank."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); Census ACS 2020-24 (B25024); ASTM C1186",
+  "derived": {}
+}

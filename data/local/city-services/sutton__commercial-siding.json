@@ -1,0 +1,50 @@
+{
+  "meta": "Commercial and multi-family siding in Sutton, MA: small apartment blocks, townhouse condos and village buildings, with permits, phasing and lead rules.",
+  "answer": "Sutton has only 93 homes in buildings of five or more units and 123 in three- and four-unit buildings, so commercial siding here is small in scale: a walk-up apartment house, a row of attached condos, a shop or office building in one of the villages. Those jobs still run under a building permit per 780 CMR and still need a plan for the people who live or work inside.",
+  "sections": [
+    {
+      "heading": "Small buildings, owner decisions",
+      "paragraphs": [
+        "In a town where 90 percent of homes are owner-occupied, most rental and mixed-use buildings belong to a single local owner or a small partnership rather than a management company. That shortens approvals but puts more on the owner: choosing the cladding, notifying tenants and deciding the order of the walls.",
+        "A written scope that names the material, flashing at each opening, debris handling and who pulls the permit lets an owner compare proposals on equal terms."
+      ]
+    },
+    {
+      "heading": "Attached homes and their associations",
+      "paragraphs": [
+        "Sutton counts 253 single-family attached homes, many in townhouse condominiums. Siding on those buildings is usually a common element, so the association votes on the project and the board speaks for owners. Shared walls and continuous rooflines mean one unit cannot easily be re-sided alone without leaving a visible seam.",
+        "Phasing by building, or by elevation within a building, keeps driveways and entries usable. Residents should receive dates before work reaches their walls so decks and patios can be cleared."
+      ]
+    },
+    {
+      "heading": "Older walls in the villages",
+      "paragraphs": [
+        "The state inventory lists five National Register districts in Sutton, including Manchaug Village, Sutton Center and the Blackstone Canal district. If a multi-unit or business building stands inside one, record its clapboard profile, trim widths and window casings before tear-off so the new wall keeps the same proportions.",
+        "Older rental and commercial buildings often carry lead paint on trim, and rental housing built before 1978 falls under EPA RRP lead-safe rules. Asbestos-cement shingles, common on mid-century walls, come off under MassDEP 310 CMR 7.15."
+      ]
+    },
+    {
+      "heading": "Cladding and access for a working building",
+      "paragraphs": [
+        "Fiber cement is non-combustible and often settles fire-separation questions on multi-unit walls; commercial-grade vinyl is lighter and lower in upkeep. The building official confirms what each wall requires. Pipe staging or a lift is set one face at a time, and that face is stripped, wrapped and closed before the next opens.",
+        "Our [commercial siding project](/projects/commercial-siding-massachusetts) shows the approach, the [commercial siding service page](/services/commercial-siding) explains proposals, and the [Sutton page](/massachusetts/sutton) gives the housing breakdown."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We own a four-unit building in Sutton. Do tenants need to move out during re-siding?",
+      "a": "No. Work moves wall by wall, and tenants mostly notice noise and blocked windows on the side being worked on. Written notice with dates helps them plan."
+    },
+    {
+      "q": "Our townhouse association wants to re-side in stages over two years. Is that practical?",
+      "a": "It can be, if the material and color are locked in at the start and the stages end at natural breaks, such as whole buildings. Matching a product later can be difficult if it changes."
+    },
+    {
+      "q": "Does a small shop building need a permit to re-side?",
+      "a": "Yes. Re-siding falls under the state building code, and the building department will want to know the material and the contractor's HIC registration."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); MACRIS; 780 CMR 10th ed.; EPA RRP; MassDEP 310 CMR 7.15",
+  "derived": {}
+}

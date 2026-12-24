@@ -1,0 +1,49 @@
+{
+  "meta": "Cedar shake siding in Beverly, MA: shore houses in salt air, 47 inches of yearly precipitation, stainless nails, and stain versus natural weathering.",
+  "answer": "Beverly's shoreline estates and its Queen Anne houses, 107 of them in the state inventory, are where cedar walls show up most, and the whole city sits about 2 miles from open water. With roughly 47 inches of precipitation a year, cedar here lasts when every course can dry from behind, every nail is stainless and the finish is picked with the seaward side of the house in mind.",
+  "sections": [
+    {
+      "heading": "The wall that faces the ocean",
+      "paragraphs": [
+        "On a Beverly shore house, one elevation usually takes the brunt: salt spray, wind-driven rain and strong sun off the water. That side weathers faster, loses stain sooner and grows lichen at the base where spray dries slowly. The landward walls of the same house may look new by comparison.",
+        "Plan maintenance by elevation instead of by house. The seaward wall may need fresh stain on a shorter cycle, and the estimate for a new cedar wall can price heavier attention there, such as back-primed shingles and a drainage layer, while sheltered walls follow the standard detail."
+      ]
+    },
+    {
+      "heading": "Nails that do not bleed",
+      "paragraphs": [
+        "Cedar contains natural extractives that react with plain or poorly galvanized steel, leaving dark streaks running down from every nail head. Salt air speeds that up. Stainless steel fasteners avoid the problem entirely. Each shingle gets two, placed so the next course covers them, and they are driven flush without crushing the wood."
+      ]
+    },
+    {
+      "heading": "Giving each course a dry back",
+      "paragraphs": [
+        "Old shingle walls along the North Shore were often nailed straight to board sheathing with little or nothing between. When a wall like that is stripped, the boards underneath tell the history: dark stains where water sat, sound wood where the wall dried. The new installation goes over a continuous barrier with a drainage mat or vertical strapping so the hidden face of each shingle sees air.",
+        "Keep the first course well above any roof, deck or soil, and finish the bottom edge so wicking water has nowhere to settle."
+      ]
+    },
+    {
+      "heading": "Weaving new into old",
+      "paragraphs": [
+        "Many repairs on Beverly houses are partial: a dormer, a storm-damaged corner, a rebuilt bay. New shingles are woven into sound ones at the edges with staggered joints and the same exposure. Fresh cedar is pale against weathered wood, so a bleaching oil or a toned stain can bring it closer while time does the rest. A coastal example is our [cedar shake dormer re-side in Warren, RI](/projects/cedar-shake-siding-warren-ri).",
+        "The [Beverly city page](/massachusetts/beverly) has the climate and inventory figures, and the [cedar shake service page](/services/cedar-shake-siding) compares shakes and shingles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Shakes or shingles for a Beverly house near the water?",
+      "a": "Machine-cut shingles give a tighter, more formal line that suits Queen Anne and Shingle-era houses. Hand-split shakes are thicker and rougher. Both perform in salt air when installed with stainless nails over a drying gap."
+    },
+    {
+      "q": "How often does cedar facing the ocean need new stain?",
+      "a": "More often than the sheltered walls. Check the seaward side each spring; when water stops beading and the color looks washed out, it is time to recoat that elevation."
+    },
+    {
+      "q": "Can new shingles be blended into an old weathered wall?",
+      "a": "Yes. Weave them in at staggered joints and match the exposure. A bleaching oil or toned stain narrows the color gap until the new wood weathers."
+    }
+  ],
+  "sources": "NOAA RCC-ACIS, PRISM grid; MACRIS via MassGIS (styles)",
+  "derived": {}
+}

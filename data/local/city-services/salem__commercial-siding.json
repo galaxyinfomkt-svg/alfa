@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial and multi-family siding in Salem, MA: 6,862 homes in large buildings, shops below apartments, busy sidewalks and historic district rules.",
+  "answer": "Salem has 6,862 homes in buildings of five or more units, about 32 percent of its housing, and half of all homes in the city are rented. Re-cladding one of those buildings, or a downtown block with shops under apartments, runs under a building permit per 780 CMR and is planned around sidewalks full of people on foot and, in some neighborhoods, historic review.",
+  "sections": [
+    {
+      "heading": "Keeping storefronts open",
+      "paragraphs": [
+        "A mixed-use building in a walkable downtown cannot close its ground floor for weeks. The work is sequenced so that staging over a shop entrance goes up with a covered walkway or overhead protection, signs and awnings are removed and reset on agreed days, and noisy tear-off on the street face happens outside the busiest hours the tenants name.",
+        "Talk to each commercial tenant before the schedule is fixed. A shop owner who knows that scaffolding comes down before a particular weekend will cooperate far more readily than one who finds pipe staging across the door one morning."
+      ]
+    },
+    {
+      "heading": "National Register listing versus local review",
+      "paragraphs": [
+        "Large parts of central Salem sit in National Register districts, among them Downtown Salem and the Derby Waterfront. That listing recognizes the buildings but does not by itself require approval for privately funded exterior work. The local historic districts are different: there, the Salem Historical Commission reviews visible changes before a permit is issued.",
+        "Confirm which designation applies to the parcel early, since a local district adds a review step and often narrows the material choice for street-facing walls."
+      ]
+    },
+    {
+      "heading": "Renters, notices and older paint",
+      "paragraphs": [
+        "With half the city's homes rented, most larger buildings have tenants living inside during the job. Residents need dated notices for each elevation, including when windows facing the work should stay closed and when balconies or fire escapes must be cleared. In pre-1978 rental housing, EPA RRP rules call for lead-safe containment and for occupants to receive the Renovate Right pamphlet before work begins."
+      ]
+    },
+    {
+      "heading": "Brick fronts, frame backs",
+      "paragraphs": [
+        "Downtown, a masonry street wall often hides frame construction on the rear and sides, and those frame walls are what get re-clad. Fiber cement is non-combustible and settles many questions on walls close to neighboring buildings, while commercial-grade vinyl may be limited on some elevations depending on construction type and separation. The building official decides what each wall must meet.",
+        "A finished example is our [commercial siding project](/projects/commercial-siding-massachusetts). The [commercial siding service page](/services/commercial-siding) covers proposals, and the [Salem city page](/massachusetts/salem) has the housing breakdown."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our building has a store on the first floor. Who coordinates with the tenant?",
+      "a": "The owner or manager usually makes the first contact and shares the lease terms that matter, then the contractor should name one person who settles day-to-day timing directly with the shop."
+    },
+    {
+      "q": "Does National Register listing stop us from replacing siding?",
+      "a": "Listing alone does not regulate private work. If the building is also inside one of Salem's local historic districts, the Historical Commission review applies, so check both."
+    },
+    {
+      "q": "How is a large building phased so units stay rented?",
+      "a": "One elevation at a time: strip, repair, wrap, flash and close each face before the next opens. Tenants keep living there, and a proposal should say how an opened wall is protected if weather turns before it is closed."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); MACRIS districts; 780 CMR 10th ed.; EPA RRP",
+  "derived": {"32": "6862 / 21492 homes in 5+ unit buildings"}
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Cedar shake siding in Auburn, MA: 49 inches of yearly precipitation, shingled Victorian gables, drying space behind courses and stainless nails.",
+  "answer": "Auburn gets about 49 inches of precipitation a year, enough that cedar on north and shaded walls stays damp for weeks at a stretch. The town's inventory of older buildings is led by Victorian Eclectic houses, recorded 40 times, and their gables and bays are where cedar shingle work most often shows, so drainage behind the wood and patterned courses both matter here.",
+  "sections": [
+    {
+      "heading": "Water from both faces",
+      "paragraphs": [
+        "Cedar lasts because of its natural oils, but it rots when it stays wet with no way to dry. In a wet climate the risk comes less from rain on the face than from moisture caught behind it. A drainage mat or a thin ventilated gap over the housewrap lets the back of each course dry out between storms.",
+        "Every shingle gets two stainless steel nails, placed so the next course covers them. Galvanized or bright nails react with the tannins in the wood and leave dark streaks running down the wall, a sight common on older Auburn houses."
+      ]
+    },
+    {
+      "heading": "Victorian gables and decorative courses",
+      "paragraphs": [
+        "Victorian Eclectic houses and the 8 recorded Queen Anne houses often carry fish-scale, diamond or staggered shingles in their gables over plain lap siding below. Replacing those sections means matching the cut, the exposure and the pattern, and the change from shingle to lap needs a flashing band so water from above lands outside the lower wall.",
+        "When only a gable has failed, partial replacement is common. New cedar will look lighter than the weathered shingles beside it for a season or two."
+      ]
+    },
+    {
+      "heading": "Shade, moss and the north wall",
+      "paragraphs": [
+        "Lots with mature trees keep some walls in shade most of the day, and those walls grow moss and stay damp. Cutting back branches, keeping gutters clear and choosing a penetrating stain with a mildewcide all help. The courses nearest the ground need clearance above soil and mulch, and at 610 feet the snow that lingers against them is another reason to keep that gap.", "Bays and turrets on Victorian houses add curved or angled walls, where shingles have to be tapered or narrowed to follow the shape. Those sections take more time per square foot than flat walls and should be listed separately in an estimate."
+      ]
+    },
+    {
+      "heading": "Finish choices and next steps",
+      "paragraphs": [
+        "Left bare, cedar turns gray at a different speed on each wall; stained, it needs periodic recoating. Back-priming or factory pre-staining protects both faces before the shingles go up. The [cedar shake service page](/services/cedar-shake-siding) explains shakes versus shingles, the [Auburn town page](/massachusetts/auburn) lists the historic inventory, and a job close to Auburn is our [matched cedar shake porch addition in Webster](/projects/cedar-shake-siding-porch-addition-webster-ma).",
+        "A written estimate for cedar should name the grade, the fastener, the drainage layer and the finish, since each changes how long the wall lasts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can new cedar be matched to the shingles on my Auburn Victorian?",
+      "a": "Profile and pattern can be matched closely. Color is another matter: new wood starts lighter. Staining old and new sections together, or letting the new wood weather, evens it out."
+    },
+    {
+      "q": "Should a Victorian gable get shakes or sawn shingles?",
+      "a": "Sawn shingles, because decorative patterns depend on uniform thickness and clean edges. Hand-split shakes suit plainer, rustic walls better."
+    },
+    {
+      "q": "How soon can new cedar be stained?",
+      "a": "Kiln-dried or pre-primed shingles can be finished soon after installation. Wet stock needs to dry first, so follow the stain maker's moisture guidance rather than a fixed number of days."
+    }
+  ],
+  "sources": "NOAA PRISM 1991-2020; MACRIS via MassGIS (styles)",
+  "derived": {}
+}

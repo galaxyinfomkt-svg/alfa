@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Saugus, MA: what comes off 1950s to 1970s ranches, Capes and split-levels, from aluminum to soft fiberboard sheathing.",
+  "answer": "A typical Saugus house was built around 1962, and 37% of the town's homes date from the 1950s through the 1970s. Strip the siding off one of those ranches, Capes or split-levels and you usually find aluminum or early vinyl over wood shingles or cement shingles, fastened to plywood or soft fiberboard with felt paper or nothing behind it. Planning a replacement here starts with that mid-century wall.",
+  "sections": [
+    {
+      "heading": "What a mid-century Saugus wall hides",
+      "paragraphs": [
+        "Builders after the war often finished houses in wood shingles or a cement-based shingle, and within a couple of decades many owners covered them with aluminum, then later vinyl. The cover layers were sold as maintenance-free, and they often were, on the outside. Behind them, leaks at window corners and at the joint between the house and an attached garage ran unseen for years.",
+        "Expect the tear-off to come off in stages: the newest layer, any furring or backer board, then the original. Cement shingles from that era are tested before removal, and if they contain asbestos they come off intact under MassDEP 310 CMR 7.15. Painted wood shingles underneath call for EPA RRP lead-safe work, since every one of these houses predates 1978."
+      ]
+    },
+    {
+      "heading": "Fiberboard sheathing and nails that will not hold",
+      "paragraphs": [
+        "Some houses from this period were sheathed in fiberboard, a dark, soft panel made of pressed fiber and asphalt. It keeps a little heat in but holds a nail poorly, and where it got wet it crumbles. New siding cannot be fastened into it alone.",
+        "The fix is either nailing every course into studs, which limits some products, or adding a layer of plywood or OSB over the fiberboard before the new barrier. Either choice changes trim depth around windows and doors, so it belongs in the written scope, not in a conversation on the second day."
+      ]
+    },
+    {
+      "heading": "Split-levels and the roof that meets the wall",
+      "paragraphs": [
+        "A split-level has a lower roof running into the side of a taller wing, often over a garage. That joint is where water does the most damage on these houses. During a re-side, the step flashing along the roof line is replaced or rebuilt, a kick-out diverter goes at the bottom end so roof water lands in the gutter instead of behind the siding, and the new cladding stops short of the shingles.",
+        "Picture windows and sliding doors on ranches get the same treatment: sill pan, taped sides and a head flashing lapped under the barrier above."
+      ]
+    },
+    {
+      "heading": "Choosing what goes back on",
+      "paragraphs": [
+        "Vinyl remains the common choice on Saugus ranches, fiber cement suits owners who plan to paint, and foam-backed vinyl appeals in the oil-heated houses that make up about a fifth of the town. The [siding service page](/services/siding) compares the options, the [Saugus page](/massachusetts/saugus) has the full housing breakdown, and [insulated siding in Saugus](/massachusetts/saugus/insulated-siding) explains the foam option."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Saugus ranch has aluminum siding. Can new siding go over it?",
+      "a": "It can be done, but you lose the chance to check the sheathing, fix leaks at the windows and install a proper barrier. On a house of this age, a full strip usually reveals at least one problem worth fixing."
+    },
+    {
+      "q": "What is the soft black board under our old shingles?",
+      "a": "Most likely fiberboard sheathing. It is common on houses from the 1950s and 1960s and does not hold siding nails well, so the plan must account for it."
+    },
+    {
+      "q": "How should a Saugus siding estimate be laid out?",
+      "a": "Layer-by-layer removal, testing and disposal, sheathing work, barrier and flashing, cladding, trim and cleanup, each on its own line. Alfa writes free estimates that way, itemized and in writing."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MassDEP 310 CMR 7.15; EPA RRP",
+  "derived": {"37": "12% 1950s + 14% 1960s + 11% 1970s"}
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Lynn, MA: what a tear-off finds on houses from the 1940s and earlier, from cement shingles to lead paint, and how to plan for it.",
+  "answer": "In Lynn a siding replacement is partly an excavation. The median house in the city dates to 1946 and 46% were built before 1940, so stripping one wall often exposes two or three generations of cladding: original wood, a mid-century shingle, then aluminum or vinyl on top. What sits under the newest layer decides the disposal plan, the lead-safe setup and how much sheathing repair the estimate must carry.",
+  "sections": [
+    {
+      "heading": "Reading the layers on a pre-war Lynn wall",
+      "paragraphs": [
+        "On many older Lynn houses the bottom layer is wood clapboard or wood shingle nailed straight to board sheathing, with no wrap at all. Owners in the 1940s and 1950s often covered that wood with cement-based shingles, and a later owner hung aluminum or vinyl over everything. Each round added nails, shims and furring strips, and each one hid whatever was going on at the window heads underneath.",
+        "One small inspection opening, cut where new siding will cover it anyway, tells more than any guess. Pull back a corner course below a window on the weather side, look at the sheathing, and note whether the old wood carries paint. That single look moves the estimate more than the choice of new material does."
+      ]
+    },
+    {
+      "heading": "Cement shingles and old paint come off first",
+      "paragraphs": [
+        "Gray or white shingles with a pebbled face on a house of this age are frequently asbestos-cement. They are removed whole, kept wet and wrapped for disposal under MassDEP 310 CMR 7.15, which means a notification ahead of time and a crew that never breaks them on the ground.",
+        "Painted wood under the newer layers almost always contains lead on a house built before 1978, and with 78% of Lynn homes built before 1980 that is the normal situation, not the odd one. EPA RRP practice puts plastic on the ground, bans dry scraping and ends each day with a cleanup check."
+      ]
+    },
+    {
+      "heading": "Sheathing, framing and the wall below each sill",
+      "paragraphs": [
+        "Board sheathing on old houses shrinks into gaps, and the boards under windowsills are where decades of small leaks collect. Plan on replacing pieces there, and ask that the written estimate state a unit rate for sheathing so the bill does not become a negotiation halfway through. Old frames are seldom flat, so expect some shimming or planing before new courses can run straight.",
+        "When the wall is clean, a continuous water-resistive barrier goes on, lapped so each upper sheet overlaps the one below, with tape and metal flashing at every window head and a kick-out wherever a roof edge ends against a wall."
+      ]
+    },
+    {
+      "heading": "Choosing the new cladding once the wall is open",
+      "paragraphs": [
+        "With the framing visible, the material decision gets more honest. Fiber cement handles salt air on the streets near Nahant Bay, vinyl keeps weight down on tall multi-family walls, and cedar suits a Queen Anne gable. Lynn is 38 miles from the Alfa office at 34 Pearl Street in Bellingham. The [Lynn city page](/massachusetts/lynn) has the full housing data, the [siding service page](/services/siding) compares materials, and [vinyl siding in Lynn](/massachusetts/lynn/vinyl-siding) covers how panels behave through a frosty winter."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Lynn house has vinyl over something older. Can new siding go over both layers?",
+      "a": "It rarely makes sense. Two old layers leave new panels fastened into hollow space, hide rot at the sills and push the wall surface out past the window casings. Stripping to the sheathing lets the wall be inspected, wrapped and flashed properly."
+    },
+    {
+      "q": "How can I tell whether my old shingles contain asbestos?",
+      "a": "Age and appearance give a hint, but only a lab test on a sample settles it. If the result is positive, removal follows MassDEP rules and disposal becomes its own line on the estimate."
+    },
+    {
+      "q": "What should a re-side estimate list for a pre-war house in Lynn?",
+      "a": "Tear-off by layer, any asbestos handling, the lead-safe setup, a sheathing repair rate, barrier and flashing, new cladding and trim, and disposal. Alfa gives a free written estimate itemized line by line, and the crew speaks English and Portuguese."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MassDEP 310 CMR 7.15; EPA RRP",
+  "derived": {}
+}

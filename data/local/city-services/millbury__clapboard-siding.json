@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Millbury, MA: 84 Greek Revival and 50 Federal buildings on record, pilasters and frieze boards, and materials that hold the lines.",
+  "answer": "Greek Revival is the style recorded most often among Millbury's 484 inventoried buildings, 84 times, ahead of Federal at 50. Both are clapboard styles in which the boards are only half the picture: corner pilasters, frieze boards and window caps set the lines every course has to meet, so a re-side starts with the trim, not the siding.",
+  "sections": [
+    {
+      "heading": "Trim first, boards second",
+      "paragraphs": [
+        "On a Greek Revival house the courses die into wide pilasters at the corners and stop under a deep frieze below the eaves. If that trim is rotted, it is rebuilt to its original width before any clapboard goes up; shrinking it to a stock lumber size is the quickest way to make the house look remodeled. A water table at the base needs a drip so water clears the foundation.",
+        "Federal houses use lighter trim, but the same order holds: casings, corner boards and water table first, then the boards fitted between them."
+      ]
+    },
+    {
+      "heading": "Spacing courses to the windows",
+      "paragraphs": [
+        "Good clapboard work hides its arithmetic. The installer divides each wall height so a course edge lands at every window head and sill, adjusting the reveal by small fractions across the wall. A story pole marked from the old siding makes this repeatable on every elevation, and keeps the front and side walls in step."
+      ]
+    },
+    {
+      "heading": "Wood, fiber cement, engineered wood or vinyl",
+      "paragraphs": [
+        "Vertical-grain cedar or pine clapboards, primed on all sides before installation, come closest to the original and hold paint longest. Smooth fiber cement meeting ASTM C1186 gives a similar line and does not rot, though it is heavier to handle. Engineered wood lap cuts like lumber and is lighter still.",
+        "Vinyl lap certified to ASTM D3679 needs J-channel at openings, which changes how the window trim reads unless the trim is built out to receive it. With any of them, butt joints get a flashing strip behind, and a continuous barrier runs under everything."
+      ]
+    },
+    {
+      "heading": "National Register listing and your own house",
+      "paragraphs": [
+        "Part of town lies in the Blackstone Canal Historic District on the National Register. Listing by itself does not restrict a private owner working with private funds, but it is worth asking the town before a large exterior change, and the MACRIS form for your address may describe the original siding and trim.",
+        "The [clapboard service page](/services/clapboard-siding) shows profiles, and the [Millbury page](/massachusetts/millbury) summarizes the inventory and the town's housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a Greek Revival house in Millbury need wood clapboard?",
+      "a": "No rule requires it. Wood looks most authentic, and smooth fiber cement is a close substitute as long as the trim widths are kept."
+    },
+    {
+      "q": "How is a rotted corner pilaster rebuilt?",
+      "a": "It comes off down to the framing, the corner post is checked, and a new pilaster is built in primed wood or cellular PVC at the original width and depth, flashed at its cap and base."
+    },
+    {
+      "q": "What reveal should clapboard have on a Federal house?",
+      "a": "Measure the original before anything is removed. Federal walls often used narrow exposures, and repeating the measured figures matters more than any standard size from a catalog."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (styles, National Register); ASTM C1186; ASTM D3679",
+  "derived": {}
+}

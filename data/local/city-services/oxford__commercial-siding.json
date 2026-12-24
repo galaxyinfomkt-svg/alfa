@@ -1,0 +1,50 @@
+{
+  "meta": "Commercial and multi-family siding in Oxford, MA: apartment complexes in a town of single-family homes, Main Street storefronts and permit planning.",
+  "answer": "Oxford is mostly owner-occupied single-family homes, at 72% single-family and 83% owner-occupied, so its larger buildings stand out: 585 homes are in buildings with five or more units, and 599 more in two- to four-unit buildings. Re-siding one of these runs under a building permit per 780 CMR and has to work around tenants, parking and, on Main Street, the look of a National Register district.",
+  "sections": [
+    {
+      "heading": "Apartment complexes on a small-town scale",
+      "paragraphs": [
+        "Where an Oxford apartment property is laid out as several low buildings on one site, that layout makes it practical to re-side one building at a time, completing each before moving staging to the next, rather than opening every wall at once.",
+        "A site plan showing which building is active and where the dumpster and lifts will sit keeps parking and mail access predictable for residents."
+      ]
+    },
+    {
+      "heading": "Storefronts and mixed-use buildings",
+      "paragraphs": [
+        "A commercial or mixed-use building on Main Street may fall inside the Oxford Main Street Historic District, a National Register listing. The listing does not by itself regulate private siding work, but owners often choose materials, colors and reveals that suit the older buildings around them.",
+        "Businesses need entrances open during work, so plan the facade with the front door during the hours or days the store is least busy, and protect signage and awnings during demolition."
+      ]
+    },
+    {
+      "heading": "What the building official will look at",
+      "paragraphs": [
+        "Larger and mixed-use buildings bring code questions that single houses do not, such as fire separation between units and what cladding is allowed near property lines. Fiber cement, which does not burn, is often chosen for those walls. The building official decides what applies, and on larger projects a design professional may be part of the permit.",
+        "Snow and wind loads are the same across Oxford, 50 psf ground snow and 119 mph design wind, but a three-story wall carries more wind pressure at the top than a ranch eave, so fasteners and trim need extra attention up high."
+      ]
+    },
+    {
+      "heading": "Tenants, lead and older buildings",
+      "paragraphs": [
+        "Rental buildings constructed before 1978 fall under EPA RRP lead-safe rules when painted surfaces are disturbed. Asbestos-cement shingles, common on mid-century buildings, are removed under MassDEP 310 CMR 7.15. Tenants should receive written notice of work dates for their side of the building.",
+        "See the [commercial siding service page](/services/commercial-siding) for how phased work is planned, the [Oxford town page](/massachusetts/oxford) for the housing breakdown, and the [commercial siding project](/projects/commercial-siding-massachusetts) for a finished example."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We own a small apartment complex in Oxford. Should we re-side all buildings together?",
+      "a": "Usually it is easier to do one building at a time. Material can be ordered for the whole site so colors match, while work moves building by building."
+    },
+    {
+      "q": "Does our Main Street storefront need historic approval for new siding?",
+      "a": "Oxford has no local historic district, so a private project usually needs only the building permit. Confirm with the building department for your address."
+    },
+    {
+      "q": "How do we keep the business open during the work?",
+      "a": "Schedule the entry wall for slower days, keep a clear covered path to the door, and agree on daily cleanup so the sidewalk stays safe for customers."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); MACRIS; 780 CMR 10th ed.; EPA RRP; MassDEP 310 CMR 7.15",
+  "derived": {"599": "355 in two-unit + 244 in three- or four-unit buildings"}
+}

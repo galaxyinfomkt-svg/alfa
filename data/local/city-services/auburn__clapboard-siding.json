@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Auburn, MA: buildings back to 1729, Federal houses with narrow reveals and thin trim, and keeping that scale in a thicker wall.",
+  "answer": "Auburn's oldest recorded building dates to 1729, and the state inventory lists 25 structures from before 1800 and 156 from the 1800s. Federal houses, 17 of them on record, are the clapboard type most easily spoiled by a re-side, because their narrow exposure and thin, flat trim leave almost no room for a thicker modern wall.",
+  "sections": [
+    {
+      "heading": "Clapboard from the 1700s through the 1800s",
+      "paragraphs": [
+        "On Auburn's eighteenth-century houses the original boards were usually split or planed by hand, fastened with cut or wrought nails and laid at a tight reveal that sometimes narrows toward the sill. Federal houses kept that fine scale. Greek Revival houses, listed 19 times, brought heavier corner boards, deeper cornices and a wider shadow line to match.",
+        "Many of these walls were later covered in aluminum. The clapboard underneath may survive, but trim was often cut back so the metal would fit, which changes what has to be rebuilt."
+      ]
+    },
+    {
+      "heading": "Measure the old wall before it comes down",
+      "paragraphs": [
+        "Before tear-off, record the exposure at the bottom, middle and top of a sound wall, the width of the corner boards, the depth of the window casings and the overhang of the sills. Photograph each elevation with a tape in the frame. Those measurements belong in the written scope so the new wall repeats them, whatever material is chosen.", "Look also for details that are easy to lose: a molded water table at the base, cornice returns at the gable ends and the drip caps over windows. Each one is rebuilt before the boards around it, so the clapboard can die into it the way the original did."
+      ]
+    },
+    {
+      "heading": "Thicker walls against thin Federal trim",
+      "paragraphs": [
+        "A modern assembly adds housewrap, sometimes a rainscreen mat, and a board that may be thicker than the original. On a Federal house whose casings stand only slightly proud of the old clapboard, the new siding can end up flush with the trim, and the facade loses its shadows. The fixes are a backband that builds out the casing, extension jambs, or a thin drainage mat in place of furring strips.",
+        "Butt joints get a flashing piece behind them, and courses are spaced so an edge meets each window head and sill."
+      ]
+    },
+    {
+      "heading": "Repair, partial replacement or a full re-side",
+      "paragraphs": [
+        "Where original boards are mostly sound, replacing the damaged ones and repainting with EPA RRP lead-safe methods often keeps more of the house than a complete tear-off. Where the wall has failed, smooth fiber cement under ASTM C1186 or primed wood clapboard come closest to the narrow original line; a deep embossed grain looks wrong on a house this old.",
+        "The [clapboard service page](/services/clapboard-siding) shows profile options, and the [Auburn page](/massachusetts/auburn) summarizes the town's housing and inventory."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How can I learn the history of my Auburn house before re-siding?",
+      "a": "Search MACRIS, the Massachusetts Historical Commission database, by street name. Inventory forms often describe the original siding, the trim and later alterations, which helps when matching."
+    },
+    {
+      "q": "Can new clapboard go over the old boards on an 1800s house?",
+      "a": "It can, but it buries the trim, hides any rot and adds weight. Removing the old layer lets the barrier and window flashing be installed the way current practice expects."
+    },
+    {
+      "q": "Is a graduated reveal worth copying?",
+      "a": "On a Federal or earlier house, yes. It is part of what makes the wall look period. Each course is set by hand with a story pole, so the estimate should mention the extra layout."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (dates, styles); ASTM C1186; EPA RRP",
+  "derived": {}
+}

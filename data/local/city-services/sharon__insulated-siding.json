@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated siding in Sharon, MA: what the town's stretch and opt-in energy codes mean for a re-side, postwar walls, and deeper trim at openings.",
+  "answer": "Sharon adopted the stretch energy code in 2017 and moved to the opt-in energy code at the start of 2025, yet about a third of its homes were built in the 1950s and 1960s, long before either. Insulated vinyl (ASTM D7793) adds a continuous foam layer over those older walls during a re-side, but the deeper panel changes every window, door and trim detail it meets.",
+  "sections": [
+    {
+      "heading": "What the energy code asks of a re-side",
+      "paragraphs": [
+        "The opt-in energy code mostly shapes new houses and large additions. A straight siding replacement on an existing Sharon home generally does not trigger new insulation requirements, though the building department makes that call for each permit. Ask about it at the permit stage, especially if the work also includes new windows or an addition.",
+        "Insulated siding is therefore a choice, not an obligation. It earns its place when the wall behind it is poorly insulated and the house is already being opened up."
+      ]
+    },
+    {
+      "heading": "Postwar walls with little in the cavity",
+      "paragraphs": [
+        "Houses from the 1950s and 1960s were often built with thin batts or none, and the studs themselves conduct heat straight through the wall. A foam backer glued to each panel covers the studs from the outside, which reduces that path. In a town where two-thirds of homes heat with gas and another 21% burn oil, the gain shows up as a more even indoor temperature near exterior walls as much as on the bill.",
+        "If the cavities are empty, consider blowing insulation into them through the sheathing while the old siding is off. That step usually does more than the foam backer alone."
+      ]
+    },
+    {
+      "heading": "Deeper panels at windows and doors",
+      "paragraphs": [
+        "Insulated panels stand out farther from the wall than standard vinyl. Window and door casings that were flush with the old siding end up recessed, so trim is built out or wrapped with deeper J-channel and window surrounds. Sills need a new sloped extension so water does not run behind the siding.",
+        "Outlets, hose bibs, dryer vents and light fixtures all need mounting blocks sized to the new depth. Those pieces should be listed on the estimate, since they are easy to forget."
+      ]
+    },
+    {
+      "heading": "Water still needs a way out",
+      "paragraphs": [
+        "The foam does not replace the weather barrier. A continuous wrap with taped seams and flashed openings sits behind the panels, and the panels still hang loosely for expansion, just like standard vinyl. The [insulated siding service page](/services/insulated-siding) has product details, and the [Sharon page](/massachusetts/sharon) describes the housing stock."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sharon's opt-in energy code require insulated siding on our re-side?",
+      "a": "Generally no. Re-siding an existing house is usually treated as a repair to the envelope. Confirm with the building department when the permit is filed."
+    },
+    {
+      "q": "Is insulated siding worth it on a gas-heated house?",
+      "a": "It depends on the wall. On an uninsulated 1950s wall the change in comfort is noticeable. On a house that already has full cavities and good sheathing, standard vinyl over a tight wrap may be enough."
+    },
+    {
+      "q": "Can cavity insulation be added while the siding is off?",
+      "a": "Yes, through holes drilled in the sheathing, which are then patched and covered by the wrap. It is simpler than doing it from inside."
+    }
+  ],
+  "sources": "Mass. DOER adoption list; ACS 2020-24 (B25034, B25040); ASTM D7793",
+  "derived": {"32": "21% (1950s) + 11% (1960s)"}
+}

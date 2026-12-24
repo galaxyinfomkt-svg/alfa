@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Beverly, MA: what a tear-off uncovers on 1950s houses, from asbestos shingles and felt paper to soft sheathing and old windows.",
+  "answer": "Beverly's median home was built in 1956, and 16 percent of its housing went up during the 1950s, more than in any single decade since. A complete re-side on those houses tends to uncover asbestos-cement shingles or aluminum over the original wood, asphalt felt where house wrap would go today, and window openings framed long before tape and pan flashing became standard.",
+  "sections": [
+    {
+      "heading": "The grey shingle question",
+      "paragraphs": [
+        "Asbestos-cement shingles were sold widely in the years after the war, both as original cladding and as a fireproof upgrade over wood. On a Beverly ranch or Cape, they may still be the outer skin or may be buried under aluminum or vinyl added later. Either way, they come off under MassDEP 310 CMR 7.15: wetted, removed in whole pieces rather than broken, wrapped and taken to a facility that accepts them.",
+        "Because that step has its own rules and schedule, it belongs on its own line of the estimate. Finding it after the crew has started stops the job and changes the price."
+      ]
+    },
+    {
+      "heading": "Felt, boards and fiberboard",
+      "paragraphs": [
+        "Under the cladding, a house from this period may have wood boards, early plywood or soft fiberboard sheathing. Boards and plywood hold siding nails when they are dry. Fiberboard does not hold them at all, so new siding over it must be fastened into studs, or the fiberboard is replaced with structural sheathing where the budget allows.",
+        "Asphalt felt was the water layer of the time, lapped like shingles on the wall. After seventy years it is often brittle or torn around windows. A tear-off replaces it with a continuous barrier, and every rough opening gets a sloped sill pan and taped flashing before the new window trim goes on."
+      ]
+    },
+    {
+      "heading": "Short walls, low eaves and dormers",
+      "paragraphs": [
+        "Ranches and Capes put the eaves close to the ground, so roof runoff splashes the lower courses and gutters matter more than on a tall Colonial. Where a dormer cheek wall meets the main roof, step flashing should be renewed and the new siding held off the shingles. Clearance between the bottom course and finished grade is easy to lose when the garden bed has crept up the foundation over decades.",
+        "None of this depends on the new material, which is why the wall is fixed first and the cladding chosen after."
+      ]
+    },
+    {
+      "heading": "Where to go from here",
+      "paragraphs": [
+        "The [Beverly city page](/massachusetts/beverly) has the full housing and climate picture, and the [siding replacement service](/services/siding) walks through a complete tear-off. For houses still heated by oil, [insulated siding in Beverly](/massachusetts/beverly/insulated-siding) covers adding foam while the wall is open."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do we know if the grey shingles on our Beverly ranch contain asbestos?",
+      "a": "Shingles that are hard, brittle and slightly textured, often with a wavy bottom edge, are commonly asbestos-cement on houses of that era. A lab test of a small sample confirms it before the estimate is final."
+    },
+    {
+      "q": "Does a 1950s house need new sheathing under the siding?",
+      "a": "Only where it is damaged or too soft to hold fasteners. Board and plywood sheathing are usually repaired in sections. Fiberboard may be left in place with siding nailed through to the studs, or replaced if the owner prefers a solid nailing surface."
+    },
+    {
+      "q": "Should we replace the windows at the same time?",
+      "a": "If new windows are planned in the next few years, doing them during the re-side avoids cutting into new siding later. If not, existing windows can stay and be flashed into the new barrier."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MassDEP 310 CMR 7.15",
+  "derived": {}
+}

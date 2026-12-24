@@ -1,0 +1,49 @@
+{
+  "meta": "Cedar shake siding in Walpole, MA: Capes and postwar houses in white or red cedar, how the shingle dries after rain, and stain or weathered gray.",
+  "answer": "Walpole's inventory lists 18 Postwar Traditional buildings, and about 17% of the town's homes date from the 1940s and 1950s, the years of the shingled Cape and the modest ranch. Many of those houses wear cedar shingles that are now cupped, split or loose, and replacing them well means choosing the right species and grade, then building a wall that lets every course dry between the town's roughly 50 inches of yearly rain and snowmelt.",
+  "sections": [
+    {
+      "heading": "The postwar shingled Cape",
+      "paragraphs": [
+        "A Cape from the 1940s or 1950s usually has shingles on all four walls, a simple roof, small overhangs and plain corner boards or woven corners. Its look depends on even courses and a crisp line at each window. When the old shingles come off, expect board or early plywood sheathing, felt paper, and nails that have rusted through after decades in damp wood.",
+        "Woven corners, where shingles from each wall overlap alternately, look neat but need careful cutting. Corner boards are simpler and shed water reliably; match whatever the house had originally."
+      ]
+    },
+    {
+      "heading": "White cedar or red cedar",
+      "paragraphs": [
+        "Eastern white cedar shingles are the traditional New England choice. Left unfinished, they weather to a soft silver-gray within a few seasons. Western Red Cedar is more stable, comes in longer lengths and holds stain or paint well, which suits owners who want a fixed color.",
+        "Grade matters as much as species. Higher grades are clear and edge-grained, so they cup and split less on a sunny wall."
+      ]
+    },
+    {
+      "heading": "A dry back for every course",
+      "paragraphs": [
+        "Shingles fail from behind as often as from the face. A drainage mat or thin battens over the wrap leave a small gap so water that gets past the course can drain and the wood can dry. Without it, shingles stay damp against the wrap, cup and rot from the back. Stainless steel nails, two per shingle and set just above the next course line, keep the face free of black streaks.",
+        "At the base, keep the first course well above soil and walkways. Where a roof meets the wall, step flashing and a kick-out stop water from soaking the shingles below the eave."
+      ]
+    },
+    {
+      "heading": "Finish before the first bundle",
+      "paragraphs": [
+        "Decide the finish early. Factory-primed or pre-stained shingles are coated on all sides, which protects them better than a coat brushed on after installation. Weathered natural cedar needs only an occasional wash and a check for loose pieces. The [cedar shake service page](/services/cedar-shake-siding) has more detail, the [Walpole page](/massachusetts/walpole) covers the town, and the [matched cedar shake porch addition in Webster](/projects/cedar-shake-siding-porch-addition-webster-ma) shows new shingles blended with old."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Walpole Cape has white cedar shingles. Should we replace them with the same?",
+      "a": "If you like the silver-gray look and do not plan to paint, white cedar keeps the original character. For a stained or painted color, red cedar holds the finish longer."
+    },
+    {
+      "q": "Can new shingles be blended into an older wall on an addition?",
+      "a": "Yes, but new wood is lighter at first. A bleaching or weathering stain helps it catch up with the older wall faster."
+    },
+    {
+      "q": "How long do new shingles take to turn gray?",
+      "a": "It depends on sun and moisture. South and west walls gray first; shaded walls take longer and may darken unevenly."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; Census ACS 2020-24 (B25034); NOAA RCC-ACIS 1991-2020",
+  "derived": {"17": "4% (1940s) + 13% (1950s)"}
+}

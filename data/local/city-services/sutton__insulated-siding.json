@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated vinyl siding in Sutton, MA: a town where 65 percent of homes burn oil, what the foam backer changes and the stretch energy code on a re-side.",
+  "answer": "Heating oil warms about 65 percent of Sutton's occupied homes, or 2,230 houses, and only 11 percent are on utility gas. For those owners, insulated vinyl under ASTM D7793 adds a continuous layer of foam outside the studs during a re-side, trimming heat loss through framing that cavity insulation cannot cover.",
+  "sections": [
+    {
+      "heading": "Where an oil-heated wall loses heat",
+      "paragraphs": [
+        "Even a well-insulated wall has studs, plates and headers that conduct heat straight through to the siding. On houses from the 1960s and 1970s, which together make up 23 percent of Sutton's stock, the cavities may also hold thin or slumped batts. A foam-backed panel covers the framing as one blanket, so the cold lines that show up on a winter wall are reduced.",
+        "The foam is modest in thickness. It improves the wall without turning it into a new one, and it does not replace attic insulation, air sealing or a tune-up of the burner."
+      ]
+    },
+    {
+      "heading": "A thicker skin at every opening",
+      "paragraphs": [
+        "Because the panel stands farther off the wall, window and door trim needs extra depth so the siding does not overrun the casing. That usually means new trim or extension jambs, built and flashed before the panels go on.",
+        "Penetrations multiply on oil-heated houses: fill and vent pipes for the tank, a direct-vent appliance, dryer vents, outdoor faucets and light fixtures. Each needs a mounting block sized for the thicker wall, and anything that runs hot should keep the clearance its own manufacturer lists."
+      ]
+    },
+    {
+      "heading": "Wood stoves and propane on the same wall",
+      "paragraphs": [
+        "About 6 percent of homes in town heat mainly with wood and another 6 percent with bottled gas. Chimneys, stovepipes and propane regulators sit against exterior walls, and vinyl with foam behind it must stay away from heat sources and keep required distances from gas vent terminations. Plan those spots before choosing the panel layout."
+      ]
+    },
+    {
+      "heading": "The stretch code and an open wall",
+      "paragraphs": [
+        "Sutton adopted the stretch energy code in 2012. When old siding is off, the building department decides what applies to your permit, so ask when you file. Either way, an exposed wall is the easiest moment to fill empty cavities, seal gaps around windows and install a continuous weather barrier under the foam-backed panels.",
+        "The [insulated siding service page](/services/insulated-siding) explains the standard, and our [full re-side with new windows](/projects/siding-window-installation-massachusetts) shows what happens when openings change at the same time. Heating data comes from the [Sutton page](/massachusetts/sutton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will insulated siding lower my oil deliveries?",
+      "a": "It reduces heat loss through the framing, which helps, but results depend on the house. Attic insulation, air leaks and the age of the boiler or furnace usually matter as much. Treat the siding as one part of the plan."
+    },
+    {
+      "q": "Is insulated vinyl a good fit for a Sutton farmhouse?",
+      "a": "On an old house with narrow clapboard and deep trim, the thicker panel can change the look. Many owners of period homes choose wood or fiber cement and add insulation elsewhere."
+    },
+    {
+      "q": "Does the foam trap moisture against my wall?",
+      "a": "Not when it is installed correctly. The panels sit over a weather barrier and are made to let water that gets behind them drain out at the bottom."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25040, B25034); Mass. DOER stretch code list; ASTM D7793",
+  "derived": {"23": "10 percent 1960s + 13 percent 1970s"}
+}

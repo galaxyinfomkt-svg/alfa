@@ -1,0 +1,43 @@
+{
+  "meta": "Cedar shake siding in Salem, MA: about 48 inches of rain and snow a year, Queen Anne shingle gables, and cedar courses that must dry near the harbor.",
+  "answer": "Salem takes in about 48 inches of precipitation a year, so cedar walls here spend long stretches damp, and the back of each course needs a path to dry. The state inventory also records 295 Queen Anne and 500 Victorian Eclectic buildings in the city, styles where patterned shingles in gables, bays and towers are part of the design, so matching the cut and the exposure counts as much as the wood.",
+  "sections": [
+    {
+      "heading": "Damp walls facing the water",
+      "paragraphs": [
+        "Wind-driven rain off the harbor soaks the east and north elevations of many Salem houses during coastal storms, and a shingle nailed tight to felt paper over board sheathing has nowhere to shed that water from behind. It cups, splits and grows moss on its shaded side long before the sunny walls show wear. A drainage mat or thin vertical strapping over the weather barrier opens a gap that lets air reach the back of each course.",
+        "Stainless steel nails, two per shingle and hidden by the course above, keep the wood from darkening around the heads. Back-priming or dipping each piece before it goes up slows how much moisture the shingle drinks through its hidden face, which helps most on those storm-facing walls."
+      ]
+    },
+    {
+      "heading": "Fish scales, diamonds and sawtooth bands",
+      "paragraphs": [
+        "Queen Anne and related Victorian houses often switch from clapboard on the first floor to shaped shingles above, with rounded butts, points, staggered rows or alternating bands. When one gable has rotted, the replacement has to follow the original rhythm: same exposure, same cut, courses that land on the same window lines.",
+        "Photograph and measure a sound section before demolition, count the courses between fixed points such as a sill and a frieze, and cut a sample row on the ground for approval. Fancy-cut shingles are sold in common patterns, but an odd shape on an older Salem house sometimes has to be cut by hand from plain stock."
+      ]
+    },
+    {
+      "heading": "Finish choices in salt air",
+      "paragraphs": [
+        "Left bare, red or white cedar weathers to grey, but near the coast it rarely turns evenly: sheltered areas under eaves stay brown while exposed walls go silver, and the result can look patchy for years. A penetrating stain or a bleaching oil evens that out from the start. Solid paint suits trim-heavy Victorian houses, though it hides the grain and needs periodic recoating.",
+        "In a local historic district, the Historical Commission weighs in on material and finish for visible walls. The [Salem city page](/massachusetts/salem) lists the districts, and the [cedar shake service page](/services/cedar-shake-siding) compares shakes and shingles. Matched cedar work is shown on a [porch addition in Webster](/projects/cedar-shake-siding-porch-addition-webster-ma)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we redo only the shingled gable on our Queen Anne?",
+      "a": "Yes. The new courses are woven into sound shingles at the edges, the exposure is matched, and the pattern is restarted at the same line as the original. New wood will look lighter until it is stained or weathers."
+    },
+    {
+      "q": "Should new cedar shingles be primed on the back?",
+      "a": "On walls that take regular wind-driven rain, back-priming or dipping is worth the extra step. It slows moisture uptake through the hidden face, which reduces cupping and splitting."
+    },
+    {
+      "q": "Why do the shingles on our north wall grow moss while the south wall does not?",
+      "a": "The north side stays wet and shaded longer. A drying gap behind new courses, trimmed vegetation and gutters that do not spill onto the wall all help that side dry between storms."
+    }
+  ],
+  "sources": "NOAA RCC-ACIS, PRISM grid; MACRIS via MassGIS (styles)",
+  "derived": {}
+}

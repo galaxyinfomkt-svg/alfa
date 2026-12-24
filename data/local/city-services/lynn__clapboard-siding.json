@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Lynn, MA: seven National Register districts, Colonial Revival and Italianate houses, and keeping reveal and trim right on a re-side.",
+  "answer": "Lynn has seven National Register districts, including the Diamond, Lynn Common and Munroe Street districts, and 1,237 buildings in the state inventory, led by Colonial Revival with 205 records and Italianate with 91. Clapboard is the wall of most of those houses, and the reveal, corner boards and window casings decide whether a new lap wall still reads as the same building from the sidewalk.",
+  "sections": [
+    {
+      "heading": "What a National Register listing controls, and what it leaves alone",
+      "paragraphs": [
+        "Listing on the National Register recognizes a district; on its own it does not require a private owner using private money to get design approval for new siding. Review of that kind comes from a local historic district, and the state inventory shows none in Lynn. A building permit is still needed, and a deed restriction or a project using public funds or tax credits can add review, so check those before choosing materials.",
+        "Freedom from review is not the same as freedom from consequences. A Diamond district Italianate re-clad in a wide reveal with thin corner trim loses its character, even if the new wall keeps water out."
+      ]
+    },
+    {
+      "heading": "Italianate and Second Empire: lap siding under heavy trim",
+      "paragraphs": [
+        "Lynn's 91 Italianate and 55 Second Empire records describe houses with deep cornices, paired brackets and tall, narrow windows wrapped in molded casings. The clapboard on those walls is a quiet background, and the trim does the talking. New siding should die into existing casings and corner boards, or into new trim of the same width and depth, rather than into J-channel that sits proud of the wall.",
+        "Where old casings are rotten, they can be copied in primed wood, PVC or fiber cement trim, but measure the originals first, including the projection from the wall."
+      ]
+    },
+    {
+      "heading": "Laying out the courses",
+      "paragraphs": [
+        "Older Lynn clapboard is often laid at a narrower exposure than modern products default to. Measure the existing reveal on a sheltered wall, then build a story pole that puts a course line at each window head and sill. Small adjustments spread across several courses stay invisible; one fat course above a window does not.",
+        "Every butt joint gets a flashing piece behind it, joints are staggered so none line up in nearby courses, and the wall goes over a continuous barrier with taped and flashed openings."
+      ]
+    },
+    {
+      "heading": "Materials that keep a clapboard line",
+      "paragraphs": [
+        "Smooth fiber cement (ASTM C1186), primed cedar, LP SmartSide and vinyl (ASTM D3679) all come in lap profiles. On a Colonial Revival or Greek Revival front, a smooth face and a narrow reveal look closest to painted wood. Profiles are shown on the [clapboard siding page](/services/clapboard-siding), and the inventory figures are on the [Lynn page](/massachusetts/lynn). For shingled gables above clapboard, see [cedar shake siding in Lynn](/massachusetts/lynn/cedar-shake-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our house is in the Diamond district. Do we need approval to replace the clapboard?",
+      "a": "National Register status alone does not require it for a privately funded re-side. You will still need a building permit, and it is worth confirming there is no preservation restriction on the deed."
+    },
+    {
+      "q": "Can new clapboard follow the curve of an old bay?",
+      "a": "Yes. Short lengths are scribed and fitted around the curve, or a flexible trim is used at the edges. Rigid boards need more pieces and more joints, each flashed."
+    },
+    {
+      "q": "Which looks closer to old painted wood, smooth or wood-grain fiber cement?",
+      "a": "Smooth. Painted wood clapboard on period houses is planed flat, and an embossed grain reads as a modern product up close."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (styles, districts); ASTM C1186; ASTM D3679",
+  "derived": {}
+}

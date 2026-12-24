@@ -1,0 +1,50 @@
+{
+  "meta": "Board and batten siding in Webster, MA: lake cottage renovations, newer homes, accent gables and the furring and flashing vertical panels need.",
+  "answer": "About 32% of Webster's homes were built in the 1980s, 1990s and 2000s, and the town also has lakefront cottages that owners renovate and expand. Board and batten shows up on both, often as a gable accent or across a cottage addition, and it holds up when the wall gets solid horizontal nailers and every seam and break is flashed for water running straight down.",
+  "sections": [
+    {
+      "heading": "Cottage renovations by the lake",
+      "paragraphs": [
+        "When a small lake cottage gets an addition or a second story, owners often use vertical siding to give the new and old parts a common look without trying to match decades-old shingles or clapboard. Board and batten in fiber cement or engineered wood reads like the board siding of an older camp while performing far better.",
+        "Additions bring new framing, which makes it easy to add blocking for vertical panels during construction. The older section may need furring strips over its sheathing to give the panels something to nail into."
+      ]
+    },
+    {
+      "heading": "Spray, splash and the bottom of the wall",
+      "paragraphs": [
+        "Cottage walls near the water get more wind-driven rain and splash from decks and paths. Vertical seams channel water straight down, so the bottom of each panel needs a drip edge or flashing at the base, kept well above the deck surface and the ground. Panels that sit in standing water wick it into their cut ends.",
+        "A rainscreen gap behind the panels, built with furring strips and screened at top and bottom, lets any water that gets past the battens drain out and dries the wall faster."
+      ]
+    },
+    {
+      "heading": "An accent on a 1990s house",
+      "paragraphs": [
+        "On Colonials and Capes from the 1980s through 2000s, board and batten often goes only on the gables or a front bump-out, with lap siding on the main walls. That mix needs a clean transition: a horizontal trim band with a Z-flashing on top, so water coming down the vertical section is pushed out over the lap siding below instead of behind it.",
+        "Matching color between the two sections, or choosing a deliberate contrast, is easier to judge with samples held up on the actual wall."
+      ]
+    },
+    {
+      "heading": "Choosing the panel",
+      "paragraphs": [
+        "Fiber cement panels are heavier and do not burn; engineered wood is lighter and easier to cut on site, but every cut edge must be sealed. Vinyl board and batten is available at lower cost, though its battens are molded into the panel and read less crisply. Each needs its own fastening and clearance rules followed.",
+        "See the [board and batten service page](/services/board-and-batten-siding) for panel options, the [Webster town page](/massachusetts/webster) for housing figures, and the [board and batten new construction project](/projects/board-batten-siding-new-construction-ma) for a finished wall."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will board and batten look out of place on a Webster lake cottage?",
+      "a": "Usually not. Vertical boards have a long history on camps and cottages, and on a small building the look tends to fit the setting."
+    },
+    {
+      "q": "Can board and batten go over the existing shingles on our cottage?",
+      "a": "It is better to remove old siding so the sheathing can be checked and a proper barrier installed. Over old shingles, nailers would not land solidly."
+    },
+    {
+      "q": "How far apart should the battens be?",
+      "a": "It depends on the panel and the look you want. Wider spacing feels more rustic; narrower spacing looks more formal. Try a sample section on the wall before deciding."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); manufacturer installation guides",
+  "derived": {"32": "13% built 1980s + 11% 1990s + 8% 2000s"}
+}

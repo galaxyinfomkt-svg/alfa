@@ -1,0 +1,48 @@
+{
+  "meta": "Board and batten siding in Walpole, MA: newer homes in the outer neighborhoods, garages and additions, and the backing and flashing vertical siding needs.",
+  "answer": "Walpole has kept building: 17% of its homes date from 2000 or later, more than twice the share in next-door Sharon, added on top of a large 1980s and 1990s stock. Board and batten shows up there on farmhouse-style new builds, detached garages and additions to older Colonials, and on each of them the vertical boards need horizontal backing and a flashed edge wherever the wall changes.",
+  "sections": [
+    {
+      "heading": "Farmhouse looks on newer Walpole houses",
+      "paragraphs": [
+        "Builders of the last two decades often mix materials on one facade: lap on the main body, board and batten on gables or a projecting bay, and sometimes stone at the base. That mix looks deliberate only when each material ends at a clear line, such as a band board or a corner, instead of stopping randomly mid-wall.",
+        "Fiber cement panels with matching battens and LP SmartSide panels are the usual choices. Both come primed or prefinished and cut with standard tools, though fiber cement calls for dust control."
+      ]
+    },
+    {
+      "heading": "Detached garages and barns",
+      "paragraphs": [
+        "Garages and outbuildings are a natural fit for vertical siding, and they often go up with minimal framing. Before installing, check that the wall has sheathing or enough horizontal blocking to hold fasteners, because panels nailed only at the top and bottom plates will bow. A garage close to a driveway also collects plowed snow, so keep the bottom edge sealed and lifted well off the slab and the pavement."
+      ]
+    },
+    {
+      "heading": "Additions on 1980s Colonials",
+      "paragraphs": [
+        "Adding a family room or a mudroom to a Colonial from the 1980s is common, and owners sometimes choose board and batten for the addition to set it apart. The joint between old and new walls needs a vertical trim piece, a continuous barrier lapped from the old wall onto the new, and flashing where the addition roof meets the main house.",
+        "Where the new roof slopes down to the original wall, a kick-out flashing at its lower end keeps runoff from soaking the siding below. Walpole's 40 psf ground snow load makes these corners some of the wettest spots on the house."
+      ]
+    },
+    {
+      "heading": "Spacing and proportion",
+      "paragraphs": [
+        "Narrow batten spacing gives a rustic barn effect, wider spacing a cleaner modern one. On a short garage wall or a single gable, closer spacing tends to look right; on a tall facade it can become busy. Center battens on windows and doors when possible and finish evenly at the corners. The [board and batten service page](/services/board-and-batten-siding) has more on materials, and the [Walpole page](/massachusetts/walpole) covers the town."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we use board and batten on a garage while the house stays in lap siding?",
+      "a": "Yes, and it is a common way to link outbuildings with a farmhouse look. Matching the color or trim ties them together visually."
+    },
+    {
+      "q": "Does vertical siding need furring strips?",
+      "a": "It needs something solid to nail into across the studs. Furring strips provide that and also leave a drainage gap behind the panels."
+    },
+    {
+      "q": "Which holds up better near a plowed driveway, fiber cement or engineered wood?",
+      "a": "Both need clearance from pavement and snow. Fiber cement does not absorb water the way wood strands can, but either one fails if the bottom edge sits in slush."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed.; manufacturer installation guides",
+  "derived": {"17": "8% (2000s) + 7% (2010s) + 2% (2020s)"}
+}

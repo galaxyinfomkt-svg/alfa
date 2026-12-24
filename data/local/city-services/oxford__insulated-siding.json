@@ -1,0 +1,50 @@
+{
+  "meta": "Insulated siding in Oxford, MA: homes on delivered oil and propane, 1950s and 1970s wall cavities, and what a foam-backed panel adds to them.",
+  "answer": "Of Oxford's 4,977 occupied homes, 3,301 heat with fuel brought in by truck, oil or bottled propane, and the town has had the stretch energy code since 2020. Insulated vinyl siding, built to ASTM D7793, adds a thin continuous layer of foam over the studs, a modest but steady gain for houses that pay for every gallon.",
+  "sections": [
+    {
+      "heading": "Where the heat goes in a 1950s or 1970s wall",
+      "paragraphs": [
+        "A Cape from the 1950s may have little or no insulation in the walls; a ranch from the 1970s usually has thin batts between the studs. In both, the wood studs themselves conduct heat straight to the outside, a path called thermal bridging. Insulated siding puts foam across the face of those studs, which is where it helps most.",
+        "If the cavities are empty, consider dense-pack cellulose blown in before the new siding goes on. The siding then adds to that insulation rather than standing in for it."
+      ]
+    },
+    {
+      "heading": "Window and door depth",
+      "paragraphs": [
+        "The foam backing makes the wall thicker. Every window, door and fixture that was flush with the old siding now sits slightly recessed. Proper work builds out the openings with wider J-channel or new trim so water still drains outward. Ask how the openings will be handled and how much extra trim that involves, especially on houses with many windows.",
+        "Outlets, hose bibs, dryer vents and meter bases also need mounting blocks sized for the thicker wall."
+      ]
+    },
+    {
+      "heading": "Moisture behind the foam",
+      "paragraphs": [
+        "A colder, better-insulated wall face can keep the sheathing cooler and wetter, so the house wrap and flashing behind insulated siding matter as much as with any other cladding. Panels should sit over a continuous weather barrier, with window heads flashed and the bottom edge left open for drainage.",
+        "Homes that heat with a wood stove or have a damp basement may already show moisture on interior walls. Fix those sources first; better siding does not cure an indoor humidity problem."
+      ]
+    },
+    {
+      "heading": "Making the decision",
+      "paragraphs": [
+        "Insulated siding costs more than standard vinyl, and the energy return depends on how much heat the house loses through its walls compared with the attic, windows and basement. A home energy assessment through National Grid, the town's utility, can rank those losses and show whether the walls are worth the extra. The stretch code mainly affects new construction and major renovations; ask the building department whether a re-side triggers any energy requirement for your house.",
+        "See the [insulated siding service page](/services/insulated-siding) for how the panels are built, and the [Oxford town page](/massachusetts/oxford) for heating and housing data. For houses that need a full wall inspection first, see [siding replacement in Oxford](/massachusetts/oxford/siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We heat with propane. Will insulated siding lower our bill?",
+      "a": "It reduces heat loss through the walls somewhat, but the attic and windows often lose more. An energy assessment shows where your house leaks most before you choose."
+    },
+    {
+      "q": "Can insulated siding go over old aluminum siding?",
+      "a": "It is better to remove the old layer so the sheathing and flashing can be checked. Covering old siding traps whatever problems are behind it."
+    },
+    {
+      "q": "Does insulated siding look different from regular vinyl?",
+      "a": "The panels are stiffer, so walls look flatter and straighter. Profiles and colors are similar to standard vinyl."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25040, B25034); Mass. DOER stretch code list; ASTM D7793",
+  "derived": {"3301": "2862 oil + 439 bottled gas"}
+}

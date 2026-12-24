@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial siding in Peabody, MA: rental buildings and Route 128 retail, meter work with the light plant, and fastening tall walls for a 119 mph wind.",
+  "answer": "About a third of Peabody's homes are rented, many of them in apartment complexes, multi-families and mixed buildings run by landlords who need the property operating through the job. Commercial re-siding here is mostly a sequencing problem: which face comes off first, when the light plant has to disconnect a service mast, and how a tall wall is fastened for the city's 119 mph design wind.",
+  "sections": [
+    {
+      "heading": "Meters, masts and the municipal light plant",
+      "paragraphs": [
+        "On most apartment and retail buildings the electric service enters through the siding: a mast or conduit, a bank of meters, straps and a weatherhead. Those parts cannot simply be cut around. Meter sockets often have to be detached and remounted on blocks sized for the new wall, and that requires the Peabody Municipal Light Plant to disconnect and reconnect service at a scheduled time.",
+        "Whoever owns the building, its electrician or the siding contractor should be named in writing as the one who books that appointment, because a missed date can idle a crew or leave tenants without power longer than planned. Gas meters from National Grid get the same respect: regulator vents must stay clear of the new trim, never buried behind it."
+      ]
+    },
+    {
+      "heading": "Storefronts and the retail district",
+      "paragraphs": [
+        "Peabody's commercial strip along Route 128 and around the Northshore Mall includes freestanding stores and small office buildings with signs, lights and awnings fixed to the cladding. Each one is removed, labeled and reinstalled on solid blocking added behind the new siding.",
+        "Businesses usually need the front entry open during hours. Work on the storefront face can be scheduled early or after closing, with overhead protection at the door and a clear path kept for customers."
+      ]
+    },
+    {
+      "heading": "Taller walls in a 119 mph zone",
+      "paragraphs": [
+        "Wind pressure is highest near corners, parapets and roof edges, and it grows with height. On a three-story wall the fastener schedule may differ from the one used on a single-family house, so ask which wind table the proposal follows. With the shore about 3 miles away, corrosion-resistant fasteners belong in the specification.",
+        "Fiber cement and commercial-grade vinyl are the usual claddings; the building official decides whether a given wall needs a non-combustible material."
+      ]
+    },
+    {
+      "heading": "Paperwork for a rental owner",
+      "paragraphs": [
+        "A building permit under 780 CMR comes first. Rental housing built before 1978 falls under the EPA RRP lead rule when painted surfaces are disturbed, and tenants should get notice before work reaches their units. Our [commercial siding project](/projects/commercial-siding-massachusetts) shows a finished building, the [commercial siding service page](/services/commercial-siding) explains proposals, and the [Peabody city page](/massachusetts/peabody) has the housing mix."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Who arranges for the light plant to pull and reset the meters?",
+      "a": "It varies, so the proposal should say. Often the owner's electrician schedules the disconnect, the siding crew works that wall, and the electrician resets the meters on new mounting blocks."
+    },
+    {
+      "q": "Can a store stay open while its front wall is re-sided?",
+      "a": "Usually. The entry is protected overhead, the walkway stays clear, and the noisiest work on that face is moved outside business hours."
+    },
+    {
+      "q": "What happens to the signs on our building?",
+      "a": "They come down, are stored, and go back up on solid blocking set behind the new siding. Illuminated signs need an electrician to disconnect and reconnect them."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25003, B25024); 780 CMR 10th ed.; MassGIS utility layers; EPA RRP",
+  "derived": {}
+}

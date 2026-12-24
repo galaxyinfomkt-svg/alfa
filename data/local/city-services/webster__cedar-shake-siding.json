@@ -1,0 +1,50 @@
+{
+  "meta": "Cedar shake siding in Webster, MA: Queen Anne and Victorian shingle patterns, lakeside cottages, 48 inches of yearly rain and keeping shingles dry.",
+  "answer": "Webster's state inventory lists 20 Queen Anne and 22 Victorian Eclectic buildings, styles known for patterned wood shingles in their gables and upper walls. Cedar is the natural material for repairing or recreating those patterns, and with about 48 inches of precipitation a year, each course needs room behind it to dry.",
+  "sections": [
+    {
+      "heading": "Fish scales, diamonds and staggered butts",
+      "paragraphs": [
+        "Late nineteenth-century houses often mixed shingle shapes: rounded fish-scale butts in a gable, diamonds or sawtooth bands between floors, and straight courses below. Replacing those walls with plain shingles flattens the character of the house. Fancy-cut cedar shingles are still made in the common shapes, and sections can be rebuilt course by course to the original pattern.",
+        "Before tearing anything off, photograph each wall and record the exposure and the pattern sequence. On a gable, count the courses of each shape so the new layout lands in the same place under the window and at the peak."
+      ]
+    },
+    {
+      "heading": "Lakeside cottages and wet wind",
+      "paragraphs": [
+        "Cottages close to the lake catch rain driven off the water, and walls facing the shore stay wet longer after a storm. Cedar on those walls lasts longer when it sits over a ventilated gap, such as a drainage mat or thin furring, so the back of each shingle dries as fast as the face.",
+        "Bottom courses on lake cottages also need clearance from damp soil and from decks where water sits. Flash the joint where a deck meets the wall so water drains out, not into the rim joist."
+      ]
+    },
+    {
+      "heading": "Fasteners, finish and black stains",
+      "paragraphs": [
+        "Cedar contains natural extractives that react with iron and leave black streaks below each nail. Stainless steel fasteners avoid that problem. Each shingle gets two nails placed so the next course covers them, never through the visible face.",
+        "Finish is a choice between letting the wood weather gray or applying a stain. Patterned Victorian gables are often painted to show off the shapes; plain cottage walls are commonly left to weather or treated with a bleaching stain for an even gray."
+      ]
+    },
+    {
+      "heading": "Older houses and lead paint",
+      "paragraphs": [
+        "Painted shingles on a Queen Anne house almost certainly carry lead in the older coats. EPA RRP lead-safe practices apply when that paint is disturbed. Where most of the shingles are sound, repairing patches and repainting may preserve more of the original than a full replacement.",
+        "For a cedar job in town, see the [Webster porch addition project](/projects/cedar-shake-siding-porch-addition-webster-ma). The [cedar shake service page](/services/cedar-shake-siding) compares shakes and shingles, and the [Webster town page](/massachusetts/webster) lists the inventory figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can someone recreate the fish-scale shingles on our Webster Victorian?",
+      "a": "Yes. Pre-cut shapes are available, and the layout is copied from the existing wall. Measuring and photographing the pattern before removal is the key step."
+    },
+    {
+      "q": "Should a lakefront cottage get cedar or something lower maintenance?",
+      "a": "Cedar works near the water if it can dry behind and is kept off wet surfaces. Owners who want less upkeep can consider a fiber cement shingle profile instead."
+    },
+    {
+      "q": "Will stainless nails make a difference on painted shingles?",
+      "a": "Yes. Iron reacts with cedar even under paint and can bleed through as rust or dark stains. Stainless avoids that."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (styles); NOAA 1991-2020; EPA RRP",
+  "derived": {}
+}

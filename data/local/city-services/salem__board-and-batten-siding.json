@@ -1,0 +1,48 @@
+{
+  "meta": "Board and batten in Salem, MA: carriage barns and rear ells behind period houses, newer homes since 1980, and furring that trues an old wall.",
+  "answer": "Board and batten rarely fronts a Salem street, but it fits the carriage barns, garages and rear ells behind period houses and the newer homes built since 1980, about 24 percent of the city's housing. Vertical panels hang from horizontal blocking or furring, and on an old Salem wall that same strapping can be shimmed to bring a leaning surface back into plane.",
+  "sections": [
+    {
+      "heading": "Behind the main house",
+      "paragraphs": [
+        "Many older Salem lots carry a second structure: a barn, a stable converted to a garage, a shed ell added for a kitchen. Vertical boards were a common, practical skin for those buildings, and repeating that look on a rebuilt outbuilding keeps it subordinate to the house in front. Pickering House and Barn is itself listed among the city's local historic districts, a reminder that outbuildings inside a district are reviewed by the Historical Commission just like the main house.",
+        "For a garage or ell that is being rebuilt or re-skinned outside a district, fiber cement panels with fiber cement battens or LP SmartSide give the barn look without the upkeep of rough-sawn pine."
+      ]
+    },
+    {
+      "heading": "Strapping that also squares the wall",
+      "paragraphs": [
+        "Vertical siding needs a horizontal nailing base, because its fasteners cross the studs instead of landing in them. On new framing, blocking between studs does that. On an existing Salem wall, horizontal furring over the barrier is the usual route, and because each strip can be shimmed, the furring also takes out bellies and lean that would otherwise telegraph through long vertical joints.",
+        "Horizontal strips can trap water running down behind the panels, so the furring should be notched, spaced or laid over a drainage mat, or a second layer of vertical strapping should go on first. Either way, water reaching the back of the panel has a path to the bottom of the wall."
+      ]
+    },
+    {
+      "heading": "Heads, floor lines and the bottom edge",
+      "paragraphs": [
+        "Water on a vertical wall runs straight down every seam, so a Z-flashing or drip cap at each window head and each horizontal break carries it out to the face. Where a board and batten gable sits above a lap-sided story, that transition is the most important flashing on the house. The bottom of each panel stays clear of the ground and any roof below, and its open end is screened against insects where furring leaves a gap."
+      ]
+    },
+    {
+      "heading": "Newer homes and batten rhythm",
+      "paragraphs": [
+        "On the homes Salem has added since the 1980s, board and batten most often appears on gables, dormers and entry bump-outs over a lap body. Batten spacing should be planned around windows and the gable peak so the narrow strips do not land awkwardly beside a casing. The [Salem city page](/massachusetts/salem) has the decade breakdown, and the [board and batten service page](/services/board-and-batten-siding) shows panel and batten options."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a carriage barn in a Salem historic district get board and batten?",
+      "a": "Vertical boards are a traditional barn treatment, so the request is reasonable, but the Historical Commission makes the decision. Bring photos of the existing building and a sample of the proposed material."
+    },
+    {
+      "q": "Our 1980s house has T1-11 plywood. Is board and batten a good replacement?",
+      "a": "It is a natural successor because both read as vertical. Remove the T1-11, repair any swollen sheathing, add a barrier and nailing base, then install panels and battens with flashed horizontal breaks."
+    },
+    {
+      "q": "Do the battens have to land on studs?",
+      "a": "No. Battens fasten through the panel into the blocking or furring. What matters is a consistent layout and that each batten covers a panel joint where one occurs."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); MACRIS via MassGIS (local districts)",
+  "derived": {"24": "10% 1980s + 3% 1990s + 7% 2000s + 3% 2010s + 1% 2020s"}
+}

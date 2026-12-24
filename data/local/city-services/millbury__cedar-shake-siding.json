@@ -1,0 +1,49 @@
+{
+  "meta": "Cedar shake siding in Millbury, MA: shingled bungalows and Colonial Revival houses from 1900 to 1949, full shingle walls and how their backs dry.",
+  "answer": "Millbury's historic inventory includes 54 buildings dated from 1900 to 1949, with Colonial Revival (31) and Bungalow (11) among the recorded styles, and those are the houses most likely to wear cedar shingles over entire walls rather than only in a gable. Re-shingling a whole wall in a town with about 48 inches of yearly precipitation comes down to how the back of each shingle dries.",
+  "sections": [
+    {
+      "heading": "Walls shingled from sill to eave",
+      "paragraphs": [
+        "Early twentieth-century bungalows and many Colonial Revival houses carried shingles from the foundation to the roof, sometimes with a flared first course over the water table. Matching that look means copying the exposure, the coursing at window heads and the flare itself, which is built with a tapered strip or kicker under the lowest courses.",
+        "Second-floor overhangs on some Colonial Revival houses get the same treatment, with the shingles turning a slight curve at the floor line."
+      ]
+    },
+    {
+      "heading": "Letting the back side breathe",
+      "paragraphs": [
+        "Original shingles were nailed to board sheathing with gaps that let them dry from behind. Over modern housewrap and plywood they stay wet longer unless something holds a space open. A three-dimensional drainage mat or thin vertical strips do that job.",
+        "Each shingle takes two stainless nails set just above the butt line of the next course, and joints are offset from course to course so water never finds a straight path down the wall.", "Spacing matters too. Dry shingles laid tight swell shut in the first wet spell and can cup; a small gap between neighbors lets each one move, and the moisture content of the bundle tells the installer how wide that gap should be."
+      ]
+    },
+    {
+      "heading": "Corners and trim on a bungalow",
+      "paragraphs": [
+        "Bungalows often have woven shingle corners instead of corner boards. Weaving takes more cuts and more time, but it keeps the original character; switching to corner boards changes the house more than most owners expect. Decide which before the estimate is written so the labor is counted.",
+        "Window and door casings on shingled walls are usually plain and fairly thick. If new housewrap and a drainage mat push the wall out, the casings may need a backband to stay proud of the shingles."
+      ]
+    },
+    {
+      "heading": "Stain, bleach or leave it alone",
+      "paragraphs": [
+        "Untreated cedar grays unevenly, faster on south walls. Bleaching oil speeds an even silver tone; solid or semi-transparent stain holds a color for years before recoating. Back-priming or factory-dipped shingles help both faces resist moisture. The [cedar shake service page](/services/cedar-shake-siding) explains shakes and shingles, the [Millbury page](/massachusetts/millbury) shows the inventory, and [clapboard in Millbury](/massachusetts/millbury/clapboard-siding) covers the older styles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I replace only the worn lower shingles on my Millbury bungalow?",
+      "a": "Yes. Shingle walls repair course by course, working up from the bottom. The new cedar will look brighter until it weathers or is stained to blend in."
+    },
+    {
+      "q": "Should the flared bottom course be kept?",
+      "a": "If the house had one, yes. It throws water clear of the foundation and is part of the style. A tapered strip under the first courses recreates it."
+    },
+    {
+      "q": "Are pre-stained shingles worth the extra step?",
+      "a": "They protect every face before installation, the back included, and save a coat on site. Cut ends still get touched up with the same finish."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (dates, styles); NOAA 1991-2020",
+  "derived": {}
+}

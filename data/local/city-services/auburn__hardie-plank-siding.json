@@ -1,0 +1,49 @@
+{
+  "meta": "HardiePlank fiber cement in Auburn, MA: nailing for a 118 mph design wind, roof and grade gaps under snow, and heavy boards on pre-1960 walls.",
+  "answer": "Fiber cement in Auburn has to be fastened for the 118 mph design wind the state code assigns to the town, and kept clear of the snow that sits on porch roofs and against foundations for much of the winter. Nearly half of Auburn's homes, 47%, predate 1960, so the heavy boards also go onto older framing that is rarely straight, which shapes the layout as much as the nailing.",
+  "sections": [
+    {
+      "heading": "Fastening for wind on an exposed hill",
+      "paragraphs": [
+        "James Hardie's instructions tie nail type, length and spacing to the design wind speed and to what sits behind the board. At 118 mph the schedule can be tighter than many crews use out of habit, and fasteners must land in studs or in sheathing thick enough to hold them, depending on the table being followed. Ask each bidder which table applies to your walls.",
+        "Nails are driven flush, never countersunk. A pneumatic gun set too hard breaks the face of the plank, and that small crater becomes both a water entry point and a weak spot in a storm. Finishing the last fraction by hand is slower but leaves the board whole."
+      ]
+    },
+    {
+      "heading": "Snow, roofs and the bottom course",
+      "paragraphs": [
+        "Auburn's 35 psf flat-roof snow figure means porch and garage roofs carry a load for weeks at a time. Fiber cement wants space at both trouble spots: a gap between the lowest course and the soil, and a gap where siding meets a roof surface, with kick-out flashing at the eave so meltwater lands in the gutter instead of running down the wall.",
+        "Where the old siding ran straight down onto the shingles, the new wall will look slightly different at that line. It is the correct detail, and trim can be adjusted so it reads as intentional rather than unfinished."
+      ]
+    },
+    {
+      "heading": "Older framing under a heavy board",
+      "paragraphs": [
+        "Each HardiePlank board weighs far more than a vinyl panel, and on a house framed before 1960 the studs may wander and the walls bow. Long straight courses reveal every wave. Crews correct that by shimming or furring the low spots before the barrier goes on, and by snapping fresh level lines instead of following the old courses.",
+        "Cutting produces crystalline silica dust. Outdoor cutting with shears or a saw fitted with dust collection, set up downwind of open windows, protects the crew and the household."
+      ]
+    },
+    {
+      "heading": "Color, finish and further reading",
+      "paragraphs": [
+        "Factory-finished boards skip a paint cycle; primed boards are painted on site, often to match a period color on a Colonial. Either way every cut end is sealed. The [HardiePlank service page](/services/hardie-plank-siding) explains the board, the [Auburn town page](/massachusetts/auburn) covers local housing, and a finished whole-house example is our [James Hardie project in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does fiber cement need extra wall reinforcement on an older Auburn house?",
+      "a": "Ordinary wood-framed walls carry it without added structure. What older walls sometimes need is straightening and sound sheathing, so the boards lie flat and every nail holds."
+    },
+    {
+      "q": "Why leave a gap where the siding meets my porch roof?",
+      "a": "So the bottom edge of the boards does not sit in snow and runoff. Fiber cement can draw water into a cut edge, and the gap plus a kick-out flashing keep that edge dry."
+    },
+    {
+      "q": "Can HardiePlank go up during an Auburn winter?",
+      "a": "The boards tolerate cold installation, but caulk, paint and some flashing tapes have minimum temperatures. A winter schedule should state which steps wait for a milder day."
+    }
+  ],
+  "sources": "780 CMR 10th ed. Table 301.2(2); Census ACS 2020-24 (B25034); ASTM C1186",
+  "derived": {}
+}

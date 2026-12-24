@@ -1,0 +1,49 @@
+{
+  "meta": "Vinyl siding in Millbury, MA: a quarter of homes are rented, so impact, grill heat, one-panel repairs and expansion room drive the choice.",
+  "answer": "A quarter of Millbury's homes are renter-occupied, and the town counts 601 homes in two-family buildings, a type often owned by a landlord who lives in one unit or none. Owners of those buildings often pick vinyl because it never needs paint, but on a rental the panels take more abuse: grills on porches, bikes leaned on walls, and damage that should be fixable one panel at a time.",
+  "sections": [
+    {
+      "heading": "Grills, heat and reflected sun",
+      "paragraphs": [
+        "Vinyl softens at temperatures a gas grill reaches easily a few feet away. A lease clause helps, but so does planning the wall: a fiber cement or metal panel behind the usual grill spot, or a trim board that keeps heat off the siding. Sunlight bounced off a neighbor's low-E window can also warp a panel, which is worth knowing on a tight lot."
+      ]
+    },
+    {
+      "heading": "Panels that can be swapped one at a time",
+      "paragraphs": [
+        "On a rental, a cracked panel should be a short repair, not a project. That only works if spare panels from the same run are kept, the color stays in production and the panels were hung loose enough to unlock with a zip tool. Ask for a box of extra panels and trim to be left with the owner at the end of the job.",
+        "Heavier panels shrug off bikes and snow shovels better. Whatever the thickness, check that the line meets ASTM D3679."
+      ]
+    },
+    {
+      "heading": "Expansion on tall two-family walls",
+      "paragraphs": [
+        "Two-family houses often have tall, unbroken side walls. Longer runs of panel move more with temperature, and with about 140 frost nights a year that movement repeats constantly in spring and fall. Nails centered in the slots and not driven home, room at every channel, and overlaps facing away from the street keep the wall flat.",
+        "Stacked porches add inside corners and ceilings where panels meet trim at odd angles, and each of those spots needs the same room to move."
+      ]
+    },
+    {
+      "heading": "Lead, tenants and the estimate",
+      "paragraphs": [
+        "A two-family built before 1978 falls under the EPA RRP rule when painted wood is disturbed, which means lead-safe work practices and the required pamphlet for occupants before work starts. Tenants also need notice about which days the crew is on their side of the house.",
+        "The [vinyl siding service page](/services/vinyl-siding) explains panel grades, and the [Millbury town page](/massachusetts/millbury) has the building-type figures. A written estimate should list panel line, trim, spare stock and any lead-safe work as separate items."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I side only one unit's half of a Millbury two-family?",
+      "a": "If the building is owned as one property, doing the whole exterior is simpler and avoids a visible seam. In a two-unit condominium, both owners need to agree on color and profile first."
+    },
+    {
+      "q": "How much spare siding should a landlord keep?",
+      "a": "Enough to replace several panels and a few lengths of each trim piece in every color used. Store it flat, indoors and away from heat."
+    },
+    {
+      "q": "Will vinyl stand up to snow shoveled against it?",
+      "a": "Snow thrown hard at the lowest course on a cold day can crack brittle panels. Keep a clearance above grade and pile snow away from the wall rather than against it."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25003, B25024); ASTM D3679; EPA RRP",
+  "derived": {"25": "100% minus 75% owner-occupied"}
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Insulated vinyl siding in Salem, MA: 5,078 homes heated by electricity, 3,384 by oil, the opt-in energy code since 2024, and deeper window trim.",
+  "answer": "A quarter of Salem's occupied homes, 5,078 of them, heat with electricity and another 3,384 burn oil, so heat leaking through exterior walls shows up directly on the monthly bill. Insulated vinyl built to ASTM D7793 adds a continuous foam layer over the studs during a re-side; it helps most on older walls with thin or slumped cavity insulation, and it adds depth at every window and door.",
+  "sections": [
+    {
+      "heading": "Where a Salem wall loses heat",
+      "paragraphs": [
+        "Cavity insulation, when an older house has any, stops at the studs. Each stud, plate and header is a strip of wood running straight from the warm side to the cold side, and on a balloon-framed house the cavities may also be open to the cellar and attic, moving air instead of holding it. The contoured foam bonded behind each insulated panel covers those framing members from the outside, which no amount of blown-in insulation can do.",
+        "Whether the electric heat in a Salem apartment is old baseboard or a newer heat pump, every unit of heat that stays inside is one the meter does not record. The foam is not a substitute for filling empty cavities; it is a layer that works alongside them."
+      ]
+    },
+    {
+      "heading": "Seal the air first",
+      "paragraphs": [
+        "Foam slows conducted heat, but drafts move far more heat through an old wall than conduction does. With the old siding off, the weather barrier should be lapped and taped at every seam, the gap where the sill meets the foundation sealed, and penetrations for vents, meters and pipes sealed with fitted collars rather than a bead of caulk.",
+        "Behind the foam, water still needs a way out. Insulated panels have drainage built into the backer, but they depend on a continuous barrier and flashed openings underneath, the same as standard vinyl."
+      ]
+    },
+    {
+      "heading": "Deeper walls at every opening",
+      "paragraphs": [
+        "Insulated panels stand further off the sheathing than standard vinyl, so the trim around windows and doors has to come out to meet them. That means wider J-channel or new built-out casings, and on deep old window openings it may mean extension jambs. Ask the estimate to show how each type of opening will be handled, including storm windows that mount on the outside casing."
+      ]
+    },
+    {
+      "heading": "The opt-in energy code in Salem",
+      "paragraphs": [
+        "Salem adopted the state's opt-in energy code in July 2024, after following the stretch code since 2011. That code is aimed mainly at new construction and large additions. Whether a re-side on its own triggers any insulation requirement is a question for the building department before the permit is filed, not after. The [Salem city page](/massachusetts/salem) has the heating figures, and the [insulated siding service page](/services/insulated-siding) explains how the foam backer is made."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will insulated siding let our heat pump run less?",
+      "a": "It reduces heat loss through the framing and stiffens the wall, so the system works less on cold nights. How much depends on what is already in the cavities and how airtight the house is, which an energy assessment can measure."
+    },
+    {
+      "q": "Can moisture get trapped behind the foam in an old Salem wall?",
+      "a": "Not when it is installed over a continuous barrier with flashed openings. The backer is grooved to drain, and the panel still hangs loose enough for air to move behind it."
+    },
+    {
+      "q": "Can we use insulated siding on one cold wall only?",
+      "a": "It is possible, but insulated panels sit thicker than standard vinyl, so the change has to happen at a corner, and the trim on that wall will differ in depth from the rest of the house."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25040); Mass. DOER adoption list; ASTM D7793",
+  "derived": {}
+}

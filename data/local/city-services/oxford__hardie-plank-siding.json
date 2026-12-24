@@ -1,0 +1,50 @@
+{
+  "meta": "Hardie Plank in Oxford, MA: 119 mph design wind on open rural lots, 50 psf ground snow, and older framing that must carry a heavier board.",
+  "answer": "Oxford's state code values are a 119 mph design wind speed and a 50 psf ground snow load, and many houses here sit on open rural lots with little to break the wind. HardiePlank handles both well when it is nailed into framing on the schedule James Hardie publishes and kept clear of the snow that piles along the base of the wall.",
+  "sections": [
+    {
+      "heading": "Wind across a field is a fastening question",
+      "paragraphs": [
+        "A farmhouse or ranch facing a hayfield or a long lawn takes wind without the shelter that closer suburban lots give each other. Fiber cement resists that well because each plank is heavy and stiff, but the load still ends up on the nails. Blind-nailing through the top of the plank into studs, at the spacing the manufacturer lists for the wind zone, is what keeps a gable wall intact in a nor'easter.",
+        "Corners and gable ends see the strongest suction. Trim boards there deserve fasteners into solid framing rather than only into sheathing, and any loose sheathing found during tear-off should be renailed before the wrap goes on."
+      ]
+    },
+    {
+      "heading": "Snow banks and the bottom course",
+      "paragraphs": [
+        "Snow slides off roofs and drifts against north and west walls, then sits there for weeks. The first course of fiber cement needs its specified gap above the soil, and the bottom edge of the plank should never be buried in mulch or a raised garden bed. Where a lower roof meets a wall, leave the roof clearance and install a kick-out flashing so meltwater goes into the gutter, not behind the boards.",
+        "These clearances are part of the written installation instructions, and a proposal should say they will be followed."
+      ]
+    },
+    {
+      "heading": "Older frames and a heavier cladding",
+      "paragraphs": [
+        "In Oxford, 43% of homes were built before 1960, and a share of those are farmhouses with irregular studs and walls that wander out of plane. Fiber cement is rigid; it bridges small dips but telegraphs larger ones as a wavy line along the courses. Checking each wall with a long straightedge after tear-off shows where shims or furring strips are needed before the first plank.",
+        "The added weight is rarely a structural problem on a wood-framed house, but rotted sills or a sagging porch beam should be repaired first, since any movement there shows as open butt joints later."
+      ]
+    },
+    {
+      "heading": "Cutting on a rural lot",
+      "paragraphs": [
+        "Fiber cement contains crystalline silica, so cuts are made with a dust-collecting saw or shears, ideally outdoors and downwind of the house, wells and gardens. On larger lots there is space to set the cutting station away from open windows, which keeps dust out of living areas and off parked cars.",
+        "For a broader look at the board itself, see the [Hardie Plank service page](/services/hardie-plank-siding). Housing and climate figures are on the [Oxford town page](/massachusetts/oxford), and a finished example is the [whole-home Hardie installation in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Oxford house is exposed on the west side. Should that wall be treated differently?",
+      "a": "The material is the same, but fastening into studs at the listed spacing matters most on that wall. Ask the estimator to note the exposed elevations and confirm the nailing pattern for them."
+    },
+    {
+      "q": "Can HardiePlank go on a barn or detached garage as well as the house?",
+      "a": "Yes, if the building has framing and sheathing that can take a lap siding and a weather barrier. Open pole barns usually need nailers added first."
+    },
+    {
+      "q": "Will the plank lines look straight on our old farmhouse?",
+      "a": "Only if the wall is straightened before installation. Shimming or furring the low spots takes time, so it should be priced and described in the estimate."
+    }
+  ],
+  "sources": "780 CMR 10th ed. (wind, snow); Census ACS 2020-24 (B25034); ASTM C1186",
+  "derived": {}
+}

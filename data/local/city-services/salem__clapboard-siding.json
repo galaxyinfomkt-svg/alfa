@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Salem, MA: Colonial Revival, Italianate and Greek Revival walls, district review on Lafayette Street, and period reveals to match.",
+  "answer": "Salem's state inventory dates 2,197 buildings to the 1800s and records Colonial Revival 698 times, Italianate 428 and Greek Revival 401. Each of those styles frames its clapboard with different trim, so a re-side here begins by measuring the reveal, corner boards, casings and cornice already on the wall, then choosing a material that can repeat them.",
+  "sections": [
+    {
+      "heading": "Three styles, three sets of trim",
+      "paragraphs": [
+        "A Greek Revival house usually reads as a temple turned sideways: wide corner pilasters, a deep plain frieze under the eaves and a gable end facing the street. Its clapboard sits between heavy boards, so a narrow reveal and thick trim go together. Italianate houses, built later in the century, carry bracketed cornices, tall windows with hoods and often a slightly wider exposure. Colonial Revival houses return to lighter, symmetrical trim and a crisp, regular course line.",
+        "Replace any of those with thin stock trim and a generic reveal, and the house loses its date even when the wall is perfectly watertight. Record the existing dimensions on the scope before anything is removed."
+      ]
+    },
+    {
+      "heading": "Lafayette Street, Washington Square and Derby Street",
+      "paragraphs": [
+        "These are three of Salem's local historic districts, and inside them the city's historic district review covers visible exterior changes before work starts. Wood clapboard is the safest material to propose there. Vertical-grain or quartersawn boards hold paint longest, and priming all faces and the cut ends before installation keeps them from cupping as Salem's damp seasons come and go.",
+        "Bring the reviewers measured drawings or annotated photos showing reveal, trim sizes and any pieces to be saved, such as original casings or a cornice that only needs repair. A clear submission shortens the back and forth."
+      ]
+    },
+    {
+      "heading": "Courses on a wall that has settled",
+      "paragraphs": [
+        "Houses from the 1800s have moved. Sills sag, corners lean and window heads that were once level now step down across a facade. Running courses dead level can leave a tapering sliver against the eaves; following the sag exactly makes the wall look tired. A story pole marked for each elevation lets the layout split the difference, keeping courses parallel to the eave line where the eye notices and hitting the window heads and sills cleanly.",
+        "Each butt joint gets a flashing piece behind it, and joints are staggered so no two line up within a few courses."
+      ]
+    },
+    {
+      "heading": "Outside the review districts",
+      "paragraphs": [
+        "Away from district review, owners can choose smooth fiber cement or engineered wood at a narrow reveal, or vinyl clapboard if upkeep is the deciding factor. Wide vinyl reveals change a period facade more than any other choice, so match the old exposure whatever the material. The [Salem city page](/massachusetts/salem) maps the districts, the [clapboard siding service page](/services/clapboard-siding) shows profiles, and [HardiePlank in Salem](/massachusetts/salem/hardie-plank-siding) covers fiber cement near the harbor."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Italianate has brackets and a deep cornice. Do they come off for new clapboard?",
+      "a": "Usually not. Brackets and cornice are repaired in place, and the new clapboard is tucked up beneath the frieze. Any rotted bracket can be copied from a sound one."
+    },
+    {
+      "q": "What reveal should a Salem house from the 1800s get?",
+      "a": "Whatever the house had. Exposures varied by builder and decade, and some walls graduate from narrow at the bottom to wider above. Measure a protected wall, such as under a porch roof, before tear-off."
+    },
+    {
+      "q": "Is wood clapboard the only material accepted inside a Salem local district?",
+      "a": "Not always. The review is case by case, and wood is the material least likely to raise questions. Ask before ordering any substitute material."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (dates, styles, local districts); ASTM C1186; ASTM D3679",
+  "derived": {}
+}

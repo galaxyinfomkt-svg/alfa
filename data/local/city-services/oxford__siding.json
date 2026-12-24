@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Oxford, MA: what tear-off usually uncovers on the town's 1970s ranches, postwar Capes and pre-1940 farmhouses, and how to plan for it.",
+  "answer": "The typical Oxford house was built around 1972, and 32% of the housing stock went up in the 1970s and 1980s, with another 24% from the 1940s and 1950s. A full siding replacement here is mostly a matter of knowing which of those eras you own, because each one hides a different wall under its current cladding.",
+  "sections": [
+    {
+      "heading": "Ranches and raised ranches from the 1970s and 1980s",
+      "paragraphs": [
+        "Houses from this period were often sided with aluminum or early vinyl straight over the sheathing, with felt paper or nothing at all behind it. When that comes off, look first at the sheathing type. Plywood is usually still sound except under leaking windows; fiberboard or a thin insulating board can be soft where water sat, and soft board will not hold nails for the new siding.",
+        "Window openings from these decades were rarely taped or pan-flashed. Many owners already swapped the original sash for replacement units, which sometimes sit on the old frame with only caulk at the joint. A tear-off is the time to cut those details back to the framing, add sill pans and lap the new house wrap over the head flashing in the right order."
+      ]
+    },
+    {
+      "heading": "Postwar Capes and their layers",
+      "paragraphs": [
+        "Oxford built steadily in the 1950s. A Cape from that decade may still carry its first wood shingles or clapboards, frequently with a later layer of asbestos-cement shingles or aluminum on top. Count the layers at a corner before anyone prices the job: each one adds disposal, and asbestos-cement shingles must come off under MassDEP 310 CMR 7.15.",
+        "Board sheathing laid diagonally is common on these houses. It accepts siding nails well, but gaps between boards and missing corner bracing show up once the wall is open, and both are cheap to fix at that moment and expensive later."
+      ]
+    },
+    {
+      "heading": "The farmhouses that came first",
+      "paragraphs": [
+        "Close to one house in five in Oxford predates 1940. On these, the framing itself can be the surprise: sills sitting low to the soil, posts with old rot at the base, and walls that lean slightly out of plumb. Plan a contingency line in the estimate for sill and stud repair, priced per foot, so a discovery does not stall the crew.",
+        "Painted trim on any house built before 1978 is presumed to contain lead, which means EPA RRP lead-safe setup, ground covering and cleanup before demolition starts."
+      ]
+    },
+    {
+      "heading": "Picking the new cladding last",
+      "paragraphs": [
+        "Material choice is easier once the wall is understood. A 1972 ranch with sound plywood takes vinyl, fiber cement or engineered wood with no special prep; a nineteenth-century farmhouse with irregular framing may need furring to straighten the plane first. The [Oxford town page](/massachusetts/oxford) gives the full housing breakdown, and the [siding replacement service page](/services/siding) compares the materials side by side."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I find out what is under the siding on my Oxford house before getting quotes?",
+      "a": "Pull a short piece of siding at a hidden corner, or remove an outlet cover on an exterior wall, and look at the layers and the sheathing edge. Photos of that spot help every bidder price the same job."
+    },
+    {
+      "q": "Our 1970s raised ranch has a brick front. Does that get re-sided too?",
+      "a": "Usually not. The brick stays and the new siding meets it with a flashing at the top course, so water running down the wall drains outside the masonry rather than behind it."
+    },
+    {
+      "q": "What should the written estimate say about rotten sheathing?",
+      "a": "It should name a unit price per sheet or per foot for sheathing, sill and stud repair, so hidden damage is billed by a rule agreed before work begins."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MassDEP 310 CMR 7.15; EPA RRP",
+  "derived": {"24": "8% built 1940s + 16% built 1950s", "32": "14% built 1970s + 18% built 1980s"}
+}

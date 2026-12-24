@@ -1,0 +1,50 @@
+{
+  "meta": "Board and batten siding in Danvers, MA: additions beside 1950s capes, newer houses, wind-driven rain at vertical seams and flashing every horizontal break.",
+  "answer": "In Danvers vertical board and batten shows up most on additions, garages and gables beside the town's 1950s capes, and on the 7% of homes built since 2010. With a 118 mph design wind pushing rain sideways into seams, the work depends on how each panel joint, batten and horizontal break is flashed and drained.",
+  "sections": [
+    {
+      "heading": "A vertical addition next to an old cape",
+      "paragraphs": [
+        "Owners adding a family room or garage to a 1950s cape often want the new wing to read as distinct, and board and batten does that. The tricky places are where the two meet. Floor lines rarely match, roofs intersect at odd angles, and the lap siding on the old house has to stop cleanly against a corner board that the vertical boards also land on.",
+        "Where the addition's roof meets the original wall, step flashing and a kick-out at the eave keep water out of that inside corner, the spot most likely to leak on any addition."
+      ]
+    },
+    {
+      "heading": "Rain that blows sideways",
+      "paragraphs": [
+        "On a vertical wall, gravity carries water down the seams, which sounds safe until wind drives it the other way. Battens cover the panel joints, but they do not seal them. The real protection is a continuous house wrap behind the panels and a drainage gap that lets any water that gets through reach the bottom and leave.",
+        "Every horizontal interruption needs Z-flashing: where panels butt end to end, at window heads, at the band between floors and where a gable meets a lower wall. Caulk alone at those spots fails within a few seasons."
+      ]
+    },
+    {
+      "heading": "Something solid to nail into",
+      "paragraphs": [
+        "Vertical panels need horizontal backing. On new construction that can be blocking between studs set at the panel maker's spacing; on an existing house it is usually furring strips over the wrap. Battens are nailed through the panel into that backing, not just into the panel, or they work loose as the boards move with humidity.",
+        "On newer Danvers houses, built since 2010, the sheathing is generally sound, but check how the window flashing was done before covering it again."
+      ]
+    },
+    {
+      "heading": "Spacing on a smaller wall",
+      "paragraphs": [
+        "Batten spacing changes the character of a wall. On a small gable or garage front, tighter spacing looks deliberate; wide spacing on a short wall can look sparse. Lay the pattern out from the center of the gable or a main window so it ends evenly at both corners.",
+        "Our [board and batten new construction project](/projects/board-batten-siding-new-construction-ma) shows a finished layout, the [board and batten service page](/services/board-and-batten-siding) covers materials, and the [Danvers town page](/massachusetts/danvers) has the local housing data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can our Danvers garage get board and batten while the house keeps clapboard?",
+      "a": "Yes. Using the same color or trim on both ties them together. The joint where the garage meets the house is detailed with a corner board and flashing."
+    },
+    {
+      "q": "Should the edges of the battens be caulked?",
+      "a": "Usually not along their length, since caulk traps water and cracks as the wood moves. The barrier and flashing behind the panels handle water; follow the manufacturer's sealant guidance."
+    },
+    {
+      "q": "How far should vertical siding stop above the foundation?",
+      "a": "At least the manufacturer's minimum above grade, with a drip edge or starter flashing at the bottom so water draining behind the panels can leave the wall."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed., Table 301.2(2)",
+  "derived": {"7": "6 (2010s) + 1 (2020s)"}
+}

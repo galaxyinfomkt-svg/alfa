@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Sharon, MA: 110 Colonial Revival houses, a building dated 1717, and laying out a reveal that fits each facade and window line.",
+  "answer": "Colonial Revival is the style Sharon's state inventory records most, with 110 entries, and 24 inventoried buildings predate 1800, the oldest dated 1717. On those houses the clapboard reveal, the corner boards and the way courses meet each window are what make the wall look right, so the layout is worked out on paper before any material is ordered.",
+  "sections": [
+    {
+      "heading": "What a Colonial Revival wall expects",
+      "paragraphs": [
+        "Colonial Revival houses, built mostly from the late 1800s into the middle of the twentieth century, borrowed eighteenth-century forms: symmetrical fronts, centered entries, modest cornices and a steady, fairly narrow lap. The trim is plain but proportioned, with corner boards wide enough to frame the wall and a frieze board under the eaves.",
+        "When a new material replaces the original, hold on to those dimensions. Measure the reveal on a protected wall, usually under a porch roof, and size the new corner and window trim to match what is there."
+      ]
+    },
+    {
+      "heading": "Older houses and graduated laps",
+      "paragraphs": [
+        "Of the inventoried buildings, 147 date from the 1800s and 218 from 1900 to 1949. On the earliest of them, clapboards were sometimes laid with a tighter exposure near the foundation that widened toward the eaves, a detail that is easy to lose in a quick re-side. Hand-split or planed boards, cut nails and wide-plank sheathing are common, and lead paint is assumed on any wall that predates 1978.",
+        "Sharon has two local historic districts. Inside them, any change to visible siding may need a certificate from the commission, and the application goes faster when drawings show the existing and proposed reveal."
+      ]
+    },
+    {
+      "heading": "Joints, heads and the shadow line",
+      "paragraphs": [
+        "A story pole marked with the window heights lets the courses land on the top of each head casing and on the sill, so no thin sliver of board appears above a window. Butt joints are staggered across courses and backed with a flashing strip, and head flashing over every window and door kicks water out onto the face of the next board down.",
+        "Long runs on a Colonial facade make bowed walls obvious. Running a string line along each course and shimming low spots before nailing keeps the shadow line even from the street."
+      ]
+    },
+    {
+      "heading": "Materials that carry the profile",
+      "paragraphs": [
+        "Smooth fiber cement (ASTM C1186), engineered wood, primed cedar and vinyl (ASTM D3679) all come in lap form. A smooth face and narrow exposure read closest to painted wood. The [clapboard service page](/services/clapboard-siding) covers each one, the [Sharon page](/massachusetts/sharon) describes the town, and [cedar shake in Sharon](/massachusetts/sharon/cedar-shake-siding) covers the shingle-clad styles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "The clapboard reveal on our Sharon house gets wider toward the roof. Was that a mistake?",
+      "a": "Probably not. Graduated exposure was a deliberate technique on older houses. Measure several courses at the bottom, middle and top and repeat that progression on the new boards."
+    },
+    {
+      "q": "Is primed pine clapboard still a reasonable choice?",
+      "a": "It can be, on a house that will be painted regularly. Back-priming every board and leaving a small drainage gap behind it helps the paint last, although cedar and fiber cement shrug off moisture better."
+    },
+    {
+      "q": "Which clapboard material looks most like the original wood from the street?",
+      "a": "Smooth fiber cement or primed cedar at the original reveal. Embossed woodgrain and wide vinyl exposures read differently on a Colonial Revival facade."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; EPA RRP; ASTM C1186; ASTM D3679",
+  "derived": {}
+}

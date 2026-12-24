@@ -1,0 +1,51 @@
+{
+  "meta": "Board and batten siding in Peabody, MA: vertical accents on the city's 1980s to 2000s houses, furring over OSB, and flashing at gables and window heads.",
+  "answer": "32% of Peabody's homes date from the 1980s through the 2000s, mostly Colonials and split-entries with plain gables, and on that stock a vertical board and batten accent is the request heard most. Vertical boards need something horizontal to fasten into, so a Peabody job starts by adding furring or blocking over the sheathing before any panel goes up.",
+  "sections": [
+    {
+      "heading": "What the wall looks like on a newer Peabody house",
+      "paragraphs": [
+        "Houses of that era were usually sheathed in OSB or plywood and wrapped in an early house wrap, often torn at corners and rarely taped at the seams. Windows were nail-fin units flashed with tape that may have let go. When the old siding comes off, check the OSB below each window corner: swollen, soft edges there point to a flashing failure that will repeat under any new cladding.",
+        "Lap siding nails through the sheathing into vertical studs. Vertical boards run parallel to those studs, so most of their length has nothing to bite. That is why board and batten needs a different substrate."
+      ]
+    },
+    {
+      "heading": "Furring strips and the space behind",
+      "paragraphs": [
+        "Horizontal furring, fastened through the wrap into each stud at the spacing the panel maker specifies, gives the boards a solid nailing line and leaves a narrow cavity behind them. Water that gets past a seam drains down that cavity and out at the base. Screen at the bottom and top keeps insects out of it.",
+        "The added depth moves the face of the wall outward, so window and door trim has to be built out to match. Plan that before ordering trim stock."
+      ]
+    },
+    {
+      "heading": "Where vertical lines suit a Colonial",
+      "paragraphs": [
+        "On a two-story Colonial, board and batten usually works in the gables, on a front entry bump-out, across a garage face or on dormers, while horizontal courses stay on the rest of the house. Where the gable meets the lap below, a band board with Z-flashing above it carries water out over the lower siding. Skip that flashing and the horizontal joint becomes the wettest spot on the house.",
+        "Keep batten spacing in proportion to the wall. A narrow gable looks better with tighter spacing; a wide garage face can take a broader rhythm. Center the pattern on the gable peak or a window so it does not end in a sliver at a corner."
+      ]
+    },
+    {
+      "heading": "Materials for vertical work",
+      "paragraphs": [
+        "Fiber cement panels paired with fiber cement battens, LP SmartSide panels, and vinyl in a vertical profile are the usual options. Engineered wood weighs less when it has to be carried up into a gable, and it is covered on our [engineered wood page for Peabody](/massachusetts/peabody/engineered-wood-siding). For a finished vertical pattern see the [board and batten work on a new build](/projects/board-batten-siding-new-construction-ma); the system itself is explained on the [board and batten service page](/services/board-and-batten-siding), and the [Peabody city page](/massachusetts/peabody) carries the city's housing figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we add board and batten only to the front gable of our Peabody Colonial?",
+      "a": "Yes, a single gable is a common place to start. What matters is the band and flashing at the line where the vertical gable sits on the horizontal courses below, so water from the upper wall cannot get behind the lower one."
+    },
+    {
+      "q": "Does vertical siding leak more than horizontal?",
+      "a": "Not when it is installed over furring with a drainage gap and flashed at every horizontal joint. Problems come from boards nailed straight to sheathing with no break to stop water at window heads."
+    },
+    {
+      "q": "Will the battens line up with our windows?",
+      "a": "They should. Battens are laid out from the window edges and the gable center first, then adjusted so spacing stays even. A layout drawn on the elevation before installation avoids odd strips at corners."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); manufacturer installation guides",
+  "derived": {
+    "32": "12 (1980s) + 7 (1990s) + 13 (2000s)"
+  }
+}

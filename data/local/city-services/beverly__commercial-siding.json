@@ -1,0 +1,52 @@
+{
+  "meta": "Commercial and multi-family siding in Beverly, MA: 4,815 homes in large buildings, wind on tall exposed walls, and phasing around tenants and shops.",
+  "answer": "Beverly has 4,815 homes in buildings of five or more units and 2,202 more in three- and four-unit buildings, and 40 percent of its homes are rented. On those buildings, a design wind speed of 119 mph and a coastline about 2 miles away shape fastening and flashing as much as the cladding choice, and the work is permitted under 780 CMR and phased so residents and ground-floor businesses keep their routines.",
+  "sections": [
+    {
+      "heading": "Wind pressure climbs with the building",
+      "paragraphs": [
+        "Wind load on cladding rises with height and is strongest near corners and roof edges. A three-story garden apartment and a five-story block in the same Beverly neighborhood can need different fastening schedules on their upper floors. Fiber cement and commercial-grade vinyl both publish nailing tables tied to design wind speed and exposure; the proposal should state which table applies and how corners and the top courses are fastened.",
+        "Open exposures facing water or wide parking areas see higher pressures than walls sheltered by neighboring buildings, so the plan can vary by elevation."
+      ]
+    },
+    {
+      "heading": "Garden complexes and downtown blocks",
+      "paragraphs": [
+        "Beverly's larger buildings range from wood-framed garden complexes spread across a site to mixed-use blocks near Beverly Center. A complex with several buildings can often be phased one building at a time, keeping staging out of most parking. Downtown, where storefronts sit at the sidewalk, staging and overhead protection are planned around shop hours and pedestrian routes.",
+        "Ask early whether lifts can reach every wall or whether pipe staging is needed, since that decision drives the schedule and how much parking is closed."
+      ]
+    },
+    {
+      "heading": "People inside the building",
+      "paragraphs": [
+        "In a rental building, residents need dated notices before each elevation starts, with clear instructions about balconies, window air conditioners and anything stored against exterior walls. In pre-1978 rental housing, EPA RRP rules require lead-safe practices and a pamphlet for occupants before work begins. One named contact for the owner and one for the crew keeps complaints from scattering.",
+        "Balconies deserve their own line in the plan. Each ledger is flashed across the top before cladding closes around it, and sliding doors get a sill pan, because those two spots let more water into multi-family walls than anywhere else on the building."
+      ]
+    },
+    {
+      "heading": "Writing a scope a board can approve",
+      "paragraphs": [
+        "Condominium boards and owner groups need a scope written clearly enough to vote on: cladding and trim materials, barrier and flashing at windows, balconies and doors, staging method, debris handling, permit responsibility and the order of the elevations. Bids written against the same list can be compared line by line.",
+        "Our [commercial building re-clad project](/projects/commercial-siding-windows-massachusetts) shows a finished example. The [commercial siding service page](/services/commercial-siding) explains how proposals are built, and the [Beverly city page](/massachusetts/beverly) has local housing figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the top floor of our Beverly building need different fastening?",
+      "a": "Often it does. Wind pressure on siding increases with height and near corners, and manufacturer nailing tables tighten the spacing for those zones."
+    },
+    {
+      "q": "Our complex has several buildings. Should they all be re-sided at once?",
+      "a": "One contract with buildings done in sequence is common. It keeps material and color consistent while limiting how much of the site is disrupted at a time."
+    },
+    {
+      "q": "Can we keep the existing trim and replace only the siding?",
+      "a": "Sometimes, if the trim is sound and its depth works with the new cladding. Rotted or lead-coated trim is usually replaced or wrapped during the same job."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR 10th ed., Table 301.2(2); EPA RRP",
+  "derived": {
+    "40": "100% minus 60% owner-occupied"
+  }
+}

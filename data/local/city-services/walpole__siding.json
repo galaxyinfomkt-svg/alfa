@@ -1,0 +1,48 @@
+{
+  "meta": "Siding replacement in Walpole, MA: what sits behind the siding on 1980s and 1990s Colonials and 1960s ranches, and what a new wall should include.",
+  "answer": "Walpole's busiest building decade was the 1980s, with 17% of its 9,801 homes, and the 1990s added another 14%, so most re-sides here start on a house between 27 and 46 years old. Those walls tend to share the same weak spots: early vinyl or cedar nailed over OSB or plywood, felt paper or a first-generation wrap, and windows installed with little or no flashing tape.",
+  "sections": [
+    {
+      "heading": "Inside a late twentieth-century Walpole wall",
+      "paragraphs": [
+        "Colonials and garrisons from the 1980s and 1990s were usually sheathed in OSB or plywood. OSB swells when it stays wet, and the swelling starts at the bottom corners of window openings and along the sill plate. Tear-off tends to reveal dark staining under each window where water got past an unflashed corner and ran down the sheathing for years.",
+        "Vinyl from that era was thinner than current panels and was often nailed tight, which explains the waves and cracked laps many owners notice now. Cedar clapboard from the same years is frequently cupped on the sunny elevations and painted over failing coats."
+      ]
+    },
+    {
+      "heading": "Ranches and split-levels from the 1960s",
+      "paragraphs": [
+        "Another 14% of the housing stock was built in the 1960s. Those ranches and splits often carry aluminum or cement-asbestos shingles, sometimes with vinyl added later on top. Asbestos-cement siding is removed under MassDEP 310 CMR 7.15, so identify it before any demolition. Any home built before 1978 also calls for EPA RRP lead-safe removal of painted surfaces."
+      ]
+    },
+    {
+      "heading": "What the replacement wall should include",
+      "paragraphs": [
+        "Damaged sheathing is cut out and replaced in full sheets where needed. A weather-resistant barrier goes over the whole wall, lapped so upper pieces shed onto lower ones. Windows that are staying get new flashing tape at the sill, jambs and head, in that order, and a pan or sloped sill where the old one trapped water.",
+        "Walpole's design ground snow load is 40 psf under 780 CMR, five pounds more than next-door Sharon. Snow piled against low walls and at roof-to-wall corners keeps siding wet for weeks, so kick-out flashing and clearance above grade and lower roofs belong in the scope."
+      ]
+    },
+    {
+      "heading": "Choosing what goes on next",
+      "paragraphs": [
+        "Because Walpole has no local historic district, material choice comes down to the house, the budget and how much upkeep the owner wants. A 1980s Colonial with straight walls takes vinyl, fiber cement or engineered wood equally well. The [siding service page](/services/siding) compares them, the [Walpole page](/massachusetts/walpole) covers the town, and [insulated siding in Walpole](/massachusetts/walpole/insulated-siding) looks at the oil-heated homes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "The sheathing on our 1980s Walpole Colonial is OSB. Will it all need to come off?",
+      "a": "Rarely all of it. Swollen or soft areas, usually under windows and along the bottom, are replaced. Sound OSB stays and is covered by the new barrier."
+    },
+    {
+      "q": "Only the west side of our house looks bad. Is a full re-side necessary?",
+      "a": "Not always. If the other walls are sound, one elevation can be redone, but matching an older color is hard. Many owners choose to re-side everything for a uniform look."
+    },
+    {
+      "q": "Will gutters and downspouts come off during the work?",
+      "a": "Usually yes, so the top course and the trim can be finished properly. The estimate should say whether they are rehung or replaced."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed.; EPA RRP; MassDEP 310 CMR 7.15",
+  "derived": {"27": "2026 - 1999", "46": "2026 - 1980"}
+}

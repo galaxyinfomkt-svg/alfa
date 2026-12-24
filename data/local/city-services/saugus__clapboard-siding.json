@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Saugus, MA: Greek Revival, Italianate and Victorian Eclectic houses among postwar ranches, belt courses, butt joints and reveal.",
+  "answer": "The Saugus inventory divides almost evenly between buildings dated to the 1800s (132) and to 1900 through 1949 (134), with Victorian Eclectic, Greek Revival, Italianate and Colonial Revival among the styles recorded most. Those are mostly clapboard houses, many now standing between postwar ranches, and the town's two National Register districts are parkways rather than streets of houses, so how a re-side looks is left to the owner's judgment.",
+  "sections": [
+    {
+      "heading": "One street, several reveals",
+      "paragraphs": [
+        "Drive a Saugus street and the clapboard changes from house to house: a narrow exposure on an 1800s farmhouse, a wider one on an early 1900s Colonial Revival, wide vinyl on a 1960s ranch next door. When the older house is re-sided, the temptation is to pick the product that is easiest to buy. Matching the house, not the neighbors, keeps its age legible.",
+        "Measure the existing exposure on a sheltered wall before the tear-off, and write it into the scope."
+      ]
+    },
+    {
+      "heading": "Victorian Eclectic walls with more than one pattern",
+      "paragraphs": [
+        "Victorian Eclectic houses, 33 of them in the inventory, often mix clapboard with shingles, use belt boards between floors and set a water table board at the base. Each of those horizontal boards is a ledge where water stops, so each needs a drip cap or flashing tucked under the barrier above, and the clapboard above it starts with a slight kick so the first course sheds water past the trim.",
+        "Removing those boards to simplify the job flattens the house; rebuilding them with flashing costs a little more and keeps it recognizable."
+      ]
+    },
+    {
+      "heading": "Butt joints along a long run",
+      "paragraphs": [
+        "Every place two boards meet end to end is a path for water. Joints are staggered so none line up within the nearby courses, a flashing piece goes behind each one, and on wood or fiber cement the ends are primed before assembly. On cedar, a scarf joint cut at an angle sheds water better than a square butt.",
+        "The wall below is wrapped in a continuous barrier, with taped and flashed windows, before the first board goes on."
+      ]
+    },
+    {
+      "heading": "Additions that have to blend in",
+      "paragraphs": [
+        "A new garage or family room on an older Saugus house is where mismatched clapboard shows most. Use the same reveal, the same corner board width and the same material or a close profile, and carry the courses across at the same heights where the old and new walls meet. Material options are on the [clapboard siding page](/services/clapboard-siding), the inventory figures are on the [Saugus page](/massachusetts/saugus), and vertical gable treatments are covered under [board and batten in Saugus](/massachusetts/saugus/board-and-batten-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Saugus Greek Revival has aluminum over the clapboard. Can the original be saved?",
+      "a": "Often some of it can. Once the aluminum is off, sound boards can be scraped and painted with lead-safe methods, and damaged sections replaced with matching profile stock."
+    },
+    {
+      "q": "How wide should the reveal be on a Victorian Eclectic house?",
+      "a": "Whatever the original was. Measure it on a protected wall and use a story pole so the new courses repeat it and align with the windows."
+    },
+    {
+      "q": "Does new clapboard need a water table board at the bottom?",
+      "a": "If the house had one, yes. It gives the wall a base, and with proper flashing on top it moves water away from the sill and foundation."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (dates, styles, districts)",
+  "derived": {}
+}

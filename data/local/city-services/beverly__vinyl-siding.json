@@ -1,0 +1,48 @@
+{
+  "meta": "Vinyl siding in Beverly, MA: replacing aging vinyl on 1980s and 1990s houses, 107 frost nights a year, zero-degree mornings and a coastal wind rating.",
+  "answer": "Eighteen percent of Beverly's homes were built in the 1980s and 1990s, and many houses of that era now wear vinyl or hardboard that has been on the wall for decades. With 107 frost nights in an average year, a range of 74 to 126, and about 2 nights at or below zero, replacement vinyl rated to ASTM D3679 has to be hung to move and chosen to stay tough in hard cold.",
+  "sections": [
+    {
+      "heading": "Reading the old vinyl before it comes off",
+      "paragraphs": [
+        "Tired vinyl tells a story. A chalky film that rubs off on your hand means the surface has weathered. Panels that bow between nails were fastened too tight or butted too close at the ends. A south wall noticeably paler than the north side shows how hard sun works on a Beverly lot with open exposure. Cracks at corners and around hose bibs often trace back to impact on a cold day.",
+        "Walk the house with whoever writes the estimate and point these out. They help decide panel thickness, color and which details the new installation should change."
+      ]
+    },
+    {
+      "heading": "Hardboard hiding underneath",
+      "paragraphs": [
+        "Some houses built in the 1980s were first sided with hardboard lap siding, a pressed wood fiber product that swells and softens once water gets past its paint. When vinyl went over it later, the hardboard stayed in place. A full tear-off removes both layers, which exposes the sheathing and lets any soft spots be replaced before the barrier goes on."
+      ]
+    },
+    {
+      "heading": "Hanging panels for a zero-degree morning",
+      "paragraphs": [
+        "Every panel is nailed in the middle of its slot, with the head left a hair proud so the panel slides. Ends stop short inside channels and corners, and the gap is set by the day's temperature: wider when panels are hung on a frosty morning, because they will only get longer from there. A level starter strip at the bottom keeps every course above it true.",
+        "Vinyl stiffens in deep cold, so panels are stored flat, handled gently and never bent sharply around a corner on a frigid day."
+      ]
+    },
+    {
+      "heading": "Wind off the water",
+      "paragraphs": [
+        "Beverly's design wind speed is 119 mph under 780 CMR, and the city center lies about 2 miles from the coast. Panels tested to the wind load provisions of ASTM D3679 and lines with a rolled or double nail hem resist being peeled off in a storm. Fasteners should reach framing, not just sheathing, along the upper courses and corners. The [Beverly city page](/massachusetts/beverly) has the climate figures, and the [vinyl siding service page](/services/vinyl-siding) compares panel grades."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why did the vinyl on our south wall fade faster than the north side?",
+      "a": "Ultraviolet exposure breaks down the surface pigment, and a sunny wall gets far more of it. Newer panel lines use more fade-resistant formulas, and lighter colors show fading less."
+    },
+    {
+      "q": "What does a double nail hem do?",
+      "a": "It doubles the vinyl at the nailing strip, which stiffens the top edge and helps the panel stay on in strong gusts. It is worth asking about for walls that face open water or wide fields."
+    },
+    {
+      "q": "Is spring or fall a better time to re-side with vinyl in Beverly?",
+      "a": "Either works when the panels are gapped for the temperature on install day. Mild weather makes handling easier and lets any sealants cure properly, so shoulder seasons are popular."
+    }
+  ],
+  "sources": "NOAA RCC-ACIS, PRISM 1991-2020; Census ACS 2020-24 (B25034); 780 CMR 10th ed.; ASTM D3679",
+  "derived": {"18": "12% 1980s + 6% 1990s"}
+}

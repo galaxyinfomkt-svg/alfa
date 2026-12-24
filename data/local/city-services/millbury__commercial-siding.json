@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial and multi-family siding in Millbury, MA: 851 homes in buildings of three or more units, which code volume applies, and close lot lines.",
+  "answer": "Millbury has 416 homes in three- and four-unit buildings and 435 in buildings of five or more, 851 in all, plus 440 attached units. Once a building holds three or more homes, it generally moves out of the residential volume of 780 CMR and into the base building code, which changes the permit review, the fire rules for the exterior wall and who signs off.",
+  "sections": [
+    {
+      "heading": "Which part of the code applies",
+      "paragraphs": [
+        "Massachusetts applies its residential volume to one- and two-family houses and to townhouses. Three-family houses and larger apartment buildings fall under the base code, the same family of rules used for commercial buildings. The difference shows up in how the exterior wall is reviewed: combustibility of the cladding, distance to the property line and, on some projects, drawings by a design professional.",
+        "The Millbury building department decides for each address, so the question belongs at the start, before a material is chosen."
+      ]
+    },
+    {
+      "heading": "Close lot lines and fire separation",
+      "paragraphs": [
+        "Older multi-family buildings near the town center often stand close to their side lines. On walls very near a lot line, the code can limit combustible siding or call for specific tested assemblies. Non-combustible fiber cement eases that; vinyl may still be allowed depending on the building and the distance. Ask that the proposal list the cladding wall by wall rather than one product for the whole building.", "Tight side yards also limit staging. Where a ladder or lift cannot fit between buildings, pump jacks or pipe staging set on the neighbor's side may need a written access agreement before work starts, and that should be sorted out before the schedule is promised to tenants."
+      ]
+    },
+    {
+      "heading": "Condo associations and attached units",
+      "paragraphs": [
+        "Townhouse and condominium owners share walls and often share the decision. The master deed and bylaws say who owns the siding and who pays for it. One specification approved by the board, with color and profile fixed, prevents a patchwork when units are re-sided in separate phases or separate years.",
+        "Boards often ask for a sample panel installed on one wall before the full vote, which settles color disputes early."
+      ]
+    },
+    {
+      "heading": "Running the job with people at home",
+      "paragraphs": [
+        "Work moves one elevation at a time, with notices to residents before each, and debris containers placed where they do not block parking. Rental buildings built before 1978 are covered by EPA RRP lead-safe rules, and asbestos-cement shingles, if present, come off under MassDEP 310 CMR 7.15.",
+        "The [commercial siding service page](/services/commercial-siding) outlines how proposals are organized, the [Millbury page](/massachusetts/millbury) breaks down building types, and our [commercial building re-clad](/projects/commercial-siding-windows-massachusetts) shows similar work."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is a Millbury three-family a residential or a commercial job?",
+      "a": "For code purposes it usually falls under the base building code, not the residential volume. On site the siding work looks much like a house, but the permit review asks for more detail."
+    },
+    {
+      "q": "Can units in a Millbury condo be re-sided in different years?",
+      "a": "Yes, if the association approves a single specification first. Color, profile and trim then stay consistent even when the work is split over time."
+    },
+    {
+      "q": "Does vinyl work on a five-unit building?",
+      "a": "Often, depending on the construction type, the height and how close each wall sits to the lot line. The building official confirms before materials are ordered."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); 780 CMR 10th ed.; EPA RRP; MassDEP 310 CMR 7.15",
+  "derived": {"851": "416 in 3-4 unit + 435 in 5+ unit buildings"}
+}

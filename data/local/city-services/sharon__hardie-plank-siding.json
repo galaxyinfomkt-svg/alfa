@@ -1,0 +1,48 @@
+{
+  "meta": "HardiePlank in Sharon, MA: fiber cement at 299 feet with a 122 mph design wind, older framing under heavier boards, and silica dust control.",
+  "answer": "Sharon sits at about 299 feet, and the state building code assigns it a 122 mph design wind and a 35 psf ground snow load, so HardiePlank here is planned around fastening first. Fiber cement is heavy, and with 39% of homes built before 1960, the framing behind the boards often needs checking before a full wall of planks is hung on it.",
+  "sections": [
+    {
+      "heading": "Nailing for wind on an exposed lot",
+      "paragraphs": [
+        "James Hardie's installation instructions tie the nail type, length and spacing to the wind zone and the framing. On open lots and along the shoreline of Lake Massapoag, wind pressure on the corners of a tall wall is real, so planks are fastened into studs at the spacing the instructions call for, and face nailing may replace blind nailing where the design wind requires it.",
+        "Nails go in flush with the face. A nail overdriven into the board loses holding power and starts a crack, and one left proud keeps the next course from lying flat."
+      ]
+    },
+    {
+      "heading": "Older framing and the weight of cement board",
+      "paragraphs": [
+        "Fiber cement weighs considerably more than vinyl or wood clapboard. On a Sharon bungalow or Colonial Revival from before 1960, studs may be irregular in spacing, sheathing may be wide boards, and walls are often a little out of plumb. Locating each stud and marking it on the wrap is part of the layout, because nailing into sheathing alone does not meet the manufacturer's instructions.",
+        "Where a wall bows, shimming or furring before the first course keeps the reveal straight. A rigid plank laid over a wave shows every dip from the street."
+      ]
+    },
+    {
+      "heading": "Keeping silica dust out of the yard and the house",
+      "paragraphs": [
+        "Cutting fiber cement releases crystalline silica, which OSHA regulates on job sites. The safer way is score-and-snap or shear cuts for most pieces, and a dust-collecting saw for the rest, set up away from open windows, a neighbor's patio or a vegetable garden. Sharon's wooded lots and close neighbors near the lake make placement of the cutting station worth discussing at the first visit."
+      ]
+    },
+    {
+      "heading": "Clearances that keep the board dry",
+      "paragraphs": [
+        "Snow that sits against a wall for weeks soaks any exposed board edge. James Hardie specifies a gap above finished grade, above roofs where a sidewall meets a lower roof, and above decks and steps. Those gaps, plus primed and sealed cut ends and flashed butt joints, are what let the plank shed water through a full winter. The [HardiePlank service page](/services/hardie-plank-siding) has the product details, and the [Sharon page](/massachusetts/sharon) covers the town's housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is HardiePlank too heavy for our prewar Sharon bungalow?",
+      "a": "Usually not, when the planks are fastened into studs and the framing is sound. A bowed or soft wall should be repaired or furred first, and that step belongs as a line item on the estimate."
+    },
+    {
+      "q": "Does fiber cement hold up on a lakefront house in Sharon?",
+      "a": "The board itself does not rot, but the edges still need protection. Clearances above decks and grade, sealed cuts and a drained wall behind the plank matter more near the water than the product name."
+    },
+    {
+      "q": "Should we order factory color or paint after installation?",
+      "a": "Factory color saves a step and gives an even finish. Painting on site allows any shade and touch-up from the same can. Either way, cut ends and nail heads need touch-up with matching paint."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); ACS 2020-24 (B25034); ASTM C1186; OSHA silica rule",
+  "derived": {}
+}
