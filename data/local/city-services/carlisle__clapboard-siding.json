@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Carlisle, MA: Greek Revival, Federal and Postwar Traditional houses, the Carlisle Historic District review and choosing the board.",
+  "answer": "The state inventory for Carlisle records 44 Postwar Traditional houses, 35 Colonial Revival, 23 Greek Revival and 21 Federal, and almost all of them are clapboard. Inside the local Carlisle Historic District, changing that clapboard usually means a review before work starts; elsewhere, the job is about keeping the proportions that make each style look right.",
+  "sections": [
+    {
+      "heading": "Review in the historic district",
+      "paragraphs": [
+        "Carlisle is one of the towns that has a local historic district, not only a listing on a register. Under Massachusetts law, local districts generally require a certificate from the district commission for exterior changes visible from a public street. Replacing wood clapboard with the same thing may be simple to approve; switching to a different material, changing the reveal or removing trim is more likely to get questions.",
+        "Bring photos of the existing walls, the product sheet and a sample board to the review. Approval should be in hand before materials are ordered."
+      ]
+    },
+    {
+      "heading": "Greek Revival and Federal detail",
+      "paragraphs": [
+        "Greek Revival houses carry wide corner boards shaped like pilasters and a deep frieze under the roof. Federal houses use slimmer trim and a tighter, very even reveal. Twenty-one buildings in town are recorded as Colonial too, older than either. On all of these, lead paint is almost certain on old boards and trim, so the removal follows EPA lead-safe rules.",
+        "Cedar clapboard, back-primed and painted, matches the originals most closely. Smooth fiber cement can stand in where the commission allows it; wood-grain embossing tends to look wrong on these facades."
+      ]
+    },
+    {
+      "heading": "Postwar Traditional houses",
+      "paragraphs": [
+        "The most-recorded style in the town inventory is Postwar Traditional: Capes, ranches and two-story houses built after the war with clapboard or shingles. These houses often had a slightly wider reveal and simpler trim. For them, fiber cement, engineered wood or cedar all work, and the main question is maintenance: how often you want to paint, and how shaded the walls are."
+      ]
+    },
+    {
+      "heading": "Laying out the reveal",
+      "paragraphs": [
+        "Before the first board, measure the existing exposure on several walls and set a story pole so courses meet window heads and sills cleanly. Butt joints are flashed or backed with a joint piece and staggered so they never line up from course to course. A drip cap above each window head, tucked under the wrap, sends water out over the casing.",
+        "Read about profiles and materials on our [clapboard siding page](/services/clapboard-siding), and see housing and style data on the [Carlisle page](/massachusetts/carlisle)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does replacing clapboard in the Carlisle Historic District need approval?",
+      "a": "In most cases, yes, if the walls can be seen from a public street. Contact the district commission before ordering materials and bring samples and photos."
+    },
+    {
+      "q": "Can fiber cement clapboard replace wood on a Greek Revival?",
+      "a": "Visually it can, with a smooth face and the original corner and frieze trim. Inside the district, the commission decides whether the substitute is acceptable."
+    },
+    {
+      "q": "What reveal should a Postwar Traditional house in Carlisle have?",
+      "a": "Match the existing exposure. Postwar houses often used a slightly wider reveal than older ones, and changing it makes the walls look out of scale with the windows."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; Mass. G.L. c. 40C; EPA RRP; ASTM C1186",
+  "derived": {}
+}

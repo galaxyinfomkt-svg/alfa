@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated siding in Boylston, MA: 61% of homes heat with oil, the town is on the base energy code, and foam-backed vinyl changes every window detail.",
+  "answer": "Boylston is an oil town: 1,196 of its 1,966 occupied homes, about 61%, heat with fuel oil, a far larger share than gas. For owners paying by the delivery, insulated vinyl adds a continuous layer of foam across the studs during a re-side, and the extra thickness has to be planned at every window, door and fixture on the wall.",
+  "sections": [
+    {
+      "heading": "Why oil heat shifts the math",
+      "paragraphs": [
+        "A wall framed with studs loses heat through the wood itself, because each stud is a weak spot between cavities of insulation. Foam backing on the siding covers those studs from the outside. The gain on any single wall is modest, and it does not replace insulation inside the wall, but on a house that burns oil all winter, cutting the drafty feel of exterior walls is often what owners notice first.",
+        "The panel's foam is covered by ASTM D7793, which sets a minimum R-value for the backing. Ask for the rated value of the product being quoted and compare that number between bids, since foam thickness varies by brand and profile."
+      ]
+    },
+    {
+      "heading": "Window and door depth",
+      "paragraphs": [
+        "Foam-backed panels stand farther off the wall than standard vinyl. Existing window casings that were flush with the old siding end up recessed, and J-channel alone looks thin. The usual answer is to build out the trim with wider casing or a window surround made for insulated siding, so water still sheds over the face instead of running into a pocket.",
+        "Light fixtures, outlets, dryer vents, the oil fill pipe and the tank vent all need mounting blocks deep enough for the new wall. With most Boylston houses on oil, that fill-and-vent pair is on almost every job, and it gets a split block flashed into the wrap so the delivery driver can still reach it."
+      ]
+    },
+    {
+      "heading": "The energy code in town",
+      "paragraphs": [
+        "According to the state energy office's adoption list, Boylston uses the base energy code, not either of the stricter opt-in codes that some neighboring towns follow. A re-side still needs a building permit under the state building code, and when walls are opened the building department may ask about insulation in any cavity that is exposed. Call before the job starts so the scope and the estimate agree on what happens if the cavities turn out to be empty.",
+        "The town's own light department supplies the power, and the 11% of homes heating with electricity may be weighing heat pumps. If so, plan the line set and outdoor unit bracket before the siding goes on."
+      ]
+    },
+    {
+      "heading": "Who it suits",
+      "paragraphs": [
+        "Insulated vinyl fits a full tear-off on a house with flat, simple walls. It is less suited to a historic exterior or a wall full of small trim details. See our [insulated siding page](/services/insulated-siding), the [Boylston town page](/massachusetts/boylston), and standard [vinyl siding in Boylston](/massachusetts/boylston/vinyl-siding) for a lighter panel."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will insulated siding lower the oil bill on my Boylston house?",
+      "a": "It can help, but no honest installer can promise a number. Savings depend on what is in the wall now, air leaks, windows and how the house is heated. Air sealing and attic insulation often matter more and cost less."
+    },
+    {
+      "q": "Can insulated siding go over my old clapboard to save the tear-off?",
+      "a": "Manufacturers allow it over a flat, sound surface, but you lose the chance to inspect the sheathing and flash the windows properly. On older houses a tear-off is usually the better path."
+    },
+    {
+      "q": "Does the foam trap moisture in the wall?",
+      "a": "The foam is perforated or grooved so water can drain behind it, and the house wrap underneath stays the real water barrier. Proper flashing at openings matters more than the foam itself."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25040); Mass. DOER adoption list, Nov. 2026; ASTM D7793",
+  "derived": {}
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard in Littleton, MA: matching the reveal on houses older than 1800, Italianate and Victorian trim, graduated exposure and choosing a modern board.",
+  "answer": "The state inventory records 43 Littleton buildings dated before 1800, the oldest from 1676, plus 17 Italianate and 39 Victorian Eclectic houses from the following century. On houses that old, clapboard work starts by reading the existing wall: how wide each course shows, whether the reveal changes from bottom to top, and how the boards meet the corners and trim.",
+  "sections": [
+    {
+      "heading": "Reading an early wall before it comes down",
+      "paragraphs": [
+        "Hand-split or hand-planed clapboards on very early houses were often shorter than modern boards and sometimes laid with a reveal that grows slightly from the sill toward the eaves, so courses line up with the windows on each floor. That graduated layout is easy to lose. Measure each course at the bottom, middle and top of a wall, mark where joints fall, and photograph the corner and casing details before any board is pulled.",
+        "The 12 buildings the inventory lists simply as Colonial and the 33 recorded as Federal tend to have the narrowest reveals in town. Wider modern boards on those facades make the house look larger and newer than it is."
+      ]
+    },
+    {
+      "heading": "Italianate and Victorian trim decides the layout",
+      "paragraphs": [
+        "Italianate houses carry deep eaves on brackets, tall windows with heavy hoods and wide corner boards. Victorian Eclectic houses add bay windows, belt courses and shingled gables. In both, clapboard courses must die cleanly into each trim piece, so the trim is repaired or rebuilt first and the board layout is set around it, not the other way around.",
+        "Every head casing gets a metal drip cap lapped behind the wrap above it, and window sills keep their projection so water drips clear of the course below. Where a bay window meets the main wall, the joint is flashed as if it were a small roof."
+      ]
+    },
+    {
+      "heading": "Choosing a board that reads as clapboard",
+      "paragraphs": [
+        "Old clapboard can be replaced with cedar, fiber cement certified to ASTM C1186, engineered wood or vinyl that meets ASTM D3679. For the oldest houses, a smooth-faced board in the original width matters more than the material, along with boarded corners rather than plastic corner posts. Cedar can be cut to any reveal on site; most manufactured boards come in fixed widths, so check that one fits the measured exposure before choosing.",
+        "Butt joints are staggered and backed with flashing, and courses are set from a level line struck around the house, with any correction for an out-of-level sill absorbed out of sight."
+      ]
+    },
+    {
+      "heading": "Approvals and further reading",
+      "paragraphs": [
+        "The state lists no local historic district and no National Register district in Littleton, so the choice of board is usually the owner's, but the building department should still confirm. The [clapboard siding page](/services/clapboard-siding) explains each lap material, and the [Littleton town page](/massachusetts/littleton) covers local housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "My Littleton house was built before 1800. Should the new clapboard have a graduated reveal?",
+      "a": "If the original wall had one, yes. Measure the existing courses floor by floor; if the reveal widens toward the eaves, the new boards should follow the same layout so courses still align with the windows."
+    },
+    {
+      "q": "What happens to the brackets and window hoods on a Littleton Italianate during a clapboard job?",
+      "a": "They stay, or they are rebuilt to the same size if rot has gone too far. They are usually removed or protected before the old boards come off, then set back over new flashing so the new courses tuck under them."
+    },
+    {
+      "q": "Where should butt joints fall on a long clapboard wall?",
+      "a": "Spread out, with no two joints stacked within a few courses, and over framing or a flashing strip. On cedar, long boards cut down the number of joints; on manufactured boards, the layout is planned before cutting begins."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; ASTM C1186; ASTM D3679",
+  "derived": {}
+}

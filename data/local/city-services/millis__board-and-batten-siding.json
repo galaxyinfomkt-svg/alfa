@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Millis, MA: newer townhouses, gables and additions on older Capes, blocking, flashing breaks and stretch code questions.",
+  "answer": "About 11% of Millis homes were built since 2010, part of the newer townhouse developments the town page describes, and that is where vertical board and batten shows up most often, along with gables, dormers and additions on older Capes. The vertical seams carry water straight down, so the wall needs nailing support and a flashed break wherever a horizontal line interrupts it.",
+  "sections": [
+    {
+      "heading": "Additions and newer construction",
+      "paragraphs": [
+        "Census counts put 5% of Millis homes in the 2010s and 6% in the 2020s. Builders of that period often mix lap siding on the main walls with vertical panels on gables, entries or a garage face. On older houses, owners adding a family room or a second-floor dormer sometimes choose board and batten for the new part so it reads as a deliberate addition rather than a mismatch.",
+        "Millis adopted the Massachusetts stretch energy code in July 2016. For a new addition, the insulation and air-sealing requirements come from that code, so the wall build-up behind the siding (sheathing, any exterior foam, the weather barrier) should be settled with the building department before the cladding is ordered."
+      ]
+    },
+    {
+      "heading": "Backing for vertical boards",
+      "paragraphs": [
+        "Lap siding nails into studs running up the wall. Vertical panels run parallel to those studs, so between them there is nothing to fasten to except sheathing. The usual answer is horizontal blocking between the studs on new framing, or horizontal furring strips over the wrap on an existing wall. Furring also creates a small air space that lets the back of the boards dry, useful on the shaded side of a townhouse row.",
+        "Strips are spaced to suit the manufacturer's nailing schedule and are themselves fastened into the framing."
+      ]
+    },
+    {
+      "heading": "Horizontal breaks and battens",
+      "paragraphs": [
+        "Water running down a vertical seam stops at the first ledge it meets: a window head, a band board between floors, the joint between two panel lengths. Each of those spots gets a Z-flashing or drip cap tucked under the wrap above and lapped over the boards below. Skipping it is the most common reason vertical siding rots at mid-wall.",
+        "Batten spacing changes the character. Narrow spacing gives a barn-like rhythm; wider spacing reads more modern. On a short Cape gable, keep the spacing even from both rakes so the outer battens are not crowded."
+      ]
+    },
+    {
+      "heading": "Materials that work vertically",
+      "paragraphs": [
+        "Fiber cement panels with fiber cement battens hold paint well and resist fire. LP SmartSide engineered wood panels are lighter and easier to handle on a ladder. Vinyl board and batten is the budget option and must still float on its nails. The [board and batten siding page](/services/board-and-batten-siding) compares them, the [Millis overview](/massachusetts/millis) shows the local construction decades, and a finished example is in [this new-construction board and batten project](/projects/board-batten-siding-new-construction-ma)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we put board and batten on just the gables of our Millis Cape?",
+      "a": "Yes, and it is a common combination. The joint where the vertical gable meets the lap siding below needs a flashed band or water table so gable water drains outside the lower wall."
+    },
+    {
+      "q": "Does vertical siding need different trim around windows?",
+      "a": "Window casings are usually built out to the thickness of the batten so boards butt cleanly against them, and every window head gets its own flashing."
+    },
+    {
+      "q": "Will board and batten clash with the lap siding on the rest of our townhouse row?",
+      "a": "Check the association rules first. If allowed, limiting the vertical siding to gables or an entry bay usually keeps the row looking consistent."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); Mass. DOER stretch code adoption list",
+  "derived": {"11": "5 (2010s) + 6 (2020s)"}
+}

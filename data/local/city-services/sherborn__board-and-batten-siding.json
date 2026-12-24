@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Sherborn, MA: barns, farm outbuildings, new custom homes and additions, with blocking, furring and flashed horizontal breaks.",
+  "answer": "Sherborn's working farms and large agricultural lots make vertical siding a familiar sight on barns, sheds and carriage houses, and owners of newer custom homes often borrow that look for gables, garages and additions. On a heated building, board and batten needs fastening support between studs and flashing at every horizontal break, details a barn wall never had.",
+  "sections": [
+    {
+      "heading": "From barn wall to living space",
+      "paragraphs": [
+        "Traditional barn siding was wide boards nailed vertically to horizontal girts, with battens covering the gaps. Air moved freely through it, which kept the hay dry and the boards from rotting. A converted barn, a new studio or a house addition cannot work that way: it has sheathing, a weather barrier, insulation and an interior that must stay dry.",
+        "That is why modern board and batten is built in layers. Horizontal blocking between studs or horizontal furring over the wrap gives nails something solid to bite. Furring also leaves a drainage space behind the panels, a little like the open back of the old barn wall."
+      ]
+    },
+    {
+      "heading": "Breaks, heads and the bottom edge",
+      "paragraphs": [
+        "Water runs straight down vertical seams. At every window head, every band between stories and every joint where one panel length sits on another, a Z-flashing or drip cap must send that water out. At the base, the boards stop above grade and above any roof they meet, with a kick-out where a roof edge ends against the wall.",
+        "Sherborn's ground snow load of 40 psf and its long frost season mean snow and ice sit against the bottom of walls for weeks. Keep cut ends sealed and the lowest edge clear of drifts and mulch."
+      ]
+    },
+    {
+      "heading": "New homes and additions",
+      "paragraphs": [
+        "Only about 9% of Sherborn homes were built since 2000, split evenly across the 2000s, 2010s and 2020s. New houses and additions started now fall under the opt-in energy code the town adopted in 2024. Wall assemblies with exterior foam or thicker sheathing change how vertical siding is fastened, so the siding details belong in the drawings, not left for the crew to work out.",
+        "For an addition to an older house, vertical siding can set the new part apart honestly while the original keeps its clapboard."
+      ]
+    },
+    {
+      "heading": "Choosing the panels",
+      "paragraphs": [
+        "Fiber cement panels with matching battens resist fire and hold paint. LP SmartSide engineered wood panels are lighter and tolerate knocks from equipment around a working barn. Real wood boards suit a restoration but need regular finish. The [board and batten siding page](/services/board-and-batten-siding) compares them, the [Sherborn page](/massachusetts/sherborn) gives the local building data, and [this new-construction board and batten project](/projects/board-batten-siding-new-construction-ma) shows the finished look."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We are converting a Sherborn barn into living space. Can the old siding stay?",
+      "a": "Sometimes the old boards can be reused on the outside of a new insulated wall. The original siding alone will not keep weather out of a heated room."
+    },
+    {
+      "q": "Which batten spacing looks right on a Sherborn farmhouse addition?",
+      "a": "Wider spacing reads more traditional on agricultural buildings; narrower spacing looks more modern. Mock up a section before committing."
+    },
+    {
+      "q": "Does board and batten need a permit on an outbuilding?",
+      "a": "It depends on the building and its use. Check with the Sherborn building department before work begins."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed.; Mass. DOER",
+  "derived": {"9": "3 (2000s) + 3 (2010s) + 3 (2020s)"}
+}

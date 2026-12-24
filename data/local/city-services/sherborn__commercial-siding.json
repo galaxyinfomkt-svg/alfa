@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial and multi-unit siding in Sherborn, MA: a small stock of apartments and attached homes, town center buildings, permits and lead-safe work.",
+  "answer": "Shared buildings are rare in Sherborn: the Census counts 42 homes in buildings of five or more units, 46 in three- and four-unit buildings, 10 in two-family houses and 73 attached single-family homes. Re-siding any of them, or a commercial building at the town center, needs a permit under the state building code and, if built before 1978, lead-safe methods around the people who live or work there.",
+  "sections": [
+    {
+      "heading": "A small, varied set of buildings",
+      "paragraphs": [
+        "With 89% of homes being detached single-family houses, Sherborn's multi-unit and commercial buildings form a short list, and each tends to be its own case, whether a condominium group, an apartment building, a house divided into units or a business building near the center. Roughly 11% of homes are rented.",
+        "The person who approves the work varies too. A condo board needs a vote and a budget; a landlord needs to notify tenants; a business owner needs the entrance open during opening hours."
+      ]
+    },
+    {
+      "heading": "Code, fire and the historic center",
+      "paragraphs": [
+        "Multi-unit and commercial cladding is reviewed under 780 CMR. Inspectors look at fire performance near property lines and between units, the weather barrier and flashing, and fastening for the 120 mph design wind speed. Fiber cement, which meets ASTM C1186 and does not burn, answers many of those questions directly; commercial-grade vinyl is also used.",
+        "Buildings inside the Sherborn Center Local Historic District face the commission as well as the building department. Material, color and trim changes visible from the street may need approval, so the application belongs early in the schedule."
+      ]
+    },
+    {
+      "heading": "Lead and working around occupants",
+      "paragraphs": [
+        "Most Sherborn homes, 73%, predate 1980, and for any built before 1978 the EPA renovation rule covers rental units as well as owner-occupied homes. That means ground containment, bagged debris, no power sanding without dust collection, and a verified cleanup before people return.",
+        "Ask for the work to proceed one elevation at a time, closing each wall before opening the next, with residents told in advance which side is next. Entrances, parking and fire egress need to stay clear throughout."
+      ]
+    },
+    {
+      "heading": "Specifying the work",
+      "paragraphs": [
+        "A proposal for a multi-unit building should list each elevation, removal and disposal, sheathing repair pricing, weather barrier and flashing, the new material and color, lead-safe steps and who pulls the permit. The [commercial siding page](/services/commercial-siding) outlines how occupied buildings are handled, the [Sherborn page](/massachusetts/sherborn) has the housing counts, and [this commercial siding project](/projects/commercial-siding-massachusetts) shows a completed facade."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We manage a small Sherborn condo group. Should all buildings be done at once?",
+      "a": "Not necessarily. Phasing over seasons works if every phase uses the same product, color and details, recorded in writing after the first building."
+    },
+    {
+      "q": "Does a commercial building in the Sherborn town center need historic approval for new siding?",
+      "a": "If it sits in the local historic district, likely yes for visible changes. Contact the commission before finalizing materials."
+    },
+    {
+      "q": "Can residents stay while their building is re-sided?",
+      "a": "Usually. Work happens outside, wall by wall. Notice before each side and clear access to doors and parking keep disruption low."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25003, B25024); 780 CMR 10th ed.; EPA RRP; ASTM C1186",
+  "derived": {"11": "100 - 89 owner-occupied"}
+}

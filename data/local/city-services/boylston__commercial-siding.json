@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial and multi-unit siding in Boylston, MA: small condo and townhouse groups, two-family homes, board approvals, permits and phased re-cladding.",
+  "answer": "Boylston has very little large multi-family housing: the census counts 59 homes in buildings of five or more units and 30 in three- and four-unit buildings, next to 151 attached townhouse-style homes. Re-cladding here usually means a small condominium group, a two-family rental or a single mixed-use building, each with an owner, board or tenant to coordinate.",
+  "sections": [
+    {
+      "heading": "Small associations, big decisions",
+      "paragraphs": [
+        "A townhouse association with a handful of buildings faces the same choices as a large complex, with fewer owners to spread the cost. The board needs a proposal it can present clearly: one product and color for every building, the scope for each wall, and an order of work that matches how the reserve fund can pay. Splitting the work into phases is common, and each phase should repeat the same details so the first and last buildings match.",
+        "Attached homes share walls and rooflines. Where one unit's siding meets the next, the joint at the party wall needs trim and flashing that survive owners making changes on their own side later. Writing that detail into the association's records keeps it consistent."
+      ]
+    },
+    {
+      "heading": "Two-family houses and rentals",
+      "paragraphs": [
+        "Census figures list 58 homes in two-unit buildings, and about 21% of Boylston housing is rented. For a landlord, the practical questions are access and notice: when the crew will reach each side, which entry stays usable, and where the dumpster goes on a lot that may share a driveway. Tenants can normally stay in place while the walls are done one at a time.",
+        "Many of these buildings are older. If painted surfaces date before 1978, the EPA renovation rule applies to rentals as well, and lead-safe work practices are required around occupied units."
+      ]
+    },
+    {
+      "heading": "Permit, fire separation and material",
+      "paragraphs": [
+        "Re-cladding a multi-unit building is permitted work under 780 CMR. The building inspector may look at fire separation where buildings are close together and at how the house wrap and flashing are installed. Fiber cement, which does not burn, simplifies those questions near lot lines. Commercial-grade vinyl is lighter and needs no paint, which keeps future association budgets down.",
+        "The design wind speed for town is 117 mph, and an exposed hillside building with long gable walls takes the full force. Fastening schedules for either material should match that speed."
+      ]
+    },
+    {
+      "heading": "Where to start",
+      "paragraphs": [
+        "Gather the building drawings or a site plan, recent photos of each wall, and any notes about past leaks. Our [commercial siding service page](/services/commercial-siding) describes how occupied buildings are handled, the [Boylston town page](/massachusetts/boylston) summarizes local housing, and a mixed project with new windows is shown in the [commercial re-clad project](/projects/commercial-siding-windows-massachusetts)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Boylston condo group has only a few buildings. Is phasing still worth it?",
+      "a": "Often yes, if the reserve fund cannot cover everything in one year. The important part is fixing the product, color and details in writing before phase one, and buying spare material so later phases match."
+    },
+    {
+      "q": "Who signs off on a re-side for an attached unit?",
+      "a": "In most associations, exterior walls are common property and the board must approve the work, even if one owner pays. Check the master deed and bylaws before ordering material."
+    },
+    {
+      "q": "Can a two-family house be re-sided while both units are occupied?",
+      "a": "Yes. Work moves around the building one wall at a time, with each wall closed and weathertight before the crew moves on. Tenants should get notice before work reaches their entry."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR 10th ed.; EPA RRP",
+  "derived": {"21": "100 - 79 owner-occupied"}
+}

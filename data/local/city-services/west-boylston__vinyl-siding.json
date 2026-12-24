@@ -1,0 +1,43 @@
+{
+  "meta": "Vinyl siding in West Boylston, MA: gas furnace and water heater vents through the wall, heat pump line sets, and keeping hot exhaust off the panels.",
+  "answer": "Natural gas heats 42% of West Boylston homes, 1,254 of them, and many newer gas boilers, furnaces and water heaters vent sideways through the wall. Vinyl softens near hot exhaust, so on a re-side here the vent terminations, their clearances and the trim around them deserve as much planning as the panels themselves.",
+  "sections": [
+    {
+      "heading": "Where exhaust meets the wall",
+      "paragraphs": [
+        "High-efficiency gas appliances push cooler exhaust through a plastic pipe, while older power-vented water heaters can run hotter. Either way, the appliance maker sets how far the terminal must sit from windows, doors, corners, the ground and the soffit, and the siding maker adds its own guidance about heat. A vent too close to a panel can leave a melted or warped patch within a season.",
+        "On many jobs the vent is fine where it is, and the siding is detailed around it: a mounting block sized for the pipe, flashing into the wrap, and in some cases a heat shield or a non-vinyl trim panel behind the terminal. If an appliance is due for replacement soon, change it before the siding, so the new vent location is planned once."
+      ]
+    },
+    {
+      "heading": "Heat pumps and line sets",
+      "paragraphs": [
+        "Another 13% of homes in town, 401 of them, heat with electricity, and a ductless heat pump is a frequent pick when a household changes systems. Each indoor head puts a refrigerant line set, a condensate line and a wire through the wall, often covered by a plastic cover running down the siding to the outdoor unit. Installing those after new vinyl means drilling through finished panels.",
+        "Doing it the other way around works better. The holes go in first and are flashed into the house wrap, the line cover is mounted on a flat block, and the outdoor unit bracket is fastened through to framing rather than through the panels."
+      ]
+    },
+    {
+      "heading": "Movement in a long frost season",
+      "paragraphs": [
+        "West Boylston sees anywhere from 116 to 159 frost nights a year in NOAA's averages, and vinyl shrinks and grows through every swing. Nails sit in the center of the slots and stop a hair short of tight. Panel ends stop short inside channels and corner posts. Around vents and line covers, the opening in the panel is cut a little oversize so the panel can slide past the block without catching.",
+        "Panels meeting ASTM D3679 have been tested for wind and impact. A heavier panel and a rolled hem hold up better against a snowblower or a dropped ladder. Grades and accessories are described on our [vinyl siding page](/services/vinyl-siding), the town's housing is summarized on the [West Boylston page](/massachusetts/west-boylston), and foam-backed panels are covered under [insulated siding in West Boylston](/massachusetts/west-boylston/insulated-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "The vinyl next to my gas water heater vent is warped. What went wrong?",
+      "a": "Usually the terminal is too close to the panel, or hot exhaust is hitting it on windy days. Check the appliance manual for its clearance, then replace the damaged panel with a heat-safe trim piece or a vent block behind the terminal."
+    },
+    {
+      "q": "Should the heat pump go in before or after the new siding?",
+      "a": "Before, or at least plan it before. Drilling the wall and flashing the penetrations while the wrap is exposed gives a cleaner, drier result than cutting through finished vinyl later."
+    },
+    {
+      "q": "Can the gas meter stay where it is?",
+      "a": "Usually yes. The meter and its piping get a mounting block or a trimmed opening so the panel can move. Moving a meter is a job for the gas utility, which in West Boylston is Eversource."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25040); NOAA RCC-ACIS 1991-2020; ASTM D3679; MassGIS utility layers",
+  "derived": {}
+}

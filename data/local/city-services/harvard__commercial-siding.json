@@ -1,0 +1,48 @@
+{
+  "meta": "Commercial and multi-family siding in Harvard, MA: apartment and condo buildings, the Fort Devens historic district, permits and phasing around residents.",
+  "answer": "The Census finds no two-family houses in Harvard, yet it places 168 homes in apartment or condo buildings of five units and up, 61 in buildings of three or four, and 96 attached. Re-cladding any of them is permitted work done elevation by elevation, and inside the Fort Devens Historic District, listed locally and on the National Register, the new material may also need historic approval.",
+  "sections": [
+    {
+      "heading": "A few large buildings in a town of houses",
+      "paragraphs": [
+        "Single-family homes make up 86% of Harvard's housing, so multi-unit buildings here are few and each one is a sizable job. They are usually managed by a condominium association, a housing organization or a single owner, and the people who live in them need clear notice: which wall is next, how long staging will stay up and which entrances will be closed.",
+        "Associations usually approve a re-clad building by building across several budgets. Write down the exact product on day one, including brand, profile, surface texture and color name, and store a few spare cartons, so a second building done years later does not look like a patch."
+      ]
+    },
+    {
+      "heading": "Working in the Fort Devens district",
+      "paragraphs": [
+        "Fort Devens is a local historic district in Harvard as well as a National Register district. In a local district, a change of exterior material visible from a public way normally needs historic commission approval before a permit is issued. Bring product samples, a profile drawing and photos of each elevation to that review."
+      ]
+    },
+    {
+      "heading": "Sealing up every evening",
+      "paragraphs": [
+        "Crews strip one face, repair the sheathing, wrap and flash it, then hang siding and trim before starting the next face. Anything not finished by evening is tarped or temporarily wrapped. Lifts, dumpsters and pallets need places agreed with the manager so parking spaces and paths stay open for residents.",
+        "National Grid serves both electric and gas in Harvard; if a meter base must be pulled to wrap behind it, the utility sets the date. Where a building predates 1978, federal lead-safe rules apply, including a pamphlet handed to each household before work starts."
+      ]
+    },
+    {
+      "heading": "Picking cladding for a multi-unit building",
+      "paragraphs": [
+        "Fiber cement, tested to ASTM C1186, is noncombustible, which settles many questions about walls between units or close to a property line. Commercial vinyl weighs less and goes up faster on big unbroken walls, with no repainting. The [commercial siding service page](/services/commercial-siding) explains scope and staging, and the [Harvard town page](/massachusetts/harvard) covers the town's housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our condo building is in the Fort Devens district. Who has to approve new siding?",
+      "a": "The association approves the project, the historic commission reviews the visible change of material, and the building department issues the permit. Starting with the commission avoids reordering material later."
+    },
+    {
+      "q": "How do residents find out before crews reach their wall?",
+      "a": "The manager or board shares a schedule by side of the building and updates it when weather moves the plan. People living on the active side can count on noise and covered windows for several days."
+    },
+    {
+      "q": "Fiber cement or vinyl for a Harvard apartment building?",
+      "a": "Fiber cement helps with fire questions and takes paint well; vinyl skips painting and is lighter on the structure. Building height, how near it sits to the property line and any district review usually tip the decision."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); MACRIS via MassGIS; 780 CMR 10th ed.; EPA RRP",
+  "derived": {}
+}

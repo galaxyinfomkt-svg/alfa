@@ -1,0 +1,48 @@
+{
+  "meta": "Commercial and multi-family siding in Lancaster, MA: two- to four-unit houses, condo and apartment buildings, 780 CMR permits and phasing around residents.",
+  "answer": "Lancaster is mostly single-family, but the Census counts 83 dwellings in buildings with five or more units, 138 in three- and four-unit buildings, 81 in two-family houses and 245 attached homes. Re-cladding those buildings means a building permit under 780 CMR, a plan that leaves every unit weathertight each night, and notice to tenants or an association before the first wall opens.",
+  "sections": [
+    {
+      "heading": "Two-families and small rentals",
+      "paragraphs": [
+        "Many small multi-unit buildings in Massachusetts towns are older houses converted to two or more apartments, with one owner and several households. Each tenant needs to know which side of the building the crew is on and when, because staging blocks windows and doors for a day or two at a time. Electric and gas meters often sit on the siding; in Lancaster both utilities are National Grid, and if a meter has to come off the wall, that has to be booked with the utility in advance.",
+        "Rental buildings built before 1978 fall under the EPA lead rule, which requires notice to occupants and lead-safe practices when painted surfaces are disturbed."
+      ]
+    },
+    {
+      "heading": "Associations and attached homes",
+      "paragraphs": [
+        "Townhouse and condominium buildings are usually re-sided in phases that an association can budget and vote on. That works only if the product is recorded exactly: manufacturer, profile, texture, color name and trim details. Keep spare cartons in storage so a later phase, or a repair after a storm, matches the first one.",
+        "Shared parking, walkways and landscaping need agreed spots for dumpsters, deliveries and staging, so residents can still reach their doors."
+      ]
+    },
+    {
+      "heading": "Permit, separation and the cladding",
+      "paragraphs": [
+        "A building permit is required, and the inspector may look at fire separation between units, the wrap and flashing, and how close the walls sit to the lot line. Fiber cement, made to ASTM C1186, does not burn, which simplifies part of that review. Commercial-grade vinyl is lighter and faster on large walls. Lancaster has been on the stretch energy code since 2011; the building department can say whether any part of the work triggers it."
+      ]
+    },
+    {
+      "heading": "How the proposal should be organized",
+      "paragraphs": [
+        "Ask for pricing by building and by face, so the work can be approved in steps. Each face is stripped, repaired, wrapped, flashed and closed before the next one opens, and nothing stays open overnight without temporary cover. More on scope is on the [commercial siding page](/services/commercial-siding), and the [Lancaster town page](/massachusetts/lancaster) describes the housing mix."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do tenants in a Lancaster two-family need to move out during re-siding?",
+      "a": "No. Work moves one face at a time, and each unit stays closed and livable. Tenants should expect noise, blocked windows on the side being worked and a few hours without access to some doors."
+    },
+    {
+      "q": "Our association has several buildings. Can the work be spread across more than one season?",
+      "a": "Yes, if the first phase is fully documented so the next one matches. Spare material kept in storage helps cover small color shifts between production runs."
+    },
+    {
+      "q": "What does the building inspector look at on a multi-unit re-side?",
+      "a": "Typically the permit scope, the weather barrier and flashing, and fire separation where units meet or walls sit near the lot line. Choosing noncombustible cladding answers part of that."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); 780 CMR 10th ed.; EPA RRP; ASTM C1186",
+  "derived": {}
+}

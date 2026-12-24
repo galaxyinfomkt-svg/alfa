@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Westford, MA: reveals and trim for Colonial Revival, Federal and Greek Revival houses, plus matching clapboard on additions.",
+  "answer": "Westford's historic inventory counts 96 Colonial Revival houses, 29 Federal and 23 Greek Revival, with the oldest dated building from 1700. On those houses clapboard is the whole facade, so a replacement has to reproduce the reveal, the corner boards and the way each course meets the window casings, whatever material the boards are made of.",
+  "sections": [
+    {
+      "heading": "Proportions by period",
+      "paragraphs": [
+        "A Federal house usually shows a tight, even reveal and slim corner boards that let the wall read as one flat plane. Greek Revival builders wanted the opposite: broad corner pilasters and a deep frieze under the eaves, with clapboard running between them like a frame filled in. Colonial Revival houses from the early twentieth century often land between the two, with a slightly wider exposure and heavier trim.",
+        "Getting these right starts before tear-off. Measure the existing reveal on several walls, note the corner and frieze widths, and photograph where courses align with window heads and sills. That record becomes the layout for the new boards."
+      ]
+    },
+    {
+      "heading": "Westford Center and the other listed districts",
+      "paragraphs": [
+        "Forty of the town's inventoried buildings date before 1800, many around the common in the Westford Center Historic District. Old walls there can carry original boards with a graduated reveal, narrower near the sill and wider higher up. Copying that variation, instead of using one standard exposure, is what keeps a restored facade from looking flat. Lead paint is almost certain on boards this old, so the work needs EPA lead-safe containment.",
+        "Cedar clapboard stays closest to the original and takes paint well when it is back-primed. Smooth fiber cement or engineered wood can follow the same layout if the owner wants fewer paint cycles; a wood-grain texture looks out of place on a Federal front."
+      ]
+    },
+    {
+      "heading": "Butt joints and window heads",
+      "paragraphs": [
+        "Water gets into clapboard walls through the joints between board ends and above every window. Each butt joint needs a flashing piece behind it or a factory joint detail, and joints are spread out so they never stack. A drip cap over each window head, lapped under the wrap above, sends water out over the casing instead of behind it."
+      ]
+    },
+    {
+      "heading": "Additions that meet an old wall",
+      "paragraphs": [
+        "Westford grew quickly in the 1980s and 1990s, and many older houses gained a kitchen wing or family room in that time. Where new clapboard meets original boards, the reveal and the course lines need to continue across the joint, or the addition reads as an afterthought from the street. Carrying a story pole from the old wall to the new one keeps every course level.",
+        "See the profiles and materials on our [clapboard siding page](/services/clapboard-siding), or the town summary on the [Westford page](/massachusetts/westford). For decorative shingle gables on the same house, read about [cedar shakes in Westford](/massachusetts/westford/cedar-shake-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What reveal suits a Federal house near Westford common?",
+      "a": "Measure what is there first. Federal houses typically show a narrow, even exposure, and some original walls vary it from bottom to top. The new layout should copy the existing boards rather than a catalog default."
+    },
+    {
+      "q": "Will fiber cement clapboard look right on a Greek Revival?",
+      "a": "It can, if you choose a smooth face and keep the wide corner boards and frieze. The grain texture common on fiber cement looks wrong on that style."
+    },
+    {
+      "q": "How do new boards on our addition line up with the old wall?",
+      "a": "With a story pole that marks every course of the existing wall and is carried across to the addition, so the shadow lines run straight through."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; Census ACS 2020-24; EPA RRP; ASTM C1186",
+  "derived": {}
+}

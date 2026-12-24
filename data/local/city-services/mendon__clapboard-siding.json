@@ -1,0 +1,51 @@
+{
+  "meta": "Clapboard siding in Mendon, MA: houses back to 1669, Greek Revival and Federal reveals, and documenting old clapboard for a local district commission.",
+  "answer": "Mendon's oldest dated building goes back to 1669, and the state inventory lists 174 buildings from before 1900, most of them clad in painted clapboard. For those houses the job is part record keeping: measure and photograph the existing boards and trim, because in the town's two local historic districts that record is what the commission reviews.",
+  "sections": [
+    {
+      "heading": "Three centuries of lap siding",
+      "paragraphs": [
+        "MACRIS counts 19 Mendon buildings dated before 1800 and 155 from the 1800s, led by 79 Greek Revival and 38 Federal examples. Early clapboard was hand riven or sawn and often set with a narrow reveal; Greek Revival builders paired it with wide corner pilasters and a deep frieze, while Federal houses stayed flatter and lighter. Later repairs may have mixed board widths, so the original layout is easiest to read on a protected wall such as under a porch roof."
+      ]
+    },
+    {
+      "heading": "Building the record before tear-off",
+      "paragraphs": [
+        "Houses in the Mendon Center Local Historic District and the Washington Street Local Historic District need a certificate from the historic district commission before exterior changes visible from a public way. A clear application usually includes photographs of each elevation, the measured reveal, the corner and window trim dimensions, a sample or cut sheet of the proposed board and a note on how trim will be kept or copied.",
+        "Even outside those districts, the same record protects the owner: it tells the crew exactly where each course should land and how the trim should look when the wall is closed up again."
+      ]
+    },
+    {
+      "heading": "Layout, joints and the window line",
+      "paragraphs": [
+        "A good clapboard wall has courses that land cleanly at window sills and heads, so no thin sliver of board sits above a window. That takes a story pole and some arithmetic before the first board is nailed. End joints are staggered, fall over framing and have a flashing piece behind each one; window heads get a drip cap tucked under the wrap.",
+        "The Mendon Center Historic District and the North Avenue Rural Historic District are also on the National Register. That listing alone does not require design review for a private project."
+      ]
+    },
+    {
+      "heading": "Picking the board",
+      "paragraphs": [
+        "Cedar or other solid wood is the most faithful choice on a house from the 1700s or 1800s, and it is often the simplest material to justify to a commission. Smooth fiber cement in a matching reveal holds paint longer and is widely used on less prominent elevations or newer homes; our [Mendon fiber cement page](/massachusetts/mendon/hardie-plank-siding) covers it. Painted surfaces on houses older than 1978 are treated as lead paint, so removal follows EPA lead-safe practice.",
+        "Profiles are explained on our [clapboard siding page](/services/clapboard-siding), and the [Mendon town page](/massachusetts/mendon) has the full housing record."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What should I bring to the Mendon historic district commission for a clapboard replacement?",
+      "a": "Photos of each side of the house, the existing reveal and trim sizes, the proposed material and profile, and a note on which trim stays and which is copied. Ask the commission for its current application form and meeting dates."
+    },
+    {
+      "q": "Can the new clapboard keep the same reveal as my Federal house?",
+      "a": "Yes. Lap boards can be set at almost any exposure within the maker's limits. The installer measures the old wall and lays out the new courses to match."
+    },
+    {
+      "q": "Is it worth saving the original clapboard instead of replacing it?",
+      "a": "Where most boards are sound, repair and repainting keeps original material and may be what a commission prefers. Replacement makes sense when rot, splitting and paint failure run across whole walls."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; Mendon historic district listings; EPA RRP",
+  "derived": {
+    "174": "19 before 1800 + 155 dated 1800s"
+  }
+}

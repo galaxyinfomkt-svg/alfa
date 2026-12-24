@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial and multi-family siding in Millis, MA: apartment buildings, 3-4 unit houses, condo rows, permits, lead-safe work and phasing around tenants.",
+  "answer": "Millis has 273 homes in buildings with five or more units, 402 in three- and four-unit buildings and 87 in two-family houses, according to the Census. Re-cladding any of those is permitted work under the state building code, and on rentals built before 1978 it is also lead-safe work, planned so residents keep using entries, parking and windows.",
+  "sections": [
+    {
+      "heading": "The multi-unit stock in a small town",
+      "paragraphs": [
+        "Single-family houses make up 68% of Millis housing, which leaves a sizable share in shared buildings: 14% in two- to four-unit structures and the rest in apartment buildings and attached rows. About 17% of homes are renter-occupied. Each type has a different decision-maker. An apartment owner signs a contract and notifies tenants. A condominium board needs a vote, a reserve budget and a sequence owners can follow. A three-family owner may live on one floor and rent the other two.",
+        "Write the proposal to match. Pricing by building or by elevation lets a board approve and fund the work in stages."
+      ]
+    },
+    {
+      "heading": "Code review before the scaffolding",
+      "paragraphs": [
+        "Multi-unit buildings fall under 780 CMR, and the inspector will look at how the new wall handles fire near property lines and between units, how the weather barrier is lapped and taped, and how penetrations are sealed. Fiber cement, which does not burn and meets ASTM C1186, simplifies some of those conversations. Commercial-grade vinyl is common on garden apartments.",
+        "The design wind speed for Millis is 120 mph. On taller walls and exposed corners, fastener spacing comes from the manufacturer's tables for that speed, which belongs in the submittal."
+      ]
+    },
+    {
+      "heading": "Lead, tenants and the order of work",
+      "paragraphs": [
+        "The EPA renovation rule applies to rental housing built before 1978, which covers many of these buildings. That means containment on the ground, misting during removal, no open burning or dry sanding, and cleanup checks before residents return to the area.",
+        "A workable sequence opens one elevation, repairs sheathing, wraps, flashes and closes it the same day, with tarps on anything left open overnight. Ask that notices go out before the crew reaches each side, and egress windows, mailboxes, dumpster areas and accessible routes stay clear throughout."
+      ]
+    },
+    {
+      "heading": "Keeping later phases consistent",
+      "paragraphs": [
+        "When a complex is re-sided over more than one season, record the product line, color name and trim details from the first phase and keep a few spare cartons. The [commercial siding page](/services/commercial-siding) describes how occupied buildings are handled, the [Millis housing profile](/massachusetts/millis) lists the unit counts, and a completed example appears in [this commercial re-clad project](/projects/commercial-siding-windows-massachusetts)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We own a three-family in Millis. Does that count as commercial siding work?",
+      "a": "It still needs a building permit, and the town decides which part of the code it falls under. Because it is a rental, lead-safe practices apply if it predates 1978, and tenants need the same notice and access planning as on a larger building."
+    },
+    {
+      "q": "Can a Millis condo association re-side one building per year?",
+      "a": "Yes, as long as each phase matches the first. A written standard for materials, color and details keeps buildings from drifting apart."
+    },
+    {
+      "q": "Who handles the permit on an apartment re-side?",
+      "a": "Normally the contractor pulls it in the company name. The proposal should say so, along with the inspections expected."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25003, B25024); 780 CMR 10th ed.; EPA RRP; ASTM C1186",
+  "derived": {"17": "100 - 83 owner-occupied"}
+}

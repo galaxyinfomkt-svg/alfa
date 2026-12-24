@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Millis, MA: what a 1950s to 1970s house hides under its old cladding, lead and asbestos rules, and what the estimate should list.",
+  "answer": "The median house in Millis was built in 1974, and 45% of the town's homes date from the 1950s, 1960s and 1970s. Replacing siding on one of those Capes, ranches or modest Colonials often means stripping two layers, and whatever turns up under the second one sets most of the scope.",
+  "sections": [
+    {
+      "heading": "Three decades, three kinds of tired wall",
+      "paragraphs": [
+        "Census figures split the postwar stock fairly evenly: 16% of Millis homes from the 1950s, 13% from the 1960s and 16% from the 1970s. Each period left its own signature. A 1950s Cape frequently had wood clapboard or cedar shingles that were later covered with cement-asbestos shingles or aluminum. A 1960s ranch might show aluminum lap nailed straight over the original boards. Many 1970s houses went up with plywood panel siding or hardboard lap, both of which swell and delaminate at the bottom edge once paint fails.",
+        "None of that is visible from the driveway. A careful walk-around pulls a vent cover or a piece of corner trim to see the layers before anyone prices the job."
+      ]
+    },
+    {
+      "heading": "Paperwork that changes the method",
+      "paragraphs": [
+        "About 61% of Millis housing predates 1980, so most re-sides here touch paint that may contain lead. Work on a pre-1978 home falls under the EPA renovation rule: plastic on the ground, misting, no dry sanding and a cleaning check at the end. If the second layer turns out to be cement-asbestos shingle, its removal follows MassDEP 310 CMR 7.15, which governs how the pieces come off whole and how they are bagged and hauled.",
+        "Re-siding also takes a building permit from the town, and the contractor named on it should hold a Massachusetts Home Improvement Contractor registration. Alfa works under HIC #192348."
+      ]
+    },
+    {
+      "heading": "Once the wall is open",
+      "paragraphs": [
+        "Houses from these decades rarely had a modern weather barrier. Expect diagonal board or early plywood sheathing, felt paper in patches, and window heads with no metal or tape flashing at all. The usual repairs are rotted sheathing below kitchen and bath windows, soft sill plates where soil sits against the wall, and gaps at roof-to-wall corners where a kick-out flashing was never installed.",
+        "The rebuild runs in a fixed order: damaged wood replaced, house wrap lapped shingle-style, windows taped and flashed from the bottom up, then starter strip, corners and trim, and only then the new cladding."
+      ]
+    },
+    {
+      "heading": "Picking what goes back on",
+      "paragraphs": [
+        "The town page notes that vinyl remains the common choice on Millis Capes and ranches; fiber cement and engineered wood suit owners who want painted boards with sharper shadow lines. The [complete siding replacement page](/services/siding) compares those materials, the [Millis overview](/massachusetts/millis) covers the housing data, and [vinyl siding in Millis](/massachusetts/millis/vinyl-siding) explains how panels behave through the local frost season."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We found gray cement shingles under the aluminum on our 1950s Millis Cape. Can the new siding just go over them?",
+      "a": "Covering them is sometimes allowed, though nailing through them breaks the shingles and leaves an uneven base. Most owners have them removed under the state asbestos rules so the sheathing can be inspected and wrapped properly."
+    },
+    {
+      "q": "How can I tell how many layers are on my house?",
+      "a": "Look at the edge where siding meets a door casing, an outdoor light block or the dryer vent. Two or three distinct thicknesses usually show there. A contractor can also lift a corner board during the estimate visit."
+    },
+    {
+      "q": "What should a written estimate for a full re-side in Millis break out?",
+      "a": "Removal and disposal of each layer, any lead-safe or asbestos handling, an allowance or unit price for sheathing repair, the weather barrier and flashing, trim and corners, the new material by brand and profile, and who pulls the permit."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); EPA RRP; MassDEP 310 CMR 7.15; 780 CMR",
+  "derived": {"45": "16 (1950s) + 13 (1960s) + 16 (1970s)"}
+}

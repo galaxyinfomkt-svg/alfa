@@ -1,0 +1,51 @@
+{
+  "meta": "Board and batten siding in Westford, MA: vertical siding on newer homes, gables and garages, blocking over OSB, floor-line flashing and batten layout.",
+  "answer": "About 21% of Westford's homes were built in 2000 or later, and that newer stock, along with the town's contemporaries, is where vertical siding turns up: a garage face, a pair of gables, a bump-out framed in battens while the body of the house keeps its clapboard. Done right, it needs solid nailing behind every batten line and a flashed joint at each floor, two things horizontal siding never asks for.",
+  "sections": [
+    {
+      "heading": "Nailing into OSB walls",
+      "paragraphs": [
+        "Most Westford houses from the 2000s and 2010s are sheathed in OSB over studs. Vertical panels and battens cannot always depend on that sheathing alone; each manufacturer states when a fastener has to reach solid wood. Because studs run parallel to the boards, a re-side usually adds rows of horizontal furring fastened through the house wrap into the framing.",
+        "Those furring rows do a second job. They hold the panels off the wrap, leaving a shallow gap where water that slips past a seam can run down and out, and where the panel's back can dry, which counts on walls taking 48 inches of precipitation a year."
+      ]
+    },
+    {
+      "heading": "The floor line and other horizontal breaks",
+      "paragraphs": [
+        "On a vertical wall, any horizontal joint is a ledge for water. Where first-floor panels stop and second-floor panels start, a Z-shaped flashing slides up behind the wrap from the upper wall and laps out over the top edge of the panel beneath. The same piece belongs over each window and door head and at every spot where battens meet clapboard.",
+        "Many owners cover that floor line with a wide trim band, which looks intentional and hides the flashing. The trim itself needs a drip edge on top or it becomes the next ledge."
+      ]
+    },
+    {
+      "heading": "Spacing the battens",
+      "paragraphs": [
+        "Batten spacing sets the character of the wall. Narrow spacing reads as traditional barn siding; wider spacing feels more modern. Lay the battens out from the center of each gable or wall so the ends match, and plan around windows so a batten does not land a sliver away from a casing. With a 116 mph design wind in the state code, battens are fastened on the schedule the manufacturer gives, not tacked on as decoration."
+      ]
+    },
+    {
+      "heading": "Materials for vertical work",
+      "paragraphs": [
+        "Three families of material do this job. Fiber cement sheets paired with fiber cement battens take paint for a long time and will not burn. LP SmartSide engineered wood weighs less, cuts with carpentry tools and has matching trim stock for the battens. Vinyl in a vertical profile skips painting but needs its own expansion allowance on a tall wall. A finished example appears in our [new-construction board and batten project](/projects/board-batten-siding-new-construction-ma).",
+        "Our [board and batten page](/services/board-and-batten-siding) goes deeper into profiles, and the [Westford town page](/massachusetts/westford) lists housing by decade. For the main walls of the same house, compare [Hardie plank in Westford](/massachusetts/westford/hardie-plank-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Could only the gables of our Westford Colonial switch to vertical siding?",
+      "a": "Many owners do exactly that. What decides how it holds up is the joint where the vertical gable sits on the clapboard below, normally flashed and covered by a trim band."
+    },
+    {
+      "q": "Our 2000s house has OSB sheathing. What do the vertical boards nail into?",
+      "a": "Into horizontal furring or blocking fastened to the framing, unless the manufacturer allows nailing into the sheathing for that product and wall. The estimate should say which."
+    },
+    {
+      "q": "Should battens line up with the window edges?",
+      "a": "Ideally they relate to them. A layout planned from the center of the wall, adjusted around openings, avoids thin strips of panel next to a casing."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed.; NOAA 1991-2020",
+  "derived": {
+    "21": "11 (2000s) + 9 (2010s) + 1 (2020s)"
+  }
+}

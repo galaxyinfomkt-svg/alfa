@@ -1,0 +1,51 @@
+{
+  "meta": "Commercial and multi-family siding in Holden, MA: 793 homes in 5+ unit buildings, condo and townhouse rows, permits under 780 CMR and phased work.",
+  "answer": "Holden is mostly single-family, but the census counts 793 dwellings in buildings of five or more units and 294 attached homes, the townhouse and condominium kind. Re-cladding one of those buildings is permit work under the state building code, sequenced one elevation at a time so residents stay in their units and no wall is left open to the weather overnight.",
+  "sections": [
+    {
+      "heading": "Who decides on a shared building",
+      "paragraphs": [
+        "Roughly 15% of Holden homes are rented, and the larger buildings sit with condominium trusts, property managers and landlords. Each answers to someone: a trust board brings the scope and schedule to owners, a manager needs a plan the building's owner will fund, and a landlord must give tenants notice before crews reach their side.",
+        "A clear proposal helps all three. It should break the work out by building and by elevation, list material quantities, and price repairs to rotted sheathing or trim as unit costs so surprises can be approved quickly."
+      ]
+    },
+    {
+      "heading": "Sequencing faces through a Holden season",
+      "paragraphs": [
+        "Each elevation runs the same cycle: old cladding off, sheathing checked and repaired, wrap and flashing installed, then new siding and trim. Only then does the crew open the next face. Anything not closed by the end of the day is covered with temporary wrap or tarps.",
+        "Parking lots and walkways need planning. Staging, dumpsters and material deliveries take spaces, so residents should know which lot sections close and when. In late fall, work around plowing so snow is not piled where scaffolding stands."
+      ]
+    },
+    {
+      "heading": "Permit, fire separation and the inspector",
+      "paragraphs": [
+        "Buildings with three or more units fall under the commercial volume of 780 CMR, and the inspector will look at how cladding performs near property lines and between units, and how the wrap and flashing are installed. Fiber cement, which does not burn, simplifies part of that review. On any building from before 1978, disturbing painted surfaces brings the EPA lead-safe work rules, which matter even more where children live.",
+        "A residential-style permit is not enough for these buildings; the application lists the building's use group and construction type, so get the documents together early."
+      ]
+    },
+    {
+      "heading": "Cladding that lasts between assessments",
+      "paragraphs": [
+        "For a building with many owners, the material choice usually follows maintenance cost. Fiber cement holds paint for many years and resists fire and impact; commercial-grade vinyl never needs paint. Our [commercial siding service](/services/commercial-siding) compares them, a [commercial re-clad with new windows](/projects/commercial-siding-windows-massachusetts) shows a finished building, and the [Holden town page](/massachusetts/holden) lists the housing mix."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Holden condo association has several buildings. Can the work be split across two seasons?",
+      "a": "Yes. Splitting by building, not by wall, keeps each structure's weather barrier continuous. The proposal can set separate prices per building so the board can approve them in order."
+    },
+    {
+      "q": "Do residents need to move cars or patio furniture?",
+      "a": "Usually only along the elevation being worked on. Staging and debris zones need clear space beside the wall, and residents should receive notice a few days before their side is reached."
+    },
+    {
+      "q": "Can we switch from vinyl to fiber cement on our townhouse row?",
+      "a": "Often, if the trust's documents allow it and the walls can take the added weight with proper fastening. The change usually means new trim details at windows, and it is approved by the board before a permit is pulled."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR 10th ed.; EPA RRP",
+  "derived": {
+    "15": "100 - 85 owner-occupied"
+  }
+}

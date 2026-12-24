@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated siding in Sterling, MA: 491 homes on electric heat, 241 on propane, older uninsulated walls and the trim and drainage foam requires.",
+  "answer": "Of Sterling's 3,282 occupied homes, 491 heat with electricity and 241 with bottled propane, fuels whose bills show every bit of wall heat loss, alongside 2,171 on oil. Insulated vinyl adds a continuous foam layer over the studs during a re-side, which is the one time that layer can go on without opening the house from the inside.",
+  "sections": [
+    {
+      "heading": "Studs, gaps and the foam laid over them",
+      "paragraphs": [
+        "Wall cavities can be filled with insulation, but the studs between them still carry heat straight through. Insulated vinyl has a contoured rigid foam backer bonded to each panel, and once installed it forms an unbroken layer over those studs. ASTM D7793 sets a minimum R-value for that foam; each maker lists the rating for its product line.",
+        "The panel also becomes stiffer, so it rides over small waves in the wall and lies flatter on long runs. It complements cavity insulation and does not substitute for it."
+      ]
+    },
+    {
+      "heading": "Heat pumps, propane tanks and things on the wall",
+      "paragraphs": [
+        "Where electric heat comes from a heat pump, its refrigerant lines run through the wall to an outdoor unit, often inside a plastic cover. With insulated siding the wall face moves outward, so the line set cover, wall brackets and the penetration need deeper mounting blocks and flashing.",
+        "Propane regulators, gas vent terminals and dryer vents get the same treatment, each mounted on a block sized for the thicker panel and kept at the clearances the appliance maker requires."
+      ]
+    },
+    {
+      "heading": "Older walls with nothing inside",
+      "paragraphs": [
+        "Sterling homes built before 1960 make up 24% of the stock, and in many of them the walls are empty or only partly filled. With the siding off, the cavities can be dense-packed with cellulose from outside before the new wrap goes on. This is a separate step, priced separately, and it does more for comfort than the foam alone.",
+        "Ask the installer to check for knob-and-tube wiring before any cavity is filled; it needs an electrician's review first."
+      ]
+    },
+    {
+      "heading": "Trim depth and drainage",
+      "paragraphs": [
+        "The thicker panel needs wider J-channel or new casing at windows and doors, and the house wrap behind it must stay continuous, since the foam is not a weather barrier. Grooves on the back of the foam let any water that gets in drain out at the bottom. Our [insulated siding service](/services/insulated-siding) covers the product, and the [Sterling town page](/massachusetts/sterling) has the heating breakdown."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We heat with a heat pump. Will insulated siding change how the line set and outdoor unit are mounted?",
+      "a": "The outdoor unit usually stays where it is, but the line set cover and any wall brackets need deeper blocks to sit on the thicker face. The penetration is flashed into the new wrap. Coordinate with your HVAC contractor if lines need to be disconnected."
+    },
+    {
+      "q": "Is insulated siding worth it if our walls already have cellulose?",
+      "a": "It still reduces heat flow through the studs and makes the wall flatter, but the gain is smaller than on an empty wall. Weigh it against the cost and the trim changes it requires."
+    },
+    {
+      "q": "Can insulated vinyl go on our unheated barn?",
+      "a": "It can, but the foam does nothing useful on a building that is not heated. Standard vinyl or vertical boards are the usual choice for outbuildings."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25040, B25034); ASTM D7793",
+  "derived": {}
+}

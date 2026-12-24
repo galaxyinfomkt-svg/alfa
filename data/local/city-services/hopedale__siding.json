@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Hopedale, MA: what older layers hide under the cover on pre-1960 houses, asbestos and lead rules, and repair lines to expect.",
+  "answer": "Just over half of Hopedale's houses were standing by 1960, and the Census puts the typical year built at 1959. A complete re-side here often means peeling back two or three generations of cladding, so a useful estimate says in advance what happens if the crew finds cement shingles, lead paint or soft board sheathing under the current cover.",
+  "sections": [
+    {
+      "heading": "Three generations on one wall",
+      "paragraphs": [
+        "The age chart for the town is lopsided: 35% of homes predate 1940, another 9% were built in the 1940s and 6% in the 1950s. Houses from those years typically started with painted wood clapboard or shingles. Many later received a mid-century cover, often rigid cement shingles or aluminum, and then a round of vinyl. Which layers a particular house carries is unknown until a corner is opened, yet on a building this old something is almost always hiding back there.",
+        "During the walk-through, ask the estimator to lift a panel at a low corner or behind a downspout and look. Ten minutes with a flat bar tells you more about the job than any photo, and it lets the written scope describe the real stack of materials instead of a guess."
+      ]
+    },
+    {
+      "heading": "Cement shingles and old paint change the schedule",
+      "paragraphs": [
+        "Gray or white shingles with a pebbled face, common from the 1940s onward, are usually asbestos-cement. Taking them off is regulated by MassDEP under 310 CMR 7.15, which calls for advance notice to the state and removal that keeps the pieces wet and unbroken. That step has its own crew time and disposal, so it belongs on its own line of the estimate.",
+        "About 59% of the housing in Hopedale predates 1978, and painted wood under a later cover is the usual source of lead dust once the tear-off starts. The EPA renovation rule asks for a lead-safe setup: sheeting on the ground, closed windows nearby, and a cleanup that is checked before the yard goes back to the family."
+      ]
+    },
+    {
+      "heading": "Boards, sills and the repair allowance",
+      "paragraphs": [
+        "Older Hopedale houses usually have board sheathing rather than plywood, sometimes run on the diagonal, with gaps between the boards. Rot tends to gather at the sill near the ground, under window sills and where a lower roof meets the wall. Because nobody can see those spots before the old siding is off, a fair proposal gives a unit price for replacing damaged boards or sheets and a rule for when the owner gets called before extra work begins.",
+        "Once the sheathing is sound, the wall gets a continuous weather barrier, taped flashing around each window and door, and a kick-out flashing wherever a roof edge dies into a wall. On an older house the corners and window casings may be out of plumb, so the trim layout is planned to look straight even where the framing is not."
+      ]
+    },
+    {
+      "heading": "Choosing the new cover once the wall is open",
+      "paragraphs": [
+        "With the layers gone, the choice of material is open again. The [siding replacement guide](/services/siding) compares the options side by side, and the [Hopedale town page](/massachusetts/hopedale) describes the local housing in more detail."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What happens if gray cement shingles turn up under the vinyl on my Hopedale house?",
+      "a": "Work on that wall pauses while the shingles are confirmed and the required state notice is filed. They are then removed whole and wet, bagged and hauled under the asbestos rules before new wrap goes on."
+    },
+    {
+      "q": "How can I find out roughly when my Hopedale house was built before the estimate?",
+      "a": "The town assessor's card lists a year built, and the Massachusetts Historical Commission inventory covers 630 properties in town with dates and styles. Either gives the estimator a head start on what may be under the siding."
+    },
+    {
+      "q": "Why does the estimate include a sheathing repair price when nobody has seen behind the siding yet?",
+      "a": "On a house of this age some rot near sills and windows is likely. A stated unit price lets you know the cost of each damaged board or sheet ahead of time, instead of negotiating in the middle of the tear-off."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MACRIS via MassGIS; MassDEP 310 CMR 7.15; EPA RRP",
+  "derived": {}
+}

@@ -1,0 +1,52 @@
+{
+  "meta": "Commercial and multi-unit siding in Boxborough, MA: a third of homes in 5+ unit buildings, 27% rented, permits, phasing by elevation and lead rules.",
+  "answer": "About 34% of Boxborough's housing units sit in buildings with five or more homes, a share far above the town's rural image, and 27% of households rent. Re-cladding a structure that size needs a building permit and a sequence that keeps every wall weathertight overnight, because people go on living inside while the crew works around them.",
+  "sections": [
+    {
+      "heading": "Who makes the decision",
+      "paragraphs": [
+        "A larger multi-unit building can be owned by one landlord, run by a management company, or governed by an association of owners. Each needs something different from a siding proposal: a landlord wants cost by phase and a schedule tenants can live with; a board needs a document owners can vote on, with a fixed product and color for every phase. In all cases, pricing broken out by building and by elevation makes approval easier.",
+        "Smaller multi-family housing is scarce here: the census finds 115 attached homes, just 16 units in duplexes and nothing in the three-to-four-unit category. Multi-unit siding work in town therefore means mostly the larger buildings."
+      ]
+    },
+    {
+      "heading": "What the inspector will look at",
+      "paragraphs": [
+        "Plan for review of how fire is kept from passing between units, what the cladding is made of near a property line, and how the house wrap laps at each floor line. Choosing a cement-based board that cannot burn takes some of those questions off the table. Boxborough's design wind is 117 mph and its ground snow load 50 psf; on taller walls, confirm the nailing schedule for that height and exposure, and check clearances wherever a lower roof meets siding.",
+        "Boxborough moved to the stretch energy code in July 2020. When new windows or exterior insulation are part of the scope, sort out the energy paperwork with the town before material is ordered."
+      ]
+    },
+    {
+      "heading": "Keeping residents dry and informed",
+      "paragraphs": [
+        "Crews open one side of a building, take it down to sheathing, fix what they find, then rebuild the barrier, flashing and cladding on that side before moving around the corner. Any section still open at quitting time is covered with tarps or temporary wrap. Households on the affected side should get a written heads-up a few days ahead covering balconies, doorways, windows needed for escape and cars parked near the dumpster.",
+        "On a site with shared parking, agree on fixed spots for deliveries and debris so fire lanes stay clear."
+      ]
+    },
+    {
+      "heading": "Lead in older multi-unit buildings",
+      "paragraphs": [
+        "Some 46% of the town's housing predates 1980. Federal lead rules for renovation cover rental units the same way they cover homes their owners live in, so on any building older than 1978 the crew sets up containment, bags debris and cleans daily. Our [commercial siding page](/services/commercial-siding) lays out how jobs on occupied buildings run, the [Boxborough overview](/massachusetts/boxborough) gives the housing counts, and a [commercial siding project](/projects/commercial-siding-massachusetts) shows one finished multi-unit facade."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Boxborough building of five or more units be re-sided over two seasons?",
+      "a": "Yes. Many owners split the work by elevation or by building. Record the exact product, profile and color used in the first phase and keep spare material, so the second phase matches."
+    },
+    {
+      "q": "What should residents expect while their side is being worked on?",
+      "a": "Noise during working hours, limited use of the windows and balconies on that side for a few days, and parking shifted away from staging. Windows needed for escape stay usable throughout."
+    },
+    {
+      "q": "Which materials hold up on a large Boxborough building with little maintenance budget?",
+      "a": "Factory-finished fiber cement keeps its color for years and will not catch fire. Heavier commercial vinyl never needs paint. Fire separation rules and how much the owners plan to spend on upkeep usually settle the choice."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003, B25034); 780 CMR 10th ed.; Mass. DOER; EPA RRP",
+  "derived": {
+    "34": "807 / 2,353",
+    "27": "100 - 73 owner-occupied"
+  }
+}

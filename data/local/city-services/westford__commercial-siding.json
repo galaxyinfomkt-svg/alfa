@@ -1,0 +1,48 @@
+{
+  "meta": "Commercial and multi-family siding in Westford, MA: townhouse clusters, apartment buildings, association phasing, permits and lead rules.",
+  "answer": "Westford counts 956 homes in buildings of five or more units and 728 attached homes, a mix of townhouses and multi-unit buildings that can be run by an owners' association or a landlord. Re-siding that kind of property is about the board as much as the walls: a phased plan, a fixed product standard across every building, and a permit under the state building code.",
+  "sections": [
+    {
+      "heading": "Condominium clusters and the board's vote",
+      "paragraphs": [
+        "With 86% of homes owner-occupied, it is worth confirming early whether a building is managed by an owners' association or rented out, because that decides who signs the contract. An association board approves the budget, the color and usually the phasing, and must explain all three to owners. A proposal priced by building and by elevation lets the board fund the work over several years, or select one cluster as a pilot.",
+        "When a re-side spans more than one season, record the manufacturer, profile, texture, color name and trim details used on the first building. Store spare material from that order so later repairs match."
+      ]
+    },
+    {
+      "heading": "Apartment buildings and smaller multi-families",
+      "paragraphs": [
+        "Beyond the larger complexes, the census lists 161 homes in two-family houses and 74 in three- and four-unit buildings. Rental buildings put the landlord in charge of notifying tenants, keeping entrances and egress windows clear and protecting parked cars. Buildings older than 1978 fall under the EPA lead renovation rule even when they are rentals, so painted trim and old siding come off inside containment."
+      ]
+    },
+    {
+      "heading": "What the building department reviews",
+      "paragraphs": [
+        "Work on multi-unit buildings is permitted under 780 CMR, and inspectors often ask about fire separation between units, how cladding is detailed near lot lines, and how the weather barrier is lapped and taped. Fiber cement, being non-combustible, simplifies some of those questions. Westford has been on the stretch energy code since 2014; if the project includes new windows or insulation, ask how the code applies before finalizing the scope."
+      ]
+    },
+    {
+      "heading": "Working around residents",
+      "paragraphs": [
+        "Each elevation is stripped, inspected, wrapped, flashed and closed before the next one opens, so no unit's wall sits exposed overnight without temporary protection. Residents should get notice before work reaches their side, with parking moves, patio clearing and access to utility rooms planned in advance. Staging and dumpsters need locations agreed with the board that keep walkways and fire lanes open.",
+        "Material choice for a shared building tends to come down to upkeep: fiber cement holds paint for many years; commercial-grade vinyl needs no paint at all. Both come in lap and vertical profiles. Read how occupied-building work is organized on our [commercial siding page](/services/commercial-siding), view a finished facade in [this commercial re-clad](/projects/commercial-siding-windows-massachusetts), and see the town's housing breakdown on the [Westford page](/massachusetts/westford)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Westford townhouse association wants to re-side one cluster a year. Does that work?",
+      "a": "Yes, as long as the product, color and details are fixed in writing for every phase, and spare stock is stored. Phasing also lets the board review the first building before committing to the rest."
+    },
+    {
+      "q": "Who pulls the permit on a condominium re-side?",
+      "a": "The contractor doing the work normally applies, with the association as owner of the common elements. The permit should be posted before the first wall is opened."
+    },
+    {
+      "q": "Do owners need to be home while crews work on their unit's wall?",
+      "a": "Usually not. They do need to clear patios and decks on that side, move cars if asked, and allow access if a vent, meter or hose bib has to be reset."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25003, B25024); 780 CMR 10th ed.; EPA RRP; Mass. DOER",
+  "derived": {}
+}

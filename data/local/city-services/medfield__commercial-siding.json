@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial and multi-family siding in Medfield, MA: 415 homes in 5+ unit buildings, two-family and attached homes, permits, lead rules and phasing.",
+  "answer": "Medfield is mostly owner-occupied single-family houses, yet the census counts 415 homes in buildings of five or more units, 246 attached homes, 177 in two-family buildings and 70 in three- or four-family buildings. Re-cladding any of those is permitted work under 780 CMR and has to be phased so residents stay dry and the building keeps running.",
+  "sections": [
+    {
+      "heading": "A small but real multi-unit stock",
+      "paragraphs": [
+        "Those 415 homes in larger buildings are about 9% of the town's 4,820 housing units, and 14% of occupied homes are rented. Because those units are grouped in a limited number of buildings, re-siding one of them touches many households at the same time. The owner, a property manager or an association board needs a written plan they can share with residents before the first wall opens.",
+        "Two-family houses and attached rows are smaller jobs, but they share walls, gutters and sometimes trim between owners. Settle in writing who approves color and who pays for shared elements before ordering."
+      ]
+    },
+    {
+      "heading": "Permit, fire separation and energy code",
+      "paragraphs": [
+        "A multi-unit re-side needs a building permit and draws questions a single-family job does not: fire separation where units meet, combustible cladding near lot lines, and how the weather barrier is detailed at each floor. Non-combustible fiber cement answers some of those questions outright. Medfield has used the stretch energy code since 2017; if windows or added exterior insulation are part of the scope, ask the building department early what documentation it wants.",
+        "Design wind for the town is 120 mph under the state code. A taller wall on a three-story building catches more of it, so fastening schedules for the chosen product should be confirmed for that height."
+      ]
+    },
+    {
+      "heading": "Lead-safe work around tenants",
+      "paragraphs": [
+        "Rental buildings fall under the EPA renovation rule just as owner-occupied homes do, and in a building put up before 1978 the paint on trim and old cladding is presumed to hold lead until tested. Containment has to protect entries, parking and any play area, and the daily cleanup has to happen before residents come home."
+      ]
+    },
+    {
+      "heading": "Working one elevation at a time",
+      "paragraphs": [
+        "Each face of the building is stripped, repaired, wrapped, flashed and clad before the next one opens, with tarps or temporary wrap on anything left exposed overnight. Notices go to residents before the crew reaches their side, with a plan for windows used as emergency exits and for parked cars below staging.",
+        "The former Medfield State Hospital, with its brick cottage-plan buildings, is listed both as a National Register district and as a local historic district, so any exterior work on that campus starts with the district commission. Our [commercial siding page](/services/commercial-siding) explains how occupied buildings are handled, the [Medfield overview](/massachusetts/medfield) lists the housing counts, and a [commercial re-clad with new windows](/projects/commercial-siding-windows-massachusetts) shows a finished building."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We own a two-family in Medfield and live in one unit. Is that treated as commercial work?",
+      "a": "For the building code it is still a two-family dwelling, but the rented unit brings the EPA lead rules for rental housing into play and the tenant needs notice. The siding work itself follows the same steps as a single-family re-side."
+    },
+    {
+      "q": "Which cladding suits a Medfield apartment building with little budget for upkeep?",
+      "a": "Fiber cement holds factory paint for a long time and does not burn; commercial-grade vinyl needs no paint. The choice often comes down to fire separation requirements and what the owners expect to spend on maintenance."
+    },
+    {
+      "q": "How do residents get notice before crews reach their wall?",
+      "a": "The owner or manager posts a schedule by elevation and updates it when weather shifts the plan. A short notice a day or two ahead covers window access, parking and noise hours."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR 10th ed.; Mass. DOER; EPA RRP; MACRIS",
+  "derived": {"9": "415 / 4,820", "14": "100 - 86 owner-occupied"}
+}

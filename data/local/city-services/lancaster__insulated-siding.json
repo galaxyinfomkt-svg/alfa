@@ -1,0 +1,43 @@
+{
+  "meta": "Insulated vinyl siding in Lancaster, MA: homes heated by delivered fuel, foam backers under ASTM D7793, deeper window trim and what it adds to a 1970s wall.",
+  "answer": "Three of every four occupied homes in Lancaster heat with fuel brought by truck: 1,737 with oil and 471 with bottled propane, out of 2,960. Insulated vinyl, covered by ASTM D7793, lays a continuous foam layer over the studs during a re-side. It trims heat loss through the framing, adds to the insulation already in the cavities rather than replacing it, and makes every opening deeper.",
+  "sections": [
+    {
+      "heading": "Heat escaping through the framing",
+      "paragraphs": [
+        "In a wall insulated only between the studs, the studs themselves are a path for heat. Wood insulates far less than fiberglass, and in a typical wall the framing adds up to a large share of the surface. The foam backer on insulated vinyl covers that framing in one unbroken layer, and it also stiffens the panel so long walls read flatter.",
+        "The median Lancaster house dates from 1971, an age when walls were 2x4 and cavity insulation was often thin or has since slumped. The foam backer helps those walls, but the change is gradual: it will not replace a boiler, and most of the gain comes when it is paired with air sealing done while the wall is open."
+      ]
+    },
+    {
+      "heading": "Openings get deeper",
+      "paragraphs": [
+        "Because the panel stands farther from the sheathing, the standard J-channel and window casings may end up flush with or behind the new face. Window and door openings are usually built out with wider trim or extension jambs so water still sheds over the top and the trim still casts a shadow.",
+        "Everything that passes through the wall needs the same attention: dryer and bath vents, hose bibs, outdoor outlets, the oil fill pipe and tank vent, and the propane regulator line. Each gets a mounting block sized for the thicker wall and is flashed into the wrap before the block goes on."
+      ]
+    },
+    {
+      "heading": "Using the open wall while it is open",
+      "paragraphs": [
+        "With the old siding off, empty or half-filled cavities can be dense-packed with cellulose through small holes in the sheathing, which are then patched and wrapped. Gaps at the sill and rim joist can be sealed from outside. Lancaster adopted the stretch energy code in 2011; ask the building department how it applies to your re-side, since a job that opens walls or adds space can be treated differently from a straight panel swap. Ask the building department if the job includes an addition.",
+        "Water still has to drain. Foam backers are grooved so moisture can run down behind the panel, and a continuous wrap with taped seams and flashing at every opening stays essential. The [insulated siding page](/services/insulated-siding) explains the product, and the [Lancaster town page](/massachusetts/lancaster) covers local homes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does insulated siding help a Lancaster house heated with propane?",
+      "a": "It reduces heat loss through the wall framing no matter what fuel the house burns. The effect on a fuel bill depends on how leaky and how insulated the walls are to start with, so treat it as one part of a tighter house rather than a fix by itself."
+    },
+    {
+      "q": "Will our window trim look sunk after insulated siding goes on?",
+      "a": "Not if the openings are built out. Wider casings or extension jambs bring the trim back in front of the panel face. That carpentry should be listed in the estimate."
+    },
+    {
+      "q": "Can the walls be insulated from outside while the siding is off?",
+      "a": "Often, yes. Cellulose can be blown into the cavities through the sheathing before the new wrap goes on, which avoids opening interior walls."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040, B25035); Mass. DOER stretch code list; ASTM D7793",
+  "derived": {"2960": "occupied homes in ACS B25040"}
+}

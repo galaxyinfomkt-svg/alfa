@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Boxborough, MA: contemporary homes and 2010s builds, furring for vertical panels, flashed breaks and batten layout.",
+  "answer": "One in five Boxborough homes was built in 2000 or later, 11% of them in the 2010s, and the town's housing already includes contemporaries with tall, simple walls. Board and batten suits both, provided the wall is given horizontal nailing support behind the vertical panels and every window head and floor line carries a flashing that sends water out.",
+  "sections": [
+    {
+      "heading": "Why vertical siding fits these houses",
+      "paragraphs": [
+        "A contemporary with a steep gable, a clerestory and few trim details reads cleanly in vertical panels: the battens emphasize height and the lack of horizontal lap lines keeps the walls quiet. On newer Colonials from the 2000s and 2010s, owners often use board and batten on a garage bay, a mudroom addition or the gables, keeping lap siding on the main body.",
+        "Spacing sets the character. Even spacing that starts and ends on a batten at each corner looks deliberate; a leftover narrow bay at one end looks like a mistake. Window edges should land on a batten or have their own trim."
+      ]
+    },
+    {
+      "heading": "Furring and blocking behind the panels",
+      "paragraphs": [
+        "Studs run vertically, the same direction as the panels, so the panel edges and battens need horizontal wood to fasten into. On an existing Boxborough wall that usually means furring strips nailed through the sheathing into the studs at regular heights; on an addition it can be blocking between studs. Furring has the side benefit of a drainage and drying gap, useful on walls shaded by trees.",
+        "Battens are fastened through the panel into that support, with nails sized and spaced for the product."
+      ]
+    },
+    {
+      "heading": "Flashing every horizontal line",
+      "paragraphs": [
+        "Water runs straight down a vertical joint until something flat stops it. Window heads get a head flashing that laps under the wrap above, belly bands between floors get a Z-flashing, and the bottom of the wall gets a drip edge with a clear gap above grade. Where a gable section meets lap siding below, the transition is flashed like a window head.",
+        "With a 50 psf ground snow load, low roofs against vertical walls hold snow for weeks. Keep panel bottoms clear of the roof surface and seal any cut edge that faces down."
+      ]
+    },
+    {
+      "heading": "Materials for vertical siding",
+      "paragraphs": [
+        "Fiber cement panels with fiber cement battens paint crisply and resist fire; LP SmartSide panels and trim are lighter, cut with ordinary tools and need every cut sealed; vinyl versions are the lowest maintenance but read flatter. Our [board and batten page](/services/board-and-batten-siding) covers spacing and materials, and the [Boxborough overview](/massachusetts/boxborough) describes the town's housing. For a finished example, see this [board and batten new-construction job](/projects/board-batten-siding-new-construction-ma)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can board and batten go over the existing siding on our 2010s Boxborough house?",
+      "a": "It is better to strip to the sheathing so the wrap and window flashing can be checked and furring fastened into studs. Building over lap siding leaves an uneven, hollow base for vertical panels."
+    },
+    {
+      "q": "Does vertical siding work on a house in deep shade?",
+      "a": "Yes, if furring leaves a drying gap and the bottom edges stay clear of soil and snow. Choose a material that resists moisture, and keep up with washing where mildew grows."
+    },
+    {
+      "q": "Should the battens be the same color as the boards?",
+      "a": "Most installations paint them the same, which emphasizes texture. A contrasting batten color makes the grid more graphic and suits a modern house better than a traditional one."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed., Table 301.2(2)",
+  "derived": {"20": "9% 2000s + 11% 2010s"}
+}

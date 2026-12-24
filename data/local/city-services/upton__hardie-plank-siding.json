@@ -1,0 +1,49 @@
+{
+  "meta": "HardiePlank fiber cement in Upton, MA: fastening for a 119 mph design wind, heavy planks on older walls, snow at roof lines and dust control on site.",
+  "answer": "Massachusetts code sets Upton's design wind at 119 mph, and James Hardie ties its nail type, spacing and stud attachment to that kind of value, so fiber cement here is fastened by the table, not by habit. Age is the second factor: about a quarter of Upton homes predate 1960, and rigid planks show every hump in an old wall unless the wall is trued first.",
+  "sections": [
+    {
+      "heading": "Nailing to Upton's wind number",
+      "paragraphs": [
+        "The 119 mph figure comes from Table 301.2(2) of the state residential code, and it is the number a fiber cement installer should look up before ordering fasteners. Hardie's instructions list how far apart nails may sit, whether they must hit framing or may go into sheathing alone, and which shank and head are accepted for a given wind speed and exposure. A house on an open field takes more load than one tucked inside a stand of trees.",
+        "Ask the estimate to name the fastener and say whether planks are blind nailed through the lap or face nailed. Blind nailing hides the heads; face nailing is sometimes what the table requires, and the heads are then set flush and painted, never countersunk."
+      ]
+    },
+    {
+      "heading": "Long rigid boards on a wall that has moved",
+      "paragraphs": [
+        "Census data shows 26% of Upton's homes went up before 1960, and the town page notes the older houses near the center suit a traditional clapboard look in cedar or Hardie. Those walls have usually settled. Vinyl hides a wavy wall; a heavy cement plank bridges the low spots and rocks on the high ones, and the shadow line turns crooked.",
+        "The cure is prep before the first course: strip to the sheathing, replace soft areas, shim or fur out the worst dips, and snap a level line around the house. Butt joints land over framing with a flashing tab behind each one. On a narrow front facade it is worth planning board lengths so joints do not stack in a column."
+      ]
+    },
+    {
+      "heading": "Snow on low roofs and at the foundation",
+      "paragraphs": [
+        "The same code table gives Upton a ground snow load of 40 psf, and snow that sits on porch roofs and shed dormers piles directly against the siding above. Fiber cement must stop short of the roof surface by the gap Hardie specifies, with step flashing under it and a kick-out where the roof edge meets the wall, so meltwater is thrown clear instead of running down behind the planks.",
+        "At grade the same logic applies. Keep the first course high enough that plowed and shoveled snow does not bury it, and finish the bottom edge so the cut is sealed."
+      ]
+    },
+    {
+      "heading": "Cutting without a cloud of silica",
+      "paragraphs": [
+        "Fiber cement contains crystalline silica. Score-and-snap tools and shears make little dust; a saw needs a fiber cement blade and a vacuum shroud, set up downwind and away from open windows. Every field cut is coated before it goes on the wall. Our [James Hardie siding page](/services/hardie-plank-siding) covers colors and trim, the [Upton town page](/massachusetts/upton) lists the house types, and [this whole-home Hardie job in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma) shows a finished plank layout."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is fiber cement too heavy for an older Upton house near the common?",
+      "a": "The framing carries it without trouble in nearly every case. The real issue is flatness and sound sheathing, because rigid planks expose an uneven wall. Budget for prep on houses that have settled."
+    },
+    {
+      "q": "Do HardiePlank boards need special nails for Upton's wind rating?",
+      "a": "They need the fasteners and spacing James Hardie lists for the design wind speed and exposure of the site. That may mean nailing into studs rather than sheathing alone. A written estimate should name both."
+    },
+    {
+      "q": "Can I keep my existing windows when switching to HardiePlank?",
+      "a": "Usually, if they are in good shape. Fiber cement and its trim are thicker than vinyl, so window casings may need build-out or extension jambs so the trim sits proud of the planks and the head flashing still laps correctly."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); Census ACS 2020-24 (B25034); ASTM C1186",
+  "derived": {}
+}

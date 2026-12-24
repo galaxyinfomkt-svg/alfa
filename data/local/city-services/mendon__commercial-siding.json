@@ -1,0 +1,50 @@
+{
+  "meta": "Commercial and multi-family siding in Mendon, MA: no large apartment blocks, but two-families, small multi-units, attached homes and working outbuildings.",
+  "answer": "Census counts no Mendon homes in buildings of five or more units. Multi-family work here means 62 homes in two-family houses, 25 in three- and four-unit buildings and 97 attached homes, plus workshops and barns used for a business. Each is still permitted work under the state code, and rentals add tenant and lead rules a single-family job does not have.",
+  "sections": [
+    {
+      "heading": "What multi-unit means in a small town",
+      "paragraphs": [
+        "Mendon is 92% single-family, so the buildings that fall outside that group are few and varied: an older house split into two apartments, a small three-unit building, a row of attached homes under a condominium trust. A landlord who owns one building can decide quickly; a trust has to put the scope and the cost to its owners, and a written proposal broken down by unit and by wall makes that vote easier.",
+        "About 13% of occupied homes in town are rented. Where a tenant lives on the other side of the wall, schedule, access and notice become part of the job."
+      ]
+    },
+    {
+      "heading": "Workshops and barns used for business",
+      "paragraphs": [
+        "The town page notes the barns and workshops on many larger Mendon parcels. When one of those buildings houses a business, re-siding it is closer to commercial work: the building department may ask about its use group, fire separation from the house if it is attached, and how deliveries and customers reach the door while the walls are open. Plan staging so the business can keep operating, and finish the elevation with the entry first."
+      ]
+    },
+    {
+      "heading": "Phases and the permit",
+      "paragraphs": [
+        "Work runs one elevation at a time: old cladding off, sheathing checked and repaired, wrap and flashing installed, new siding and trim up before the next wall is opened. The permit is filed with Mendon's building department under 780 CMR, and inspectors will look at fire separation between dwelling units and cladding near lot lines. A cement-based board settles most fire questions. A building inside one of the town's two local historic districts also needs the commission's approval for what can be seen from the street."
+      ]
+    },
+    {
+      "heading": "Lead in older rentals",
+      "paragraphs": [
+        "Around 36% of Mendon's housing was built before 1980. On any rental built before 1978, federal lead rules require lead-safe methods and that tenants receive the EPA lead information pamphlet before work starts. Containment keeps chips off walks, porches and play spaces.",
+        "Our [commercial siding page](/services/commercial-siding) explains how occupied buildings are handled, the [Mendon town page](/massachusetts/mendon) has the building counts, and [this commercial siding project](/projects/commercial-siding-massachusetts) shows a completed multi-unit facade."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We own a Mendon two-family and rent one side. Can the work be done with the tenant at home?",
+      "a": "Yes. Crews work from the outside one wall at a time. Tell the tenant the schedule in writing, keep the entry usable and, if the house is older than 1978, give them the EPA lead pamphlet first."
+    },
+    {
+      "q": "Does re-siding a workshop that houses a business need a different permit?",
+      "a": "It still needs a building permit, and the form will ask about the building's use. The building department decides which code requirements follow from that, so raise it early."
+    },
+    {
+      "q": "Is a group of attached homes in Mendon treated like an apartment building?",
+      "a": "Not quite. Attached homes are usually single-family dwellings sharing walls, so the code questions focus on the walls between units and the cladding at each end. The trust, rather than a landlord, approves the work and its timing."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25003, B25024, B25034); 780 CMR 10th ed.; EPA RRP",
+  "derived": {
+    "13": "100 - 87 owner-occupied"
+  }
+}

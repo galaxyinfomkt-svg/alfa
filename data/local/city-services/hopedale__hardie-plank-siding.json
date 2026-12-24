@@ -1,0 +1,50 @@
+{
+  "meta": "HardiePlank in Hopedale, MA: fastening for a 120 mph design wind, snow on lower roofs, uneven pre-war walls and silica dust on tight village lots.",
+  "answer": "Massachusetts code assigns Hopedale a 120 mph design wind and a 40 psf ground snow load, and fiber cement responds to both through its fastening and its clearances. On the town's older houses, add a third issue: a stiff, heavy board will telegraph every hump in an uneven wall unless the framing is trued before the first course goes up.",
+  "sections": [
+    {
+      "heading": "Nailing for the wind figure on the permit",
+      "paragraphs": [
+        "James Hardie publishes fastening tables that change with design wind speed, stud spacing and the type of sheathing. The 120 mph figure from 780 CMR Table 301.2(2) is the number those tables should be read against for a Hopedale wall. Depending on the row, the instructions may call for face nailing instead of blind nailing through the lap, or for closer spacing, and the nails have to reach framing or approved sheathing rather than relying on old boards alone.",
+        "Nails are driven flush, never sunk below the face, because an overdriven head crushes the board and leaves a weak spot. Ask the estimator which fastener, which spacing and which table the crew plans to use; a careful installer can answer in a sentence."
+      ]
+    },
+    {
+      "heading": "Snow sliding onto lower roofs",
+      "paragraphs": [
+        "Hopedale averages 25 days a year when the temperature never climbs above freezing, and snow tends to sit for weeks on porch roofs, ells and dormer cheeks. Fiber cement has to stop short of the roof shingles by the gap James Hardie specifies, with step flashing behind it and a kick-out where the roof edge ends. If the board runs down into the snow, its bottom edge stays wet through the thaw and the paint lets go there first.",
+        "The same logic applies at grade, at decks and above any patio where snow is piled by the shovel each winter. A Hardie wall that stays dry along its bottom edge keeps its finish far longer than one that sits in slush."
+      ]
+    },
+    {
+      "heading": "Old frames and a board that will not bend",
+      "paragraphs": [
+        "Many Hopedale houses predate the Second World War, and walls from that period are rarely flat. Vinyl flexes to follow a bow; fiber cement does not. Before siding goes on, a careful crew snaps lines, checks the wall with a long straightedge and shims or furs out the low spots. A short rainscreen strip can do double duty here, adding a drainage gap and evening out the plane.",
+        "The weight of the board is rarely a problem for a sound frame, though it does make removal and repair of rotten studs or sills more important than on a lighter cladding."
+      ]
+    },
+    {
+      "heading": "Dust on close village lots",
+      "paragraphs": [
+        "Houses in the old village sit close together, often with a driveway between them. Cutting fiber cement releases crystalline silica, so cuts should happen at a station set up away from open windows, using a shroud with a vacuum or a wet method and blades sized for the product. Shears and score-and-snap tools cut down on dust for many trims. Tell the neighbors when cutting starts; it is a small courtesy that avoids a lot of friction.",
+        "For more on the product itself, see our [fiber cement siding page](/services/hardie-plank-siding), a complete [James Hardie re-side in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma), and the [Hopedale town overview](/massachusetts/hopedale)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is fiber cement too heavy for an older Hopedale house?",
+      "a": "A sound frame carries it without trouble. The real issue on an old house is flatness and rot, so check that the estimate allows for shimming bowed walls and for replacing damaged sills or studs that turn up."
+    },
+    {
+      "q": "Does a 120 mph design wind mean HardiePlank needs special nails in Hopedale?",
+      "a": "It means the installer reads the James Hardie fastening table at that wind speed. The table sets fastener type, spacing and whether face nailing is required. Ask for the planned schedule in writing."
+    },
+    {
+      "q": "Will cutting fiber cement next door cause dust problems for my neighbors?",
+      "a": "It should not, if cuts are made at one station with dust collection or water and the station faces away from nearby windows. Silica control is a crew safety requirement as well as a neighbor issue."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); NOAA RCC-ACIS 1991-2020; ASTM C1186; James Hardie installation instructions",
+  "derived": {}
+}

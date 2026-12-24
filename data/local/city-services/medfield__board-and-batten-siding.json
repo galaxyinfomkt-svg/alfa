@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Medfield, MA: Craftsman-style newer homes, gables and additions, blocking behind vertical panels and flashing horizontal breaks.",
+  "answer": "Some 26% of Medfield's homes were built in 1990 or later, and much of that newer construction borrows Craftsman details: tall gables, mixed claddings, porch posts. Board and batten fits those houses well, usually on gables or an addition, as long as the wall behind it is built with horizontal blocking and every horizontal break is flashed.",
+  "sections": [
+    {
+      "heading": "Newer Medfield houses and mixed cladding",
+      "paragraphs": [
+        "Census data shows 10% of the town's homes from the 1990s, 9% from the 2000s and 7% from the 2010s. Builders of those decades often paired lap siding on the body with shingles or vertical panels on the gables, and some owners now want to swap a tired gable treatment for board and batten, or run it across a new mudroom or garage bay.",
+        "The design question is proportion. Battens spaced wide on a tall gable look calm; narrow spacing on a short wall looks busy. Lay out the spacing so a batten lands at each edge and at the center of windows, and the panel joints hide under battens."
+      ]
+    },
+    {
+      "heading": "What has to be inside the wall",
+      "paragraphs": [
+        "Vertical panels are fastened along their length, so they need solid wood to nail into at regular heights, not just studs running the same direction. On new framing that means horizontal blocking between studs. On an existing house with sheathing, furring strips across the wall do the same job and leave a drainage gap behind the panels.",
+        "The battens themselves are nailed through the panel into that blocking or furring, never only into the panel, so they stay tight through freeze and thaw."
+      ]
+    },
+    {
+      "heading": "Water at the horizontal lines",
+      "paragraphs": [
+        "Rain runs straight down a vertical seam and stops at anything flat in its way: a window head, a belly band between floors, the joint where a gable meets the lap siding below. Each of those lines needs a Z-flashing or a sloped head flashing lapped behind the wrap above and over the cladding below, with a small gap so water can leave.",
+        "Medfield's 40 psf ground snow figure also matters at low roofs that meet a vertical wall: keep the panel bottoms clear of the roof surface so meltwater cannot wick up the cut edges."
+      ]
+    },
+    {
+      "heading": "Material and finish",
+      "paragraphs": [
+        "Fiber cement panels with matching battens give a crisp painted look and do not burn; LP SmartSide panels are lighter and cut with ordinary tools but need every cut edge sealed. Vinyl board and batten exists too, though its battens are molded and read flatter. Our [board and batten page](/services/board-and-batten-siding) covers the options, the [Medfield page](/massachusetts/medfield) has the town's housing mix, and a [new-construction board and batten job](/projects/board-batten-siding-new-construction-ma) shows the finished detail. For lap siding on the body, see our [Medfield fiber cement page](/massachusetts/medfield/hardie-plank-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we add board and batten only on the gables of our 2000s Medfield Colonial?",
+      "a": "Yes. The gable gets furring or blocking, a flashed break at the line where it meets the lap below, and its own trim. Matching the paint color or choosing a contrast is a design call."
+    },
+    {
+      "q": "How wide should the battens be spaced?",
+      "a": "There is no single rule. Traditional layouts keep battens fairly close; modern ones space them farther apart. Plan it so window edges and corners land on a batten."
+    },
+    {
+      "q": "Does board and batten need a different permit from lap siding?",
+      "a": "No. Re-siding work goes through the same Medfield building permit regardless of orientation. A house in a local historic district may need commission review for the change in appearance."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed., Table 301.2(2)",
+  "derived": {"26": "10% 1990s + 9% 2000s + 7% 2010s"}
+}

@@ -1,0 +1,50 @@
+{
+  "meta": "Clapboard siding in Medfield, MA: reveals for Federal, Greek Revival and Italianate houses, corner boards, district review and choosing the board.",
+  "answer": "Medfield's inventoried buildings include 42 Greek Revival, 27 Federal and 21 Italianate houses, and 231 of the recorded buildings date from the 1800s. On those houses clapboard is part of the architecture, so a replacement starts by measuring the original reveal and trim widths, then picks a board in wood or a substitute that can repeat them.",
+  "sections": [
+    {
+      "heading": "Reading the original exposure",
+      "paragraphs": [
+        "Nineteenth-century clapboards in this part of Massachusetts were usually laid with a narrow exposure, often graduated so the courses are tighter near the foundation and wider higher up, or adjusted so a course lines up exactly with each window head and sill. A modern lap board sold at a single wide reveal changes the scale of the house the moment it goes on.",
+        "Before tearing off, photograph each elevation and measure the exposure at several heights. That record drives the story pole, the marked stick the crew uses to lay out every course so the lines meet at the corners and land on the windows."
+      ]
+    },
+    {
+      "heading": "Trim that belongs to each style",
+      "paragraphs": [
+        "A Federal house relies on thin corner boards and delicate window casings. Greek Revival brings wide pilaster corners, a deep frieze under the eaves and heavy returns at the gable. Italianate houses carry bracketed eaves and taller window heads. Clapboard butts into all of that trim, so the trim is repaired or reproduced first, and the boards are cut to fit tight against it with flashing at every window head.",
+        "Among the 138 recorded buildings from 1900 to 1949, Colonial Revival dominates, with simpler trim and a slightly wider exposure that a stock lap board can usually match."
+      ]
+    },
+    {
+      "heading": "Wood, fiber cement or engineered wood",
+      "paragraphs": [
+        "On a primary facade in a district, the commission may expect wood: cedar or a quality pine clapboard, back-primed and installed over a drainage layer so it holds paint. On rear walls and outbuildings a smooth fiber cement or engineered wood lap can read the same from the street while needing less upkeep. Vinyl is the hardest to reconcile with a historic reveal and trim depth.",
+        "Butt joints between boards should be staggered and backed with a flashing piece, and nails set where the next course will cover them or face nailed to the maker's schedule."
+      ]
+    },
+    {
+      "heading": "District review comes first",
+      "paragraphs": [
+        "Medfield has five local historic districts, and work inside them that changes exterior materials normally needs a certificate from the commission before a building permit. Ask what documentation they want: drawings, a sample board, the exposure in inches. Houses on the inventory but outside a district are not reviewed the same way, though many owners still follow the original layout.",
+        "Painted boards on houses this old should be assumed to contain lead and removed lead-safe. Our [clapboard page](/services/clapboard-siding) covers the profile in each material, and the [Medfield town page](/massachusetts/medfield) lists the districts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Greek Revival in Medfield has wide corner pilasters that are rotting at the base. Do they have to be replaced?",
+      "a": "Often only the bottom section. A carpenter can cut out the soft wood, splice in a matching piece and flash it, keeping the original profile above. Full replacement is reserved for pilasters that are rotten through."
+    },
+    {
+      "q": "How do I find the original clapboard exposure if the house was covered in aluminum?",
+      "a": "Remove a small piece of the aluminum on a back wall and measure the wood underneath, or look at nail lines left on the sheathing once the old boards come off."
+    },
+    {
+      "q": "Will fiber cement clapboard pass historic review in Medfield?",
+      "a": "It depends on the commission and on where the wall faces. Some accept a smooth fiber cement lap on secondary walls; few accept it in place of original wood on a primary facade. Ask before ordering."
+    }
+  ],
+  "sources": "MACRIS inventory via MassGIS; Medfield local historic districts; EPA RRP",
+  "derived": {}
+}

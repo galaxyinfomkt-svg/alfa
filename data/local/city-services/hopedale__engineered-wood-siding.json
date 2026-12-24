@@ -1,0 +1,43 @@
+{
+  "meta": "LP SmartSide engineered wood in Hopedale, MA: clearances over porch and ell roofs that hold snow, sealing field cuts, and when a lighter board fits.",
+  "answer": "In Hopedale, engineered wood fails first where it meets snow: on porch roofs, low ells and decks, where the code's flat-roof snow figure of 35 psf hints at how much can pile up. LP SmartSide holds up when every board stops at LP's clearance above those surfaces and every cut end is sealed before it goes on the wall.",
+  "sections": [
+    {
+      "heading": "Porches, ells and low roofs in the inventory",
+      "paragraphs": [
+        "The state inventory lists 59 bungalows and 28 Postwar Traditional houses in Hopedale, both types built with deep front porches, one-story wings or shed-roofed additions. Every one of those creates a line where a wall meets a roof or deck. Snow lands there, melts slowly against the siding and refreezes at night, which is hard on any wood-based board.",
+        "LP's instructions set a minimum gap between the bottom of the siding and roofs, decks, patios and finished grade. Step flashing goes behind the boards along each sloped roof line, and a kick-out flashing at the lower end sends water into the gutter instead of down the wall. Measure those gaps on your house before the boards go up; once they are covered, nobody checks."
+      ]
+    },
+    {
+      "heading": "The strand board needs every edge sealed",
+      "paragraphs": [
+        "SmartSide is made of wood strands bonded with resin and treated with zinc borate. The factory seals the edges it cuts, but every saw cut made on site exposes raw strands that can take on water and swell. A careful crew primes or paints each field cut before the board is fastened, including the short pieces around windows and at corners.",
+        "Nails are driven snug to the face, not sunk. A nail head pushed below the surface breaks that seal, and the installer should fill and coat it before painting."
+      ]
+    },
+    {
+      "heading": "When a lighter board makes sense",
+      "paragraphs": [
+        "Engineered wood weighs less than fiber cement and resists dents near driveways and play areas. It cuts with ordinary saws and produces wood dust rather than silica, which matters on the tight village lots where cutting happens a few steps from a neighbor's window. The long boards mean fewer butt joints on a wide ranch wall.",
+        "The trade-off is that it depends on its paint film. Boards come primed or with a factory finish, and the coating must be kept intact, especially on the lowest courses and on walls facing the street plow. The [engineered wood siding page](/services/engineered-wood-siding) explains the product, and the [Hopedale town page](/massachusetts/hopedale) covers local housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How far above my porch roof should engineered wood siding stop?",
+      "a": "The gap is set in LP's installation instructions, and the same minimum applies at decks and at grade. Ask your installer to state it in the estimate and to show it on the first wall before continuing."
+    },
+    {
+      "q": "Why are the bottom ends of the engineered wood on my Hopedale house swelling?",
+      "a": "Usually those ends were cut on site and never sealed, or they sit too close to a roof, deck or the ground where snow lingers. Swollen boards should be replaced and the clearance corrected, not just painted over."
+    },
+    {
+      "q": "Is engineered wood a good choice for a Hopedale bungalow with a big front porch?",
+      "a": "It can be, as long as the porch roof and deck details are built right. The porch walls get the most snow and splash, so those clearances and flashings deserve the closest attention."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; 780 CMR 10th ed., Table 301.2(2); LP SmartSide installation instructions",
+  "derived": {}
+}

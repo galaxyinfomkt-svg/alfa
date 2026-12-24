@@ -1,0 +1,49 @@
+{
+  "meta": "HardiePlank fiber cement in Sterling, MA: open farm and orchard lots under a 116 mph design wind, drifting snow and how the boards are fastened.",
+  "answer": "Sterling's farmland and orchards leave many houses standing in open fields, where the 116 mph design wind in the state code hits the walls instead of being filtered by trees. HardiePlank's weight and stiffness work in its favor there, but only with the nail type, spacing and stud contact that James Hardie's wind tables require and with clearances that keep drifting snow off the lowest board.",
+  "sections": [
+    {
+      "heading": "Open fields and the fastening table",
+      "paragraphs": [
+        "Wind pressure on a wall rises with exposure. A house surrounded by pasture or orchard rows sees more of the full design wind than one in a wooded subdivision, and the pressure peaks at outside corners, gable ends and the eaves. James Hardie's tables link those loads to fastener choice: siding nails or screws of a given length, spacing along each board, and whether they land in studs or only in sheathing.",
+        "For an exposed Sterling house, nailing into framing at every stud is the safer default. Blind nailing, hidden under the course above, is allowed within the table's limits; on the windiest walls face nailing may be required. Heads should sit snug, flush with the surface, never countersunk."
+      ]
+    },
+    {
+      "heading": "Drifting snow and the lowest board",
+      "paragraphs": [
+        "Sterling's ground snow load is 50 psf, and on open lots the wind piles it into drifts against the windward walls and in corners where an ell or porch meets the main house. Fiber cement does not decay, yet its cut edges draw in water, and boards sitting in wet snow for weeks lose paint first along the bottom.",
+        "Hardie's instructions ask for a gap of about 6 inches above finished grade and about 2 inches above any roof surface. Kick-out flashing at roof-to-wall joints and flashing behind every butt joint complete the detail."
+      ]
+    },
+    {
+      "heading": "Fiber cement on an antique frame",
+      "paragraphs": [
+        "Many Sterling farmhouses have walls that bow, lean or dip. A rigid, heavy plank shows every wave in the frame, so the wall often needs shims or furring to bring it into plane, and the window trim then needs to come out to match.",
+        "Cutting releases crystalline silica. Saws fitted with dust shrouds and a vacuum, fiber cement blades, or shears limit it, and the cutting station should sit downwind, away from gardens, coops and livestock areas."
+      ]
+    },
+    {
+      "heading": "Factory color in full sun",
+      "paragraphs": [
+        "Open lots mean strong sun on south and west walls. James Hardie's ColorPlus finish is baked on at the factory and keeps color longer than most site paint; primed boards painted on site give any color and easy touch-ups. Our [HardiePlank siding service](/services/hardie-plank-siding) explains both, and the [Sterling town page](/massachusetts/sterling) has local data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does fiber cement need extra fasteners on a Sterling house that stands in an open field?",
+      "a": "It needs the fastening the Hardie table lists for the design wind and exposure, which on an open lot can mean tighter spacing or face nailing on some walls. The installer should name the table and the fastener schedule they plan to use."
+    },
+    {
+      "q": "Can HardiePlank go on an antique farmhouse with uneven walls?",
+      "a": "Yes, once the walls are brought into plane with shims or furring. Without that prep, the straight boards exaggerate every dip in the frame. It adds labor but gives a flat, durable wall."
+    },
+    {
+      "q": "Will cutting fiber cement put dust on our garden or near our animals?",
+      "a": "Proper tools capture most of it. Ask the crew to set up downwind, use vacuum-equipped saws or shears, and clean up the cutting area daily."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); ASTM C1186; James Hardie installation instructions",
+  "derived": {}
+}

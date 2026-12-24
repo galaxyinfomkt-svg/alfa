@@ -1,0 +1,49 @@
+{
+  "meta": "HardiePlank in West Boylston, MA: fiber cement on close-set two- to four-family houses, fire near lot lines, cold-weather paint and caulk limits.",
+  "answer": "One in eleven West Boylston homes, 9%, is in a two-, three- or four-family building, and buildings of that kind often stand closer to their neighbors than a ranch on a wide lot. HardiePlank suits those buildings because fiber cement does not burn, but installing it here also means planning paint and sealant around a winter with 33 days that never get above freezing.",
+  "sections": [
+    {
+      "heading": "Multi-family houses close to the line",
+      "paragraphs": [
+        "The census counts 134 homes in two-unit buildings and 121 in three- and four-unit buildings in town. When two walls face each other across a short gap, a fire on one side heats the other. Fiber cement does not burn the way wood does, which is one reason it comes up so often for walls near a lot line; ask the building department what that wall needs.",
+        "On those buildings, ask where staging can go without crossing the property line, and whether the neighbor's permission is needed to reach the side wall."
+      ]
+    },
+    {
+      "heading": "Paint, caulk and the cold months",
+      "paragraphs": [
+        "HardiePlank can be cut and nailed in cold weather, but the products that finish it cannot always follow. Primers, paints and sealants list a minimum air and surface temperature on the can, and West Boylston at 506 feet averages 33 days a year that stay below freezing and about 5 nights at or below zero. A job that runs into December may close the walls with prefinished boards, or leave field painting and caulking for a spring visit.",
+        "Factory color, applied and baked on before delivery, avoids that problem on most of the house. Touch-up paint for cut ends and nail heads still has its own temperature limit, so the crew needs a plan for those spots too."
+      ]
+    },
+    {
+      "heading": "Details that decide how long it looks right",
+      "paragraphs": [
+        "Butt joints land on studs with a flashing strip behind them. Nails go in flush, never overdriven. The bottom course stays above grade and above any roof surface by the gaps James Hardie publishes. Kick-out flashing goes in wherever a roof edge ends against a wall. Those are the same rules everywhere, but on a three-family with stacked porches, there are more of these intersections than on a ranch.",
+        "Cutting releases silica dust. On a tight lot with neighbors close by, the cutting station needs dust collection or shears, and it should sit away from open windows."
+      ]
+    },
+    {
+      "heading": "Further reading",
+      "paragraphs": [
+        "Product grades and finishes are on our [HardiePlank page](/services/hardie-plank-siding). The [West Boylston overview](/massachusetts/west-boylston) covers the town's housing, and [commercial and multi-unit siding in West Boylston](/massachusetts/west-boylston/commercial-siding) addresses larger buildings. A finished whole-house example is shown in [this Carlisle project](/projects/james-hardie-whole-home-siding-carlisle-ma)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does fiber cement lower insurance on my West Boylston two-family?",
+      "a": "Some insurers ask about exterior materials, others do not. Ask your agent before the job, since only the insurer can say whether the cladding changes the premium."
+    },
+    {
+      "q": "Can each unit of a two-family have a different color?",
+      "a": "It can, but where the units meet on a single wall the change needs a trim board to stop against. Many owners keep one body color and vary doors or trim."
+    },
+    {
+      "q": "What happens to the porches on a three-family during the re-side?",
+      "a": "Porch ceilings, columns and the walls behind stacked porches are usually included, since water collects where porch roofs meet the house. Each porch-to-wall joint needs flashing before the siding closes over it."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); NOAA RCC-ACIS 1991-2020; ASTM C1186",
+  "derived": {"9": "pctIn2to4FamilyBuildings"}
+}

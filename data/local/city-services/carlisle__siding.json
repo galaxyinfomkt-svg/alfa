@@ -1,0 +1,48 @@
+{
+  "meta": "Siding replacement in Carlisle, MA: grooved plywood and stained cedar on 1960s-70s custom houses, lead-safe rules and what a tear-off reveals.",
+  "answer": "More than a third of Carlisle's houses were built in the 1960s and 1970s, and 58% of the town predates 1980. A lot of those custom homes went up with grooved plywood panels or stained vertical cedar nailed straight to the studs, so on a full re-side the old siding is often also the wall's only sheathing, which changes the scope from day one.",
+  "sections": [
+    {
+      "heading": "When the siding is the sheathing",
+      "paragraphs": [
+        "Grooved plywood panel siding, often sold as T1-11, was popular on contemporary and ranch houses of that era because a single sheet served as both the bracing and the finished face. Pull it off and there may be nothing behind it but studs and insulation. The same goes for some vertical tongue-and-groove cedar walls.",
+        "A replacement then needs new structural sheathing across the whole wall before any wrap or siding goes on. The alternative, leaving the panels in place and covering them, can work only when the panels are sound and flat and the new product's maker accepts that base. A careful contractor probes the old panels and checks for rot at the bottom edge and around windows before deciding which path makes sense."
+      ]
+    },
+    {
+      "heading": "Lead paint and stain on pre-1978 walls",
+      "paragraphs": [
+        "Over half the housing in town was built before the federal 1978 lead paint ban. Stained cedar is less likely to contain lead than painted trim, but window casings, doors and fascia on those houses often do. The EPA renovation rule requires certified lead-safe practices on these homes: ground covering, contained removal and a verified cleanup. Owners with young children or a garden along the foundation should ask how debris will be contained."
+      ]
+    },
+    {
+      "heading": "Wooded lots and the bottom of the wall",
+      "paragraphs": [
+        "Most Carlisle houses sit on large, tree-covered lots. Leaves, needles and mulch pile up against the foundation year after year and keep the lowest course damp. On a tear-off, the bottom plate, rim joist and lower sheathing on the shaded side are where rot shows up first. Expect to replace some of it, and ask for a per-sheet or per-foot price in advance.",
+        "The new wall should end above grade with a starter strip and a clear gap, and gutters and downspouts should be checked so roof water lands away from the house."
+      ]
+    },
+    {
+      "heading": "Choosing what goes back on",
+      "paragraphs": [
+        "Carlisle owners tend to choose cedar, fiber cement or engineered wood rather than vinyl, partly because of house style and partly because the median home value is $1,103,900. Each option carries different trim and maintenance demands. Alfa Construction, based in Bellingham about 32 miles away, provides a free written estimate itemized by line. Compare materials on the [siding replacement page](/services/siding) and read about the local housing stock on the [Carlisle page](/massachusetts/carlisle)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our 1960s Carlisle house has grooved plywood siding. Does it all come off?",
+      "a": "Usually yes, and since it often doubles as sheathing, new sheathing goes on before the new siding. If the plywood is in good shape, some manufacturers allow installing over it; the estimate should state which approach is planned."
+    },
+    {
+      "q": "Is there likely to be lead on a Carlisle house built in the 1970s?",
+      "a": "Any house built before 1978 may have lead paint, mostly on painted trim, doors and windows. A test confirms it; until then the work should be done lead-safe."
+    },
+    {
+      "q": "What happens to the stained trim on a 1970s contemporary?",
+      "a": "It can be kept and refinished if sound, or replaced with new trim sized to the new siding. Because siding thickness changes, the trim depth often needs adjustment either way."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25077); EPA RRP",
+  "derived": {"36": "19 (1960s) + 17 (1970s)"}
+}

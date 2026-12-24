@@ -1,0 +1,43 @@
+{
+  "meta": "Board and batten siding in Lancaster, MA: vertical walls built for a 116 mph design wind, blocking behind every board and gables on ranches and newer homes.",
+  "answer": "Lancaster's design wind under 780 CMR is 116 mph, and vertical siding is the cladding that wind works on hardest, since every batten edge is a long, exposed lip. Board and batten here holds up when solid blocking or furring sits behind every fastener and each change of plane in the wall gets a flashed break.",
+  "sections": [
+    {
+      "heading": "Why wind treats vertical siding differently",
+      "paragraphs": [
+        "Lap siding locks course over course, so each board helps hold down the next. Vertical panels and battens rely entirely on fasteners along their length, and those fasteners need something horizontal to bite into. Studs run up and down, so a vertical wall needs blocking between studs or horizontal furring strips over the sheathing, at the spacing the panel maker requires for the wind zone.",
+        "Furring has a second job. It creates a gap behind the boards so water that slips past a seam drains straight down and out, rather than sitting against the wrap. The bottom of that gap gets an insect screen, and the top is left so air can move."
+      ]
+    },
+    {
+      "heading": "Gable ends, garages and houses built since 1990",
+      "paragraphs": [
+        "Around Lancaster, board and batten shows up in three places: the gable ends of ranches and Capes in the outlying areas, with lap siding on the main walls; detached garages, barns and sheds; and newer houses with a farmhouse look. The Census puts 37% of the town's homes in 1990 or later, and that group is where full vertical siding is most often requested.",
+        "Where a vertical gable sits above horizontal lap, the joint between them is the detail that decides whether the wall stays dry. A trim band with Z-flashing behind it, lapped under the wrap above and over the siding below, carries water out at that line. This [board and batten job on new construction](/projects/board-batten-siding-new-construction-ma) shows the look."
+      ]
+    },
+    {
+      "heading": "Setting out the battens",
+      "paragraphs": [
+        "Spacing sets the style. Close spacing reads traditional and barn-like; wider spacing looks cleaner and more modern. Layout should start at the center of each wall so the end bays match, and battens should line up with the edges of window and door casings where possible, so the wall looks planned rather than cut to fit.",
+        "Fiber cement panels with matching battens, LP SmartSide engineered wood and vinyl board and batten are the usual choices, each painted or prefinished. Details and profiles are on the [board and batten siding page](/services/board-and-batten-siding), and the [Lancaster town page](/massachusetts/lancaster) outlines local housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we put board and batten only on the gables of our Lancaster ranch?",
+      "a": "Yes, and it is a common way to add texture to a low house. The key is the transition where the gable meets the lap siding below: a trim band with flashing that sends water out rather than into the wall."
+    },
+    {
+      "q": "What keeps the battens on in a strong wind?",
+      "a": "Fasteners driven through the batten and panel into blocking or furring, at the spacing the maker prints. Battens nailed only into thin sheathing can loosen over a few winters."
+    },
+    {
+      "q": "Does vertical siding need a different house wrap?",
+      "a": "The same continuous wrap works, but it needs a way to drain. Furring strips or a drainable wrap give water a path down behind the boards."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); Census ACS 2020-24 (B25034)",
+  "derived": {"37": "10% (1990s) + 19% (2000s) + 7% (2010s) + 1% (2020s)"}
+}

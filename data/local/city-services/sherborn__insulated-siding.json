@@ -1,0 +1,43 @@
+{
+  "meta": "Insulated vinyl siding in Sherborn, MA: postwar houses, electric and propane heat, ASTM D7793 foam backers and the added depth at windows.",
+  "answer": "About half of Sherborn's homes, 52%, were built between 1950 and 1979, and those postwar ranches, Capes and split-levels are where insulated vinyl makes the most sense in town. The foam-backed panel adds a thin continuous layer outside the studs, which helps the 131 electrically heated homes most, but it thickens every opening and is a poor fit for the antique houses.",
+  "sections": [
+    {
+      "heading": "Which Sherborn houses are candidates",
+      "paragraphs": [
+        "Census data put 14% of Sherborn homes in the 1950s, 18% in the 1960s and 20% in the 1970s. Many of them were built with thin cavity insulation and no exterior foam, and their siding is now due. Those houses also tend to have simple trim that adapts easily to the thicker panel, and their walls are usually straight enough that the stiffer foam-backed panels lie flat without much shimming. Long ranch walls in particular show the difference: standard vinyl can look wavy over uneven sheathing, while the foam bridges small dips.",
+        "Antique and Greek Revival houses are a different matter. Their deep trim, period proportions and, near the center, local historic district review usually point toward wood or fiber cement instead."
+      ]
+    },
+    {
+      "heading": "Heat source and wall losses",
+      "paragraphs": [
+        "Sherborn homes heat mostly with oil, but 131 use electricity and 60 use bottled propane. Electric baseboard is expensive per unit of heat, and heat pumps lose capacity on the coldest nights, of which Sherborn sees about 4 a year at or below zero. Covering the studs with foam reduces the heat that bypasses the cavity insulation through the framing.",
+        "Under ASTM D7793, the foam backing on insulated siding must meet a minimum R-value. Check the rated figure for the exact product on your estimate, since lines vary. It complements cavity insulation; it does not replace it, and dense-pack or blown insulation can be added from outside while the wall is open."
+      ]
+    },
+    {
+      "heading": "Building out the openings",
+      "paragraphs": [
+        "The thicker panel changes the relationship between siding and trim. Window and door casings that used to stand proud can end up flush. Before panels go on, openings should be extended with jamb extensions or new trim and then flashed at the head and sill. Outlets, hose bibs, meter bases and vents need deeper mounting blocks.",
+        "Behind the foam, a taped weather barrier still does the real waterproofing. The foam's grooves let water drain, and panels follow the normal vinyl rules: nails centered and slightly loose, ends floating in the trim."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does insulated siding help a Sherborn house heated with oil?",
+      "a": "Some, by cutting heat lost through framing. The payback depends on fuel price and how leaky the house is. Air sealing and attic work usually return more, so do those too."
+    },
+    {
+      "q": "Will insulated vinyl be accepted in the Sherborn Center Local Historic District?",
+      "a": "Ask the commission first. Vinyl on a historic facade is often discouraged, and the decision belongs to them."
+    },
+    {
+      "q": "Does the town's opt-in energy code require insulated siding?",
+      "a": "Not for a typical re-side. For additions, the wall rating may count. Check with the building department, and see the [insulated siding page](/services/insulated-siding) and the [Sherborn page](/massachusetts/sherborn) for more detail."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25040); NOAA RCC-ACIS 1991-2020; ASTM D7793",
+  "derived": {"52": "14 (1950s) + 18 (1960s) + 20 (1970s)", "1979": "end of the 1970s decade", "1950": "start of the 1950s decade"}
+}

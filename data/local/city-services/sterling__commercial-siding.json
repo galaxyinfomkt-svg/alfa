@@ -1,0 +1,52 @@
+{
+  "meta": "Commercial and multi-family siding in Sterling, MA: 123 units in 5+ unit buildings, 99 in three- and four-families, storefronts and permits.",
+  "answer": "Sterling's census count includes 123 dwellings in structures holding five or more apartments, 99 in three- and four-family houses and 107 in two-families, plus the storefronts and offices of its small commercial center. Re-cladding any of them requires a building permit under 780 CMR, and the job is staged so the businesses and tenants inside keep running.",
+  "sections": [
+    {
+      "heading": "Small buildings with several owners",
+      "paragraphs": [
+        "About 14% of Sterling homes are rentals, and much of that stock sits in converted farmhouses, three- and four-family houses and a handful of apartment buildings. One owner may hold a single building while a condominium trust governs the next. Each needs a clear written scope: which walls, which materials, what repairs to sheathing and trim are expected, and a schedule tenants can plan around.",
+        "Converted farmhouses often hide old additions and patchwork walls. Unit pricing for sheathing and trim repairs keeps the budget readable when the old siding comes off."
+      ]
+    },
+    {
+      "heading": "Keeping a storefront open",
+      "paragraphs": [
+        "In the commercial center, a shop or office needs its entrance usable and its sign visible through the job. Crews work the front elevation in short sections, keep a protected path to the door, and plan noisy cutting around business hours where possible.",
+        "Scaffolding near sidewalks may need protection overhead, and dumpsters on a public way may need town approval. Those arrangements should be settled before the start date."
+      ]
+    },
+    {
+      "heading": "Where the code treats a house as a building",
+      "paragraphs": [
+        "Massachusetts splits its building code in two. One- and two-family dwellings follow the residential volume; a three-family, an apartment block or a store falls under the base volume, the same rules that govern larger buildings. For siding, that shift raises questions about how the wall assembly behaves in a fire, how close the building stands to the lot line, and whether combustible trim is allowed near a neighbor. A noncombustible board such as fiber cement answers several of those questions on its own.",
+        "Age brings its own rule. Any Sterling rental built before 1978 is presumed to have lead paint, so scraping, cutting or removing painted trim follows EPA lead-safe work practices, with plastic sheeting, contained debris and a verified cleanup. Where young children live in the units, ask how dust will be kept out of windows and entry doors."
+      ]
+    },
+    {
+      "heading": "Picking a skin for a rental budget",
+      "paragraphs": [
+        "An owner who re-sides a rental is thinking about the next twenty years of upkeep. Commercial-grade vinyl never needs paint and is quick to patch if a panel is damaged; fiber cement costs more up front, holds a paint film a long time and stands up to snow shovels, bikes and hail. On a converted farmhouse in the center, a lap profile in either material keeps the street view in keeping with its neighbors.",
+        "Our [commercial siding service](/services/commercial-siding) goes further into the choice, a [commercial re-siding job](/projects/commercial-siding-massachusetts) shows the finished work, and the [Sterling town page](/massachusetts/sterling) breaks down the town's housing by building type."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a three-family in Sterling count as commercial for siding purposes?",
+      "a": "For code purposes, mostly yes. A building with three or more dwelling units is reviewed under the base volume of the state code rather than the residential one, which changes what the permit application asks for and how the inspector looks at the wall assembly."
+    },
+    {
+      "q": "Can a shop stay open while its front is re-sided?",
+      "a": "Usually. The front is done in sections, the entrance stays protected and open, and the work is timed to avoid peak hours where possible. Signs can be removed and reinstalled on the new face."
+    },
+    {
+      "q": "Who should apply for the permit on a rental building?",
+      "a": "The contractor typically applies, with the owner's authorization. The owner provides building information, and the contractor lists the scope, materials and its state registration on the application."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR 10th ed.; EPA RRP",
+  "derived": {
+    "14": "100 - 86 owner-occupied"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Hopedale, MA: laying out the reveal on Colonial Revival and Greek Revival houses, smooth or grained boards, corners and joints.",
+  "answer": "Colonial Revival is the style the state recorded most often in Hopedale, 187 of the 630 inventoried properties, and on those houses clapboard is the wall. Replacing it well is a layout job first: the reveal, the corner treatment and the line of each course at the window heads matter more to the finished look than which material the boards are made of.",
+  "sections": [
+    {
+      "heading": "A town of recorded clapboard houses",
+      "paragraphs": [
+        "The inventory includes one building dated before 1800, the oldest from 1791, then 225 dated in the 1800s and 331 from 1900 through 1949. Colonial Revival houses from the company-town decades make up much of the inventory, typically with narrow lap siding, plain corner boards and simple cornices. Greek Revival houses, 32 in the inventory, are older and use wider trim: corner pilasters, a deep frieze under the eaves and heavier casings.",
+        "Before any old board comes off, record what is there. Measure the reveal at several heights, note whether the corners are boarded or mitered, and photograph the frieze and casing profiles. That record keeps a new wall true to the original."
+      ]
+    },
+    {
+      "heading": "Planning courses around the windows",
+      "paragraphs": [
+        "A good clapboard wall has a bottom edge that lands just above each window head and a course that passes cleanly under the sills, without a skinny sliver of board at either point. The installer gets there with a story pole: a straight stick marked with every course for that wall, adjusted slightly so the reveal works out evenly between the foundation, the windows and the eaves.",
+        "Older frames in Hopedale are often a bit out of level. Courses should follow a level line from a fixed reference, not the old foundation, with any correction hidden in the first and last rows where the eye does not land."
+      ]
+    },
+    {
+      "heading": "The board itself: texture, joints and corners",
+      "paragraphs": [
+        "Clapboard can be fiber cement under ASTM C1186, engineered wood, cedar, or vinyl certified to ASTM D3679. For a Revival house, a smooth face usually reads closer to old painted pine than a deep woodgrain stamp. Butt joints are staggered so no two line up within a few courses, each one backed by a flashing strip, and every board is nailed into a stud or approved sheathing.",
+        "Boarded corners are simpler and match most Colonial Revival work. Mitered corners look crisp but open up over time unless they are built carefully. On Greek Revival houses, keep the pilaster and frieze widths so the facade still reads correctly."
+      ]
+    },
+    {
+      "heading": "Where to read further",
+      "paragraphs": [
+        "The [clapboard siding page](/services/clapboard-siding) explains each material in the lap profile, and the [Hopedale town page](/massachusetts/hopedale) covers the wider housing picture, including the village's National Register listings."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What reveal should new clapboard have on a Hopedale Colonial Revival?",
+      "a": "Measure what is on the house now and match it. Many Revival houses used a narrow reveal, and boards that are visibly wider change the scale of the facade. If the original has been covered, the old nail lines on the sheathing usually show the original spacing."
+    },
+    {
+      "q": "My Hopedale house is in the state inventory. Does that restrict the siding I can use?",
+      "a": "An inventory record documents the building; on its own it does not usually limit a private owner. The town has no local historic district listed, though you should still ask the building department whether any review applies to your address."
+    },
+    {
+      "q": "Smooth or woodgrain texture for clapboard on an older house?",
+      "a": "Old painted clapboard was planed smooth, so a smooth face is the closer match. Woodgrain texture fits a rural or newer house. Look at a sample board from across the street before choosing."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; ASTM C1186; ASTM D3679",
+  "derived": {}
+}

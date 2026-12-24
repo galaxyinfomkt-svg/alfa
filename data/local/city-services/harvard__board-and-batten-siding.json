@@ -1,0 +1,51 @@
+{
+  "meta": "Board and batten siding in Harvard, MA: barns, farmhouses and newer homes, furring as a drainage gap and flashing where vertical walls change direction.",
+  "answer": "Board and batten is one of the claddings Harvard owners pick for farmhouses and rural homes, alongside cedar, and 12% of the town's homes were built since 2010. Vertical siding needs furring or blocking to fasten into and a flashed break at every floor line, gable and window head, so confirm those details before the boards arrive.",
+  "sections": [
+    {
+      "heading": "Barns, ells and the new farmhouse",
+      "paragraphs": [
+        "In a town of orchards and conservation land, vertical boards look at home on barns, carriage houses and the long ells that connect them to older houses. Newer homes often borrow that look, either over the whole exterior or on the upper story only, with horizontal boards below. Some contemporaries from earlier decades used vertical boards too, and re-siding them is a chance to rebuild what sits underneath.",
+        "A [new-construction project in board and batten](/projects/board-batten-siding-new-construction-ma) shows a full vertical exterior."
+      ]
+    },
+    {
+      "heading": "Furring strips do two jobs",
+      "paragraphs": [
+        "Studs run vertically, so a vertical board has nothing to grab unless horizontal members are added. Horizontal furring over the wrap gives every board and batten a solid line of nailing, spaced as the panel maker requires for Harvard's 116 mph design wind.",
+        "Those strips also hold the boards off the wall. Water that slips through a seam falls down the cavity and leaves at the base rather than soaking the wrap. Screen the cavity at the bottom against insects while leaving it open to drain, and let the top breathe at the soffit or under a trim cap."
+      ]
+    },
+    {
+      "heading": "Where a vertical wall changes direction",
+      "paragraphs": [
+        "Water travels straight down a vertical seam, so every horizontal interruption is a chance for it to get in. Head flashing over windows and doors runs past the trim on both sides. A floor line, or a switch from vertical boards to lap, takes a horizontal band with Z-flashing tucked up under the house wrap. Gables need the same care where wall meets rake.",
+        "Where the siding meets a lower roof, the boards stop above the shingles with step flashing behind and a kick-out at the eave."
+      ]
+    },
+    {
+      "heading": "Batten width and spacing",
+      "paragraphs": [
+        "Narrow battens set close read like a working barn; broad panels with fewer battens read modern. Start the layout at the middle of a wall so both ends finish evenly. Products are compared on the [board and batten service page](/services/board-and-batten-siding), and the [Harvard town page](/massachusetts/harvard) covers local housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the barn and the house both get board and batten so they match?",
+      "a": "Yes. The barn may be left unpainted or stained while the house is painted, using the same batten spacing to tie them together. Unheated barns still need a drainage gap behind the boards."
+    },
+    {
+      "q": "How wide should battens be on a Harvard contemporary?",
+      "a": "It depends on the scale of the walls and windows. Larger walls usually take wider spacing. A mock-up on one wall section, or a drawing with the windows shown, helps before committing."
+    },
+    {
+      "q": "Does the bottom of a vertical wall need anything special?",
+      "a": "Yes. The drainage cavity stays open at the base behind a screen, and the boards stop well above grade so their end grain does not wick up water."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed.",
+  "derived": {
+    "12": "10% (2010s) + 2% (2020s)"
+  }
+}

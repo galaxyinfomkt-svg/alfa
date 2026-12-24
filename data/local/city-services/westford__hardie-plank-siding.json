@@ -1,0 +1,49 @@
+{
+  "meta": "Hardie plank siding in Westford, MA: fastening for a 116 mph design wind, tall 1990s Colonial walls, finish choices and controlling silica dust.",
+  "answer": "The state building code sets Westford's design wind speed at 116 mph, and that number decides how HardiePlank is fastened: James Hardie ties nail type, spacing and the choice between blind and face nailing to wind speed and stud layout. On the town's tall two-story Colonials from the 1990s, reading that table correctly matters more than any other single detail.",
+  "sections": [
+    {
+      "heading": "Wind load on a big gable",
+      "paragraphs": [
+        "Blind nailing, where the next course hides the fastener, gives the cleanest face, yet the manufacturer limits it once wind exposure climbs. Face nailing through the lower edge holds better in high wind but leaves heads to set flush and touch up. On an exposed gable at 394 feet of elevation, an installer should check which method the instructions allow for that wall height, spacing and exposure instead of using one pattern for the whole house.",
+        "Fasteners must hit framing or approved sheathing as the instructions describe, and they have to be driven flush. An overdriven nail cracks the board's face and loses holding power, which is exactly what a winter storm finds."
+      ]
+    },
+    {
+      "heading": "Planks on a 1990s two-story wall",
+      "paragraphs": [
+        "Nineteen percent of Westford's homes were built in the 1990s, many of them large Colonials and contemporaries with long, uninterrupted walls. Fiber cement boards are heavy and flexible enough to snap if carried flat, so they move on edge with two people and go up from staging rather than ladders. Every butt joint gets a flashing piece behind it, and joints are staggered so no vertical line runs up the wall.",
+        "Walls built for vinyl were not always framed straight. Before the first course, the sheathing should be checked with a long level and any bow corrected, because a rigid plank shows waves that vinyl used to hide."
+      ]
+    },
+    {
+      "heading": "Factory color or paint after install",
+      "paragraphs": [
+        "Hardie boards arrive primed or with a baked factory finish. Prefinished boards save a painting step and hold color evenly on a sunny south wall; the trade-off is that every cut edge and scratch gets touched up with matching paint the same day. Primed boards painted on site let you pick any shade and repaint later without matching a factory code. On a house this size, decide early, since the order, the trim and the schedule all change with that choice."
+      ]
+    },
+    {
+      "heading": "Dust from cutting",
+      "paragraphs": [
+        "Cutting fiber cement releases crystalline silica. The safe routine is a blade made for fiber cement on a saw with a dust collector, or shears for most cuts, with the cutting station set downwind of open windows, cars and the neighbor's yard. Dry sweeping spreads the fine dust; a vacuum with the right filter or misting keeps it down.",
+        "The material is covered in detail on our [Hardie plank page](/services/hardie-plank-siding), and the [Westford overview](/massachusetts/westford) lists the town's housing figures. If impact or weight is the bigger worry, compare [engineered wood in Westford](/massachusetts/westford/engineered-wood-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is HardiePlank rated for the wind Westford's code requires?",
+      "a": "Yes, when it is installed to the manufacturer's fastening schedule for that wind speed and stud spacing. Ask your installer which nailing method and spacing they plan for your highest walls, and why."
+    },
+    {
+      "q": "Why do some fiber cement walls look wavy?",
+      "a": "Usually because the wall underneath is not flat. Rigid planks follow every bow in the framing. Straightening the sheathing first, or furring out the low spots, is the fix."
+    },
+    {
+      "q": "Can the crew cut boards in the driveway without dust drifting to the neighbors?",
+      "a": "With a collector on the saw, shears for repetitive cuts and the station placed downwind, very little dust leaves the site. Ask where the cutting area will be before the job starts."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); Census ACS 2020-24 (B25034); ASTM C1186; OSHA silica guidance",
+  "derived": {}
+}

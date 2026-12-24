@@ -1,0 +1,49 @@
+{
+  "meta": "Vinyl siding in Harvard, MA: 1970s and 1980s houses, winters at 405 feet, panel grade on long walls and where district rules may point elsewhere.",
+  "answer": "A third of Harvard's homes, 34% by the Census count, were built in the 1970s and 1980s, and those garrison Colonials, splits and raised ranches are where vinyl fits most naturally in town. At 405 feet, with 31 days a year that stay below freezing, panels must be hung to move and handled gently in the cold.",
+  "sections": [
+    {
+      "heading": "Harvard's 1970s and 1980s houses",
+      "paragraphs": [
+        "Houses from those two decades were sheathed in plywood or fiberboard and usually clad in cedar, hardboard or aluminum. By now the original siding is often weathered, the paint is on its third or fourth coat and the trim around windows has soft spots. A tear-off exposes sheathing that is usually in better shape than on older houses, which keeps repair allowances smaller.",
+        "Removing the old siding rather than covering it lets the crew wrap and flash properly and keeps window trim at the right depth. Hardboard in particular can hide swollen, crumbling edges that should not be left behind."
+      ]
+    },
+    {
+      "heading": "Movement through a long cold season",
+      "paragraphs": [
+        "NOAA's averages give Harvard about 133 frost nights a year, anywhere from 110 to 156 depending on the winter. Vinyl shortens noticeably in that cold and lengthens again in summer sun. Nails driven tight lock it in place and cause waves; nails centered in the slots with a small space under the head let it slide.",
+        "Cold also makes vinyl brittle. On freezing days, careful crews warm the cartons, score cuts instead of forcing them and set end gaps to suit the temperature that morning."
+      ]
+    },
+    {
+      "heading": "Panel grade on long, plain walls",
+      "paragraphs": [
+        "A garrison Colonial presents a long, flat side wall where any ripple is obvious in raking light. Thicker panels with a rigid nail hem stay straighter across those runs and resist wind better. Every product worth installing is certified to ASTM D3679, but that standard sets a floor; compare panel thickness and hem design between quotes.",
+        "Dark colors absorb more heat on a south or west wall, so pick a formula rated for deep colors if you go that route, and keep it away from reflective low-E glass on neighboring windows."
+      ]
+    },
+    {
+      "heading": "Where vinyl is a harder sell in Harvard",
+      "paragraphs": [
+        "In the town's local historic districts, Harvard Common, Shaker Village and Fort Devens, the historic commission may not approve vinyl on visible walls. Antique farmhouses and architect-designed contemporaries also tend to look better in wood, fiber cement or engineered wood. See the [vinyl siding page](/services/vinyl-siding) for products and the [Harvard town page](/massachusetts/harvard) for local housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can vinyl replace the hardboard siding on our 1970s Harvard Colonial?",
+      "a": "Yes, and the hardboard should come off rather than stay underneath. Swollen hardboard holds moisture and makes a poor nailing base. With it removed, the sheathing can be checked and wrapped."
+    },
+    {
+      "q": "Is vinyl allowed in Harvard's historic districts?",
+      "a": "In a local historic district, any change to visible exterior material normally needs historic commission approval, and vinyl is often refused on primary facades. Ask before you choose a product."
+    },
+    {
+      "q": "Will a dark vinyl color cause problems on a sunny wall?",
+      "a": "Standard dark vinyl can soften and distort in strong sun or under reflected light from a neighbor's windows. Formulas made for deep colors handle heat better, so ask for one specifically."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); NOAA RCC-ACIS 1991-2020; MACRIS; ASTM D3679",
+  "derived": {"34": "18% (1970s) + 16% (1980s)"}
+}

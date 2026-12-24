@@ -1,0 +1,43 @@
+{
+  "meta": "Insulated vinyl siding in Millis, MA: electric-heated homes, below-zero nights, ASTM D7793 foam panels and extra depth at windows and doors.",
+  "answer": "In Millis, 387 occupied homes heat with electricity and another 152 with bottled propane, and those owners feel every drafty wall on the monthly bill. Insulated vinyl adds a continuous foam layer over the studs during a full re-side, but it also thickens the wall, so the windows, doors and outlets all have to be rebuilt to the new depth.",
+  "sections": [
+    {
+      "heading": "Who in Millis gets the most from foam-backed panels",
+      "paragraphs": [
+        "Census heating data for Millis show 12% of occupied homes on electric heat, which covers older baseboard systems as well as newer heat pumps. Both respond to wall losses quickly: baseboard because each kilowatt-hour is costly, heat pumps because their output drops on the coldest nights, and Millis averages about 4 nights a year at or below zero. A wall with less heat loss lets a heat pump carry more of the winter without backup.",
+        "The houses most likely to benefit are the 1950s through 1970s Capes and ranches, built when cavity insulation was thin or settled. Insulated siding is not a substitute for dense-pack or blown insulation in those cavities; it is a layer on the outside that also covers the studs, which conduct heat straight through regular insulation."
+      ]
+    },
+    {
+      "heading": "Depth at every opening",
+      "paragraphs": [
+        "The contoured foam backer adds noticeable thickness to the panel. Existing window and door casings that sat proud of the old siding may now sit flush or even recessed, which looks unfinished and traps water. The fix is to build out the openings with extension jambs or new trim before the panels go up, then wrap them in aluminum or PVC with proper flashing at the head.",
+        "The same depth affects hose bibs, dryer vents, electrical boxes, the meter base and any propane regulator or fill pipe. Each needs a mounting block sized for insulated siding, flashed into the wrap, so nothing ends up buried or leaking."
+      ]
+    },
+    {
+      "heading": "Moisture behind the foam",
+      "paragraphs": [
+        "Foam backers are grooved or perforated so water that gets behind the panel can still drain down and out. That only works over a continuous weather barrier taped at seams and lapped over window flashing. Panels also keep the usual vinyl expansion rules: centered nails left slightly loose and end gaps inside the trim.",
+        "Under ASTM D7793, the foam on insulated vinyl must reach a minimum R-value. Ask for the rated value of the specific product on the estimate, since panels vary."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We switched our Millis house to a heat pump. Is insulated siding worth adding at the same time as a re-side?",
+      "a": "If the old siding is coming off anyway, it is a reasonable upgrade, since the foam reduces heat loss through the studs. Air sealing and attic insulation often matter more, so look at those too."
+    },
+    {
+      "q": "Will the propane fill pipe and regulator need to move?",
+      "a": "Usually they stay in place, but each one gets a deeper mounting block and flashing. Coordinate with the propane company if any fitting has to be extended."
+    },
+    {
+      "q": "Does insulated siding count toward the stretch code?",
+      "a": "On a re-side it usually is not required, but on an addition its rating may be part of the wall calculation. The [Millis building data](/massachusetts/millis) and the [insulated siding page](/services/insulated-siding) give more detail; confirm with the building department."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); NOAA RCC-ACIS 1991-2020; ASTM D7793",
+  "derived": {}
+}

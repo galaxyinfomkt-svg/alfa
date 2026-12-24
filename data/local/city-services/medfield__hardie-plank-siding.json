@@ -1,0 +1,50 @@
+{
+  "meta": "HardiePlank fiber cement in Medfield, MA: 120 mph design wind, older walls out of plumb, trading wood shingle for lap board, and dust control on site.",
+  "answer": "Medfield's design wind speed under the state building code is 120 mph, and 27% of its homes were built before 1960. For HardiePlank that pairing sets the job: a heavy, rigid board fastened to the wind schedule in the manufacturer's instructions, hung on walls that are often wavy, so the framing gets shimmed and straightened before the first course goes up.",
+  "sections": [
+    {
+      "heading": "Fastening for a 120 mph wind zone",
+      "paragraphs": [
+        "780 CMR assigns Medfield a 120 mph design wind and a 40 psf ground snow load. Fiber cement lap boards resist that wind through their nails, so the nail type, length, spacing and the stud or sheathing they land in all come from James Hardie's published tables for the exposure. Blind nailing in the top lap is the common method; face nailing is used near corners and on wider boards where the tables call for it.",
+        "Ask the installer which nailing pattern they plan for your exposure and whether they will hit studs or rely on sheathing. A gable end facing open ground takes more wind than a wall tucked behind trees, and the plan should say so."
+      ]
+    },
+    {
+      "heading": "Older frames that are not straight",
+      "paragraphs": [
+        "Wood lap siding forgives a crooked wall because it bends. A cement board does not. On the pre-1960 houses that make up more than a quarter of the town, sills settle, corners lean and the plane of a wall can dip between studs. Without correction, long boards show every hollow in raking light.",
+        "The fix is carpentry done before cladding: shims or furring to bring low spots into line, a straightedge check along each course, and new blocking where an old window was moved. It adds a day on some houses and saves a wall that looks lumpy for decades."
+      ]
+    },
+    {
+      "heading": "From shingles to a lap board",
+      "paragraphs": [
+        "Plenty of Medfield Capes and Colonials started in wood shingle. Owners who want the low maintenance of fiber cement but the grain of wood often pick a cedar-textured plank, while others keep the shingle look on the upper gables with a fiber cement shingle panel and run plank below. Either way, trim at windows and corners should be thick enough that the new boards die into it cleanly.",
+        "Factory-finished boards arrive painted and need only touch-up at cuts. Primed boards get two coats on site, which allows any color but adds a painting phase."
+      ]
+    },
+    {
+      "heading": "Cutting cement board near a lived-in house",
+      "paragraphs": [
+        "Cutting fiber cement releases crystalline silica. OSHA expects shears, a dust-collecting saw or a wet method, set up away from open windows and play areas. Butt joints get a flashing strip behind them, cut ends are sealed, and boards stop short of roofs and soil by the clearances in the installation guide.",
+        "See our [fiber cement page](/services/hardie-plank-siding) for profiles and finishes, the [Medfield overview](/massachusetts/medfield) for the town's housing, and a full [James Hardie plank house in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma) for a finished example."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is HardiePlank heavy enough to need extra framing on an older Medfield house?",
+      "a": "The studs in a typical house carry it without trouble. What older walls usually need is straightening, plus solid nailing where earlier remodels left gaps in the framing. Those spots show up once the old cladding is off."
+    },
+    {
+      "q": "Where a porch roof meets a Hardie wall, how far up should the boards stop?",
+      "a": "James Hardie asks for a clear space between the roof surface and the lowest board, with step flashing and a kick-out behind it. Snow that sits on a lower roof through a Medfield winter is the reason that gap matters."
+    },
+    {
+      "q": "Does fiber cement need a gap at the trim?",
+      "a": "Boards meeting trim get a small gap filled with a paintable sealant, as the instructions describe. Butt joints between boards are installed in moderate contact over a flashing strip rather than caulked."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); Census ACS 2020-24 (B25034); ASTM C1186; OSHA silica rule",
+  "derived": {}
+}

@@ -1,0 +1,43 @@
+{
+  "meta": "Board and batten siding in Boylston, MA: newer custom houses since 2010, furring for vertical panels, Z-flashing at each break and batten layout.",
+  "answer": "About 14% of Boylston's homes were built in 2010 or later, many of them custom houses where vertical board and batten covers the whole body or the gables. On a new or nearly new wall the decisions are about framing behind the panels, the flashing at every horizontal break, and a batten spacing that fits the windows.",
+  "sections": [
+    {
+      "heading": "What a vertical wall needs behind it",
+      "paragraphs": [
+        "Lap siding is nailed into studs that run up and down. Vertical panels and battens need something running sideways to hold them, so the wall gets horizontal furring strips or solid blocking between studs. On new construction the blocking can go in during framing. On a re-side, furring over the wrap does the job and also creates a small drainage gap that lets water escape at the bottom.",
+        "That gap needs a screen or vented starter at the base to keep insects out, and the furring thickness has to be added to every window and door jamb, so the trim depth is planned before the first strip goes up."
+      ]
+    },
+    {
+      "heading": "Every horizontal line is a flashing job",
+      "paragraphs": [
+        "Water runs down a vertical seam with nothing to stop it. Where the wall changes, at a floor line between stories, a belt board, or the top of a window, the panel above must end over a Z-shaped flashing that kicks water out past the panel below. Skipping that piece sends water straight behind the cladding. On Boylston's two-story custom houses, those breaks are often where the design switches from vertical on the gable to lap on the main wall.",
+        "The 35 psf flat-roof snow value in the code for town also says something about ice at roof edges. Where a shed roof or porch roof meets a vertical wall, step flashing and a kick-out at the eave end need to be in before the panels close over them."
+      ]
+    },
+    {
+      "heading": "Getting the battens to line up",
+      "paragraphs": [
+        "Batten spacing is a design choice, often tied to the stud layout or to a fraction of the panel width. What matters more than the spacing itself is that windows fall evenly between battens and that the layout is centered on the gable peak. A crew should draw the layout on the wall and show you before nailing, because moving it later means new holes in finished panels.",
+        "Fiber cement and engineered wood panels both work for the body; battens should be the same material so they move and take paint the same way. A built example appears in our [board and batten new construction project](/projects/board-batten-siding-new-construction-ma). The [board and batten service page](/services/board-and-batten-siding) explains the materials, and the [Boylston town page](/massachusetts/boylston) has the local housing mix."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I add board and batten to the gables of my older Boylston Colonial and keep the clapboard below?",
+      "a": "Yes, and it is a common way to update a 1970s Colonial. The transition needs a trim board or belt with a Z-flashing on top, and the gable needs furring or blocking. The clapboard below stays undisturbed if it is in good shape."
+    },
+    {
+      "q": "Do the battens go on before or after painting?",
+      "a": "With pre-finished panels, battens go on and only the nail heads are touched up. With primed boards, many painters finish the panels first, then install and paint the battens, so no unpainted strip shows if the wood moves."
+    },
+    {
+      "q": "Will vertical siding hold up to snow sliding off my roof?",
+      "a": "Sliding snow piles up at the base of the wall. Keep the bottom of the panels above that line with the clearance the maker requires, and consider snow guards on a metal roof over an entry."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed., Table 301.2(2)",
+  "derived": {"14": "10% built in the 2010s + 4% in the 2020s"}
+}

@@ -1,0 +1,52 @@
+{
+  "meta": "Commercial and apartment siding in West Boylston, MA: 342 units in 5+ unit buildings, rentals, condo boards, permits, lead rules and phased elevations.",
+  "answer": "About 11% of West Boylston's housing, 342 units, sits in apartment and condominium buildings with five or more units, alongside 121 units in buildings holding three or four apartments and 373 attached homes. Re-cladding that kind of building is a permitted job that moves from one elevation to the next while the people living there go about their days.",
+  "sections": [
+    {
+      "heading": "Apartment blocks and condo complexes",
+      "paragraphs": [
+        "For a town its size, West Boylston has a noticeable share of larger buildings, and they answer to different decision makers. A rental owner or property manager signs one contract and needs the building weathertight every night. A condominium association has to show its owners a plan priced per building, so a vote can approve phases that the savings account can actually cover.",
+        "Either way, a long building is planned as a series of elevations. Each face is stripped, its sheathing checked, then wrapped, flashed and closed before the crew opens the next. Balconies, stair towers and entry canopies are listed separately in the scope, because they hold most of the flashing work and most of the surprises."
+      ]
+    },
+    {
+      "heading": "Tenants, access and parking",
+      "paragraphs": [
+        "About 22% of West Boylston homes are rented. Tenants usually stay in their units during a re-side, so notice matters: which week the crew reaches each side, which doors and windows will be blocked for part of a day, and where cars must move for lifts or staging. Egress windows have to remain usable. Dumpsters and material drops need spots that keep fire lanes and walkways clear.",
+        "Two thirds of the town's housing was built before 1980, so plenty of these buildings carry paint from before 1978. Federal lead rules apply to rentals the same way they apply to owner-occupied homes: plastic on the ground, contained work areas around the units that are lived in, and a cleanup that is verified before the crew leaves."
+      ]
+    },
+    {
+      "heading": "Code review, fire and material choice",
+      "paragraphs": [
+        "Expect a building permit under the state code and an inspector who looks at fire performance where structures stand close together, and at the separation between units. A noncombustible fiber cement board answers much of that review. Heavier commercial vinyl skips painting cycles altogether, a point associations notice when they budget exterior upkeep years in advance.",
+        "Snow is the other design factor. The code's 50 psf ground snow value for town means big drifts against long walls and around parking areas. Keep the lowest course well above where plows pile snow, and protect the base of the wall with trim that can take a hit."
+      ]
+    },
+    {
+      "heading": "First steps for an owner or board",
+      "paragraphs": [
+        "Pull together pictures of every face of the building, the plot plan and notes on any past water problems. The [commercial siding overview](/services/commercial-siding) explains how work around residents is organized, the [West Boylston page](/massachusetts/west-boylston) lists the town's housing counts, and a completed apartment facade appears in [this commercial re-side](/projects/commercial-siding-massachusetts). Smaller two- and three-family houses are covered under [HardiePlank in West Boylston](/massachusetts/west-boylston/hardie-plank-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can our West Boylston apartment building be re-sided over the winter?",
+      "a": "Parts of it can. Cladding can go on in cold weather, but sealants and paint have temperature limits, and short days slow the work. Many owners schedule the largest elevations for spring through fall."
+    },
+    {
+      "q": "Our condo complex was re-sided in phases and the colors no longer match. How is that avoided?",
+      "a": "Record the exact product, profile and color name on phase one, buy spare stock, and require each later phase to match it in writing. Some colors are discontinued, so confirm availability before committing to a long schedule."
+    },
+    {
+      "q": "Who meets the West Boylston inspector on a multi-unit job?",
+      "a": "The contractor normally files for the permit and is on site for inspections. The owner or the board signs the authorization and supplies any association vote the town or lender asks for."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR 10th ed.; EPA lead renovation rule",
+  "derived": {
+    "11": "342 of 2,982 homes in 5+ unit buildings",
+    "22": "100 - 78 owner-occupied"
+  }
+}

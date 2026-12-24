@@ -1,0 +1,45 @@
+{
+  "meta": "Board and batten in Hopedale, MA: vertical accents on homes built from 1980 through the 2000s, blocking behind panels, flashing at each horizontal break.",
+  "answer": "About 38% of Hopedale's homes were built from 1980 through the 2000s, and those houses, with their plywood or OSB walls, simple gables and attached garages, are where vertical board and batten tends to land. It needs solid nailing across the studs and a flashed break at every horizontal line, details a typical lap re-side never has to solve.",
+  "sections": [
+    {
+      "heading": "Where vertical siding looks right in town",
+      "paragraphs": [
+        "The newer subdivisions are mostly modest Colonials and ranches with large plain gables. Running board and batten on those gables, on a garage face or on a rear addition, with lap siding on the main body, adds a shadow line without changing the character of the house. A complete vertical exterior suits a barn-style addition or a detached garage far more than an older village home, where the lap profile is part of the original design.",
+        "Before deciding, look at the house from the street and from the side yard. Vertical siding emphasizes height, so a tall gable above a short first floor can read top-heavy unless the break between the two is placed with care."
+      ]
+    },
+    {
+      "heading": "What the panel is nailed into",
+      "paragraphs": [
+        "Studs run vertically, and so do the panels, which means the fasteners at the top, middle and bottom of a board have nothing solid to hit unless the wall is prepared. On a house from the 1980s or 1990s, the usual answers are horizontal furring strips screwed through to the studs, or blocking set between studs where the wall is already open. Furring also leaves a narrow gap behind the panels, so water that gets past them can drain down the wrap.",
+        "The battens themselves have to land on that same backing, not just on the panel. A batten nailed only into a thin board will work loose after a few winters of swelling and shrinking."
+      ]
+    },
+    {
+      "heading": "Every horizontal line is a water line",
+      "paragraphs": [
+        "Water travels straight down the joints of a vertical wall until something stops it. Each place where the siding pauses, at a window head, at the floor line between stories, at a change to lap siding below, needs a Z-flashing or a sloped drip cap lapped behind the wrap above it. Bottom edges must stay above the soil, the driveway and any lower roof, and the end grain should be sealed or primed.",
+        "Fiber cement panels with fiber cement battens, LP SmartSide engineered wood, and vinyl vertical panels all work here; each maker publishes its own spacing and clearance rules. The [board and batten siding page](/services/board-and-batten-siding) compares them, a [board and batten new build](/projects/board-batten-siding-new-construction-ma) shows the detail on a full house, and the [Hopedale town page](/massachusetts/hopedale) covers local housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I put board and batten on the gables of my 1980s Hopedale Colonial and keep lap siding below?",
+      "a": "Yes, and it is a common mix. The transition gets a flashed trim band or a drip cap so water from the vertical section is directed out over the lap siding instead of behind it."
+    },
+    {
+      "q": "What goes behind board and batten on a house with OSB sheathing?",
+      "a": "A continuous weather barrier, then horizontal furring or blocking so every panel and batten has something solid to bite into. The furring also creates a small drainage space behind the siding."
+    },
+    {
+      "q": "Will snow sitting on the trim band between sections cause problems?",
+      "a": "It can if the band is flat. A sloped top or a metal drip cap sheds meltwater away from the wall, and the joint where it meets the siding above should be flashed, not just caulked."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); manufacturer installation instructions",
+  "derived": {
+    "38": "26 (1980s) + 5 (1990s) + 7 (2000s)"
+  }
+}

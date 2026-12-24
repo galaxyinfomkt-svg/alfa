@@ -1,0 +1,49 @@
+{
+  "meta": "Cedar shake siding in Holden, MA: Colonial Revival and Craftsman houses, heavy yearly precipitation, shaded lots and building a wall that dries.",
+  "answer": "The state's historic inventory records 37 Colonial Revival and 16 Craftsman buildings in Holden, the two styles where a cedar shingle wall looks most natural. Moisture is the catch: with about 50 inches of rain and snow a year and many houses under tall trees, cedar here lasts only when the back of each course can dry and the lowest rows stay out of splash.",
+  "sections": [
+    {
+      "heading": "Shingle walls on Holden's early twentieth-century houses",
+      "paragraphs": [
+        "Of the 379 Holden buildings in MACRIS, 115 date from 1900 to 1949, the decades when shingled gables, flared skirts above the first floor and full shingle walls were common. Repairing or re-siding one of these houses starts with measuring what survives: the exposure of each course, whether the butts run in straight lines or a staggered pattern, and how the shingles turn the corners, woven or butted against a board.",
+        "When only part of a wall has failed, new shingles can be woven into the old ones. They will look bright for a season or two until weather evens out the tone, and a light stain can narrow the gap if the owner wants a quicker match."
+      ]
+    },
+    {
+      "heading": "A drying gap behind every course",
+      "paragraphs": [
+        "Cedar takes on water through its face and gives it back through both sides. Laid tight against felt on a shaded Holden wall, the back stays damp, the shingles cup, and the fasteners corrode. The modern approach is a house wrap with a drainage mat or ventilated rainscreen behind the shingles, so air moves and water drains down and out at the base.",
+        "Each shingle takes two stainless steel nails set high enough to be covered by the next course, and neighboring shingles get a narrow keyway between them so they can swell in wet weather without buckling. Ordinary steel nails leave black streaks below every head within a few years, a stain cedar's own tannins make worse."
+      ]
+    },
+    {
+      "heading": "Shade, tannin and the finish decision",
+      "paragraphs": [
+        "Walls under oaks and pines dry slowly, which invites mildew and moss on the north side. A penetrating stain with a mildewcide, applied to all faces before installation, gives cedar its strongest start. Back-priming matters most on the wettest elevations; on a sunny south wall, bare cedar left to weather silver is a reasonable choice.",
+        "Solid paint over cedar tends to peel as the wood moves and bleeds tannin, so most owners choose a semi-transparent or solid-color stain. Keep the bottom course well above soil and mulch, and keep shingles off the roof surface where a wall meets a lower roof."
+      ]
+    },
+    {
+      "heading": "Matching what is already there",
+      "paragraphs": [
+        "We have matched existing cedar on a [porch addition in Webster](/projects/cedar-shake-siding-porch-addition-webster-ma) and re-sided a house in [dark shake](/projects/dark-shake-siding-renovation-ma). Our [cedar shake siding service](/services/cedar-shake-siding) explains shakes versus shingles, and the [Holden town page](/massachusetts/holden) shows the local housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Holden Craftsman has rotted shingles near the porch roof. Does the whole wall need to go?",
+      "a": "Usually not. Rot at a roof-to-wall joint points to missing step or kick-out flashing, and fixing that detail is the real repair. The damaged courses come off, the flashing goes in, and new shingles are woven back into the sound ones above."
+    },
+    {
+      "q": "Should new cedar shingles be stained before they go up?",
+      "a": "Pre-staining every face, including the back and the butts, protects the wood where it gets wettest and cannot be reached later. Factory-dipped shingles do the same. A topcoat on the face after installation then evens out the color."
+    },
+    {
+      "q": "How far above the ground should a cedar wall stop?",
+      "a": "Far enough that rain splash and snow do not reach it, typically about 6 inches above finished grade, with mulch and soil kept below that line. Where a wall meets a lower roof, the shingles stop short of the roofing and sit over flashing."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; NOAA 1991-2020 normals; Cedar Shake and Shingle Bureau guidance",
+  "derived": {}
+}

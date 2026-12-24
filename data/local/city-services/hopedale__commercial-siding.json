@@ -1,0 +1,56 @@
+{
+  "meta": "Commercial and multi-family siding in Hopedale, MA: apartment buildings, two-family rentals, permits, lead-safe work and keeping tenants' exits open.",
+  "answer": "Hopedale is small, yet the Census counts 264 dwellings in buildings with five or more units, 33 in three- and four-unit buildings and 154 in two-unit structures, and about one home in five is rented. Re-siding any of those is permitted work under 780 CMR, done one wall at a time so tenants keep living there and every exit stays usable.",
+  "sections": [
+    {
+      "heading": "Who owns the wall",
+      "paragraphs": [
+        "A five-unit or larger building in town is usually owned by a landlord, a management company or a condominium association, and each decides differently. A landlord can approve a scope in one conversation. An association usually needs a written proposal it can circulate to owners, with a breakdown by elevation so the board can vote on phases and match them to its reserve.",
+        "A two-unit rental is closer to a house job, yet it still carries the duties of a landlord: written notice to the tenant before the crew arrives, and a plan for their car, mail and trash day while staging is up."
+      ]
+    },
+    {
+      "heading": "Keeping egress and entries clear",
+      "paragraphs": [
+        "Each apartment needs its door and its emergency escape window usable the whole time. Staging and ladders are placed so no bedroom window is blocked overnight, and any entry under active work gets a covered walkway or is opened by a set time each afternoon. Debris chutes and dumpsters go where they do not cut off a fire lane or a neighbor's driveway.",
+        "Electric meters, gas meters and cable boxes on the wall belong to the utilities. National Grid handles the electric side and Eversource the gas side in Hopedale, and any meter that has to be pulled or reset needs to be scheduled with them."
+      ]
+    },
+    {
+      "heading": "The permit conversation",
+      "paragraphs": [
+        "Expect the building department to ask about the wall assembly, the weather barrier and how the cladding performs near property lines, where buildings sit close together. A non-combustible board such as fiber cement simplifies that discussion. Hopedale has used the stretch energy code since January 2021, so ask whether the scope triggers energy requirements, especially if windows are part of the job."
+      ]
+    },
+    {
+      "heading": "Old paint around tenants",
+      "paragraphs": [
+        "Much of the multi-unit housing in town is old enough to carry lead paint under its later siding. The EPA renovation rule covers rental property, and an occupied building calls for tighter containment than a vacant one: ground sheeting along each wall, entries kept free of chips, play areas closed off and a verified cleanup before tenants use the yard again. If cement shingles appear, MassDEP's asbestos rule adds its own notice and handling."
+      ]
+    },
+    {
+      "heading": "Cladding chosen for upkeep",
+      "paragraphs": [
+        "For a rental, the deciding question is usually how often the wall will need attention. Fiber cement holds paint for many years and does not burn; commercial-grade vinyl never needs paint. See the [commercial siding page](/services/commercial-siding), a [commercial re-clad with new windows](/projects/commercial-siding-windows-massachusetts) and the [Hopedale town page](/massachusetts/hopedale)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can tenants stay in a Hopedale apartment building while it is re-sided?",
+      "a": "In almost all cases. Work moves one elevation at a time, and each tenant gets notice before the crew reaches their side. Exits, egress windows and parking need a written plan."
+    },
+    {
+      "q": "Our Hopedale condo association wants to phase the job over two seasons. What should we lock down first?",
+      "a": "The product line, profile, color name and trim details for every phase, written into the first contract. Storing a few spare cartons helps keep later phases and future repairs consistent."
+    },
+    {
+      "q": "Who arranges for utility meters to come off the wall?",
+      "a": "The contractor coordinates with National Grid for electric meters and Eversource for gas. The owner or manager usually has to authorize the request and tell tenants about any short shutoff."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR 10th ed.; Mass. DOER; EPA RRP; MassDEP 310 CMR 7.15",
+  "derived": {
+    "20": "100 - 80 owner-occupied"
+  }
+}

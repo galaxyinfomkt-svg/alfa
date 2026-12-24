@@ -1,0 +1,43 @@
+{
+  "meta": "Clapboard siding in Millis, MA: matching reveal and trim to Colonial Revival, Greek Revival, Georgian and Italianate houses in the state inventory.",
+  "answer": "Colonial Revival is the style the state inventory records most often in Millis, with 27 buildings, followed by Greek Revival at 22, Georgian at 20 and Italianate at 13. Each of those styles used lap boards differently, so new clapboard in Millis looks right when its reveal, corner treatment and trim depth follow the house's period rather than a catalog default.",
+  "sections": [
+    {
+      "heading": "Reading the style before choosing the board",
+      "paragraphs": [
+        "Georgian houses, the oldest group in town, tend to have narrow, tight courses and simple corner boards, with 35 inventoried buildings dated before 1800. Greek Revival brought wide corner pilasters and a deep frieze board under the eaves, so the top course has to die neatly into that frieze. Italianate houses add bracketed cornices and tall window hoods, which means lap boards meet a lot of trim. Colonial Revival houses, many built in the early 1900s, often used a slightly wider exposure than their older neighbors.",
+        "On any of them, measure the existing reveal at several spots before ordering. A difference of a quarter inch across a two-story wall changes the look more than most owners expect."
+      ]
+    },
+    {
+      "heading": "Laying out the courses",
+      "paragraphs": [
+        "Good clapboard is planned on a story pole: the installer marks the bottom and top of each window and door, then adjusts the exposure slightly so a full course lines up with the window sills and heads. That avoids thin slivers of board above a window, which are the first pieces to split or pop loose.",
+        "Butt joints are staggered so no two line up within a few courses, and each one gets a flashing tab behind it. At the corners, the boards stop against corner boards with a small sealant gap or, on fiber cement, a joint the manufacturer specifies."
+      ]
+    },
+    {
+      "heading": "Material for a period house",
+      "paragraphs": [
+        "Cedar clapboard is the historic match and takes paint well when back-primed. Fiber cement lap meets ASTM C1186 and holds paint longer, though its smooth face and fixed thickness can read flatter than old wood. Engineered wood comes in long lengths that reduce joints. Vinyl lap under ASTM D3679 works on the town's postwar houses but rarely fits a Greek Revival facade with deep trim.",
+        "Houses near the Millis Center Historic District carry visible history, so it pays to keep original corner boards, water tables and window casings when they are sound and lap new boards into them. The [clapboard siding page](/services/clapboard-siding) explains profiles and joint details, and the [Millis page](/massachusetts/millis) summarizes the town's housing and inventory."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Millis Greek Revival has wide corner pilasters. Do they have to come off for new clapboard?",
+      "a": "Not if they are solid. The old clapboard can be removed and new boards butted against the pilasters, with flashing behind. Rotted pilaster bases can be patched with matching wood rather than replaced."
+    },
+    {
+      "q": "What exposure should new clapboard have on a Colonial Revival in Millis?",
+      "a": "Match what is on the house now. If the old boards are gone, look at a sheltered spot such as under a porch roof, or at a neighboring house of the same period, and size the exposure to line up with the windows."
+    },
+    {
+      "q": "Why do the board ends on my clapboard keep opening up?",
+      "a": "Boards shrink across their length as they dry, and joints without a flashing tab or primed ends let water in. New work should prime every cut and flash every butt joint."
+    }
+  ],
+  "sources": "Massachusetts Historical Commission (MACRIS) via MassGIS; ASTM C1186, D3679",
+  "derived": {}
+}

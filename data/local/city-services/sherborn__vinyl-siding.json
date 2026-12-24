@@ -1,0 +1,43 @@
+{
+  "meta": "Vinyl siding in Sherborn, MA: which houses suit it, frost season movement, wood stove chimneys, tree damage and historic district limits.",
+  "answer": "Vinyl fits a particular set of Sherborn houses: the postwar ranches and split-levels from the 1950s to the 1970s, garages and outbuildings, and rear walls away from the street. Where it does fit, the panels have to ride through about 134 frost nights a year and 25 days that never warm above freezing, so loose, centered nailing matters as much as the panel grade.",
+  "sections": [
+    {
+      "heading": "Sorting the house before choosing vinyl",
+      "paragraphs": [
+        "The state inventory lists 23 Postwar Traditional buildings in Sherborn alongside 51 Greek Revival and 35 Federal ones, and the town page describes antique farmhouses and estate Colonials on large lots. Vinyl suits the first group far better than the second. On a period house its thin corners and shallow trim pockets flatten details that depend on deep casings and wide corner boards.",
+        "Houses inside the Sherborn Center Local Historic District face a further step: the district commission may need to approve a change of material on walls seen from a public way. Check before ordering."
+      ]
+    },
+    {
+      "heading": "Movement through a long cold season",
+      "paragraphs": [
+        "NOAA normals for the town center range from 114 to 155 frost nights a year. Vinyl contracts in that cold and expands again in sun, so panels must hang on nails left slightly proud in the center of each slot, with ends stopped short inside J-channel and corner posts. A panel nailed tight cannot slide and will ripple by the first warm spell.",
+        "On cold install days, the gap at panel ends is set smaller than in summer, following the manufacturer's chart, and cuts are scored rather than snipped to avoid cracking brittle vinyl."
+      ]
+    },
+    {
+      "heading": "Heat, chimneys and falling branches",
+      "paragraphs": [
+        "The Census counts 28 Sherborn homes heated mainly with wood. Vinyl softens near heat, so wherever a masonry chimney or a metal flue runs close to an outside wall, it needs a gap and a heat shield or a non-combustible trim band where siding meets it. Dryer vents and direct-vent appliance terminals need the clearances their makers list.",
+        "Wooded lots bring falling limbs and lawn equipment close to the wall. Thicker panels with a reinforced nail hem resist cracking, and a few spare boxes stored in the garage make later repairs match. Lighter colors also hide the scuffs and fading that sun on an open south lawn produces, while deep shades should come in a heat-rated formulation. On shaded north walls, a yearly gentle wash keeps mildew from building up in the laps."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is vinyl a poor choice on my 1960s Sherborn ranch?",
+      "a": "Not at all. A ranch outside the historic district, with simple trim, is the kind of house where good vinyl works well. Look for panels certified to ASTM D3679 and a nailing method that allows movement."
+    },
+    {
+      "q": "Can vinyl go on our barn or detached garage even if the house stays cedar?",
+      "a": "Yes, and some owners do exactly that to reduce upkeep on secondary buildings. The [vinyl siding page](/services/vinyl-siding) explains grades; for the town's housing data see the [Sherborn page](/massachusetts/sherborn)."
+    },
+    {
+      "q": "Why did a vinyl panel crack after a winter storm?",
+      "a": "Cold vinyl is brittle, and a falling branch or chunk of ice can break it. Damaged panels can be unlocked and replaced individually if matching stock is available."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; Census ACS 2020-24 (B25040); ASTM D3679",
+  "derived": {}
+}

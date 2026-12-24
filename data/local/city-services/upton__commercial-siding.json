@@ -1,0 +1,50 @@
+{
+  "meta": "Commercial and multi-family siding in Upton, MA: apartment buildings, two-families and condos, permits, wall-by-wall phasing and lead rules for rentals.",
+  "answer": "Upton is mostly single-family, but the Census counts 154 homes in buildings with five or more units, 114 in three- and four-unit buildings, 142 in two-family houses and 138 attached homes. Putting new cladding on that kind of building needs a permit from the town, and the job is staged so people can keep living and working inside while one face of the building is opened at a time.",
+  "sections": [
+    {
+      "heading": "Who decides on a shared building",
+      "paragraphs": [
+        "About 13% of Upton's occupied homes are rented, and who signs the contract changes with the type of building. An owner who lives in one half of a two-family can decide alone. An apartment building has a landlord or management company, and a group of attached homes usually has a condominium trust that must vote on the scope and how it is paid for. Those decisions go faster when the proposal breaks cost down by building and by elevation, so the work can be approved in phases.",
+        "For a trust, it also helps to have one written specification that every phase must follow: manufacturer, profile, color, trim and flashing details. Then a building finished two summers later still matches its neighbors."
+      ]
+    },
+    {
+      "heading": "Phasing around the people inside",
+      "paragraphs": [
+        "Each elevation is stripped, inspected, wrapped, flashed and closed before the crew opens the next one, and nothing is left exposed overnight without temporary protection. Each household should hear, in writing and ahead of time, which day the crew arrives on their side, with a plan for entries, egress windows, parked cars and pets. Dumpster and staging locations need to be agreed early so walkways and fire lanes stay clear."
+      ]
+    },
+    {
+      "heading": "Permit and code points",
+      "paragraphs": [
+        "A re-side on a multi-family building is filed with the Upton building department under 780 CMR. Expect the inspector to ask about fire separation between units, cladding near a property line and the way the house wrap overlaps and is sealed at seams. A non-combustible board such as fiber cement answers part of that review. The same code table that sets Upton's 119 mph design wind governs fastening on a three-story wall, so the product's wind rating and fastener schedule should be on the submittal."
+      ]
+    },
+    {
+      "heading": "Older rentals and lead",
+      "paragraphs": [
+        "Nearly half of Upton's housing was built before 1980. On any building from before 1978, federal lead rules call for lead-safe methods, and in rental housing the owner must also hand tenants the EPA lead information pamphlet before work begins. Containment around an occupied building has to keep chips out of doorways, play areas and parking spaces.",
+        "Read how multi-unit work is staged on our [commercial siding page](/services/commercial-siding), the [Upton town page](/massachusetts/upton) lists the local housing counts, and new siding with replacement windows on an occupied building appears in [this re-clad project](/projects/commercial-siding-windows-massachusetts)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We own an Upton two-family and live in one unit. Is that a commercial job?",
+      "a": "For permitting it is a residential two-family under the state code, but the tenant side still brings rental rules into play, including the EPA lead notice on an older house. Give the tenant the same notice and access plan a big landlord would."
+    },
+    {
+      "q": "Can our condo trust spread the work over two seasons?",
+      "a": "Yes. Phasing by building is common. Put the product, color and trim details in writing at the start and store some spare cartons, because manufacturers retire colors and profiles."
+    },
+    {
+      "q": "Is vinyl acceptable on an apartment building in Upton?",
+      "a": "It is used on multi-family buildings, but the building official may raise fire behavior close to lot lines and at walls that separate dwellings. Fiber cement avoids most of those questions. Raise it at the permit stage before the material is ordered."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25003, B25024, B25034); 780 CMR 10th ed.; EPA RRP",
+  "derived": {
+    "13": "100 - 87 owner-occupied"
+  }
+}

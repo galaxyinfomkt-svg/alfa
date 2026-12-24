@@ -1,0 +1,45 @@
+{
+  "meta": "Commercial and multi-family siding in Littleton, MA: apartment and condo buildings, board approvals, utility meters, permits and residents at home.",
+  "answer": "Littleton is mostly single-family, yet the Census counts 344 dwellings in buildings of five or more units, 66 in three- and four-unit buildings and 121 attached homes, and about 16% of households rent. Re-siding those buildings is permitted work under 780 CMR, organized so residents stay in place and each section of wall is closed before the next opens.",
+  "sections": [
+    {
+      "heading": "Boards, managers and owners",
+      "paragraphs": [
+        "Multi-unit buildings in town are run by a condominium board, a property manager or a single landlord. A condo board usually wants a proposal broken down by building and by elevation, with one product specification that applies to every phase, so owners can vote on the scope and the reserve can fund it over more than one season. A manager wants a schedule that lines up with leases and inspections. A landlord with one building wants to know how long each side of the building will be under staging.",
+        "Whoever approves it, put the manufacturer, profile, color name and trim details in writing on the first contract, and keep spare cartons in storage. That record is what keeps a phase built two years later from looking like a patch."
+      ]
+    },
+    {
+      "heading": "Residents, parking and the meters on the wall",
+      "paragraphs": [
+        "Each unit keeps a usable entry and its emergency escape windows open throughout the job. Staging goes up wall by wall, walkways under active work are covered or closed with a posted detour, and dumpsters and material deliveries take agreed spaces that leave room for plowing and fire access. Residents get written notice before the crew reaches their side.",
+        "Electric meters on these buildings belong to Littleton Electric Light & Water, the town's municipal utility, and gas meters to National Grid. If a meter bank has to be pulled or moved to fit new wrap and trim, both have to be contacted well before that wall is scheduled, and residents told about any short outage."
+      ]
+    },
+    {
+      "heading": "Permit, fire and lead questions",
+      "paragraphs": [
+        "Expect the building department to look at the wall assembly, the weather barrier and how the cladding behaves near property lines and between attached units. Fiber cement, which does not burn, settles much of that discussion; commercial-grade vinyl is chosen where painting cycles are the main concern. About 52% of local housing predates 1978, and the EPA renovation rule applies to rental and condo buildings as well as owner-occupied houses, so older painted trim calls for lead-safe containment with people living inside.",
+        "Our [commercial siding page](/services/commercial-siding) explains how occupied-building work is organized, a [completed commercial siding job](/projects/commercial-siding-massachusetts) shows a finished facade, and the [Littleton town page](/massachusetts/littleton) has local housing numbers."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How should a Littleton condo board compare two proposals for re-siding?",
+      "a": "Line them up by building and elevation: tear-off and disposal, sheathing repair pricing, wrap and flashing at openings, the exact product and color, who pulls the permit, lead-safe steps, and how lawns, walkways and cars are protected."
+    },
+    {
+      "q": "Will residents lose electricity during the job?",
+      "a": "Usually not. If a meter bank has to be removed and reset, the light department schedules a brief outage for those units, and residents are told in advance."
+    },
+    {
+      "q": "Can a Littleton apartment building be re-sided during the winter?",
+      "a": "Tear-off and installation can continue in cold weather if each section is wrapped and closed the same day. Snow storage, plowing routes and paint or caulk temperatures are what usually push some steps into spring."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); MassGIS utility layers; 780 CMR 10th ed.; EPA RRP",
+  "derived": {
+    "16": "100 - 84 owner-occupied"
+  }
+}

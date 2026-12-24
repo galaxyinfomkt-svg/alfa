@@ -1,0 +1,43 @@
+{
+  "meta": "Insulated vinyl siding in Hopedale, MA: oil-heated houses, filling empty wall cavities first, deeper casings and the town's stretch energy code.",
+  "answer": "Oil heats 1,430 of Hopedale's 2,194 occupied homes, about 65%, so heat lost through the walls is paid for by the gallon in a large share of town. Insulated vinyl adds a thin, continuous foam layer over the studs that plain siding lacks, and it pays off most on an older house whose wall cavities are filled before the new panels go up.",
+  "sections": [
+    {
+      "heading": "Fill the cavities before adding foam outside",
+      "paragraphs": [
+        "Many older houses in town were built with empty stud bays or with thin early insulation that has slumped. The foam backer on an insulated panel, rated under ASTM D7793, mostly cuts the heat that leaks through each stud and plate; it is not a substitute for insulation inside the wall. During a full tear-off the sheathing is exposed, which is the easiest moment for an insulation contractor to drill and dense-pack the bays from outside before the wrap goes on.",
+        "Another 338 homes in town use electric heat, where any reduction in loss shows up directly on the National Grid bill. For those houses the same order of work applies: cavities first, then wrap and flashing, then the insulated panel."
+      ]
+    },
+    {
+      "heading": "Pipes, vents and blocks on an oil-heated wall",
+      "paragraphs": [
+        "An oil system usually puts a fill pipe and a vent pipe on an outside wall, and a direct-vent boiler or water heater may add an exhaust terminal. Insulated panels stand further off the wall than standard vinyl, so mounting blocks and split blocks have to be deep enough to bring their faces out to the new surface. Each block is flashed into the wrap first, and the panel is cut back so it can still move with temperature.",
+        "Keep exhaust terminals at the clearance the appliance maker lists, and coordinate with the oil company before the fill pipe is disturbed. If the heating system is due for replacement soon, deal with it first so new vents do not have to be cut through new siding."
+      ]
+    },
+    {
+      "heading": "Casings, sills and the extra thickness",
+      "paragraphs": [
+        "Adding foam pushes the face of the wall outward, so existing window and door trim can end up nearly flush with the siding. The fix is either deeper J-channel and trim made for insulated panels, or new casings built out to the right depth with a sloped head flashing above them. Sills should still project past the siding so water drips clear.",
+        "Hopedale has used the Massachusetts stretch energy code since January 2021. A siding job on its own rarely triggers new energy paperwork, but ask the building department when the permit is filed, especially if windows change too. The [insulated siding page](/services/insulated-siding) covers the product, and the [Hopedale town page](/massachusetts/hopedale) describes local housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is insulated siding worth it on an oil-heated Hopedale house?",
+      "a": "It helps most when the house is drafty and the walls are being stripped anyway. Air sealing and cavity insulation do the heavy lifting; the foam backer adds a continuous layer and a flatter wall. Nobody can promise a specific drop in oil use without an energy audit."
+    },
+    {
+      "q": "Will my oil fill pipe and vent have to move for insulated siding?",
+      "a": "Usually they stay where they are. They get deeper mounting blocks so the siding meets them neatly, and the oil company may need to extend a pipe slightly so its fitting clears the new face."
+    },
+    {
+      "q": "Can foam-backed siding trap moisture in an old Hopedale wall?",
+      "a": "The panels are hung loosely over a weather barrier, and the foam backers are designed with paths for water to drain. Moisture trouble in an old wall comes more often from unflashed windows and leaky roof edges, which a full tear-off is the time to fix."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); Mass. DOER stretch code list; ASTM D7793",
+  "derived": {}
+}

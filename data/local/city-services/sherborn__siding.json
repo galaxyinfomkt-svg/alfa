@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Sherborn, MA: tear-offs on antique and postwar houses, lead-safe rules, historic district review and how the scope is priced.",
+  "answer": "Nearly three quarters of Sherborn homes, 73%, were built before 1980, and one in five predates 1940. A full siding replacement here is therefore almost always a lead-safe job, and on the older houses the tear-off can expose plank sheathing, earlier clapboard layers and framing that no estimate can fully see in advance.",
+  "sections": [
+    {
+      "heading": "Two very different walls behind the old siding",
+      "paragraphs": [
+        "Sherborn's housing splits into two groups. About 20% of homes predate 1940, many of them the antique farmhouses the town page describes. The other large group runs from the 1950s through the 1970s, with 14%, 18% and 20% of homes in those three decades and a median build year of 1968.",
+        "On an antique house, removing the siding often reveals wide board sheathing laid horizontally, sometimes with gaps between boards, an older layer of clapboard left in place, and studs or posts that were never quite straight. Postwar houses are more predictable: plywood or board sheathing, felt paper, and windows that relied on caulk rather than flashing."
+      ]
+    },
+    {
+      "heading": "Permits, lead and the district map",
+      "paragraphs": [
+        "Every re-side needs a building permit, pulled by a contractor registered as a Massachusetts Home Improvement Contractor. On any house built before 1978, the EPA renovation rule controls how painted siding comes off: ground covered, debris bagged daily, no dry scraping with power tools, and a cleaning check at the end. Antique houses with original paint layers deserve particular care because of children and gardens nearby.",
+        "Sherborn has a local historic district at the town center. Properties inside it may need a certificate from the historic district commission before exterior materials change, so check the map and ask the town before choosing a product. Other parts of town sit in National Register districts, including Edward's Plain and Dowse's Corner, which on their own do not usually restrict private work."
+      ]
+    },
+    {
+      "heading": "How the scope should be written",
+      "paragraphs": [
+        "Because hidden conditions vary so much between an 1800s farmhouse and a 1960s ranch, the estimate should separate what is certain from what is found. Removal, wrap, flashing, trim and new cladding can be priced firmly. Sheathing replacement, sill repair and framing corrections are better written as unit prices per sheet or per foot, agreed before work begins, so the owner is not negotiating mid-job.",
+        "Ask for photos of anything the crew finds behind the siding before it is covered again. On an old house, that record is worth keeping."
+      ]
+    },
+    {
+      "heading": "Matching material to the house",
+      "paragraphs": [
+        "Cedar clapboard and shingles remain the traditional choice on Sherborn's older homes, and fiber cement lap gives a similar look with less painting. The [siding replacement page](/services/siding) compares materials in detail, and the [Sherborn town page](/massachusetts/sherborn) covers the historic inventory. For antique houses, see [clapboard siding in Sherborn](/massachusetts/sherborn/clapboard-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Sherborn farmhouse has two layers of clapboard. Should both come off?",
+      "a": "In most cases, yes. Removing both lets the sheathing be inspected and a proper weather barrier installed, and it keeps window and door trim from looking sunken behind thick siding."
+    },
+    {
+      "q": "How do I know if my house is in the Sherborn Center Local Historic District?",
+      "a": "The town keeps the district map and can confirm by address. If you are inside, apply to the commission before ordering materials."
+    },
+    {
+      "q": "Can sheathing repair costs be estimated before the siding comes off?",
+      "a": "Only roughly. A fair proposal lists a unit price for replacement boards or plywood, so the final cost follows what is actually found."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MACRIS via MassGIS; EPA RRP; 780 CMR",
+  "derived": {}
+}

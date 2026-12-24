@@ -1,0 +1,50 @@
+{
+  "meta": "Insulated vinyl siding in Mendon, MA: delivered oil and propane heat in 84% of homes, foam over 1980s framing, trim depth and the stretch code.",
+  "answer": "Utility gas reaches only 5% of Mendon homes, and 84% of occupied homes heat with oil or propane delivered by truck, so every gallon saved is visible on the bill. Insulated vinyl puts a foam layer over the studs when old siding comes off, cutting the heat that leaks through the framing of the town's many 1980s and 1990s houses, though attic and air sealing still matter more.",
+  "sections": [
+    {
+      "heading": "Delivered fuel and a leaky frame",
+      "paragraphs": [
+        "Census counts 1,560 Mendon homes on oil and 220 on bottled gas, against just 104 on utility gas from Eversource. A house built in the 1980s typically has fiberglass batts between studs, and the studs, headers and corners themselves form a grid of uninsulated wood across the wall. Foam-backed vinyl covers that grid from outside, something cavity insulation cannot do.",
+        "ASTM D7793 is the standard for insulated vinyl and sets a minimum R-value for the foam. The real value differs by product line; ask for it in writing and compare it to the price difference over standard panels."
+      ]
+    },
+    {
+      "heading": "A stretch code town since 2012",
+      "paragraphs": [
+        "Mendon adopted the Massachusetts stretch energy code at the start of 2012. A re-side alone does not usually trigger new insulation requirements, but additions and major renovations are permitted under that code, and the building department can say whether the planned scope falls in that group. When walls are opened for other reasons, that is the least costly moment to dense-pack empty cavities before the foam-backed siding goes on."
+      ]
+    },
+    {
+      "heading": "Trim that fits a thicker panel",
+      "paragraphs": [
+        "Insulated panels stand out from the sheathing more than hollow vinyl. Corner posts, J-channel and window and door trim must come in the deeper sizes made for them, or the panel ends float in a pocket too shallow to hide them. Exterior lights, outlets, hose bibs and the National Grid meter all sit on mounting blocks deep enough to finish flush. Propane regulators and oil fill pipes pass through split blocks, with the clearances the fuel supplier requires.",
+        "Behind the foam, a taped house wrap and lapped window flashing carry off water that gets past the panel. Drainage grooves in the backer only work if that layer is continuous."
+      ]
+    },
+    {
+      "heading": "When another option fits better",
+      "paragraphs": [
+        "Owners who want fiber cement or cedar can get a similar effect by adding rigid foam board over the sheathing before the new siding, though that changes trim depth even more. Owners whose walls are in good shape and who mainly want lower upkeep may find standard vinyl on our [Mendon vinyl siding page](/massachusetts/mendon/vinyl-siding) enough. Product details are on our [insulated siding page](/services/insulated-siding), and the [Mendon town page](/massachusetts/mendon) has the heating data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much oil will insulated siding save on my Mendon house?",
+      "a": "No honest number can be given without measuring the house. Savings depend on how leaky the attic, windows and doors are. Foam siding mainly reduces heat flow through the framing, which is one part of the total."
+    },
+    {
+      "q": "Does a re-side in Mendon have to meet the stretch code?",
+      "a": "A straight replacement of siding is usually treated as repair. Additions and larger renovations follow the stretch code. Confirm with the building department when you apply for the permit."
+    },
+    {
+      "q": "Can insulated vinyl go on a 1980s house without changing the windows?",
+      "a": "Yes, if the windows are sound. The trim around them is rebuilt to the deeper profile, and the head flashing is renewed so water sheds over the new panels."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); Mass. DOER stretch code list; MassGIS utility layers; ASTM D7793",
+  "derived": {
+    "84": "74% oil + 10% bottled gas"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "meta": "HardiePlank fiber cement siding in Millis, MA: 120 mph design wind, 40 psf ground snow, older walls out of plumb, silica dust and clearance details.",
+  "answer": "Millis is built to a 120 mph design wind speed and a 40 psf ground snow load under the state building code, and both numbers show up in how HardiePlank goes on: nail type and spacing for wind, and wider clearances where snow piles against roof-to-wall corners. The heavy board also exposes every wavy stud on an older house, so the wall gets checked first.",
+  "sections": [
+    {
+      "heading": "Wind numbers and the nailing pattern",
+      "paragraphs": [
+        "The 780 CMR wind table gives Millis 120 mph, a figure the inspector may ask about on the permit. James Hardie publishes fastener charts tied to design wind speed, stud spacing and the type of sheathing, and they assume nails driven into framing members, not just into plywood or old boards. On a 1950s or 1960s house the studs are not always on a clean sixteen-inch layout, so the crew locates and marks them before the first board.",
+        "Nails are set snug to the face, never countersunk. An overdriven nail breaks through the cement skin and loses much of its holding power, which is how boards end up rattling loose after a windy winter."
+      ]
+    },
+    {
+      "heading": "Snow against the wall",
+      "paragraphs": [
+        "With 40 psf of ground snow in the design table, roofs over porches, attached garages and dormers dump real weight onto lower walls. James Hardie calls for a gap between the bottom of the siding and any roof surface it meets, plus step and kick-out flashing so meltwater exits into the gutter. The same rule applies at grade and above decks, where drifts linger into March.",
+        "Cut ends at those gaps are sealed or primed, since an unsealed edge left sitting in slush wicks water into the board."
+      ]
+    },
+    {
+      "heading": "Older frames under a rigid board",
+      "paragraphs": [
+        "About 31% of Millis houses were built before 1960. Fiber cement planks are stiff and straight, so a bowed stud or a sagging sill shows up as a visible wave in the shadow lines. Shimming, sistering or furring out the worst spots before the wrap goes on costs far less than living with a crooked wall.",
+        "Weight is the other consideration. A square of fiber cement is several times heavier than vinyl, which is why corner boards, window trim and inside corners need solid backing rather than a nail into old sheathing alone."
+      ]
+    },
+    {
+      "heading": "Dust, cutting and the neighbors",
+      "paragraphs": [
+        "Cutting fiber cement releases crystalline silica. Shears or a dust-collecting saw keep it down, and the cutting station is set where the wind carries dust away from windows, cars and the next yard. HardiePlank meets ASTM C1186 and is non-combustible, a fair trade for that extra care.",
+        "The [James Hardie siding page](/services/hardie-plank-siding) covers finish and trim options, and the [Millis housing overview](/massachusetts/millis) shows the age of the local stock. A finished example appears in [this whole-home Hardie installation in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is fiber cement too heavy for an older Millis Cape?",
+      "a": "Usually not for the framing itself. The weight matters at trim and corners, which need solid backing, and on walls already out of plumb, which should be corrected before the boards go up."
+    },
+    {
+      "q": "Why do the Hardie boards on a neighbor's porch roof look stained at the bottom?",
+      "a": "Often the siding was run down onto the roof with no clearance, so it sits in snowmelt and wicks water. Proper spacing above the roof and a sealed cut edge prevent that."
+    },
+    {
+      "q": "Should our Millis house get factory-finished or site-painted fiber cement?",
+      "a": "Factory color avoids weather delays and lap marks; site paint allows any custom shade. Either way, ask the estimate to name the finish and who touches up cut ends."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); Census ACS 2020-24 (B25034); ASTM C1186",
+  "derived": {}
+}

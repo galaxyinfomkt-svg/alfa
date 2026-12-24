@@ -1,0 +1,48 @@
+{
+  "meta": "Insulated vinyl siding in Harvard, MA: foam-backed panels on 1960s and 1970s houses, deeper trim at openings and what ASTM D7793 requires.",
+  "answer": "One in three Harvard homes went up in the 1960s or 1970s, 33% by the Census count, when wall cavities got whatever fiberglass the builder chose and nothing covered the studs. Insulated vinyl, rated under ASTM D7793, adds a continuous foam layer outside the framing during a re-side, the one time that layer can be added without opening interior walls.",
+  "sections": [
+    {
+      "heading": "The 1960s and 1970s wall",
+      "paragraphs": [
+        "Walls from those decades are usually 2x4 studs with thin batts that may have slumped or been disturbed by later wiring. Every stud, plate and header is a bridge for heat, and with 31 days a year that never rise above freezing in Harvard, those bridges show up as cold spots and frost lines inside closets and corners.",
+        "The foam backer covers the framing from the outside and makes the panel stiffer, which helps on the long, flat walls of a raised ranch or split-level. It adds to the insulation in the cavities; it does not replace it."
+      ]
+    },
+    {
+      "heading": "Thicker panels, deeper openings",
+      "paragraphs": [
+        "Foam-backed panels sit farther out than standard vinyl, so the trim around windows and doors needs more depth. Window boxes are built out, extension jambs are added where needed, and J-channel is sized to the thicker panel. Without that, the siding ends up flush with or in front of the trim and water runs behind it.",
+        "Outlets, faucets, vents and light fixtures get mounting blocks deep enough for the new face, each flashed into the wrap."
+      ]
+    },
+    {
+      "heading": "Keeping water moving behind foam",
+      "paragraphs": [
+        "Foam does not absorb water, but it can trap it against the wrap if there is no way out. Good insulated panels have drainage channels on the back, and the wall still needs a continuous wrap with taped seams and flashing at every opening. Panels are hung loose, like any vinyl, so they can move with temperature."
+      ]
+    },
+    {
+      "heading": "When another cladding fits better",
+      "paragraphs": [
+        "Insulated vinyl makes sense on houses already suited to vinyl. Harvard's antique farmhouses, its architect-designed contemporaries and anything inside a local historic district usually call for wood, fiber cement or engineered wood instead. The [insulated siding page](/services/insulated-siding) has more on the product, and the [Harvard town page](/massachusetts/harvard) describes local housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We heat with electricity. Does insulated siding still make sense?",
+      "a": "The foam slows heat loss through the framing whatever the heat source, including electric resistance or a heat pump. The gain depends on how well the walls are insulated and sealed now, so pair it with air sealing while the wall is open."
+    },
+    {
+      "q": "Can insulated siding go over our old cedar?",
+      "a": "It is better to remove the old cedar. That lets the crew repair sheathing, install a continuous wrap and keep the trim at a sensible depth. Covering wood can trap moisture."
+    },
+    {
+      "q": "Does foam behind vinyl trap moisture in the wall?",
+      "a": "Not when the panel has drainage grooves and the wrap and flashing are done right. The wall dries to the outside through the gaps that vinyl naturally leaves."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); NOAA RCC-ACIS 1991-2020; ASTM D7793",
+  "derived": {"33": "15% (1960s) + 18% (1970s)"}
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "HardiePlank in Boylston, MA: 117 mph design wind, 50 psf ground snow, banked snow at the sill line and what a fiber cement install needs here.",
+  "answer": "Boylston sits under a 117 mph design wind and a 50 psf ground snow load in the state building code, and its exposed hilltop lots see both. For HardiePlank that puts the attention on fastening each board to framing, not just sheathing, and on keeping the lowest course well above the snowbank that sits against the house from December to March.",
+  "sections": [
+    {
+      "heading": "Wind on an open hill and the nailing schedule",
+      "paragraphs": [
+        "Fiber cement is heavy and stiff, which is part of why it holds up in wind, but it only resists suction on the leeward wall if it is fastened the way James Hardie's tables require for the design speed. In a 117 mph zone that usually means nails into studs at a set spacing, with the head flush and never countersunk. A nail driven too deep breaks the face of the board and loses much of its hold, so crews set the nailer depth on a test piece and check it through the day.",
+        "The 10% of Boylston houses built before 1940 often have studs at irregular spacing. Marking stud lines on the new wrap before siding begins keeps the fasteners where they belong."
+      ]
+    },
+    {
+      "heading": "Snowbanks, plow spray and the bottom course",
+      "paragraphs": [
+        "A 50 psf ground load is a design number, not a forecast, but it tells you snow stays on the ground here. Drifts and roof slides pile up against foundation walls and decks. The manufacturer calls for a gap between the bottom board and the ground, and a separate gap above any roof surface where a dormer or porch roof meets a wall. Ignoring those gaps lets the cut ends sit in meltwater, and that is where swelling and peeling paint start.",
+        "On houses where the grade has crept up over the years, the fix may be lowering soil or adding a stone strip along the wall instead of starting the siding higher."
+      ]
+    },
+    {
+      "heading": "Cutting outside a quiet house",
+      "paragraphs": [
+        "Cutting fiber cement throws crystalline silica dust, and OSHA's silica rule expects controls such as shears, or a saw with a vacuum shroud or water. On a rural Boylston lot with gardens and open windows next door, ask where the cutting station will sit and how the dust is captured. Clean cuts also matter for looks: butt joints should land on studs with a flashing strip behind them, and every field-cut end gets primed."
+      ]
+    },
+    {
+      "heading": "Where it suits the town's housing",
+      "paragraphs": [
+        "The newer custom-built houses in Boylston, along with the many 1970s Colonials, take lap fiber cement well because the boards keep a crisp line and do not burn. With a median home value of $578,600, owners often weigh factory-finished color against painting on site. Our [HardiePlank page](/services/hardie-plank-siding) explains both finishes; a full example is the [Carlisle Hardie re-side](/projects/james-hardie-whole-home-siding-carlisle-ma). The [Boylston town page](/massachusetts/boylston) covers the local housing mix."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is fiber cement too heavy for an older Boylston house?",
+      "a": "On a sound frame, no. The weight is carried by nails into studs, not by the sheathing. Where a wall is out of plumb or the sill has rotted, the repair happens first, since heavy boards make bowed framing easier to see."
+    },
+    {
+      "q": "How much clearance should HardiePlank keep above my deck?",
+      "a": "James Hardie sets a minimum gap above decks, patios, steps and roofs in its installation instructions, and it treats a deck surface much like a roof. Ask the installer to show you that line on the drawing or the wall before boards go up."
+    },
+    {
+      "q": "Can fiber cement be installed in a Boylston winter?",
+      "a": "The boards themselves can, but caulk, primer and paint have minimum temperatures on the label. Winter jobs often leave the final paint coat or sealant for a warmer stretch, so the estimate should say when finishing happens."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); ASTM C1186; OSHA silica rule; Census ACS 2020-24",
+  "derived": {}
+}

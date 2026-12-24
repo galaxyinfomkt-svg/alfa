@@ -1,0 +1,43 @@
+{
+  "meta": "Board and batten siding in West Boylston, MA: vertical siding added to existing houses, dormers, garages and townhouses, with furring and Z-flashing.",
+  "answer": "Only 1% of West Boylston's homes were built in the 2020s, so most board and batten in town goes onto houses that already stand: a new dormer, an addition, a garage, or the gables of an older Cape or townhouse. Retrofitting vertical siding onto an existing wall means adding something to nail into and flashing every place it meets the old cladding.",
+  "sections": [
+    {
+      "heading": "Retrofit, not new construction",
+      "paragraphs": [
+        "On a new frame, blocking for vertical siding is nailed between studs before the sheathing goes on. On an existing West Boylston house the sheathing is already there, and the studs run the wrong way for vertical panels. The usual answer is horizontal furring strips fastened through the wrap into each stud. Their thickness creates a small air and drainage space, which helps the panels dry, but it also pushes the finished wall outward.",
+        "That extra depth shows up at windows and doors. Casings need to be built out or replaced so the panels end against them, not past them. On a partial job, where vertical siding covers only the gable or an addition, the new wall will sit a little proud of the old one, and the line between them needs a trim board."
+      ]
+    },
+    {
+      "heading": "Where vertical meets horizontal",
+      "paragraphs": [
+        "A popular design mixes the two: lap siding on the first floor, board and batten above a belt line or in the gable. That belt is the critical detail. A Z-flashing tucked under the wrap above and lapped over the lap siding below sends water outward. Without it, water running down a vertical seam drops straight into the top of the lap course and behind it.",
+        "Dormers have their own version of the problem. Where a dormer wall sits on a roof, step flashing runs up each side and the panels stop above the shingles with a clear gap, so roof water and snowmelt do not wick into the panel ends."
+      ]
+    },
+    {
+      "heading": "Attached homes and townhouse rows",
+      "paragraphs": [
+        "West Boylston has 373 attached homes, and townhouse buildings often use vertical siding to break a long facade into units. On those buildings the batten layout is agreed for the whole row, so every unit lines up. Fiber cement panels with matching battens, or LP SmartSide panels and trim, are the usual materials. A batten every so many inches is a style choice; what matters is that the layout is drawn on the wall first and that windows land between battens, not under them.",
+        "A completed vertical installation is shown in our [board and batten new construction project](/projects/board-batten-siding-new-construction-ma). Our [board and batten service page](/services/board-and-batten-siding) compares materials, and the [West Boylston page](/massachusetts/west-boylston) gives an overview of the town's houses."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I put board and batten only on the new addition to my West Boylston house?",
+      "a": "Yes. Mixing vertical on an addition with the original siding on the main house is a deliberate way to show where the old ends and the new begins. The joint between them gets a trim board and flashing."
+    },
+    {
+      "q": "Will furring strips make my walls look thicker from inside?",
+      "a": "No, the furring is on the outside. It changes only the exterior wall depth, which is why window trim is built out to match."
+    },
+    {
+      "q": "Which material should the battens be made of?",
+      "a": "The battens should match the panels, so they expand and take paint the same way. Fiber cement battens with fiber cement panels, or engineered wood with engineered wood, avoid gaps opening where the two materials meet."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024)",
+  "derived": {}
+}

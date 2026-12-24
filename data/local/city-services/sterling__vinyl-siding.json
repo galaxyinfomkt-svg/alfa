@@ -1,0 +1,49 @@
+{
+  "meta": "Vinyl siding in Sterling, MA: 136 frost nights, 5 below-zero nights a year, sunny open walls, color limits and the meter and vent details.",
+  "answer": "Sterling averages 136 frost nights a year and 5 nights at or below zero, yet many of its houses sit in full sun on open farm parcels. Vinyl on those walls swings between a frozen January morning and a hot July afternoon, so fastening, end gaps and color choice matter more here than the brand printed on the carton.",
+  "sections": [
+    {
+      "heading": "From 116 to 160 frost nights",
+      "paragraphs": [
+        "NOAA's normals show Sterling's frost season ranging from 116 nights in an easy year to 160 in a hard one. Over that span a long vinyl panel shrinks and grows by a visible amount. The fasteners have to let it: each nail goes in the center of its slot with a small gap under the head so the panel slides freely.",
+        "Panel ends need room inside channels and corner posts. Manufacturers usually ask for about 1/4 inch at each end in mild weather and more when installing below 40°F, because a panel cut in the cold will lengthen once summer arrives."
+      ]
+    },
+    {
+      "heading": "South walls in an open field",
+      "paragraphs": [
+        "A wall with no shade facing south or west can get far hotter than the air. Standard vinyl softens with heat, and dark standard colors absorb more of it, which is where warped panels come from. Heat-rated dark formulations exist for that reason; on an unshaded farmhouse, choose one or a lighter shade.",
+        "Reflections are a second source of heat. Sunlight bouncing off low-E window glass, a neighbor's or your own on an ell facing the main wall, can focus enough to distort vinyl. Before choosing a color, check what reflects onto each wall during the afternoon."
+      ]
+    },
+    {
+      "heading": "Meters, vents and other fixed points",
+      "paragraphs": [
+        "Every pipe, vent and fixture is a point the panel has to move around without binding. Split mounting blocks for hose bibs and lights, vent hoods for dryers and bath fans, and a trimmed opening around oil fill pipes all let the vinyl slide. With 66% of homes on oil, most Sterling walls have a fill pipe and vent to detail.",
+        "The electric meter is another. Sterling's power comes from the Sterling Municipal Light Department, and the meter base often has to be loosened to slip siding behind it. Ask the light department how they handle pulling and resealing meters before the crew starts."
+      ]
+    },
+    {
+      "heading": "Panel weight on a long farmhouse wall",
+      "paragraphs": [
+        "Long, straight walls show every ripple. Thicker panels with a rolled nail hem stay flatter and resist impact from mowers and blowing debris. All panels we install meet ASTM D3679; our [vinyl siding service](/services/vinyl-siding) lists the grades, and the [Sterling town page](/massachusetts/sterling) holds the climate data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we choose a dark vinyl color for a farmhouse in full sun?",
+      "a": "Yes, if it is a heat-rated dark color line. Ordinary vinyl in dark tones can warp on unshaded south and west walls. A lighter color gives more margin on the hottest elevations."
+    },
+    {
+      "q": "Why do some vinyl walls get a melted, wavy patch?",
+      "a": "Usually reflected sunlight from nearby low-E windows concentrating heat on one area of the wall, sometimes a grill set too close. Screens on the reflecting window or a heat-rated panel can solve it."
+    },
+    {
+      "q": "Does the light department need to be involved when siding goes around our electric meter?",
+      "a": "Often the meter has to be pulled so the base can be loosened, and utilities generally want their own staff to break and reseal the meter seal. Call Sterling Municipal Light Department ahead of the job to arrange it."
+    }
+  ],
+  "sources": "NOAA RCC-ACIS 1991-2020; ACS 2020-24 (B25040); MassGIS utility layers; ASTM D3679",
+  "derived": {}
+}

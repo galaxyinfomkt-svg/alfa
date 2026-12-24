@@ -1,0 +1,45 @@
+{
+  "meta": "Siding replacement in Upton, MA: what a tear-off tends to uncover on pre-1940 farmhouses and 1970s and 1980s homes, and how to write the scope first.",
+  "answer": "The median Upton house was built in 1981, yet the town's oldest inventoried building dates to 1723, so a full siding replacement here starts with a guess about what sits under the current cladding. A farmhouse from before 1940 and a ranch from the 1970s hide very different walls, and a good estimate prices both the visible work and the likely surprises.",
+  "sections": [
+    {
+      "heading": "Opening up an Upton house built before 1940",
+      "paragraphs": [
+        "Census figures put 18% of Upton homes in the pre-1940 group. On those houses the first layer off is often aluminum or vinyl from a later decade, and under it the original wood clapboard is still nailed to wide board sheathing with gaps between the planks. There is rarely any house wrap, sometimes a brittle tar paper, and the stud bays may run open from the sill to the attic with no fire blocking.",
+        "That wall can take new siding well, but it needs work first. Loose boards get renailed, missing sections get patched with plywood of matching thickness, and a continuous weather barrier goes over everything so the old gaps stop feeding wind and water into the frame. Every painted surface on a house built before 1978 is presumed to carry lead, so the tear-off should run under EPA lead-safe rules with ground covers and daily cleanup."
+      ]
+    },
+    {
+      "heading": "Ranches and Colonials from the 1970s and 1980s",
+      "paragraphs": [
+        "The 1970s and 1980s together account for 27% of Upton's housing, the stock the town page calls ranch and Colonial. Builders of that period often used fiberboard or thin structural panels under the first siding, and they wrapped window frames with little more than a bead of caulk. Pull the old panels and the damage is predictable: soft sheathing below window corners, rotted sill plates where the siding met the foundation, and stained framing under an unflashed deck or entry roof.",
+        "None of this shows from the driveway. A careful estimator presses on the wall below windows, looks under the lowest course where it meets the concrete and checks the attic side of gable walls for old leaks."
+      ]
+    },
+    {
+      "heading": "What the written scope should cover",
+      "paragraphs": [
+        "Because the wall is unknown until it is open, the estimate should state a unit price for replacing sheathing by the sheet and rot repair by the linear foot, so a surprise becomes a line item instead of an argument. It should also name the wrap, the window and door flashing method, the starter strip and trim profiles, and who pulls the building permit.",
+        "Upton Center is listed on the National Register, but MACRIS shows no local historic district in town, so a private re-side does not go before a design commission. Material choice is still a question of style and budget, covered on our [siding replacement page](/services/siding). The [Upton town page](/massachusetts/upton) has the full housing breakdown, and a job that paired new cladding with window replacement is shown in [this full re-side project](/projects/siding-window-installation-massachusetts)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our 1970s Upton ranch has aluminum siding. What is usually under it?",
+      "a": "Often the original siding from the build, sometimes wood and sometimes hardboard, over fiberboard or thin panel sheathing. Aluminum was frequently installed straight over it without a new barrier. Plan on stripping both layers so the sheathing can be inspected and wrapped."
+    },
+    {
+      "q": "How much rot repair should we expect on a pre-1940 Upton farmhouse?",
+      "a": "Nobody can say before the wall is open. The usual trouble spots are the sill and lowest boards, the corners under gutters, and the framing below old windows. Ask for unit prices on the estimate so you can see the cost of each repair as it is found."
+    },
+    {
+      "q": "Should we replace windows while the siding is off?",
+      "a": "If the windows are near the end of their life, yes. With the old siding removed, new units can be flashed directly into the weather barrier and trimmed once. Doing windows a few years later means cutting into fresh siding and patching around each opening."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MACRIS via MassGIS; EPA RRP",
+  "derived": {
+    "27": "12% 1970s + 15% 1980s"
+  }
+}

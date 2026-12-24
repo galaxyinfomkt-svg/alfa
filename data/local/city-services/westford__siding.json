@@ -1,0 +1,48 @@
+{
+  "meta": "Siding replacement in Westford, MA: the layers found on mid-century and builder-era walls, lead and asbestos rules, and what a full re-side scope should list.",
+  "answer": "A quarter of Westford's 9,241 homes were standing before 1960, and another 20% went up in the 1960s and 1970s, so tearing off siding here often means removing two layers, not one: aluminum or gray cement shingles sitting on the original wood. What comes off, and how much sheathing has to be replaced underneath, sets the true scope of the job long before the new material is chosen.",
+  "sections": [
+    {
+      "heading": "Two coats of cladding on a mid-century house",
+      "paragraphs": [
+        "Ranches and Capes from the 1950s through the 1970s make up more than a quarter of the town, and many were re-covered once already. Aluminum was nailed straight over painted wood clapboard; elsewhere a contractor applied rigid gray shingles made of cement and asbestos fiber. Both hide the real wall, so the first day of a tear-off is partly an investigation.",
+        "Each layer carries its own rule. With 45% of Westford houses built before 1980, painted wood beneath the aluminum is a likely lead source, and federal EPA renovation rules call for plastic sheeting on the ground, contained cutting and a careful cleanup on any pre-1978 home. Asbestos-cement shingles fall under MassDEP regulation 310 CMR 7.15, which governs notice and handling before removal starts; they come off whole, wetted, never snapped or ground."
+      ]
+    },
+    {
+      "heading": "Where builder-era walls hide their rot",
+      "paragraphs": [
+        "Houses from the 1980s and 1990s account for about a third of the housing stock. Their siding usually went over OSB or plywood with felt paper or an early house wrap whose seams were never taped. Windows of that period were often set with no pan under the sill, and the roof-to-wall corner beside an attached garage was frequently left without a kick-out flashing to throw water clear of the wall.",
+        "Those three spots are where a Westford tear-off tends to find soft sheathing: below the lower corners of windows, along the line where a garage roof meets a two-story wall, and behind downspouts that emptied against the siding for decades. Replacing those sheets, then rebuilding the wrap and flashing as one continuous system, matters more to the next thirty years than the brand of board that goes over them."
+      ]
+    },
+    {
+      "heading": "The older village houses",
+      "paragraphs": [
+        "About 16% of the town predates 1940, much of it in the mill and village clusters listed on the National Register: Forge Village, Graniteville, Parker Village, Brookside and Westford Center. Those frames often have wide board sheathing with gaps between planks and walls that have drifted out of plumb. Straight new courses on a wall like that take shims or furring, and the window trim may need to be rebuilt so the new siding finishes cleanly against it."
+      ]
+    },
+    {
+      "heading": "Reading a whole-house scope",
+      "paragraphs": [
+        "A written estimate for a complete re-side should list each layer being removed and how it will be disposed of, a per-sheet figure for sheathing replacement, the wrap and tape, flashing at every opening and roof line, trim, and who pulls the building permit. Alfa Construction, a Massachusetts Home Improvement Contractor (HIC #192348) based in Bellingham about 35 miles away, writes its free estimates item by item. Compare materials on our [siding replacement page](/services/siding), or read the housing profile on the [Westford town page](/massachusetts/westford)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "There are gray shingles under the aluminum on our Westford ranch. Are they asbestos?",
+      "a": "You cannot tell by looking. A small sample sent to a lab answers the question. Until then, do not break, drill or sand them, and if the result is positive, the removal follows the state's asbestos-cement siding rules."
+    },
+    {
+      "q": "Why should sheathing repair be priced before the tear-off?",
+      "a": "Because nobody knows how much is rotten until the old siding is off. A fixed price per sheet, agreed in writing beforehand, keeps the extra cost predictable and lets you see each replaced section before it is covered."
+    },
+    {
+      "q": "Will taking off two layers change how my window trim looks?",
+      "a": "Often, yes. The finished wall gets thinner when aluminum and old wood both come off, so existing casings can end up standing too proud or too shallow. A good scope says whether trim is reused, built out or replaced."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); MACRIS via MassGIS; EPA RRP; MassDEP 310 CMR 7.15",
+  "derived": {"20": "10 (1960s) + 10 (1970s)"}
+}

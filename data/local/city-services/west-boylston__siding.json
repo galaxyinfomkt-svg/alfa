@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in West Boylston, MA: layered walls on pre-1950 houses, asbestos-cement shingles, MassDEP notice rules and scoping a full tear-off.",
+  "answer": "About 21% of West Boylston's homes were built before 1950, and 67% before 1980. On houses that old, a siding replacement rarely starts with one layer: crews often find asbestos-cement shingles, then painted wood, then sheathing boards, so the first step is identifying each layer and what rules apply to removing it.",
+  "sections": [
+    {
+      "heading": "Peeling back three generations of siding",
+      "paragraphs": [
+        "Owners in the middle of the last century tended to cover rather than replace. A house first sided in wood clapboard might get asbestos-cement shingles in the 1940s, then something lighter later. Each layer added nails, trapped moisture and pushed the wall surface outward, which is why old window trim in town can look sunk into the wall.",
+        "A complete tear-off removes everything down to the sheathing. That is the only way to see rot along sills and window bottoms, fix it, and start again with a continuous water barrier. It also brings the wall back to a predictable thickness, so new trim and window flashing line up the way the manufacturer intends."
+      ]
+    },
+    {
+      "heading": "Asbestos-cement shingles and MassDEP",
+      "paragraphs": [
+        "The flat, brittle shingles with a pebbled or wood-grain face that cover many older West Boylston houses are often asbestos-cement. Massachusetts regulates their removal under 310 CMR 7.15: the shingles are wetted, taken off whole rather than broken, wrapped and sent to an approved disposal site, and MassDEP requires notice before the work begins. A homeowner should see that step named in any estimate where those shingles are present.",
+        "Under the shingles there is usually painted wood. Houses built before 1978 come under the EPA renovation rule for lead, so the tear-off needs ground protection and cleanup either way."
+      ]
+    },
+    {
+      "heading": "Sheathing, sills and the hidden budget line",
+      "paragraphs": [
+        "Older houses here often have plank sheathing, boards laid horizontally or on a diagonal, rather than plywood. It holds nails well but has gaps, and some boards will be split or rotted. The bottom of the wall, where the sill sits on the foundation, takes the most water over a century. A written estimate should explain how replacement boards and sill repairs are priced if the crew finds them.",
+        "The state historic inventory dates 120 local buildings to the 1800s alone. Not every old house is inventoried, but the count gives an idea of how much nineteenth century framing is still standing in town."
+      ]
+    },
+    {
+      "heading": "Choosing what goes back on",
+      "paragraphs": [
+        "After the wall is opened, sheathing repaired and wrapped, the choice of cladding is open. Our [siding replacement page](/services/siding) compares the options, and the [West Boylston town page](/massachusetts/west-boylston) explains the local housing stock. For houses where trim and history matter, see [clapboard siding in West Boylston](/massachusetts/west-boylston/clapboard-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How can I tell whether my West Boylston shingles contain asbestos?",
+      "a": "Only a lab test confirms it. Flat, hard shingles with a textured face and exposed nail heads near the lower edge are the usual suspects. A sample can be taken from a hidden spot and sent to an accredited lab."
+    },
+    {
+      "q": "Can new siding go over the asbestos shingles instead?",
+      "a": "It is sometimes done to avoid removal, but nailing through the shingles breaks them, and the wall cannot be inspected or flashed. Many owners decide the removal is worth doing once, properly."
+    },
+    {
+      "q": "Who pulls the permit for a re-side in West Boylston?",
+      "a": "The contractor normally applies for the building permit with the town's building department. Massachusetts requires a registered home improvement contractor for this work on an owner-occupied home."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); MassDEP 310 CMR 7.15; MACRIS; EPA RRP",
+  "derived": {"21": "15% built before 1940 + 6% in the 1940s"}
+}

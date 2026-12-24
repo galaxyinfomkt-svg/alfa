@@ -1,0 +1,52 @@
+{
+  "meta": "Siding replacement in Littleton, MA: what sits behind the siding on 1950s to 1970s ranches, plus lead, asbestos and sheathing questions.",
+  "answer": "The Census puts the typical Littleton house at 1977, and 29% of the town's homes date from the 1950s, 1960s and 1970s. Replacing siding on that middle generation means dealing with materials that were popular then, such as cement shingles, hardboard lap and grooved plywood panels, each of which comes off and fails in its own way.",
+  "sections": [
+    {
+      "heading": "The middle-aged houses in town",
+      "paragraphs": [
+        "The 1950s alone account for 16% of Littleton's housing, as large a share as everything built before 1940, followed by 6% in the 1960s and 7% in the 1970s. Many of them are ranches and early contemporary designs. Many still wear their first or second cover, and that cover tells you what the tear-off will involve.",
+        "Before signing, ask the estimator to name the existing siding on each wall. If they cannot tell from outside, a small test opening at a low corner settles it."
+      ]
+    },
+    {
+      "heading": "Three covers from that era and what each hides",
+      "paragraphs": [
+        "Rigid gray or white shingles with a textured face, often found on 1950s ranches, are usually asbestos-cement. Removal falls under MassDEP 310 CMR 7.15, which requires notice to the state in advance and careful removal of whole, wetted pieces. That work deserves its own line on the estimate.",
+        "Hardboard lap siding, a pressed wood-fiber board common in the 1970s, tends to swell and soften at the bottom edges and around nails. Behind it the sheathing is often fiberboard or thin plywood, and the soft spots usually match up with water damage underneath. Grooved plywood panels, used on many contemporaries, rot first at the horizontal joints and above decks, where water sat on a flat trim piece.",
+        "Houses built before 1978, 52% of the local stock, may carry lead paint on trim, soffits or the siding itself. The EPA renovation rule calls for a lead-safe setup: ground covers, controlled scraping and a verified cleanup."
+      ]
+    },
+    {
+      "heading": "Planning for the sheathing nobody has seen",
+      "paragraphs": [
+        "Fiberboard sheathing and early plywood do not hold nails like modern panels. If the old layer is soft or crumbles, the wall may need new structural sheathing before wrap and siding go on, and that decision is made only after the old siding is off. A clear estimate prices damaged sheathing by the sheet and states that the owner is consulted before any large replacement.",
+        "Then comes the part that decides how long the new wall lasts: a continuous weather barrier, window and door openings taped and flashed from the bottom up, kick-outs at every roof edge that meets a wall, and starter strips set level from a fixed line instead of an old foundation."
+      ]
+    },
+    {
+      "heading": "Next steps",
+      "paragraphs": [
+        "The [siding replacement guide](/services/siding) compares new materials, and the [Littleton town page](/massachusetts/littleton) has the local housing detail. Alfa's Bellingham office is about 32 miles away, and each estimate comes in writing, item by item."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I know if the shingles on my 1950s Littleton ranch contain asbestos?",
+      "a": "Cement shingles from that period usually do, and a lab test of a small sample gives a firm answer. Treat them as asbestos until a test says otherwise, and do not break or sand them."
+    },
+    {
+      "q": "The hardboard siding on my Littleton house is swelling at the bottom. Can I replace only those boards?",
+      "a": "For a few boards, yes, if matching stock is still available. When swelling shows on several walls, the problem is usually the product and the water behind it, and a full re-side with new wrap is the lasting fix."
+    },
+    {
+      "q": "Why might my estimate include new sheathing on a house that seems solid?",
+      "a": "Fiberboard and early plywood can look fine from inside while being too soft to hold new fasteners. The line covers that risk at a stated price, and it should apply only if the old layer actually fails."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MassDEP 310 CMR 7.15; EPA RRP",
+  "derived": {
+    "29": "16 (1950s) + 6 (1960s) + 7 (1970s)"
+  }
+}

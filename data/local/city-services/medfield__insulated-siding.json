@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated vinyl siding in Medfield, MA: 1,207 oil-heated homes, foam-backed panels under ASTM D7793, window depth, vents and the stretch code.",
+  "answer": "Some 1,207 occupied Medfield homes, 26% of the town, still heat with oil, and another 228 burn bottled propane. On those houses insulated vinyl adds a continuous layer of foam over the studs during a re-side, which helps most on the older, thinly insulated walls, provided windows, vents and fill pipes are re-detailed for the thicker panel.",
+  "sections": [
+    {
+      "heading": "Where the foam layer pays off",
+      "paragraphs": [
+        "Wood studs conduct heat far better than the insulation between them, so a wall loses heat in stripes. A foam backer fused to each panel covers those stripes. The effect is largest on homes from before the 1980s, when wall cavities were often thin or partly empty, and Medfield has 64% of its housing in that range.",
+        "ASTM D7793 sets the minimum R-value for the backer and how it is measured, so ask for the product's tested number rather than a marketing claim. It complements whatever is in the cavity; it does not replace dense-pack or blown insulation if the walls are empty."
+      ]
+    },
+    {
+      "heading": "Oil fill pipes, propane regulators and power vents",
+      "paragraphs": [
+        "An oil-heated house usually has a fill pipe and a vent whistle on the outside wall near the tank, and a power-vented boiler may push exhaust straight through the siding. Propane installations add a regulator and a line. With a thicker panel, each pipe needs a longer mounting block or a deeper split block, sealed to the wrap underneath, so the panel can still move.",
+        "Exhaust terminals have clearance rules from both the appliance maker and the siding maker; the stricter one wins. If a heating conversion to gas or a heat pump is planned, schedule it before the siding so you are not cutting new holes in fresh panels."
+      ]
+    },
+    {
+      "heading": "Window and door depth",
+      "paragraphs": [
+        "Insulated panels stand farther off the wall than standard vinyl, so existing window trim can end up flush with or behind the siding face. The usual answers are deeper J-channel or receiver pockets, wider lineals around each opening, or building out the casing. Each opening gets its sill pan and side tapes renewed while it is exposed.",
+        "Medfield adopted the stretch energy code in 2017. A siding-only job rarely changes the energy paperwork, but if windows are swapped at the same time, ask the building department what applies."
+      ]
+    },
+    {
+      "heading": "Paying attention to what is behind",
+      "paragraphs": [
+        "Foam-backed panels still let a little water past the laps, so a continuous weather barrier with flashed openings sits under them. Our [insulated siding page](/services/insulated-siding) explains how the panels are built, and the [Medfield page](/massachusetts/medfield) covers the town's housing and heating figures. The panels follow the same movement rules as plain vinyl, described on our [Medfield vinyl page](/massachusetts/medfield/vinyl-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is insulated vinyl worth it on our 1950s Medfield ranch that heats with oil?",
+      "a": "It is one of the stronger cases, since older walls often have little in the cavity and oil is costly to waste. A home energy assessment first tells you whether the cavities also need to be filled, which should happen before the panels go on."
+    },
+    {
+      "q": "Will the foam panels make the house too airtight?",
+      "a": "The foam backer is not an air seal on its own; air sealing comes from the wrap, the tapes and work inside the house. Any house that gets much tighter should have its ventilation and combustion air checked."
+    },
+    {
+      "q": "Can insulated siding go on just the north wall?",
+      "a": "It can, though panels of different thickness on adjoining walls need a transition at the corners, and the colors must match. Most people apply it to the whole house during a single tear-off."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040, B25034); ASTM D7793; Mass. DOER",
+  "derived": {}
+}

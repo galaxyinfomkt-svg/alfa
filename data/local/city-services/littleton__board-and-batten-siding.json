@@ -1,0 +1,51 @@
+{
+  "meta": "Board and batten in Littleton, MA: vertical siding on homes built since 2000, drained furring, battens lined up with windows, mixing with lap.",
+  "answer": "About 28% of Littleton's homes went up in 2000 or later, and that newer group of Colonials and contemporary designs is where most vertical board and batten in town ends up, whether on a whole house, a gable or a garage. The details that make it last are the nailing base behind the panels and a drip edge wherever the vertical run stops.",
+  "sections": [
+    {
+      "heading": "Houses built since 2000",
+      "paragraphs": [
+        "The Census shows 13% of homes built in the 2000s, 12% in the 2010s and 3% so far in the 2020s. Those houses often have long gable ends, bonus rooms over garages and large blank walls that look flat in lap siding alone. Board and batten gives those surfaces a vertical rhythm. On a few contemporary homes it covers the whole exterior, often in a dark color with light trim.",
+        "Because the town is 84% single-family homes, most of these projects are one house at a time, and the decision usually comes down to whether vertical siding suits the specific house rather than a neighborhood standard."
+      ]
+    },
+    {
+      "heading": "Furring that gives the panels something to hit",
+      "paragraphs": [
+        "Newer walls are sheathed in OSB or plywood over studs that run up and down, the same direction as the panels. Horizontal furring strips, fastened through the wrap into each stud, create a row of solid nailing every couple of feet and leave a gap behind the siding. Water that gets past a panel joint drains down that gap and out at the bottom, where an insect screen keeps the space clear.",
+        "The furring adds depth, so window and door trim needs extension jambs or thicker casings to stay proud of the new surface. Plan those before the windows get wrapped."
+      ]
+    },
+    {
+      "heading": "Lining battens up with the openings",
+      "paragraphs": [
+        "Battens look deliberate when they land on the edges of windows and doors, and accidental when one falls a few inches off a casing. A good layout starts at the most visible window on each wall and works outward, adjusting the spacing slightly so a batten frames each opening. Corners get the same thought: a batten too close to a corner board looks crowded.",
+        "Each horizontal stop, at window heads, at the band between floors and at the bottom of the wall, needs a Z-flashing or drip cap lapped behind the wrap."
+      ]
+    },
+    {
+      "heading": "Pairing materials",
+      "paragraphs": [
+        "Fiber cement panels with matching battens, LP SmartSide panels and vinyl vertical siding are all used here, and each comes with its own installation rules for spacing and clearance. If you are mixing vertical and lap siding on one house, keep the material and color family consistent. The [board and batten siding page](/services/board-and-batten-siding) compares the options and the [Littleton town page](/massachusetts/littleton) covers local housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does board and batten suit a Littleton Colonial built in the 2000s?",
+      "a": "On gables, dormers or a garage it often does, with lap siding on the main walls. A full vertical exterior works better on contemporary or farmhouse-style designs than on a traditional Colonial."
+    },
+    {
+      "q": "Why does board and batten need furring strips?",
+      "a": "The panels run in the same direction as the studs, so without horizontal strips many nails would only reach sheathing. The strips provide solid nailing and a drainage gap at the same time."
+    },
+    {
+      "q": "Can battens be placed at any spacing I like?",
+      "a": "Within the maker's limits, yes. Most homeowners are happier when the spacing is adjusted on each wall so battens line up with the edges of windows and doors."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024); manufacturer installation instructions",
+  "derived": {
+    "28": "13 (2000s) + 12 (2010s) + 3 (2020s)"
+  }
+}

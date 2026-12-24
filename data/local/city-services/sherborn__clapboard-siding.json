@@ -1,0 +1,43 @@
+{
+  "meta": "Clapboard siding in Sherborn, MA: Greek Revival leads the state inventory, so reveal, corner pilasters, frieze boards and district review shape the job.",
+  "answer": "Greek Revival is the style the Massachusetts Historical Commission records most often in Sherborn, with 51 buildings, ahead of Colonial Revival and Federal. On those houses clapboard runs between wide corner pilasters and a deep frieze under the eaves, so new boards have to fit an existing frame of trim rather than set the layout themselves.",
+  "sections": [
+    {
+      "heading": "Clapboard inside a Greek Revival frame",
+      "paragraphs": [
+        "A typical Greek Revival farmhouse in Sherborn has its gable end facing the road, broad corner boards treated as pilasters, and a frieze band that wraps under the roof. The clapboard field is the infill. When the old boards come off, those trim elements usually stay, and the new courses must start at a water table, end tight under the frieze, and meet the pilasters with a clean, flashed joint.",
+        "Measure the original reveal in several places before ordering. Hand-split or early sawn clapboards were often narrower than modern stock, and older walls sometimes graduate the exposure, tighter near the bottom and wider above."
+      ]
+    },
+    {
+      "heading": "Story poles and window lines",
+      "paragraphs": [
+        "Before the first board, mark a story pole with the sill and head height of every window on the wall. Adjust the exposure by small amounts so a full course lines up with those points. Windows on old houses are rarely all at the same height, so the layout is a compromise, and it is worth doing on paper rather than discovering at the second-floor windows.",
+        "Butt joints are staggered across several courses and backed with a flashing tab. Every cut end is primed, and the top edge of each board tucks under the course above with nails placed to avoid splitting."
+      ]
+    },
+    {
+      "heading": "Wood, fiber cement and review",
+      "paragraphs": [
+        "Cedar clapboard matches the original material and is often the expected choice where a historic commission reviews exterior work. Inside the Sherborn Center Local Historic District, ask the commission before choosing a substitute. Fiber cement lap meeting ASTM C1186 is common on houses outside the district and on additions, where its long paint life helps.",
+        "Sherborn's inventory also lists three National Register districts, including the Sudbury Aqueduct Linear District. National Register listing on its own does not usually control private work, but it is worth knowing the history of the property. Inventory forms in MACRIS sometimes describe the original siding, trim and later alterations, which helps when deciding what to keep and what to reproduce."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need approval to replace clapboard on a Greek Revival in the town center?",
+      "a": "If the house is inside the local historic district, contact the commission first. Replacing with matching wood clapboard is usually the simplest application; a different material may need more discussion."
+    },
+    {
+      "q": "Our Sherborn house has clapboards that get wider toward the top. Should the new ones match?",
+      "a": "On a house of historic interest, yes. Graduated exposure was deliberate and changes how the wall reads. A careful layout can reproduce it with modern boards."
+    },
+    {
+      "q": "What does a clapboard estimate need to show for an old house?",
+      "a": "Which trim is kept and which is replaced, the material and exposure, flashing at joints and windows, and lead-safe handling for paint on houses built before 1978. The [clapboard siding page](/services/clapboard-siding) and the [Sherborn page](/massachusetts/sherborn) explain more."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; ASTM C1186; EPA RRP",
+  "derived": {}
+}

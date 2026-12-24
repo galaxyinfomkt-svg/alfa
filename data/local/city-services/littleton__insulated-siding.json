@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated vinyl siding in Littleton, MA: a municipal electric utility, four heating fuels, the stretch code since 2016 and deeper trim.",
+  "answer": "Littleton is served by its own municipal electric utility, Littleton Electric Light & Water, and heats with a mix of fuels: gas in 43% of occupied homes, oil in 31%, propane in 12% and electricity in 10%. Insulated vinyl adds a continuous foam layer outside the studs, and how much that matters depends on which of those bills the house pays.",
+  "sections": [
+    {
+      "heading": "Electric heat and a local utility",
+      "paragraphs": [
+        "Of the 3,804 occupied homes in town, 380 heat with electricity. For those houses, any reduction in heat lost through the walls shows up on the bill from the municipal light department, and the same holds for homes that have added heat pumps. The foam backer on insulated vinyl, rated under ASTM D7793, mainly slows the heat that escapes through studs, plates and headers, the framing that cavity insulation cannot cover.",
+        "Before choosing the product, ask the town's light department whether it currently runs any efficiency program or home energy assessment. An assessment also tells you whether the wall cavities are empty, which is worth fixing while the old siding is off."
+      ]
+    },
+    {
+      "heading": "Different fuels, different things on the wall",
+      "paragraphs": [
+        "A gas house has a National Grid meter and often a direct-vent exhaust. An oil house has a fill pipe and a tank vent. Propane brings a regulator and sometimes a second vent. Each item needs a mounting block deep enough for the thicker panel, flashed into the wrap before the block is set, with the siding cut back around it so it can still move.",
+        "Exhaust terminals keep the clearances printed by the appliance maker. Gas meters and regulators are utility equipment, so any change in their position has to be arranged with the supplier."
+      ]
+    },
+    {
+      "heading": "The stretch code, in force since 2016",
+      "paragraphs": [
+        "Littleton adopted the Massachusetts stretch energy code effective January 2016. No energy code requires a particular siding product, and replacing siding alone rarely brings new energy paperwork. Additions, new windows or a change to the wall assembly can, so mention the full scope when the building permit is filed."
+      ]
+    },
+    {
+      "heading": "Corners, channels and a flatter wall",
+      "paragraphs": [
+        "Insulated panels are thicker than standard vinyl, so corner posts, J-channel and window trim come in deeper sizes made for them. Using standard accessories leaves the panel edge exposed or forces the trim out of line. Window casings may need build-outs so sills still project past the new face.",
+        "The foam also stiffens each panel, which is why insulated vinyl looks flatter on long walls. More detail is on the [insulated siding page](/services/insulated-siding) and the [Littleton town page](/massachusetts/littleton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will insulated siding lower my Littleton Electric Light & Water bill?",
+      "a": "If the house heats or cools with electricity, reducing wall heat loss helps, but the amount depends on air leaks, attic insulation and windows. Only an energy assessment of your house can put a number on it."
+    },
+    {
+      "q": "Does Littleton's stretch energy code require insulated siding?",
+      "a": "No. The code sets performance targets for new construction and certain renovations; it does not name a siding product. Insulated vinyl is a choice, not a requirement."
+    },
+    {
+      "q": "Does insulated vinyl look different from regular vinyl up close?",
+      "a": "The panel faces are similar, but insulated panels sit flatter and sound solid when tapped. The trim around windows and corners is deeper, which gives the wall a heavier, more finished edge."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); MassGIS utility layers; Mass. DOER stretch code list; ASTM D7793",
+  "derived": {}
+}

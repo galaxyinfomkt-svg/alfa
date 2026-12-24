@@ -1,0 +1,48 @@
+{
+  "meta": "Insulated vinyl siding in Upton, MA: why oil-heated homes consider it, deeper trim at windows, gas meters and oil fills, and what the foam really adds.",
+  "answer": "Of Upton's 3,003 occupied homes, 1,616 burn heating oil, and on those houses any heat kept inside the wall shows up at the next delivery. Insulated vinyl adds a thin, continuous foam layer outside the studs during a re-side. It reduces heat lost through the framing, but it works alongside the insulation in the wall cavities rather than replacing it.",
+  "sections": [
+    {
+      "heading": "Where the foam helps",
+      "paragraphs": [
+        "In a framed wall, the studs, plates and headers carry heat straight through, past whatever insulation fills the bays between them. A foam backer bonded to each panel covers that framing on the outside. ASTM D7793 is the standard for these products and sets a minimum R-value for the foam; the actual figure varies by product and should be printed on the quote.",
+        "The foam also stiffens the panel. On long Upton walls that is often what owners notice first, because insulated vinyl lies flatter and resists dents from hail, balls and branches better than a hollow panel. Heating savings depend on the rest of the house: attic air sealing, old windows and empty wall cavities usually matter more."
+      ]
+    },
+    {
+      "heading": "More depth at every opening",
+      "paragraphs": [
+        "Insulated panels stand farther off the wall than standard vinyl, so the J-channel, corner posts and window and door trim must be deeper to receive them. Accessories sized for regular vinyl leave a gap that shows and lets water in. On houses where windows sit nearly flush with the old siding, the casings may need to be built out before the new trim goes on.",
+        "The same applies to every light fixture, outlet and hose bib. Mounting blocks are made in deeper versions for insulated siding, and each should be flashed into the wrap before the panel goes around it."
+      ]
+    },
+    {
+      "heading": "Gas meters, oil fills and the service mast",
+      "paragraphs": [
+        "Another 923 Upton homes heat with natural gas from Eversource, and their meters and regulators sit against the siding. Those need the clearance the utility requires; if the thicker wall changes that, the gas company decides whether anything moves. On oil-heated houses, the fill pipe and vent whistle pass through a split block so the tank can still be filled without anyone cutting the siding. National Grid's electric meter base should be extended by an electrician rather than buried in foam."
+      ]
+    },
+    {
+      "heading": "Water behind the foam",
+      "paragraphs": [
+        "Foam backers have grooves or channels so water that gets past the panel can drain down the weather barrier. That only works if the barrier is continuous and taped, and if every window head has a drip cap lapped correctly. Our [insulated siding page](/services/insulated-siding) explains the product, the [Upton town page](/massachusetts/upton) has the heating data, and owners comparing standard panels can read our [Upton vinyl siding page](/massachusetts/upton/vinyl-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will insulated siding let me use a smaller oil burner?",
+      "a": "Not by itself. Boiler and furnace sizing depends on the heat loss of the whole house, including attic, windows and air leaks. If you plan to replace the heating system, have a load calculation done after the siding and other upgrades are finished."
+    },
+    {
+      "q": "Is insulated vinyl worth it if my walls already have insulation?",
+      "a": "It still covers the studs, which cavity insulation cannot do, and it makes the panels stiffer. Whether that justifies the extra cost compared with standard vinyl is a personal call; ask for both options priced on the same estimate."
+    },
+    {
+      "q": "Does my gas meter have to move?",
+      "a": "Often not. Many meters keep their position and the siding is trimmed around a deeper block. If the new wall depth crowds the regulator or vent, the gas company decides on any change."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); MassGIS utility layers; ASTM D7793",
+  "derived": {}
+}

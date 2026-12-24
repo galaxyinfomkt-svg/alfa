@@ -1,0 +1,43 @@
+{
+  "meta": "Vinyl siding in Littleton, MA: 139 frost nights, sub-zero lows, dark colors on sunny walls, glare from window glass and how to spot tight nailing.",
+  "answer": "Littleton records about 139 frost nights in an average year and roughly 5 nights at zero or colder, then hot, bright summer afternoons. Vinyl has to travel across that whole range, so the job depends on loose, centered nailing, end gaps sized for the season, and a color and panel grade suited to how much sun each wall gets.",
+  "sections": [
+    {
+      "heading": "From 116 to 159 freezing nights",
+      "paragraphs": [
+        "That is the spread NOAA records for a single year in town over the 1991 to 2020 period. A cold year means months of contracted panels; a hot summer means the same panels stretch toward their trim. The siding is designed for that travel only if it can slide: each fastener sits in the middle of its slot, the head stops short of the nail hem so the panel is free to move, and the panel ends sit back from the bottom of the receiving channel.",
+        "The test is simple. On a finished wall, a panel should shift sideways a little when pushed by hand. If it is locked in place, it was nailed too tight, and it will ripple when the weather warms."
+      ]
+    },
+    {
+      "heading": "Sun, dark colors and reflected glare",
+      "paragraphs": [
+        "Vinyl softens with heat, and dark colors absorb far more of it than light ones. On an open south or west wall, a deep color should come from a line rated by the maker for dark shades, typically made with heat-reflective pigments. Lighter colors give more room for error.",
+        "A less obvious source of heat is reflected sunlight. Energy-efficient window glass on a neighboring house or a sunroom can focus a patch of light onto a vinyl wall and distort it within hours. If a newer house sits close by with large windows facing your wall, mention it at the walk-through so the color and panel can be chosen with that in mind, or so a screen or shrub can break the glare."
+      ]
+    },
+    {
+      "heading": "A panel grade for long, plain walls",
+      "paragraphs": [
+        "Many Littleton Colonials have long side walls without a window to break them up. Thicker panels with a reinforced nail hem stay flatter across that span, and longer panels mean fewer laps to look at. Every panel should be certified to ASTM D3679 for wind and impact.",
+        "Trim matters as much as the panel. Wide corner posts, sized window trim and a proper frieze at the eaves keep the wall from looking thin. Our [vinyl siding page](/services/vinyl-siding) describes panel grades and accessories, and the [Littleton town page](/massachusetts/littleton) covers local housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why did one patch of vinyl on my Littleton house warp in the summer?",
+      "a": "A focused patch of distortion usually comes from sunlight reflected off nearby window glass. The panels can be replaced, but the cause, the angle of that window, has to be dealt with or the new panels will warp too."
+    },
+    {
+      "q": "Which vinyl colors hold up on a sunny Littleton wall?",
+      "a": "Light and mid tones carry the least risk. Darker shades are fine when the maker rates them for dark colors and the installer follows the expansion gaps for that line."
+    },
+    {
+      "q": "How can I tell whether my existing vinyl was nailed too tight?",
+      "a": "Push a panel sideways with your palm. Properly hung vinyl moves slightly. Waves that appear on warm afternoons and fade at night are another sign the panels cannot slide."
+    }
+  ],
+  "sources": "NOAA RCC-ACIS, PRISM 1991-2020; ASTM D3679",
+  "derived": {}
+}
