@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated vinyl siding in Dudley, MA: oil heat in over half of homes, older walls with little insulation, and what foam-backed panels change at openings.",
+  "answer": "Fuel oil heats 53% of Dudley's occupied homes in the Census estimate, electricity another 20%, and two-thirds of the housing was built before 1980, when wall insulation was thin or missing. On those houses, insulated vinyl adds a continuous foam layer outside the studs during a re-side that has to happen anyway, and the open wall is the chance to fix what is inside it too.",
+  "sections": [
+    {
+      "heading": "Older walls, oil heat and where the warmth goes",
+      "paragraphs": [
+        "A house from the 1950s or 1960s usually has thin fiberglass batts in its walls, and a pre-1940 house may have none, or loose material that has slumped to the bottom of each bay. Heat also escapes through the studs, the rim joist and every gap around old windows. Paying for each oil delivery, owners of those houses tend to feel cold walls and drafts first.",
+        "Foam-backed vinyl covered by ASTM D7793 meets a minimum R-value for its foam, which runs across the studs and the rim without interruption. It does not replace insulation in the cavities, and no honest estimate can promise a specific drop in fuel use, but it reduces the losses that cavity insulation cannot reach."
+      ]
+    },
+    {
+      "heading": "Using the open wall",
+      "paragraphs": [
+        "With the old siding and sheathing gaps exposed, empty or slumped wall cavities can be filled through small holes in the sheathing, the rim joist sealed and old window gaps foamed and taped. Done before the weather barrier goes on, that work is often worth as much as the siding itself, and it is far more difficult once the new cladding is up.",
+        "Dudley has followed the stretch energy code since 2012. A re-side alone is not new construction, but combined with an addition or a large renovation, energy requirements can reach the walls. Ask the building department before the scope is set."
+      ]
+    },
+    {
+      "heading": "Window depth, vents and fixtures",
+      "paragraphs": [
+        "Insulated panels stand farther from the wall than standard vinyl. Old windows on older houses often sit with very shallow casings, so jamb extensions or new trim are usually needed for the siding to finish neatly. Dryer vents, hose bibs, outlets, lights and the oil fill pipe each get a mounting block sized for the thicker wall and flashed into the barrier.",
+        "On two- and three-family houses, each unit may have its own meters, vents and fill pipe, so the count of blocks and penetrations rises quickly. Listing them in the estimate avoids surprises."
+      ]
+    },
+    {
+      "heading": "Comparing options",
+      "paragraphs": [
+        "Standard vinyl over rigid foam board is an alternative, as is fiber cement over an exterior insulation layer. The [vinyl page for Dudley](/massachusetts/dudley/vinyl-siding) covers standard panels in the local climate, our [insulated siding service](/services/insulated-siding) describes the product, and the [Dudley town page](/massachusetts/dudley) has local housing data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Dudley house is from the 1950s. Is insulated siding enough on its own?",
+      "a": "It helps, but on a wall with little insulation the larger gain often comes from filling the cavities while the siding is off. Doing both in the same job makes the most of the open wall."
+    },
+    {
+      "q": "Do we need new window trim for insulated siding?",
+      "a": "Often yes, because the panels are thicker. Jamb extensions or wider casings let the siding finish against the window properly. Ask that the estimate count each opening."
+    },
+    {
+      "q": "Does insulated siding make sense on a rental three-family?",
+      "a": "It can make the units more comfortable and the walls more solid. The cost of extra blocks and trim for each unit's fixtures should be weighed against standard vinyl with foam board."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040, B25034); Mass. DOER stretch code list; ASTM D7793",
+  "derived": {}
+}

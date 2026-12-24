@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Spencer, MA: re-siding two- and three-family houses, owner-occupied and rental units, lead rules, meters and close lot lines.",
+  "answer": "A quarter of Spencer's homes sit in two- to four-unit buildings, about 1,432 units, compared with 6 percent next door in Leicester. Re-siding one of those houses means planning around neighbors close to the lot line, several sets of meters and vents, and tenants living inside while the walls are open.",
+  "sections": [
+    {
+      "heading": "One roof, two or three households",
+      "paragraphs": [
+        "The Census counts roughly 792 Spencer units in two-unit buildings and 640 in three- and four-unit buildings, and only about 63 percent of homes are owner-occupied. Some are owner-occupied on one floor and rented on the others. Before a re-side is scheduled, every household needs to know which side of the house is being worked on, when, and what has to come off the wall: window air conditioners, satellite dishes, clotheslines and porch furniture.",
+        "Stacked porches are common on multi-family houses of that period, and the siding behind them is often the most neglected wall. Rotten ledgers, flashing that was never installed and soft sheathing tend to surface there, so the estimate should treat each porch wall separately."
+      ]
+    },
+    {
+      "heading": "Lead and rentals",
+      "paragraphs": [
+        "About 68 percent of Spencer's homes were built before 1980, and anything before 1978 is assumed to carry lead paint on old trim and clapboard. Federal rules require lead-safe practices for the work and, on rental units, a written pamphlet to the occupants before it starts. Plastic sheeting, misting and daily cleanup keep chips out of the yard and away from children.",
+        "Older multi-family houses may also hide asbestos-cement shingles under later aluminum or vinyl. If they turn up, MassDEP 310 CMR 7.15 governs their removal, and that line should be priced apart from the rest."
+      ]
+    },
+    {
+      "heading": "Meters, vents and narrow side yards",
+      "paragraphs": [
+        "A two-family has twice the gas or electric meters, dryer vents, exhaust fans and hose bibs. Each needs a mounting block sized for the new siding and flashed into the wrap. Utility meters often need the provider to pull a seal before the base can be moved, so that call should happen before the crew arrives.",
+        "An older multi-family house near a village center often stands close to the lot line, which limits staging and ladder angles on that side. Ask how the neighbor's yard will be protected and whether pump jacks or a lift will be used."
+      ]
+    },
+    {
+      "heading": "Choosing the cladding and the estimate",
+      "paragraphs": [
+        "Owners renting part of the house often lean toward vinyl or fiber cement for low upkeep. Wood remains an option for owners who want the original look. A full re-side needs a building permit and a registered Home Improvement Contractor. Alfa Construction, HIC #192348, is in Bellingham, 29 miles from Spencer, and writes free estimates itemized line by line. See the [siding replacement page](/services/siding) for materials and the [Spencer town page](/massachusetts/spencer) for local housing figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do tenants in our Spencer two-family have to move out during the re-side?",
+      "a": "No. Work goes one side at a time and the house stays closed at the end of each day. Tenants need to keep windows shut on the working side and clear items from porches and walls."
+    },
+    {
+      "q": "Can we re-side only the unit we live in?",
+      "a": "Not practically. The walls are shared from top to bottom, so splitting the job by floor leaves color and wrap breaks across the house. Phasing by side is the cleaner way to spread the work."
+    },
+    {
+      "q": "Does a three-family in Spencer need a different permit than a single-family?",
+      "a": "The same building permit process applies, but the building department may ask more about fire separation and egress if porches or stairs are changed. Confirm before ordering materials."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003, B25034); EPA RRP; MassDEP 310 CMR 7.15; 780 CMR 10th ed.",
+  "derived": {"1432": "792 two-unit + 640 three- and four-unit"}
+}

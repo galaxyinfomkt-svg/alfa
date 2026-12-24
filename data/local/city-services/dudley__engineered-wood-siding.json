@@ -1,0 +1,49 @@
+{
+  "meta": "Engineered wood siding in Dudley, MA: replacing failing T1-11 plywood on 1970s and 1980s homes with LP SmartSide panels or lap, cut ends sealed.",
+  "answer": "Roughly a quarter of Dudley's homes went up in the 1970s and 1980s, the decades when grooved plywood panel siding, often called T1-11, was common on raised ranches, garages and additions. When that plywood delaminates and rots at the bottom, LP SmartSide engineered wood panels or lap boards are the closest modern replacement, provided every edge is sealed and the boards stay clear of grade and roofs.",
+  "sections": [
+    {
+      "heading": "Why old plywood panel siding fails",
+      "paragraphs": [
+        "Grooved plywood siding was nailed straight to the studs on many houses, often with no sheathing and no weather barrier behind it. The panel was the wall. Water entering at its bottom edge, at horizontal joints or through failed paint soaks the outer veneer, which then separates from the layers below. The lower few feet of the wall and the areas under windows usually go first.",
+        "When it comes off, the studs and plates behind it are exposed. Expect some repair at the bottom plate and around openings, and plan for sheathing and a weather barrier where none existed."
+      ]
+    },
+    {
+      "heading": "Panels or lap boards",
+      "paragraphs": [
+        "LP SmartSide makes grooved panels that look much like the old plywood, which keeps the original character of a raised ranch or a garage. Lap boards give a more traditional look and are often chosen when the whole house is being re-sided. Both are made of wood strands bonded with resin and treated against rot and termites through LP's SmartGuard process.",
+        "Panels installed vertically need a Z-flashing at every horizontal joint, and lap boards need flashing behind butt joints. Either way, every field cut is sealed or primed, since an unsealed edge is where engineered wood takes on water."
+      ]
+    },
+    {
+      "heading": "Clearances in a wet, freezing climate",
+      "paragraphs": [
+        "Dudley takes around 48 inches of precipitation a year and has 32 days that never rise above freezing. Snow piled against a garage wall or sitting on a deck keeps the lowest boards wet for long periods. LP's instructions set minimum gaps above grade, roofs, decks and patios, and a kick-out flashing belongs at every roof-to-wall joint.",
+        "Gutters matter too. Where a roof sheds straight onto the ground, splashback hits the bottom course every storm. Ask how the estimate deals with these details."
+      ]
+    },
+    {
+      "heading": "Where it fits, and where it does not",
+      "paragraphs": [
+        "Engineered wood is lighter than fiber cement, easier to cut without silica dust, and takes impacts well. It depends more on its coating, so walls that stay wet most of the year are better served by fiber cement or vinyl. Our [engineered wood siding service](/services/engineered-wood-siding) covers finishes and installation, and the [Dudley town page](/massachusetts/dudley) has the local housing picture."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "The plywood siding on our Dudley garage is peeling apart. Can just the garage be done?",
+      "a": "Yes. A garage or addition is a sensible place to start, and SmartSide panels can match the grooved look. The transitions to the house siding are trimmed and flashed."
+    },
+    {
+      "q": "Does LP SmartSide need sheathing behind it?",
+      "a": "Some panels are rated for direct-to-stud installation, but adding sheathing and a weather barrier gives a stronger, drier wall. The estimate should say which approach is planned."
+    },
+    {
+      "q": "How do we keep engineered wood from swelling at the bottom?",
+      "a": "Keep LP's clearances above grade and roofs, seal every cut, maintain the paint, and make sure gutters carry roof water away. Most swelling starts where one of those is missing."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); NOAA RCC-ACIS / PRISM 1991-2020; LP SmartSide installation instructions",
+  "derived": {"24": "13% 1970s + 11% 1980s"}
+}

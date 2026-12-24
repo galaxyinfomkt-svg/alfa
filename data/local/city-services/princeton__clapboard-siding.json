@@ -1,0 +1,47 @@
+{
+  "meta": "Clapboard siding in Princeton, MA: Greek Revival, Federal and Second Empire houses, very old boards, reveal layout and the lap materials that fit.",
+  "answer": "Princeton's 285 inventoried buildings include 43 Greek Revival and 22 Federal houses, and 32 date from before 1800, the oldest recorded in 1748. Clapboard on houses like those carries the architecture, so a re-side here starts by measuring the exposure, trim and joint pattern on the oldest wall and repeating them in the new material.",
+  "sections": [
+    {
+      "heading": "Measure the old wall before anything comes off",
+      "paragraphs": [
+        "A few clapboards on the least weathered side tell most of the story: the exposure, the board thickness, whether ends were scarfed or simply butted, and how the boards die into corner boards and casings. On some early houses the reveal tightens near the sill, and on many it differs between front and back. Photos and a tape measure at this stage keep the finished wall from looking like a new subdivision house."
+      ]
+    },
+    {
+      "heading": "Federal restraint, Greek Revival breadth",
+      "paragraphs": [
+        "Federal houses usually have thin, flat casings and a modest cornice, so a thick product with wide trim overwhelms them. Greek Revival goes the other way, with broad pilaster corners and a deep frieze. On both, course spacing is adjusted slightly so a full board, never a skinny strip, sits above each window, and a metal or membrane cap carries water over the head trim and out onto the face of the siding."
+      ]
+    },
+    {
+      "heading": "Second Empire and the mansard cornice",
+      "paragraphs": [
+        "The 11 Second Empire houses recorded in town add a mansard roof, usually shingled, perched on clapboard walls. The cornice line where the mansard meets the wall below needs a clean drip edge and flashing so roof water lands beyond the clapboard rather than behind it. Rot in that cornice is common, and repairing it comes before any new siding."
+      ]
+    },
+    {
+      "heading": "Materials, permits and old paint",
+      "paragraphs": [
+        "Cedar clapboard painted on site is closest to the original. Fiber cement under ASTM C1186 and engineered wood both make smooth, narrow-reveal boards, and vinyl, under ASTM D3679, has the least upkeep but needs careful trim. Old paint on these houses is treated as lead and handled lead-safe, and a full re-side needs a building permit pulled by a registered Home Improvement Contractor.",
+        "Our [clapboard siding service](/services/clapboard-siding) compares the profiles, the [Princeton town page](/massachusetts/princeton) has housing data, and [cedar shake in Princeton](/massachusetts/princeton/cedar-shake-siding) covers the shingled ells and barns behind many farmhouses."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Princeton farmhouse has original clapboards under vinyl. Can they be restored instead?",
+      "a": "If most boards are sound, removing the vinyl, repairing rot, scraping lead-safe and repainting keeps the original wall and can be the simpler job. If many boards are split or soft, new clapboard at the same reveal is the lasting fix."
+    },
+    {
+      "q": "What should happen to the corner boards on an 1800s house?",
+      "a": "Keep them if they are sound, since they set the proportions of the facade. Rotted bottoms can be cut out and patched with a matching piece, then primed on every face before going back up."
+    },
+    {
+      "q": "Which lap material looks closest to cedar on a Federal house?",
+      "a": "Painted cedar itself, then smooth-face fiber cement at a narrow reveal. Skip deep woodgrain embossing, which hand-planed boards never had."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; ASTM C1186, D3679; EPA RRP; 780 CMR",
+  "derived": {}
+}

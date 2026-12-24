@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial and multi-family siding in Ayer, MA: 675 units in buildings of 5 or more, Main Street storefront blocks, phasing and permits.",
+  "answer": "Ayer has 675 housing units in buildings of five or more apartments and another 409 in three- and four-unit buildings, so close to 28% of the town's homes sit in multi-unit structures. Re-siding those buildings, and the commercial blocks along Main Street, is planned around occupied units, a building permit under 780 CMR, and an order of work that keeps tenants and storefronts open.",
+  "sections": [
+    {
+      "heading": "Apartment buildings and their elevations",
+      "paragraphs": [
+        "A building with dozens of units has many windows per wall, common entries, stair towers and often balconies. Each elevation is a project in itself: stripped, wrapped, flashed and closed before work moves on. Doing it this way limits open wall to one face at a time and gives tenants a clear schedule of when work will be outside their windows.",
+        "Notices go out ahead of each phase so cars, grills and window units can be moved. Entries stay open with covered walkways where staging passes over them."
+      ]
+    },
+    {
+      "heading": "Storefronts and mixed-use blocks",
+      "paragraphs": [
+        "Main Street in Ayer is a National Register district, with older commercial blocks that mix shops at street level and apartments above. On those buildings the street face may be masonry with clad side and rear walls, or wood frame throughout. Work on the storefront side is usually scheduled to keep entrances usable during business hours, and signs and awnings are removed and reset as part of the scope.",
+        "Older buildings may hold asbestos-cement shingles or lead paint under later cladding. Those are handled under MassDEP and lead-safe rules, and both should be addressed in the proposal before work begins."
+      ]
+    },
+    {
+      "heading": "Code, fire and the material choice",
+      "paragraphs": [
+        "Commercial re-siding runs under a building permit, and larger buildings may bring fire-separation and combustibility questions the building department will raise. Fiber cement is non-combustible and is common on multi-family buildings for that reason. Commercial-grade vinyl is lighter and lower-maintenance, used where code allows.",
+        "Wind exposure also matters. Ayer's design wind speed is 116 mph, and taller buildings see higher pressures at corners and near the roof line, which affects fastener spacing and trim attachment."
+      ]
+    },
+    {
+      "heading": "What owners and managers should ask for",
+      "paragraphs": [
+        "A proposal should include phasing by elevation, staging and access, protection for tenants and cars, permit handling, abatement if needed, and an itemized material and labor breakdown. See our [commercial siding service](/services/commercial-siding), the [Ayer town page](/massachusetts/ayer), and a [commercial siding project](/projects/commercial-siding-massachusetts) for an example. Alfa Construction is in Bellingham and works Monday through Saturday."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can our Ayer apartment building stay fully occupied during re-siding?",
+      "a": "In most cases, yes. Work moves one elevation at a time, with notice to residents before each phase, so no unit is exposed for long. Access to entries and parking needs to be planned in advance."
+    },
+    {
+      "q": "Does a mixed-use building on Main Street need special approval?",
+      "a": "National Register listing alone does not usually require review for private work, but it is wise to check with the town. A building permit is required regardless, and the proposal should show code compliance."
+    },
+    {
+      "q": "Is fiber cement required on multi-family buildings?",
+      "a": "Not always. The building code's fire and separation rules depend on the building's size and use. The building department or design professional can confirm which claddings are allowed."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); 780 CMR 10th ed.; MACRIS via MassGIS",
+  "derived": {"1084": "675 five-plus + 409 three-four", "28": "1084 / 3891 homes"}
+}

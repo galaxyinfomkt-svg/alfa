@@ -1,0 +1,50 @@
+{
+  "meta": "HardiePlank in Lunenburg, MA: fitting a rigid fiber cement board to pre-1960 walls, nailing for the 115 mph design wind, silica control and finish choices.",
+  "answer": "In Lunenburg, 37% of homes were built before 1960, and walls of that age are seldom flat or plumb. HardiePlank is a stiff cement board that reveals every hump and dip in the framing behind it, so on an older house in town the real work is truing the wall first and then nailing for the 115 mph design wind the state code assigns here.",
+  "sections": [
+    {
+      "heading": "A rigid board on a wall that has moved",
+      "paragraphs": [
+        "Wood and vinyl forgive a bowed stud or a settled sill because they flex. Fiber cement does not. Laid over a wall that bellies out between two windows, a plank either follows the curve and carries it down the whole course, or it bridges the low spot and cracks when the nail pulls it in. Before the first course, each wall should be checked with a long straightedge and a string line, with shims or furring strips used to bring the face back to a plane.",
+        "Sheathing on houses from that era is often wide boards with gaps between them. Hardie fasteners need solid wood, so loose boards get refastened and missing pieces replaced while the wall is open."
+      ]
+    },
+    {
+      "heading": "Fastening for Lunenburg's 115 mph figure",
+      "paragraphs": [
+        "James Hardie publishes fastener schedules keyed to wind speed, nail type and the material the nail lands in. On a postwar Cape with boards over studs, that usually means fastening into framing rather than trusting the sheathing alone, with stud lines marked on the wrap before plank goes up. Gable ends and outside corners see the strongest pull, so they get the closest look.",
+        "Each nail should sit snug, its head flush with the face. A head driven below the surface breaks the board's skin and weakens the grip, and a nail set at an angle leaves a crescent that shows through paint."
+      ]
+    },
+    {
+      "heading": "Dust and weight around an occupied house",
+      "paragraphs": [
+        "Some 81% of Lunenburg homes are lived in by their owners, which usually means the family stays put during the work. Cutting fiber cement releases fine crystalline silica, so cuts belong at a fixed outdoor station, made with a dust-collecting saw or with shears, downwind of open windows and away from the vegetable garden.",
+        "A full-length plank is heavy and whippy. Two people carry it on edge, and a stack waiting in the driveway should stay covered and flat so boards do not take a bow before they are hung."
+      ]
+    },
+    {
+      "heading": "ColorPlus or a field coat",
+      "paragraphs": [
+        "Factory ColorPlus finish arrives baked on and needs only touch-up at cut ends. Primed plank painted on site allows any color, including the deeper period shades some owners want on houses near the Lunenburg Historic District. In both cases every field cut is sealed before the board goes up.",
+        "The [HardiePlank service page](/services/hardie-plank-siding) explains both finishes, a [whole-home James Hardie plank installation in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma) shows a finished house, and the [Lunenburg town page](/massachusetts/lunenburg) has local housing data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our 1950s Lunenburg Cape has wavy walls. Will HardiePlank hide that?",
+      "a": "It tends to do the opposite. Because fiber cement is stiff, a wavy wall either shows through or produces cracked boards. Expect the estimate to carry an allowance for shimming or furring the worst walls flat before plank is installed."
+    },
+    {
+      "q": "Can fiber cement go over old board sheathing?",
+      "a": "Yes, once that sheathing is sound. Split or loose boards are refastened or replaced, a water-resistive barrier covers the whole wall and the nails reach into studs. Small gaps between old boards are not a problem under the wrap."
+    },
+    {
+      "q": "Which parts of the house need the closest nailing?",
+      "a": "Gable ends and corners, where wind suction is highest. The manufacturer's table sets spacing by design wind and substrate, and at the town's code figure those upper gable courses deserve a second check before the staging comes down."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); Census ACS 2020-24 (B25034, B25003); ASTM C1186",
+  "derived": {}
+}

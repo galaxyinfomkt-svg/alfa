@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard in Groton, MA: Victorian Eclectic, Federal and Greek Revival houses on the state inventory, four local districts, and matching reveal and trim.",
+  "answer": "Groton's historic inventory is led by three clapboard styles: Victorian Eclectic with 93 recorded buildings, Federal with 83 and Greek Revival with 81. Each asks something different of a lap wall, from the narrow, even courses of a Federal house to the mixed textures of a late Victorian, and new clapboard here reads correctly only when it follows the style of the building it covers.",
+  "sections": [
+    {
+      "heading": "Federal and Greek Revival: restraint and proportion",
+      "paragraphs": [
+        "The inventory dates 66 Groton buildings to before 1800, and the Federal houses among the town's older stock rely on fine clapboards with a small exposure, thin corner boards and delicate window casings. Each wall is meant to look smooth from a distance, and wider modern boards change that at once.",
+        "Greek Revival houses turn the gable to the street and frame the wall with broad corner boards, often shaped as flat pilasters, under a deep entablature. The clapboard between them is still modest in exposure, but it must stop cleanly against those wide boards. Rebuilding trim to its original width and profile matters as much as the siding itself."
+      ]
+    },
+    {
+      "heading": "Victorian Eclectic: more than one texture on a wall",
+      "paragraphs": [
+        "Groton's most common recorded style mixes materials. Clapboard on the lower floor may give way to fancy-cut shingles in the gables, separated by belt courses or skirt boards. Each change of texture is also a change in how water travels, so every horizontal band needs a cap flashing lapped under the wrap above and a small drip edge over the siding below.",
+        "Where a Victorian has lost its upper-story shingles under later siding, the tear-off sometimes reveals nail lines and ghost marks that show what was there. Those are worth photographing before any decision on what to rebuild."
+      ]
+    },
+    {
+      "heading": "Four districts and what the commission will look for",
+      "paragraphs": [
+        "Groton Historic Districts 1, 2 and 3 and the Groton Inn district are local districts, so visible exterior changes generally need a certificate before work starts. Expect questions about the material, the exposure, corner boards, window trim and whether original boards can be kept. Wood clapboard is the usual answer inside a district; smooth fiber cement (ASTM C1186) may be discussed for rear or less visible walls.",
+        "Outside the districts, the same lap profile can be built in cedar, fiber cement, engineered wood or vinyl (ASTM D3679). Whatever the material, a story pole sets the courses so full boards land at window heads and sills, butt joints are flashed and staggered, and courses stay level from corner to corner."
+      ]
+    },
+    {
+      "heading": "Next steps",
+      "paragraphs": [
+        "The [clapboard siding service page](/services/clapboard-siding) compares the four materials, and the [Groton town page](/massachusetts/groton) covers local housing. Owners leaning toward fiber cement can read our notes on [HardiePlank in Groton](/massachusetts/groton/hardie-plank-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do we match the exposure on our Federal house in Groton?",
+      "a": "Measure several courses of the existing boards, on more than one wall, before any are removed. Wood clapboard can be ordered or milled to that size; manufactured boards come in set widths, so ask which gets closest."
+    },
+    {
+      "q": "Our Victorian has vinyl over everything. Can the gable shingles come back?",
+      "a": "Often, yes. Once the vinyl is off, the remaining evidence shows the original pattern. New cedar shingles can be cut to match and laid over a proper water barrier and flashing at each band."
+    },
+    {
+      "q": "Can some original clapboards be kept and others replaced?",
+      "a": "Yes. Sound boards are often kept on the most visible walls, with new boards matched in exposure and profile where rot is worst. Paint ties the two together."
+    }
+  ],
+  "sources": "MACRIS via MassGIS (styles, districts); ASTM C1186; ASTM D3679",
+  "derived": {}
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Siding replacement in Ayer, MA: a 1977 median build year, the 1978 lead line, and what tends to hide under old cladding on ranches, Capes and Victorians.",
+  "answer": "The Census puts the median build year of Ayer's 3,891 homes at 1977, one year before the federal lead-paint cutoff, so roughly half the town sits on each side of that line. A full re-side here usually begins with two questions: is there lead in the painted trim, and how many earlier layers are already nailed to the wall?",
+  "sections": [
+    {
+      "heading": "Ranches and Capes from the 1960s and 1970s",
+      "paragraphs": [
+        "About 19% of Ayer's housing went up in those two decades, much of it the ranch and Cape homes on the residential streets away from downtown. On houses of that age the visible siding is often a second skin. Aluminum or an early generation of vinyl was commonly hung over the original wood shingles or clapboard, sometimes with nothing more than a felt layer between the two, and window openings were sealed with caulk rather than flashed.",
+        "Stripping that kind of wall back to the sheathing usually turns up soft wood under the windowsills, at the bottom corners and below any roof edge that dumped water against the wall. A good tear-off plan expects some of that and prices it as a per-sheet repair allowance instead of a surprise."
+      ]
+    },
+    {
+      "heading": "Downtown Victorians: several layers deep",
+      "paragraphs": [
+        "Close to a fifth of Ayer's homes, 21%, predate 1940, and the Victorian-era houses near downtown are where tear-offs get slow. It is common to find painted wood clapboard, then a mid-century cover of asbestos-cement shingles, then aluminum or vinyl on top. Each layer has its own rules. The asbestos-cement shingles come off under MassDEP regulations, carefully and in one piece where possible, and the painted wood beneath them is handled with lead-safe practices because the house is far older than 1978.",
+        "Once the wall is bare, these houses also show their framing. Plank sheathing with gaps, walls that lean out of plumb and window casings that were furred out for each new layer all affect what goes back on and how much trim has to be rebuilt."
+      ]
+    },
+    {
+      "heading": "Newer houses toward Devens",
+      "paragraphs": [
+        "Roughly a third of the housing stock, 34%, was built from the 1990s through the 2010s, including new construction at Devens. These walls normally have OSB or plywood sheathing and a housewrap already in place, so a re-side is less about surprises and more about the reasons it is happening: faded or cracked panels, storm damage, or a change of material. Even here the old wrap is usually torn and taped in too many places to reuse, and the window flashing deserves a fresh look."
+      ]
+    },
+    {
+      "heading": "Turning what comes off the wall into a written scope",
+      "paragraphs": [
+        "A re-side in Ayer needs a building permit, and the contractor has to be registered as a Home Improvement Contractor. A written estimate should break out removal and disposal of each layer, any asbestos-cement abatement, the sheathing allowance, wrap, flashing at every opening and roof line, trim and the new cladding. Alfa Construction, HIC #192348, works out of Bellingham, 34 miles from Ayer, and its estimates are free, in writing and itemized. For ranch and Cape owners weighing panels, the [Ayer vinyl siding page](/massachusetts/ayer/vinyl-siding) covers that material in detail, the [siding replacement service](/services/siding) compares every option, and the [Ayer town page](/massachusetts/ayer) has local housing figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Ayer house was built in 1977. Do lead-safe rules still apply?",
+      "a": "Yes. The federal renovation rule covers homes built before 1978, so a 1977 house is in scope unless a test shows the painted surfaces are free of lead. Ask whether the crew will test first or simply work lead-safe throughout."
+    },
+    {
+      "q": "Can we find out what is under our ranch siding before signing?",
+      "a": "Often, yes. Removing a vent cover, an outlet trim ring or one low panel at a back corner shows the layers and the sheathing. Asking for that look during the walk-through makes the removal line on the estimate far more accurate."
+    },
+    {
+      "q": "Should the trim be replaced along with the siding?",
+      "a": "In most cases it should. Window and door flashing ties into the trim, and old casings that were built out for earlier layers rarely sit at the right depth for a new, single layer of cladding."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); EPA RRP rule; MassDEP 310 CMR 7.15; 780 CMR 10th ed.",
+  "derived": {"19": "7% 1960s + 12% 1970s", "34": "12% 1990s + 11% 2000s + 11% 2010s"}
+}

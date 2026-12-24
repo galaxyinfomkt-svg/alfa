@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial and multi-family siding in Paxton, MA: two-family houses, a few larger buildings, phased re-cladding under a permit with residents at home.",
+  "answer": "Paxton's multi-unit housing is small and scattered: the Census counts 106 homes in two-family houses, 11 in buildings of three or four units and 26 in buildings of five or more. Re-siding one of them follows the same permit rules as a large apartment block, but the work is phased around a handful of households who stay home, often including the owner in one unit.",
+  "sections": [
+    {
+      "heading": "Owner-occupied two-families",
+      "paragraphs": [
+        "Most two-families in town are either side-by-side units or one flat above another, and the owner frequently lives in one of them. That shapes the schedule. Each elevation is stripped, wrapped, flashed and closed before the next is opened, so neither household faces an open wall overnight, and the side with both entrances is usually done on its own so that access stays clear.",
+        "One building permit covers the whole structure. Both units should know the sequence in advance: which days staging goes up on their side, where materials and the dumpster will sit, and when windows must stay closed during cutting."
+      ]
+    },
+    {
+      "heading": "Larger buildings and nonresidential walls",
+      "paragraphs": [
+        "Buildings of five or more units, offices and institutional buildings bring taller walls, more openings and more people coming and going. Pump jacks give way to scaffolding or a lift, entries get protected walkways, and the permit application may need more detail on the wall assembly under the state building code, 780 CMR.",
+        "Fiber cement is the usual choice where fire performance matters, since it does not burn, and commercial-grade vinyl suits budget-driven rental buildings. The [commercial siding service](/services/commercial-siding) compares both, and two projects show the work: [commercial siding in Massachusetts](/projects/commercial-siding-massachusetts) and a [commercial building re-clad with new windows](/projects/commercial-siding-windows-massachusetts)."
+      ]
+    },
+    {
+      "heading": "Tenants, lead and notice",
+      "paragraphs": [
+        "In Paxton, 8% of homes are renter-occupied, so a rental re-side is the exception, but the rules are firm when it happens. On buildings from before 1978, the EPA RRP rule requires lead-safe work practices, and tenants must receive the EPA's lead renovation pamphlet before work starts. Siding made of asbestos-cement shingles is removed under MassDEP rules regardless of who lives inside.",
+        "Give tenants written notice of the dates, the side being worked on and any parking changes. On a small rental, that note heads off most complaints before they start."
+      ]
+    },
+    {
+      "heading": "Who to call and what to expect",
+      "paragraphs": [
+        "Alfa Construction is based at 34 Pearl Street in Bellingham, 28 miles from Paxton, and is registered as HIC #192348. Its crews speak English and Portuguese, and estimates are free and itemized by elevation and task. The [Paxton town page](/massachusetts/paxton) has local housing counts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We live in one half of our two-family. Can the work be split by side?",
+      "a": "Yes. Phasing by elevation lets your side and your tenant's side be scheduled separately, though the permit and the materials order normally cover the whole building so colors and trim match."
+    },
+    {
+      "q": "Does Paxton's energy code affect re-siding a rental building?",
+      "a": "Paxton uses the base state energy code. A re-side alone generally does not trigger new insulation rules, but an addition or major renovation can. Confirm the scope with the building department before ordering."
+    },
+    {
+      "q": "What will the building department want for a commercial re-side?",
+      "a": "Expect the permit application, the contractor's registration and, on larger buildings, details of the wall assembly and the cladding product. Some buildings may also need a review of fire separation at property lines."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR 10th ed.; EPA RRP rule; MassDEP 310 CMR 7.15",
+  "derived": {"8": "100% minus 92% owner-occupied"}
+}

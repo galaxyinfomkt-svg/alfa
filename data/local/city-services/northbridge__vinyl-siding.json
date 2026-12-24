@@ -1,0 +1,48 @@
+{
+  "meta": "Vinyl siding in Northbridge, MA: replacing first-generation vinyl on 1980s and 1990s homes, and hanging new panels for 137 frost nights a year.",
+  "answer": "About 27 percent of Northbridge homes were built in the 1980s and 1990s, and many still wear their first vinyl, now chalky, wavy or split at the seams. New panels certified to ASTM D3679 are a sensible replacement as long as each course is hung loose enough for a town that averages 137 frost nights a year.",
+  "sections": [
+    {
+      "heading": "Why the original vinyl on a 1980s house gives out",
+      "paragraphs": [
+        "Panels from that period were often thin, with a narrow nailing hem and pigment that faded hard on south and west walls. The failures owners see are buckled courses that were nailed tight, lock seams that pop open in a gust, and J-channel at window heads that collects water instead of shedding it.",
+        "Nearly all of those problems come from how the panel was hung, not from vinyl itself. A heavier panel installed with the same habits will fail the same way, so the installation method matters more on the estimate than the brand name."
+      ]
+    },
+    {
+      "heading": "Frost before dawn, sun on the clapboard by noon",
+      "paragraphs": [
+        "The NOAA normals for Northbridge show between 119 and 156 frost nights a year, and a clear February day can carry a south wall from well below freezing to warm by early afternoon. Vinyl lengthens and shortens with every one of those swings. Nails go in the middle of each slot and stop short of pinching the hem, so the panel can slide, and every end stops shy of the bottom of its channel.",
+        "Darker colors soak up more sun and move further. If you want a deep green or charcoal, ask whether the panel line makes a heat-resistant formula for dark shades and whether its spacing rules change for it."
+      ]
+    },
+    {
+      "heading": "Strip it, do not cover it",
+      "paragraphs": [
+        "Some houses of that era had vinyl put directly over the original wood. Taking everything down to the sheathing lets the crew probe for rot, lay a continuous house wrap and tape the window flanges in the right order. Hanging new vinyl over old vinyl leaves an uneven base and traps moisture between two plastic layers."
+      ]
+    },
+    {
+      "heading": "Corners, starter and soffit",
+      "paragraphs": [
+        "What makes vinyl look finished is the hardware around the panel: outside corner posts sized to the house, J-channel mitered cleanly at window corners, a starter strip snapped dead level, and soffit vented to the attic. Many Northbridge owners pair vinyl lap with new PVC window trim for a crisper edge. The [vinyl siding service page](/services/vinyl-siding) explains panel grades, and the [Northbridge page](/massachusetts/northbridge) covers the town's older housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Only the north side of our 1990s Northbridge colonial is cracked. Can that wall be redone by itself?",
+      "a": "It can, but matching faded vinyl is hard; even the same color name looks different beside panels that have weathered for decades. Many owners re-side the whole house, or at least a full wall plane that ends at a corner where the change is less visible."
+    },
+    {
+      "q": "Will a thicker panel stop the waves we see now?",
+      "a": "A heavier panel resists dents and bridges small dips better, but waves usually come from tight nailing or a wall that is out of flat. Correcting the substrate and nailing in the slot center fix more than extra thickness does."
+    },
+    {
+      "q": "Should the old aluminum soffit come down with the siding?",
+      "a": "If it is dented, unvented or the wrong color, yes; vented soffit helps the attic dry. If it is sound, it can stay, and the fascia can be wrapped to match the new siding."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); NOAA RCC-ACIS 1991-2020; ASTM D3679",
+  "derived": {"27": "14 percent built in the 1980s + 13 percent built in the 1990s"}
+}

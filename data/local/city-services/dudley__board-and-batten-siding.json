@@ -1,0 +1,51 @@
+{
+  "meta": "Board and batten siding in Dudley, MA: vertical accents on 1950s and 1960s ranches and Capes, gable furring over board sheathing, and flashing breaks.",
+  "answer": "More than a quarter of Dudley's homes were built in the 1950s and 1960s, many of them ranches and Capes with simple gables and dormers. Board and batten on those houses is usually an accent, on a gable end, a dormer face or a garage, and the work turns on giving vertical boards a nailing base over old board sheathing and flashing the line where vertical meets horizontal.",
+  "sections": [
+    {
+      "heading": "Mid-century ranches and Capes",
+      "paragraphs": [
+        "Dudley's 1950s homes are 14% of the stock in the Census estimate and the 1960s add another 12%. A ranch from those years usually has long, low walls under a shallow roof, and a Cape has steep gables and dormers. Vertical siding in a gable breaks up a long ranch and gives a Cape a more finished look, without the cost of changing the main cladding.",
+        "Where it goes matters. A gable end above lap siding, the front of a dormer or the garage are the usual places. Covering the whole of a low ranch in board and batten tends to make it look like an outbuilding."
+      ]
+    },
+    {
+      "heading": "Nailing base on old board sheathing",
+      "paragraphs": [
+        "Boards that run up and down line up with the studs instead of crossing them, so they need horizontal members to hold the nails. On mid-century houses with board sheathing, rows of furring strips laid across the wall over the weather barrier give that base and leave a gap for drainage behind the boards. Where the sheathing is in poor shape, it is repaired first, because furring nailed into soft wood will not hold.",
+        "Furring also deals with walls that are not quite flat, a common condition on houses that have settled for decades. Each strip is shimmed so the finished face is straight."
+      ]
+    },
+    {
+      "heading": "Breaks between vertical and horizontal",
+      "paragraphs": [
+        "The line where the gable's vertical boards sit on top of the lap siding below is the critical detail. A Z-flashing or a capped band board throws water clear of the lower course. Without it, water running down the battens enters at the top of the lap siding.",
+        "The same principle applies at window heads, at dormer cheek walls meeting a roof, and wherever the gable meets a lower roof. Step flashing and kick-outs belong under the vertical siding at roof lines, and the board ends stay clear of the shingles."
+      ]
+    },
+    {
+      "heading": "Choosing the boards and the spacing",
+      "paragraphs": [
+        "Cement-board vertical panels paired with cement-board battens, LP SmartSide strand panels, and vinyl vertical siding all suit a Cape gable or a ranch garage. Closely set battens read as older and more rustic, and widely spaced ones look crisper. To see vertical siding on a finished building, look at this [new-construction job](/projects/board-batten-siding-new-construction-ma). Our [board and batten page](/services/board-and-batten-siding) goes into the choices, and the [Dudley town page](/massachusetts/dudley) gives the town's housing numbers."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can board and batten go only on the gables of our Dudley Cape?",
+      "a": "Yes, that is one of the most common uses. The gable band is set at a natural line, usually the floor of the upper story, with a trim band and flashing where it meets the lap below."
+    },
+    {
+      "q": "Our 1950s ranch has board sheathing. Is that a problem for vertical siding?",
+      "a": "Not if it is sound. Furring strips over the sheathing and weather barrier give the vertical boards a fastening base. Loose or rotted boards are replaced first."
+    },
+    {
+      "q": "Does vertical siding need different flashing from lap siding?",
+      "a": "It needs more at horizontal breaks. Each window top, change of material and gable line needs its own flashing, because vertical seams carry water downward fast."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); LP SmartSide and James Hardie installation guides",
+  "derived": {
+    "26": "14% 1950s + 12% 1960s"
+  }
+}

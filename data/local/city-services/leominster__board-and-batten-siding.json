@@ -1,0 +1,53 @@
+{
+  "meta": "Board and batten siding in Leominster, MA: vertical siding on contemporary and post-1990 homes, blocking, horizontal breaks and snow at the base.",
+  "answer": "Leominster's housing includes contemporary homes alongside its Victorians and ranches, and 19% of the city's homes date from 1990 or later. Board and batten fits those newer and modern houses well, but vertical siding needs solid backing between studs and flashed horizontal breaks that lap siding never requires.",
+  "sections": [
+    {
+      "heading": "Why vertical siding suits a contemporary",
+      "paragraphs": [
+        "Contemporary houses often use simple volumes, tall walls and large windows. Vertical boards emphasize that height and can wrap a whole house or mark one volume, such as an entry tower or a garage wing, against lap siding on the rest.",
+        "On a 1990s or 2000s Colonial, board and batten is more often used on gables and dormers, where it adds texture without changing the main body of the house.",
+        "Large windows are the weak point. On a contemporary wall, battens often stop at a window head and restart below the sill, so each window becomes a horizontal break of its own. A head flashing with end dams and a sloped sill pan keep water from tracking down the battens and into the opening."
+      ]
+    },
+    {
+      "heading": "Backing between the studs",
+      "paragraphs": [
+        "Battens and narrow boards have to be fastened across their full height, and studs alone do not offer enough places to do it. On an existing house, horizontal strapping fastened through the wrap into the framing supplies those nailing points and opens a channel for water to drain. On a new frame, rows of blocking between studs serve the same purpose.",
+        "Nailing only into sheathing, even OSB, is not enough for battens on a tall wall facing the 115 mph design wind the state code sets for the city."
+      ]
+    },
+    {
+      "heading": "Every horizontal break needs a flashing",
+      "paragraphs": [
+        "Anywhere vertical boards stop, at a floor line, a switch to lap siding or the top of a window, water sliding down the face has to be kicked outward. That is the job of a trim band capped with a Z-shaped flashing. Leave it out and water runs behind the lower boards, where nobody sees the rot until it is advanced.",
+        "The bottom of each board is end grain, which drinks water. With a 60 psf ground snow load on the books for Leominster, banks can stand against the base of a wall for long stretches, so the boards stay above grade, their bottom ends are sealed and a vent strip with mesh closes the drainage space against insects.",
+        "At a lower roof, the boards finish above the shingles with sealed ends, step flashing tucks behind them, and a diverter at the bottom of the roof edge sends the runoff into the gutter rather than down the siding."
+      ]
+    },
+    {
+      "heading": "Material options",
+      "paragraphs": [
+        "The usual choices are fiber cement sheets paired with fiber cement battens, LP SmartSide engineered wood, or vinyl panels molded in a vertical profile. Compare them on the [board and batten service page](/services/board-and-batten-siding), look at [vertical siding on a new build](/projects/board-batten-siding-new-construction-ma), and find housing figures on the [Leominster city page](/massachusetts/leominster)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can board and batten be added to only the gables of our Leominster Colonial?",
+      "a": "Yes, and it is a common choice. Where the gable meets the lap siding below, a flashed trim band keeps water from getting behind either material."
+    },
+    {
+      "q": "Is vinyl board and batten a good option for a contemporary?",
+      "a": "It can be, with lower upkeep. Fiber cement or engineered wood gives deeper battens and a crisper shadow line, which often suits a modern design better."
+    },
+    {
+      "q": "Our contemporary has tall corner windows. Does vertical siding complicate them?",
+      "a": "It adds work at the head and sill of each one. Every window becomes a break in the vertical run, so plan flashing with end dams above and a sloped pan below, and align battens with the window edges where possible."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed., Table 301.2(2)",
+  "derived": {
+    "19": "1990s 8 + 2000s 7 + 2010s 4"
+  }
+}

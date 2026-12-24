@@ -1,0 +1,52 @@
+{
+  "meta": "Commercial siding in Lunenburg, MA: re-siding apartment buildings and multifamily homes, meter banks, tenant access and the paperwork for rentals.",
+  "answer": "Lunenburg counts 411 homes in buildings with five or more units and 299 more in three- and four-unit buildings. Re-siding those properties differs from a single-family job: each elevation carries more penetrations, utility meters and entries, and the work has to be scheduled around tenants who still need doors, parking and power every day.",
+  "sections": [
+    {
+      "heading": "Meter banks and utility equipment",
+      "paragraphs": [
+        "A multifamily building usually has its electric and gas meters grouped on one wall. Electric service in Lunenburg comes from Unitil, and gas from National Grid or Unitil. Siding cannot simply be cut around a meter base; the base often needs to be pulled forward or remounted on a block so the cladding and flashing can run behind it.",
+        "That requires the utility's involvement and sometimes an electrician. Starting that conversation early prevents the wall with the meters from becoming the last, delayed elevation."
+      ]
+    },
+    {
+      "heading": "Working one elevation at a time",
+      "paragraphs": [
+        "Each face of the building is stripped, wrapped, flashed and closed before the next is opened, so the structure is never exposed for long. Entry doors and stair landings get temporary protection, and debris chutes or dumpsters are placed away from walkways.",
+        "Tenants should receive notice of which elevation is being worked on, when windows will be blocked and how to reach the site lead. For units with ground-floor patios, plan clear access windows.",
+        "Where a three- or four-unit building has stacked porches, the porch ceilings, posts and rails meet the wall at dozens of points. Each of those joints needs flashing and trim planned before the porch roof or decking is disturbed, and the porch is often the right moment to replace rotted ledger boards while the siding is off."
+      ]
+    },
+    {
+      "heading": "Rentals, lead and records",
+      "paragraphs": [
+        "About 19% of Lunenburg's homes are renter-occupied. On any building put up before 1978, painted trim and siding are treated as lead-bearing, so the tear-off follows lead-safe practice and the landlord should keep the paperwork that documents it. If the old cladding includes cement-asbestos shingles, their removal falls under MassDEP's 310 CMR 7.15.",
+        "A building permit is needed under the state building code (780 CMR), and residential buildings call for a registered Home Improvement Contractor. Ask the building department early which drawings or details it wants for a multi-unit wall."
+      ]
+    },
+    {
+      "heading": "Choosing a cladding for a multifamily",
+      "paragraphs": [
+        "Fiber cement offers fire resistance and low upkeep, while commercial-grade vinyl is lighter and quicker to install. Insulated vinyl is an option where common heating costs are high. See the [commercial siding service page](/services/commercial-siding), a [commercial siding project in Massachusetts](/projects/commercial-siding-massachusetts) and the [Lunenburg town page](/massachusetts/lunenburg)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Who arranges moving the meters on our Lunenburg apartment building?",
+      "a": "The owner or contractor contacts the utility, which handles disconnection and reconnection. An electrician may need to remount the base. Ask that the estimate lists this as a separate line."
+    },
+    {
+      "q": "Can we re-side a four-unit building in phases over two seasons?",
+      "a": "Yes. Many owners do one or two elevations per season. Each completed face must be fully flashed and closed, and the material should come from one run so color matches."
+    },
+    {
+      "q": "Do tenants need to move out during the work?",
+      "a": "Usually not. Work happens outside, one elevation at a time. Tenants need notice, safe access to entries and patience with noise during working hours."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); MassGIS utility layers; 780 CMR 10th ed.; MassDEP 310 CMR 7.15",
+  "derived": {
+    "19": "100 - 81 owner-occupied"
+  }
+}

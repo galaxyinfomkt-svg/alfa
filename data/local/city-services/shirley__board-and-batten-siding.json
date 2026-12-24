@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Shirley, MA: gables on 2000s Colonials, 136 frost nights, ice at horizontal flashings and a vented space behind vertical panels.",
+  "answer": "Shirley added 18% of its housing in the 2000s alone, and the big gables and garage faces on those Colonials are where vertical siding usually goes. With about 136 frost nights a year, water that lingers at a flat ledge in vertical siding freezes and expands, so every horizontal flashing has to shed water outward and every batten bay has to drain.",
+  "sections": [
+    {
+      "heading": "Freezing water and flat ledges",
+      "paragraphs": [
+        "Board and batten has more horizontal ledges than people expect: the top of every window head trim, the belt board where a gable meets lap siding below, and the bottom edge of the panels. If any of those is level or tilts back toward the wall, water sits there, gets into the joint, and on a frost night freezes. Over many cycles, ice opens joints, lifts paint and pushes trim away from the wall.",
+        "The answer is a metal Z-flashing or drip cap with a slight outward slope, tucked under the weather barrier above and lapped over the siding below, plus a bevel cut on the top of trim boards so water runs off."
+      ]
+    },
+    {
+      "heading": "Gables, garages and bonus rooms",
+      "paragraphs": [
+        "Colonials and contemporaries built in Shirley from the 1980s through the 2000s, 48% of its homes, often have tall front gables, garages with rooms above and wide plain walls on the sides. Vertical siding on those surfaces gives them a farmhouse character, while lap siding stays on the main body.",
+        "Layout starts at the center of each gable so the battens are symmetrical, and spacing is chosen so a batten lands at each window edge. Batten widths and spacing should be drawn before ordering, especially when windows are not evenly spaced."
+      ]
+    },
+    {
+      "heading": "Furring and a drained cavity",
+      "paragraphs": [
+        "Vertical panels need nailing at regular heights, which sheathing alone does not give. Horizontal furring strips fastened to studs through the wrap provide that, and the gap they leave allows drainage and drying. In a cold climate that gap must stay open at the bottom with an insect screen, and connect to a vent or a drip at the top so moisture does not collect.",
+        "Windows and doors then need deeper casings or extension jambs to stay proud of the thicker wall. Planning that at the start avoids trim that sits flush or recessed once the battens are on."
+      ]
+    },
+    {
+      "heading": "Choosing and pricing it",
+      "paragraphs": [
+        "In Shirley, board and batten is installed in fiber cement, LP SmartSide engineered wood, or vinyl. Our [board and batten siding service](/services/board-and-batten-siding) compares them, the [Shirley town page](/massachusetts/shirley) has local housing data, and the [Shirley engineered wood page](/massachusetts/shirley/engineered-wood-siding) looks at LP boards on newer homes. Alfa Construction, HIC #192348, gives free, itemized written estimates."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why is the paint peeling at the bottom of our Shirley gable siding?",
+      "a": "Likely water is sitting on the belt board or flashing below it and freezing. A properly sloped flashing and sealed panel ends stop that. Check whether the flashing exists and slopes outward."
+    },
+    {
+      "q": "Can board and batten be installed on our garage only?",
+      "a": "Yes. A garage face is one of the most common places for it. The edges where it meets lap siding on adjacent walls need trim and flashing so the change looks deliberate."
+    },
+    {
+      "q": "Do battens need to line up with the studs?",
+      "a": "Not with horizontal furring in place, since the battens fasten into the furring. Without furring, battens and panel edges need solid backing, which limits the layout."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); NOAA RCC-ACIS 1991-2020; manufacturer installation guides",
+  "derived": {"48": "17% 1980s + 13% 1990s + 18% 2000s"}
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial and multi-family siding in Shirley, MA: 356 units in larger apartment buildings, few small multi-families, phasing and permits.",
+  "answer": "Shirley has 356 housing units in buildings with five or more apartments, but only about 4% of homes sit in two- to four-unit buildings. That means commercial re-siding here is mostly about apartment complexes and whatever commercial or mixed-use buildings stand in the village centers, with work phased by elevation and run under a building permit per 780 CMR.",
+  "sections": [
+    {
+      "heading": "Apartment complexes, not triple-deckers",
+      "paragraphs": [
+        "Unlike towns full of two- and three-families, Shirley's rental stock is concentrated in larger buildings. About 23% of homes are renter-occupied. Larger buildings usually have long elevations with repeated windows, stairwells and balconies, and each of those details multiplies across the wall.",
+        "Because the same window, the same balcony and the same stair repeat dozens of times, a mistake in one detail repeats too. The sensible order is to work out every flashing and trim detail on a single sample bay first, have the owner or manager sign off on it, and then carry that detail around the building one side at a time."
+      ]
+    },
+    {
+      "heading": "Balconies, stairs and shared entries",
+      "paragraphs": [
+        "Balconies and exterior stairs are where water usually gets into the wall on apartment buildings: ledger boards without flashing, siding cut tight to decking, and missing kick-outs. A re-side is the time to flash ledgers properly and leave clearance between siding and walking surfaces.",
+        "Residents need to reach their doors throughout. Where scaffolding crosses a path to an entry, overhead protection goes in, and a posted calendar tells each stairwell when the crew will reach it."
+      ]
+    },
+    {
+      "heading": "Material, code and the building department",
+      "paragraphs": [
+        "Owners usually choose between fiber cement, which does not burn and holds paint for long cycles, and a heavier commercial vinyl that never needs painting. On a big apartment building, the deciding questions are often fire separation between units, which the permit review may raise, and how the material will be repaired years from now when one panel is damaged.",
+        "Shirley's 60 psf ground snow load also matters on low roofs over entries and on balconies, where snow piles against walls, so clearances and flashing should be detailed for those spots.", "Older buildings bring their own checks. About 20% of Shirley's housing predates 1940, and a building of that age may hide asbestos-cement shingles or several coats of lead paint under later siding. Asbestos-cement removal follows MassDEP rules, and the proposal should say who handles it, how the debris is contained and how residents are kept away from the work area."
+      ]
+    },
+    {
+      "heading": "Village buildings and next steps",
+      "paragraphs": [
+        "If a commercial or mixed-use building stands in Shirley Village, a National Register district, or in Shirley Center, which is also a local historic district where exterior changes generally need review, check with the town before choosing material. See our [commercial siding service](/services/commercial-siding), the [Shirley town page](/massachusetts/shirley), and a [commercial building re-clad](/projects/commercial-siding-windows-massachusetts) for an example. Alfa Construction is in Bellingham and offers free written estimates."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How is a Shirley apartment complex re-sided without moving tenants out?",
+      "a": "By finishing each side of the building before opening the next and telling residents in advance when their windows will be blocked. Parking near the active wall may need to move for a few days, and window air conditioners on that side are pulled and reset."
+    },
+    {
+      "q": "Should balcony framing be inspected during re-siding?",
+      "a": "Yes. With siding removed, the ledger connections and flashing are visible. Problems found there should be repaired before new cladding goes on."
+    },
+    {
+      "q": "Do lead rules apply to older rental buildings?",
+      "a": "Yes, for buildings constructed before 1978. Painted surfaces are handled with lead-safe practices, and occupants receive the required lead information before work starts."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR 10th ed.; MACRIS via MassGIS",
+  "derived": {"23": "100% - 77% owner-occupied"}
+}

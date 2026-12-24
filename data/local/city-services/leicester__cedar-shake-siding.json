@@ -1,0 +1,43 @@
+{
+  "meta": "Cedar shake siding in Leicester, MA: 49 inches of yearly precipitation, woodpiles and chimneys against the wall, drying gaps and stainless nails.",
+  "answer": "Leicester's town center collects about 49 inches of rain and melted snow in an average year, and cedar can take that much water only if it dries out between storms. A shake wall here lasts when it is hung over a drainage layer, fastened with stainless steel and kept away from the things that hold moisture against it: soil, roof runoff and stacked firewood.",
+  "sections": [
+    {
+      "heading": "Firewood, chimneys and the wall behind them",
+      "paragraphs": [
+        "Census figures put wood as the main heating fuel in about 203 Leicester homes, roughly 5 percent of occupied houses, and many more keep a stove for cold snaps. A cord of firewood stacked tight against a shingled wall blocks air, holds damp bark against the butts and gives carpenter ants a bridge. Move the pile a foot or two out, or set it under its own roof, and the cedar behind it dries like the rest of the wall.",
+        "Where a masonry chimney runs up the outside of the house, the shingles meet brick along a long vertical seam. That joint needs counter-flashing cut into the mortar, not a bead of caulk, and the courses beside it should stop short enough that the wood never sits in the water running down the chimney face."
+      ]
+    },
+    {
+      "heading": "A gap the water can leave through",
+      "paragraphs": [
+        "Cedar shingles laid tight to housewrap stay wet on the back long after the face has dried. A drainable wrap with built-in spacers, or a thin mesh rainscreen, opens a small channel so water drains and air moves behind every course. Back-priming or a factory pre-finish slows how much moisture each shingle soaks up from behind.",
+        "Every shingle takes two fasteners, set back from the edges and covered by the course above. Stainless steel matters in a wet climate: plain or poorly coated nails react with the tannins in cedar and leave black streaks down the wall within a season or two."
+      ]
+    },
+    {
+      "heading": "Old Leicester shingle walls",
+      "paragraphs": [
+        "The state's inventory lists 12 Leicester buildings dated before 1800 and the oldest at 1719, with Federal style the second most recorded after Greek Revival. Many early houses wore cedar on their back and side walls even when the front had clapboard, and a shake re-side can honor that split. Patching rather than replacing a sound old wall is often possible when the decay sits only along the bottom courses.",
+        "Hand-split shakes give a thick, rough shadow line. Sawn shingles make a crisp, flat course closer to what most older houses had. For a look at matched shakes on new work, see the [Webster porch addition in cedar shake](/projects/cedar-shake-siding-porch-addition-webster-ma)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How far should firewood be kept from our cedar-sided house in Leicester?",
+      "a": "Far enough that air moves freely behind the stack and you can walk between it and the wall, usually a foot or two at minimum. A covered rack set off the ground dries the wood faster too."
+    },
+    {
+      "q": "Should new cedar shakes be stained, or left to weather gray?",
+      "a": "Both work. Natural weathering is uneven at first and ends silver. Penetrating stain keeps the color and adds some water repellency but needs renewal every few years. Decide before installation so the shingles can be pre-finished on all faces."
+    },
+    {
+      "q": "Can cedar shingles go on just the gables of a vinyl-sided house?",
+      "a": "Yes, and it is a common mix. The transition needs a horizontal flashing at the break so water from the shingles drains out over the siding below. Material details are on our [cedar shake service page](/services/cedar-shake-siding), and town figures are on the [Leicester page](/massachusetts/leicester)."
+    }
+  ],
+  "sources": "NOAA PRISM 1991-2020; Census ACS 2020-24 (B25040); MACRIS via MassGIS",
+  "derived": {}
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated vinyl siding in Shirley, MA: thin pre-1980 walls, Cape kneewalls, the 2012 stretch code and how foam-backed panels change trim depth.",
+  "answer": "Shirley has followed the state stretch energy code since July 2012, but 44% of its homes were built before 1980, long before current wall insulation rules. On those houses, insulated vinyl at re-side time adds a continuous foam layer outside the studs, and the most useful step is often to fill the empty or sagging insulation in the wall while it is open.",
+  "sections": [
+    {
+      "heading": "What is inside an older Shirley wall",
+      "paragraphs": [
+        "Houses built before about 1980 often have thin fiberglass batts that have slumped, or no insulation at all in some bays. Capes have their own weak points: the short kneewalls on the second floor and the sloped ceilings behind them, where insulation is often missing or compressed.",
+        "When old siding comes off and the sheathing is exposed, small holes can be drilled to dense-pack cellulose into empty bays, then plugged and covered by the new wrap. That step is more about the wall than the siding, but it is far easier with the sheathing exposed than from inside later."
+      ]
+    },
+    {
+      "heading": "The foam layer and what it covers",
+      "paragraphs": [
+        "Insulated vinyl has a rigid foam backer shaped to the panel. ASTM D7793 governs the product and sets a minimum R-value for the foam. Because the foam runs continuously across studs, plates and headers, it cuts the heat lost through the framing itself. It also makes the panel stiffer and quieter in wind.",
+        "This foam does not replace the insulation inside the wall. It adds to it.", "Heating fuel shapes how much that matters. The Census counts 318 Shirley homes heated by electricity, about 14% of occupied households, and electric resistance heat is one of the costlier ways to warm a house. Owners in those homes, and in any house where upstairs rooms run cold, tend to notice wall improvements first. The payback still depends on windows, attic insulation and air leaks, so siding should be weighed as one part of the envelope."
+      ]
+    },
+    {
+      "heading": "Trim depth on Capes and ranches",
+      "paragraphs": [
+        "Adding foam pushes the siding out from the wall. On a Cape or ranch with narrow window casings, the siding may stand nearly flush with or beyond the trim. Solutions include window trim built for insulated panels, wider casing boards, or extension jambs. Exterior fixtures, outlets and hose bibs need mounting blocks of matching depth.",
+        "Water must still drain. A continuous weather barrier goes behind the panels, windows get proper flashing, and the panels' drainage grooves let moisture escape. Vinyl expansion rules apply here as well."
+      ]
+    },
+    {
+      "heading": "Getting a clear estimate",
+      "paragraphs": [
+        "Ask for the panel line and its rated R-value, the trim solution at each opening, any wall insulation work, and fixture blocks as separate items. Our [insulated siding service](/services/insulated-siding) covers the product, the [Shirley town page](/massachusetts/shirley) has local housing data, and a [full re-side with new windows](/projects/siding-window-installation-massachusetts) shows how openings are handled. Alfa Construction is based in Bellingham, 36 miles from Shirley, and gives free written estimates."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the stretch code require insulated siding in Shirley?",
+      "a": "Not for a simple siding replacement on an existing house. If the re-side is part of an addition or major renovation, the building department may apply energy rules to the wall. Ask before the work is scoped."
+    },
+    {
+      "q": "Is it worth insulating the walls while the siding is off?",
+      "a": "On older houses with empty or slumped insulation, often yes. Dense-packing through the sheathing is less disruptive than doing it from inside later."
+    },
+    {
+      "q": "Will insulated siding fix cold kneewalls in our Cape?",
+      "a": "Only partly. Kneewalls lose heat to the unheated space behind them too. Insulating and air-sealing that space from inside usually matters more."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); Mass. DOER stretch code list; ASTM D7793",
+  "derived": {}
+}

@@ -1,0 +1,50 @@
+{
+  "meta": "Clapboard siding in Leominster, MA: Italianate, Second Empire and Victorian houses in the MACRIS inventory, reveal, trim depth and material choice.",
+  "answer": "MACRIS holds 344 Leominster buildings, and the styles it lists most are Victorian Eclectic, Queen Anne, Federal, Italianate, Greek Revival and Second Empire. Almost all of them were built with clapboard, and replacing it convincingly comes down to two measurements taken before tear-off: the original exposure, and how far the trim projects past the boards.",
+  "sections": [
+    {
+      "heading": "Brackets, cornices and the trim that frames the boards",
+      "paragraphs": [
+        "Italianate and Second Empire houses, 26 and 23 entries in MACRIS, carry heavy cornices, paired brackets and thick window hoods. Their clapboard is usually a modest, even reveal that lets the trim dominate. When new siding goes on, the trim has to project far enough beyond the clapboard face to keep its shadow; thicker siding or a furred wall can bury it.",
+        "Measure how far the trim stands proud of the old siding before removing anything, and plan new or built-out trim if the wall gets thicker.",
+        "Victorian Eclectic and Queen Anne houses, 54 and 50 MACRIS entries, often switch from clapboard on the first floor to shingles higher up. That change line needs a flashed water table or band board so water running down the upper wall is thrown clear of the clapboard below."
+      ]
+    },
+    {
+      "heading": "Reveal on Federal and Greek Revival houses",
+      "paragraphs": [
+        "MACRIS lists 31 Federal and 23 Greek Revival buildings in the city. These earlier houses often have a narrower reveal than later Victorians, sometimes graduated, with tighter courses near the ground. Matching it means custom layout rather than a stock board at its default exposure.",
+        "Boards under a porch ceiling or behind a later addition have usually seen the least weather and the fewest repairs, so measure the exposure there. Set out the courses from that figure so whole boards meet the tops and bottoms of the windows."
+      ]
+    },
+    {
+      "heading": "Monument Square and the downtown districts",
+      "paragraphs": [
+        "Leominster's National Register districts include Monument Square and several former industrial complexes, and the state inventory shows no local historic district in the city. Owners near those areas often want the new siding to match the period look even when no review is required.",
+        "As a profile, clapboard comes in cedar, fiber cement, engineered wood and vinyl. The first two cast the deepest shadow line and accept paint. Vinyl passes for clapboard at a distance, though its preset exposure and channel trim alter the way corners and casings read when you stand next to the house."
+      ]
+    },
+    {
+      "heading": "Paint on prewar boards",
+      "paragraphs": [
+        "Original clapboard on a prewar house usually carries lead paint, so removal follows EPA lead-safe practice. See the [clapboard siding service](/services/clapboard-siding), the [HardiePlank page for Leominster](/massachusetts/leominster/hardie-plank-siding) and the [Leominster city page](/massachusetts/leominster)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can new clapboard match the narrow reveal on our Leominster Italianate?",
+      "a": "Yes. Fiber cement, cedar and engineered wood can all be set at a custom exposure. Measure the original first, then space the courses so they meet window heads and sills evenly."
+    },
+    {
+      "q": "Will vinyl clapboard look wrong on a Second Empire house?",
+      "a": "It can, mainly because vinyl's channels and thin corners compete with the heavy trim. If vinyl is chosen, keep the original trim and set the panels into it carefully."
+    },
+    {
+      "q": "Do we need approval to re-side a house in the Monument Square district?",
+      "a": "Being on the Register by itself rarely brings review of privately funded work. Grants, public money or historic tax credits can. Check with the building department before you order material."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; National Register of Historic Places; EPA RRP",
+  "derived": {}
+}

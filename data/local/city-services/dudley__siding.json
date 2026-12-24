@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Dudley, MA: a 1967 median build year, layered siding on older houses, asbestos and lead rules, and scoping the tear-off.",
+  "answer": "The Census puts the median construction year of Dudley's homes at 1967, with 42% built before 1960. A re-side on a house that old often removes two or even three layers of cladding, so the job is decided by what comes off: asbestos-cement shingles, lead-painted clapboard and board sheathing that may be in better or worse shape than the outside suggests.",
+  "sections": [
+    {
+      "heading": "Layers on a mid-century and older Dudley house",
+      "paragraphs": [
+        "Houses built before 1940, which the Census puts at 24% of Dudley's homes, usually started with wood clapboard or shingles over board sheathing. Through the middle of the last century many of them were covered with asbestos-cement shingles, and later with aluminum or vinyl over the top. The 1950s and 1960s ranches and Capes went up with their own first siding, which on many has since been covered once.",
+        "Each layer adds thickness at the windows and doors, so older re-sides often show trim that sits nearly flush with the siding, or J-channel crammed against old casings. Peeling back a corner during the estimate visit shows how many layers there are and what the bottom one is."
+      ]
+    },
+    {
+      "heading": "Asbestos and lead before anything else",
+      "paragraphs": [
+        "Gray or white cement shingles with a textured face are often asbestos-cement. Under the state's MassDEP rules (310 CMR 7.15), they must come off whole, wetted and wrapped, by a crew following the asbestos notification and handling requirements, and the cost belongs on its own line.",
+        "Any painted wood under the later siding on a house built before 1978 is treated as lead-painted. Lead-safe practices mean plastic on the ground, limited dry scraping and careful cleanup, which matter even more where a yard is shared with neighbors or children play."
+      ]
+    },
+    {
+      "heading": "What the bare wall usually needs",
+      "paragraphs": [
+        "Board sheathing on older houses is usually solid lumber, but gaps between boards, rot below windows and damaged areas around old additions are common. Plywood patches or a new layer over the boards give a flat base. There is rarely any weather barrier, so a continuous housewrap with taped seams and new flashing at every window and door is part of the scope.",
+        "Where the wall is very uneven, furring strips can straighten it and create a drainage gap at the same time. Ask for a per-sheet allowance in writing for sheathing work, separate from the cladding."
+      ]
+    },
+    {
+      "heading": "Choosing the new cladding",
+      "paragraphs": [
+        "Dudley's affordable housing makes vinyl and engineered wood common picks, with fiber cement for owners who want a heavier painted board. The [HardiePlank page for Dudley](/massachusetts/dudley/hardie-plank-siding) covers fiber cement on older framing, and the [siding replacement service page](/services/siding) compares every option. A full re-side needs a building permit and a registered Home Improvement Contractor. Alfa Construction, HIC #192348, is 21 miles away in Bellingham, and the [Dudley town page](/massachusetts/dudley) has more local data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do we know if our Dudley house has asbestos siding under the vinyl?",
+      "a": "Lifting a panel at a corner or near the foundation usually shows the layer beneath. Cement shingles with a regular texture and a hard, brittle edge are a likely sign, and a sample tested by a lab gives a definite answer."
+    },
+    {
+      "q": "Can new siding just go over the asbestos shingles?",
+      "a": "Some owners do cover it. That leaves the material in the wall for the next owner and adds thickness at every opening. Many owners prefer to remove it properly once."
+    },
+    {
+      "q": "Is the original board sheathing on an old Dudley house strong enough for new siding?",
+      "a": "Usually yes, once loose or rotted boards are replaced and the wall is flattened. The estimate should say how damaged boards will be handled and how much is allowed for."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MassDEP 310 CMR 7.15; EPA RRP; 780 CMR 10th ed.",
+  "derived": {}
+}

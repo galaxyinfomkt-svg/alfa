@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated vinyl siding in Ayer, MA: why it matters most in the 36% of homes heated by oil or electricity, window depth, drainage and the stretch code.",
+  "answer": "In Ayer, 643 homes heat with oil and 675 with electricity, together about 36% of occupied households, according to the Census. For those owners heat lost through the wall is expensive, which makes insulated vinyl worth a close look at re-side time: a contoured foam backer under each panel covers the studs, where insulation inside the wall cannot reach.",
+  "sections": [
+    {
+      "heading": "Studs are the cold spots",
+      "paragraphs": [
+        "In a typical wood-frame wall, the studs and plates make up a meaningful share of the surface, and wood insulates far less than the batts between them. On a cold night, those framing lines lose heat steadily. A layer of foam on the outside of the sheathing, even a thin one, wraps the framing and reduces that loss.",
+        "Insulated vinyl siding does this as part of the panel. Its foam backer is fused or laminated to the vinyl and shaped to the profile, and the standard that covers it, ASTM D7793, sets a minimum R-value for the product. The foam also stiffens the panel, so walls look flatter and resist dents better than standard vinyl."
+      ]
+    },
+    {
+      "heading": "Window and door depth",
+      "paragraphs": [
+        "The foam adds thickness, so the siding stands farther out from the sheathing than a standard panel. Windows and doors that sat flush with old trim may end up recessed. The usual answers are wider J-channel or window trim designed for insulated panels, or building out the casings with new boards.",
+        "Exterior outlets, hose bibs, dryer vents and light fixtures need mounting blocks sized to the new depth. Listing those in the estimate avoids a pile of small extras at the end."
+      ]
+    },
+    {
+      "heading": "Keeping the wall dry",
+      "paragraphs": [
+        "Foam behind siding must not trap water. A continuous weather barrier goes on first, flashed and taped at every opening, and the insulated panels have drainage channels in their foam so moisture that gets behind them runs down and out. The expansion gaps and loose nailing that apply to standard vinyl apply to insulated vinyl too.",
+        "Ayer has followed the state stretch energy code since 2012. A siding replacement on its own is not usually treated as new construction, but if it is combined with an addition or major renovation, the building department may look at the wall assembly. Ask early."
+      ]
+    },
+    {
+      "heading": "Which Ayer houses gain the most",
+      "paragraphs": [
+        "Homes with older, thinly insulated walls see the most benefit, and 54% of Ayer's housing predates 1980. If the tear-off reveals empty stud bays, the open wall is a chance to dense-pack insulation through the sheathing before wrapping. See our [insulated siding service](/services/insulated-siding), the [Ayer town page](/massachusetts/ayer) and the [Ayer vinyl siding page](/massachusetts/ayer/vinyl-siding) for standard panels. Alfa Construction offers free, written, itemized estimates."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Ayer home has electric baseboard heat. Is insulated siding worth it?",
+      "a": "Electric resistance heat is one of the costlier ways to warm a house, so reducing wall losses matters more than with gas. The savings depend on the wall, the windows and air leaks, so treat siding as one part of the envelope rather than a fix on its own."
+    },
+    {
+      "q": "Does insulated siding replace the need for a house wrap?",
+      "a": "No. The weather barrier is what keeps water off the sheathing. The foam on insulated siding is there for insulation and stiffness, not as a water barrier."
+    },
+    {
+      "q": "Can insulated siding be used on only some walls?",
+      "a": "It can, but the panels sit at a different depth from standard vinyl, so the change needs a clean break such as an inside corner or a trim board."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040, B25034); Mass. DOER stretch code list; ASTM D7793",
+  "derived": {"1318": "643 oil + 675 electric", "36": "1318 / 3654 occupied homes"}
+}

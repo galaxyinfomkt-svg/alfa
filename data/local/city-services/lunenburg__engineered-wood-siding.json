@@ -1,0 +1,49 @@
+{
+  "meta": "Engineered wood siding in Lunenburg, MA: LP SmartSide on low-set 1960s and 1970s ranches, ground and roof clearances, sealed cuts and snow that never thaws.",
+  "answer": "Lunenburg built 23% of its current homes in the 1960s and 1970s, many of them ranches that sit close to the ground. LP SmartSide engineered wood handles impact and cold well, but its weak point is the bottom edge, and on a low-set ranch the first course often ends up inches from soil, mulch and snowbanks that stay frozen for weeks.",
+  "sections": [
+    {
+      "heading": "The clearance problem on a low ranch",
+      "paragraphs": [
+        "LP publishes minimum gaps between the siding and the ground, and between the siding and any roof, deck or step. Many 1960s ranches were built with very little foundation showing, and decades of landscaping have raised the soil further. Hanging engineered wood at the old siding line can put the bottom course below LP's limit.",
+        "The fixes are simple but need planning: lower the soil and pull back mulch, raise the starter line and finish the exposed foundation with a trim board or parge coat, or switch the lowest course to a material that tolerates contact. Decide which before the first board goes up."
+      ]
+    },
+    {
+      "heading": "Winter days that stay below freezing",
+      "paragraphs": [
+        "Lunenburg averages 34 days a year when the temperature never rises above freezing. On those days, snow shoveled off a walk or blown from a driveway stays packed against the wall. Engineered wood does not rot easily thanks to its zinc borate treatment, but an unsealed cut edge sitting in wet snow will swell.",
+        "That is why every field cut, including the bottom edge of each board, gets primer or sealant before installation. The factory-finished face is the protected part; the cuts are not."
+      ]
+    },
+    {
+      "heading": "Why owners pick it over fiber cement",
+      "paragraphs": [
+        "Engineered wood weighs less than fiber cement, so boards are easier to handle on ladders, and it cuts with regular carpentry blades without silica dust. It takes a hit from a ball or snow shovel with less chipping and comes in long lengths that reduce butt joints on a long ranch wall. Fiber cement, in turn, does not burn and tolerates prolonged moisture better at the edges.",
+        "For a ranch, the long-length option means fewer visible joints, and the lighter board helps when the eaves are low and staging is minimal."
+      ]
+    },
+    {
+      "heading": "Paint and finish",
+      "paragraphs": [
+        "SmartSide arrives primed or prefinished. Primed boards are painted after installation, with exterior acrylic over clean, dry surfaces. Prefinished boards need touch-up at cut ends and nail heads. See the [engineered wood siding service](/services/engineered-wood-siding) for details and the [Lunenburg town page](/massachusetts/lunenburg) for local housing data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Lunenburg ranch has only a few inches of foundation showing. Can we still use engineered wood?",
+      "a": "Yes, with planning. Grade can often be lowered along the wall, or the bottom course raised with a trim band covering the gap. The goal is to keep the boards above LP's ground clearance on every side of the house."
+    },
+    {
+      "q": "Does snow piled against engineered wood damage it?",
+      "a": "Occasional snow does not, if the bottom edges are sealed and the boards are above grade. Snow packed against unsealed ends for weeks is what causes swelling. Plan where snow from walks and the driveway will go."
+    },
+    {
+      "q": "Can engineered wood go over existing siding on a ranch?",
+      "a": "It should not. The old layer hides damage, adds thickness that throws off trim and makes proper flashing harder. A full tear-off down to sheathing gives the boards a flat, dry base."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); NOAA RCC-ACIS normals; LP SmartSide installation instructions",
+  "derived": {"23": "1960s 11 + 1970s 12"}
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated vinyl siding in Paxton, MA: electric and propane heated homes, thin 1960s walls, ASTM D7793 foam backers and new depth at every window.",
+  "answer": "In Paxton, 204 occupied homes heat with electricity and another 200 with bottled gas, by the Census estimate, and power comes from the Paxton Municipal Light Department rather than an investor-owned utility. For those households, and for the oil-heated majority, insulated vinyl adds a continuous foam layer over the studs that the walls of the town's 1950s and 1960s houses never had.",
+  "sections": [
+    {
+      "heading": "Where heat slips out of a 1960s wall",
+      "paragraphs": [
+        "In a wood-framed wall, every stud is a path for heat because wood insulates far less than the batts beside it. In houses from the 1950s and 1960s, the cavities may hold thin insulation that has slumped, or none at all. The contoured foam glued to the back of insulated vinyl runs across those studs in one unbroken layer.",
+        "ASTM D7793 is the standard that covers this product, and it sets a minimum R-value for the foam. The layer is thin, so it adds to whatever is inside the wall rather than replacing it. Ask for the rated R-value of the exact panel on the estimate, and if the cavities are empty, consider having them insulated while the siding is off."
+      ]
+    },
+    {
+      "heading": "Openings, meters and anything that sticks out",
+      "paragraphs": [
+        "The foam makes the siding stand farther from the sheathing than standard vinyl, so everything that pierces the wall needs a deeper surround. Windows and doors get wider J-channel or built-out trim, sometimes full window boxes. Hose bibs, dryer vents, exhaust hoods and light fixtures get mounting blocks sized for the thicker profile.",
+        "The electric meter base needs the same treatment. In Paxton the meter belongs to the municipal light department, so ask whether it must be notified before the meter base is loosened or reset."
+      ]
+    },
+    {
+      "heading": "Keeping water moving behind the foam",
+      "paragraphs": [
+        "Insulated panels still sit over a continuous weather barrier, and the foam backers are grooved so water that gets behind the siding can drain down and out. Flashing tape at window sides, head flashing above them and kick-outs at roof edges are all still required. The foam is not a water barrier and does not replace any of those.",
+        "The panels also move with temperature like ordinary vinyl, so they hang on loosely driven nails with gaps at every end. Paxton follows the base state energy code, not the stretch code, and a re-side alone generally does not trigger new insulation requirements. The [Paxton vinyl siding page](/massachusetts/paxton/vinyl-siding) covers that expansion in more detail."
+      ]
+    },
+    {
+      "heading": "Pricing the foam honestly",
+      "paragraphs": [
+        "A fair proposal lists insulated panels, deeper trim and mounting blocks as separate items, so the cost of the foam itself is visible. Alfa Construction, HIC #192348, comes from Bellingham, 28 miles from Paxton, and provides free estimates written item by item. Product details are on the [insulated siding service page](/services/insulated-siding), and the [Paxton town page](/massachusetts/paxton) has local data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our ranch has electric baseboard heat. Is insulated siding enough on its own?",
+      "a": "It helps, but it is one piece. Attic insulation and air sealing usually do more per dollar, and filling empty wall cavities while the siding is off adds the most to the wall itself. Insulated siding covers the studs those other measures cannot reach."
+    },
+    {
+      "q": "Will the foam backer make our house look different?",
+      "a": "The walls read flatter because the foam stiffens each panel, and window trim looks a little deeper. From the street most people notice the straighter lines more than the extra thickness."
+    },
+    {
+      "q": "Can insulated vinyl go over our old wood siding?",
+      "a": "The foam needs a flat surface to sit against, and old clapboard is not flat. A full tear-off down to the sheathing is the usual approach, and it lets the wall be inspected and flashed properly."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040, B25034); MassGIS utility layers; Mass. DOER code list; ASTM D7793",
+  "derived": {}
+}

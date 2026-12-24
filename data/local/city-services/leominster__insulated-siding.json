@@ -1,0 +1,52 @@
+{
+  "meta": "Insulated siding in Leominster, MA: a quarter of homes heat with electricity, how a foam-backed panel affects heat loss, trim depth and drainage.",
+  "answer": "Close to a quarter of occupied Leominster homes, 4,494 of them, rely on electricity as their main heat source, and 36% still run on oil. In both cases, warmth that escapes through wall studs costs real money. Foam-backed vinyl puts an unbroken insulating skin outside the framing when the house is re-sided, provided the trim, corners and drainage are rebuilt to suit a deeper wall.",
+  "sections": [
+    {
+      "heading": "Baseboards, heat pumps and the wall framing",
+      "paragraphs": [
+        "Electric heat in Leominster ranges from older baseboard units to newer cold-climate heat pumps, all supplied by National Grid. Whatever the equipment, the wall loses heat two ways: across the insulated cavities, and through the solid wood of studs, plates and headers that run from drywall to sheathing.",
+        "Batts or blown cellulose deal with the cavities. The wood framing is a bridge they cannot cover, and that bridge is what a foam backer outside the sheathing interrupts. A heat pump also runs more comfortably when the house loses heat more slowly on the coldest nights."
+      ]
+    },
+    {
+      "heading": "What the foam is and what it is not",
+      "paragraphs": [
+        "Under ASTM D7793, an insulated vinyl panel has to carry a rigid foam backer meeting a stated minimum R-value. That figure is small next to a filled stud bay, but it runs continuously over every piece of lumber on the elevation.",
+        "Expect a stiffer, flatter wall and better resistance to dents as side benefits. Do not expect it to stand in for missing cavity insulation or to cure drafts that come from leaky windows and attic bypasses."
+      ]
+    },
+    {
+      "heading": "Trim, corners and every fixture",
+      "paragraphs": [
+        "The foam pushes the face of the siding further out, so casings around windows and doors must be deep enough for the panel to tuck in cleanly. Shallow original trim leaves J-channel tipped forward and steers rain into the frame instead of away from it.",
+        "Plan the corners as well. Outside corner posts for insulated panels are deeper than standard ones, and inside corners where a porch or bump-out meets the main wall need the same added depth, or the panel ends will sit proud of the trim.",
+        "Lights, receptacles, dryer and bath vents, spigots and meter bases each need a mounting block matched to the thicker wall. On a two- or three-family that list is long, and each item belongs on the proposal."
+      ]
+    },
+    {
+      "heading": "Drainage and the stretch code",
+      "paragraphs": [
+        "A housewrap with taped seams and flashed openings still goes on first. Channels molded into the back of the foam carry any water that gets behind the panel down to the starter course, which has to be installed so it does not block their exit.",
+        "Leominster has been on the stretch energy code since 2013. It targets new buildings and large renovations; a re-side by itself is generally outside it, but bundling the siding with an addition can change that, so confirm with the building department.",
+        "More detail is on the [insulated siding service page](/services/insulated-siding), and owners still weighing standard panels can read about [vinyl siding in Leominster](/massachusetts/leominster/vinyl-siding). Local figures are on the [Leominster city page](/massachusetts/leominster)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We heat our Leominster house with electric baseboards. Is insulated siding worth adding?",
+      "a": "It helps most on walls whose cavities are already insulated, by cutting the loss through the studs. Sealing attic leaks and checking cavity insulation usually come first, and an energy assessment before the re-side tells you which step pays back sooner."
+    },
+    {
+      "q": "Can we put insulated siding on a two-family in Leominster?",
+      "a": "Yes. On a multifamily building the deeper panel touches more doors, meters and porch connections, so each of those details should be drawn into the scope before work starts."
+    },
+    {
+      "q": "Does the foam trap moisture against the sheathing?",
+      "a": "Not with a correct install. The wrap sheds bulk water, the grooves in the foam let it drain, and the panel's loose fit leaves air movement behind it so the wall can still dry."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); ASTM D7793; Mass. DOER stretch code list",
+  "derived": {}
+}

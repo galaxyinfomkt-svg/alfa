@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated vinyl siding in Rutland, MA: oil heat in 70% of homes, thin 1970s walls, ASTM D7793 foam backers and deeper trim at every opening.",
+  "answer": "Fuel oil heats 70% of Rutland's occupied homes, 2,222 households by the Census count, and part of every tank warms the framing of exterior walls on its way outdoors. Insulated vinyl lays a thin, unbroken blanket of foam over that framing, and it earns its keep on the 18% of homes built in the 1970s, whose walls were framed thin and lightly insulated.",
+  "sections": [
+    {
+      "heading": "Framing, foam and the D7793 rating",
+      "paragraphs": [
+        "Batts between studs leave the wood itself uncovered, and in a wall of standard lumber that wood adds up to a real share of the surface. The contoured foam bonded to each insulated panel covers it all. The product falls under ASTM D7793, which requires the foam to reach a stated minimum thermal resistance, so put the exact panel and its published rating in the contract.",
+        "The foam is thin. Think of it as a jacket over the wall, not a substitute for what is inside. On a 1970s house, open a few spots while the old cladding is down, and if the bays turn out empty or sagging, have them filled before the wrap goes on."
+      ]
+    },
+    {
+      "heading": "Deeper openings and everything mounted on the wall",
+      "paragraphs": [
+        "Because the panel stands proud of the sheathing, windows and doors need wider receiving channel, built-out casings or window boxes. Outlets, spigots, exhaust hoods and porch lights each sit on a block deep enough for the thicker profile. Rutland is served by National Grid, and loosening or resetting a meter base may need the utility's sign-off, so bring that up when the job is scheduled."
+      ]
+    },
+    {
+      "heading": "Moisture on a sub-zero night",
+      "paragraphs": [
+        "The town averages about 7 nights a year at zero or colder, and on those nights the sheathing is the coldest layer in the wall. The foam keeps it slightly warmer, which helps, but any rain driven past the panels still needs a way down and out. The backs of insulated panels are channeled for that, and beneath them goes an unbroken wrap, taped window flashing and a diverter wherever a roof edge dies into a wall.",
+        "Like any vinyl, the panels hang on loosely set nails with room at each end to grow and shrink. Panel choice and wind ratings are covered on the [Rutland vinyl siding page](/massachusetts/rutland/vinyl-siding)."
+      ]
+    },
+    {
+      "heading": "Rutland's stretch code: what it does not cover",
+      "paragraphs": [
+        "Rutland moved to the stretch energy code in 2018. It reaches new homes and additions, while recladding an existing wall typically falls outside it, so choosing foam-backed panels is up to you. If the project also adds rooms, check with the building inspector what the new walls must meet.",
+        "Alfa Construction, HIC #192348, travels 32 miles from Bellingham for Rutland work, and its free proposals price panels, trim build-out and blocking on their own lines. The [insulated siding service](/services/insulated-siding) explains the product, and the [Rutland town page](/massachusetts/rutland) has local figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will insulated siding pay for itself on an oil-heated house?",
+      "a": "That depends on fuel prices, the insulation already in the walls and how the house is used, so nobody can honestly promise a figure. It does cut heat loss through the framing, and a re-side is the least disruptive moment to add any wall insulation."
+    },
+    {
+      "q": "Can insulated siding go only on the north and west walls?",
+      "a": "It can, but mixing panels changes the wall depth and trim from one side to the next, and colors may differ slightly. Most owners keep one product on the whole house."
+    },
+    {
+      "q": "Does the foam trap moisture against the sheathing?",
+      "a": "Not when installed correctly. The backer is channeled to drain, and the wrap underneath sheds any water that gets past the panels. Trouble comes from missing flashing, not from the foam."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040, B25034); MassGIS utility layers; NOAA 1991-2020; ASTM D7793",
+  "derived": {}
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated vinyl siding in Groton, MA: a town where 53% of homes burn fuel oil, propane on rural lots, cold north walls and deeper trim at every window.",
+  "answer": "Fuel oil heats 53% of occupied Groton homes, 1,982 households, and bottled propane another 10%, according to the Census. On those houses every bit of heat lost through the wall shows up in a delivery bill, which is why insulated vinyl siding, built to ASTM D7793 with a foam backer fused to each panel, comes up so often when a Groton re-side is being planned.",
+  "sections": [
+    {
+      "heading": "What the foam does on an oil-heated house",
+      "paragraphs": [
+        "In a wood-framed wall, the studs conduct heat outward faster than the insulated bays between them. The foam backer runs across those studs as a continuous layer, which takes the edge off that loss and makes the inside of exterior walls a little warmer on the coldest nights. Groton averages six of those a year at or below zero, and about 31 days when the temperature never climbs above freezing.",
+        "The foam is thin, so it is an addition to the insulation in the wall, not a substitute. On an older house with empty or slumped wall cavities, dense-pack insulation blown in while the siding is off usually delivers more than the siding itself, and the two together close the gap most effectively."
+      ]
+    },
+    {
+      "heading": "Openings, corners and the deeper wall",
+      "paragraphs": [
+        "Insulated panels sit farther off the sheathing than standard vinyl. Window and door casings that looked proud of the old siding may end up nearly flush, so each opening needs extended jambs, a deeper receiving channel or a surround built for thicker panels. Outside corners and J-channels come in wider sizes to match.",
+        "Oil and propane houses carry extra penetrations: a fill pipe and vent for the oil tank, or a propane regulator and line on the wall. Those are flashed with mounting blocks sized for the thicker siding. Moving a fill pipe or regulator is work for the fuel supplier or a qualified technician, scheduled before the siding reaches that wall."
+      ]
+    },
+    {
+      "heading": "Drainage and movement still matter",
+      "paragraphs": [
+        "The foam is grooved on the back so water that gets behind the panel can drain. That works only over a continuous water barrier lapped shingle-fashion and flashed at every window, door and roof line. The panel also grows and shrinks with temperature like any vinyl, so it hangs loosely on center-slot nails with a gap at each end."
+      ]
+    },
+    {
+      "heading": "Groton's electric utility and the energy code",
+      "paragraphs": [
+        "State utility maps list two electric providers in Groton, the Groton Electric Light Department and National Grid, and their energy programs are not the same, so ask your utility what assessments or rebates apply before the wall is opened. The town has followed the stretch energy code since 2019; a re-side on its own generally falls outside it, while an addition built at the same time may not.",
+        "The [insulated siding service page](/services/insulated-siding) explains R-values, and the [Groton town page](/massachusetts/groton) covers local housing. For standard panels, see [vinyl siding in Groton](/massachusetts/groton/vinyl-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much will insulated siding cut the oil bill on our Groton house?",
+      "a": "It depends on how much insulation the walls already have, how leaky the house is and how much of the heat loss is through the walls rather than the attic or windows. An energy assessment before the re-side gives a realistic picture."
+    },
+    {
+      "q": "Our oil fill pipe comes through the wall. What happens to it during the re-side?",
+      "a": "The siding is blocked and flashed around it. If the thicker wall leaves the pipe too short, the fuel company or a qualified technician extends it before the siding is closed."
+    },
+    {
+      "q": "Is insulated siding allowed in a Groton historic district?",
+      "a": "Vinyl products are generally a hard sell to a historic commission on visible walls. Check with the commission first; on district houses, insulating from inside or in the cavities may be the better path."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); NOAA RCC-ACIS 1991-2020; MassGIS utility layers; ASTM D7793",
+  "derived": {}
+}

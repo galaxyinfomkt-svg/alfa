@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated vinyl siding in Charlton, MA: a town heated mostly by oil and propane, no gas main, and what a foam-backed wall changes at windows and fixtures.",
+  "answer": "In the Census estimate, 58% of Charlton's occupied homes heat with fuel oil and another 11% with bottled propane, and the state utility maps show no natural gas provider in town. When each winter is paid for by the delivery, owners re-siding anyway often look at insulated vinyl, which adds a continuous foam layer over the studs at the same time as the new cladding.",
+  "sections": [
+    {
+      "heading": "Oil, propane and the outside of the wall",
+      "paragraphs": [
+        "Oil and propane prices move with the market, and a house that loses heat through its walls burns more of both. In a wood-framed wall, the studs themselves carry heat out faster than the insulated cavity between them. A foam backer under the siding runs across those studs without a break, so it reduces heat flow at exactly the spots the cavity insulation cannot reach.",
+        "Insulated vinyl is covered by ASTM D7793, which sets a minimum R-value for the foam. That figure is modest compared with what is inside the wall, and nobody can promise a particular cut in fuel use. What owners usually notice first is fewer cold spots along exterior walls and a wall that feels less drafty near outlets and windows."
+      ]
+    },
+    {
+      "heading": "The Charlton houses that gain the most",
+      "paragraphs": [
+        "Charlton's 1970s and 1980s homes, 37% of the stock combined, were built with thin wall insulation by today's measure, often with gaps around windows and at the rim joist. With the old siding off, those weak points are exposed. It is a good moment to air-seal the rim, fill any empty cavities through the sheathing and tape the seams of the weather barrier before the insulated panels go on.",
+        "Newer houses from the 2000s already have better walls, so the gain there is smaller and the choice tends to come down to how flat and solid the finished wall looks."
+      ]
+    },
+    {
+      "heading": "Extra thickness at every opening and fixture",
+      "paragraphs": [
+        "The foam makes the siding stand farther from the wall, so window and door casings need to be deep enough for the panels to tuck into their J-channel or trim. On many houses that means jamb extensions or new trim around every opening, which belongs in the estimate from the start.",
+        "Outdoor lights, outlets, hose bibs, dryer vents and the oil tank fill pipe all need mounting blocks sized for the thicker wall. Each one is flashed into the weather barrier so water running down the wall cannot get behind the block."
+      ]
+    },
+    {
+      "heading": "Energy code and next steps",
+      "paragraphs": [
+        "Charlton has been on the stretch energy code since 2017. A re-side by itself is not new construction, but pairing it with an addition can bring energy requirements to the wall, so ask the building department first. Our [insulated siding service](/services/insulated-siding) covers the product, the [vinyl siding page for Charlton](/massachusetts/charlton/vinyl-siding) explains standard vinyl in the local climate, and the [Charlton town page](/massachusetts/charlton) has the housing figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will insulated siding let us burn less oil in our Charlton house?",
+      "a": "It reduces heat loss through the studs, so it helps, but by how much depends on the existing insulation, air leaks and windows. A home energy assessment before the job gives a clearer picture than any general figure."
+    },
+    {
+      "q": "Do we need to move the oil fill pipe or meter for insulated siding?",
+      "a": "Usually they stay in place and get a deeper mounting block or trim ring so the thicker siding finishes neatly around them. Anything that has to move is worth listing in the estimate."
+    },
+    {
+      "q": "Is insulated siding worth it on a 2000s Charlton colonial?",
+      "a": "The energy gain is smaller on a newer, better-insulated wall. Owners still choose it for the stiffer, flatter look and better impact resistance compared with thin vinyl."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040, B25034); MassGIS utility layers; Mass. DOER; ASTM D7793",
+  "derived": {"37": "15% 1970s + 22% 1980s"}
+}

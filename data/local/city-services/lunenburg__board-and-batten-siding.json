@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Lunenburg, MA: vertical panels on post-1980 homes, porch and garage roof lines under 35 psf of roof snow, blocking and bottom edges.",
+  "answer": "About 41% of Lunenburg homes were built in 1980 or later, and these newer Colonials and capes are where board and batten usually shows up, on gables, garages and bump-outs. The detail that decides whether it lasts in town is the bottom edge: vertical boards end facing down, right where snow sits on lower roofs and against the foundation all winter.",
+  "sections": [
+    {
+      "heading": "Lower roofs and the 35 psf figure",
+      "paragraphs": [
+        "The state code sets a 35 psf flat-roof snow load for Lunenburg, a number that describes how much snow can sit on a porch, garage or shed roof. On a newer house, those low roofs often meet a vertical-sided gable or the second story, so the bottom ends of the boards stand in snow for weeks.",
+        "Each of those intersections needs step flashing, a kick-out at the eave end and a gap between the bottom of the boards and the roof surface. The cut ends there should be sealed or primed before installation, since end grain draws water faster than any face."
+      ]
+    },
+    {
+      "heading": "What to nail into",
+      "paragraphs": [
+        "A house from the 1990s or 2010s is usually sheathed in OSB over studs. Vertical boards cross the studs instead of running along them, so a full panel can find framing at every row, but battens and narrow boards need something solid between studs. Installers add horizontal blocking inside the wall during framing on new work, or a grid of furring over the wrap on a re-side.",
+        "Furring has a second benefit: it creates a drainage gap behind the boards. Water that gets past a seam runs down the wrap and out through an insect screen at the base instead of soaking the sheathing."
+      ]
+    },
+    {
+      "heading": "Breaking the wall horizontally",
+      "paragraphs": [
+        "Vertical siding rarely runs uninterrupted from foundation to ridge. Where it changes to lap siding, or where the gable meets the main wall, a horizontal band board with a Z-flashing over it carries water out. Window heads get the same treatment. Missing that flashing is the most common reason vertical siding rots behind a clean-looking face.",
+        "Batten spacing is a design choice. Wider spacing reads as farmhouse, closer spacing as modern. Keep it consistent across each wall, and lay it out from the center of the gable so the edges match."
+      ]
+    },
+    {
+      "heading": "Materials and examples",
+      "paragraphs": [
+        "Fiber cement panels with matching battens, LP SmartSide and vinyl vertical siding are the common options. The [board and batten service page](/services/board-and-batten-siding) compares them, a [board and batten new construction project](/projects/board-batten-siding-new-construction-ma) shows the look, and the [Lunenburg town page](/massachusetts/lunenburg) has local housing figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our garage gable gets buried in snow from the main roof. Is board and batten a bad idea there?",
+      "a": "Not if the bottom is detailed for it. Hold the boards up off the lower roof, seal every cut end, flash the joint and add a kick-out. Fiber cement or engineered wood rated for the exposure handles it better than raw wood."
+    },
+    {
+      "q": "Can board and batten go on a house built in the 2010s without opening the walls?",
+      "a": "Yes. On a re-side, furring strips over the existing wrap give the battens solid backing and a drainage gap. The window trim may need to be built out to match the thicker wall."
+    },
+    {
+      "q": "How do we pick batten spacing for a Lunenburg Colonial?",
+      "a": "Mock it up. Tape battens to one gable at two spacings and look from the street. Match the spacing on every gable, and center the layout on the peak."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); Census ACS 2020-24 (B25034)",
+  "derived": {"41": "1980s 7 + 1990s 8 + 2000s 11 + 2010s 14 + 2020s 1"}
+}

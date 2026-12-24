@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Spencer, MA: 291 inventoried 1800s buildings, Greek Revival and Second Empire walls, reveal layout and choosing the lap material.",
+  "answer": "Spencer's state historic inventory lists 386 buildings, and 291 of them date to the 1800s, from Greek Revival farmhouses to Second Empire houses with mansard roofs. Clapboard on those walls carries the design, so new lap siding has to repeat the old reveal, die cleanly into wide trim and stay straight across long, sometimes uneven walls.",
+  "sections": [
+    {
+      "heading": "Walls that are not quite plumb",
+      "paragraphs": [
+        "A wall framed in the nineteenth century has usually settled. Sills sag, corners lean and window heads drift out of level. New clapboard laid with a laser level will look crooked against that old geometry, while courses that follow the house exactly will exaggerate every dip. The craft is in the middle: shimming low spots in the sheathing, setting a reference line at the sill and adjusting the reveal by small amounts so courses read straight to the eye.",
+        "Spencer's oldest dated inventoried building is from 1742, and 20 predate 1800. On those houses especially, ask how the installer handles out-of-plumb corners before the first board."
+      ]
+    },
+    {
+      "heading": "Greek Revival and Second Empire details",
+      "paragraphs": [
+        "Spencer records 67 Greek Revival buildings and 17 in the Second Empire style. Greek Revival walls end at broad corner pilasters and a deep frieze. Second Empire houses carry the clapboard up to the base of a mansard roof, where the joint between wall and roof needs careful flashing, often under a projecting cornice.",
+        "New boards should be sized so the reveal matches the original, and the trim kept or rebuilt at its full depth so the clapboard tucks behind it. Butt joints usually land on studs, staggered several courses apart, each backed by a small flashing piece."
+      ]
+    },
+    {
+      "heading": "Inside the two National Register districts",
+      "paragraphs": [
+        "The Spencer Town Center Historic District and the East Main Street - Cherry Street Historic District are on the National Register. The town has no local historic district on record, so private clapboard work there does not face local district review, but a call to the building department confirms what applies.",
+        "Since most buildings in those districts predate 1978, lead-safe methods apply to scraping and removing painted clapboard."
+      ]
+    },
+    {
+      "heading": "Material for the lap",
+      "paragraphs": [
+        "Cedar clapboard, back-primed, gives the closest match to original wood. Fiber cement holds paint longer and will not rot. Engineered wood is easier to handle on tall walls. Vinyl lap needs the least care but has a thicker butt line. See the [clapboard siding page](/services/clapboard-siding) for profiles, and the [Spencer town page](/massachusetts/spencer) for local housing figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Spencer farmhouse has graduated clapboard. Can that be copied?",
+      "a": "Yes. Graduated exposure, narrower near the bottom and wider near the top, is laid out with a story pole from measurements of the old wall. It takes extra layout time, so it should be named in the estimate."
+    },
+    {
+      "q": "Does clapboard on a Second Empire house need special flashing at the mansard?",
+      "a": "Yes. Where the wall meets the steep lower slope of the mansard, a flashing must carry water past the top course of clapboard. Rot at that line is common on older houses."
+    },
+    {
+      "q": "Can we use fiber cement clapboard in a National Register district?",
+      "a": "In most cases. National Register listing does not by itself restrict private work. A smooth fiber cement board with the right reveal is close in appearance to painted wood."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; National Register of Historic Places; EPA RRP",
+  "derived": {}
+}

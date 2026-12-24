@@ -1,0 +1,50 @@
+{
+  "meta": "Commercial siding in Northbridge, MA: re-siding apartment and condo buildings, company-housing districts, lead rules for rentals and phased work.",
+  "answer": "The Census finds 960 Northbridge homes inside buildings that hold five units or more, and 30 percent of the town's homes are not lived in by their owners. Cladding work on a building like that needs a permit under 780 CMR and moves around it one wall at a time, with residents at home while each side is opened up, wrapped and finished.",
+  "sections": [
+    {
+      "heading": "Condo boards and apartment owners",
+      "paragraphs": [
+        "A condominium association usually needs a board vote, a reserve-fund plan and a schedule residents can follow. A proposal priced wall by wall for each structure makes those approvals easier and lets the board phase the work across budget years if needed.",
+        "Apartment owners face different pressures: units stay rented, parking stays in use, and complaints go to the landlord. Ask how the crew will handle entries, parking and dumpster placement each day, and how tenants will be told before the work reaches their side of the building.",
+        "Insurance certificates, a site-safety plan and a clear contact person for residents are worth asking for in writing, since a larger building usually means more people who will have questions during the work."
+      ]
+    },
+    {
+      "heading": "The company-housing districts",
+      "paragraphs": [
+        "Two National Register districts in town, Whitinsville and the Rockdale Common Housing District, take in blocks of older worker housing. Owners of multi-unit buildings in those areas should confirm with the town whether the local Whitinsville Downtown Crossroads district covers their lot, since the local district is the one with review authority over exterior changes."
+      ]
+    },
+    {
+      "heading": "Lead, asbestos and occupied units",
+      "paragraphs": [
+        "Rental buildings built before 1978 fall under the EPA RRP rule, and the lead-safe setup has to protect occupied units, common stairs and walkways, not just the work zone. If the building carries cement-asbestos shingles under its current siding, removal follows MassDEP rules and should be tested and priced before the schedule is set."
+      ]
+    },
+    {
+      "heading": "Cladding for a building with many owners or tenants",
+      "paragraphs": [
+        "Most owners end up comparing fiber cement with heavier vinyl made for larger buildings. Fiber cement is non-combustible, which counts on buildings with shared walls and stairwells; vinyl allows a damaged panel to be swapped quickly. Whatever the material, each elevation should be fully wrapped and flashed before the next one opens, so no unit sits behind an exposed wall overnight. A [commercial building re-clad](/projects/commercial-siding-windows-massachusetts) shows a phased job with new windows. The [commercial siding service](/services/commercial-siding) explains the process, and the [Northbridge page](/massachusetts/northbridge) has local housing data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Northbridge association has several buildings. Can we spread the work over several years?",
+      "a": "That is a normal approach. Choose the panel, profile and color before the first structure starts, keep a written record of the product codes, and ask the supplier whether that line is expected to stay in production through your later phases."
+    },
+    {
+      "q": "Who pulls the permit for an apartment building re-side?",
+      "a": "Your contractor files the application with the Northbridge building department. For larger buildings the building department may ask for more detail, such as the fire rating of the cladding or how egress stays open during the work."
+    },
+    {
+      "q": "What should we have ready before asking for a commercial proposal?",
+      "a": "The number of units and floors, any drawings or old permits, the year built, any lead or asbestos test results, and notes on access, parking and times when work cannot happen. That lets the proposal be priced accurately the first time."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); MACRIS via MassGIS; 780 CMR; EPA RRP",
+  "derived": {
+    "30": "100 percent minus 70 percent owner-occupied"
+  }
+}

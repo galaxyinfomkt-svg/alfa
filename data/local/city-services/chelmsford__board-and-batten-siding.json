@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten in Chelmsford, MA: vertical siding on post-1980 gables, garages and additions, plus the blocking and flashing it needs behind it.",
+  "answer": "About a third of Chelmsford homes, 33% by the Census decade counts, were built in 1980 or later, and that newer stock is where board and batten usually appears in town: on gable ends, garages, bump-outs and additions rather than across a whole house. Vertical boards drain straight down their seams, so the wall behind them needs nailing support and flashing that lap siding does not.",
+  "sections": [
+    {
+      "heading": "Where vertical boards fit on a Chelmsford house",
+      "paragraphs": [
+        "On a 1980s or 1990s Colonial, a band of board and batten in the gables over lap siding on the main walls breaks up a tall facade and adds a farmhouse note without changing the whole character of the house. On a new garage or mudroom addition, vertical siding is a way to set the new part apart from the original instead of trying to match decades-old lap boards exactly.",
+        "Where it rarely fits is the front of a mid-century ranch, whose long, low lines vertical boards tend to fight. On those houses, it works better as an accent at an entry or on a garage face."
+      ]
+    },
+    {
+      "heading": "Something to nail into",
+      "paragraphs": [
+        "Lap siding crosses the studs and is nailed to them. Vertical panels and battens run parallel to the studs, so across most of the wall there is nothing behind the sheathing to hold a nail. The fix is horizontal blocking between studs on new framing or, on an existing wall, horizontal furring strips screwed through the sheathing into the studs. Furring also leaves a gap that lets water drain and the back of the boards dry.",
+        "Spacing of the furring follows the panel manufacturer's instructions, and the strips should be planned so a batten always lands where it can be fastened, top to bottom."
+      ]
+    },
+    {
+      "heading": "Every horizontal break is a flashing job",
+      "paragraphs": [
+        "Water runs down vertical joints at full speed, so any place it can stop becomes a weak point: the top of a window, a belly band between floors, the line where vertical siding meets lap siding below a gable. Each needs a Z-flashing or a head flashing tucked under the wrap above and turned out over the siding below. Battens end a little short of those flashings so water can escape rather than sit at the end grain.",
+        "On a gable over lap siding, the transition usually gets a trim board with a sloped top and a flashing over it, which also gives the eye a clean line between the two textures."
+      ]
+    },
+    {
+      "heading": "Materials and a finished example",
+      "paragraphs": [
+        "Board and batten is built in fiber cement panels with matching battens, LP SmartSide engineered wood or vinyl, and each one has its own nailing and gap rules. A [board and batten new construction project](/projects/board-batten-siding-new-construction-ma) shows the vertical layout across a full wall. The [board and batten service page](/services/board-and-batten-siding) compares materials, and the [Chelmsford town page](/massachusetts/chelmsford) has local housing figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we put board and batten only on the gables of our Chelmsford Colonial?",
+      "a": "Yes, and it is a common choice. The detail to get right is the transition between the vertical gable and the lap wall below, which needs a trim board and flashing so water does not get behind either one."
+    },
+    {
+      "q": "How wide should the batten spacing be?",
+      "a": "Narrow spacing reads more traditional and busier, wider spacing more modern and calm. Panel products set the options. Lay out a sample on one wall before committing, especially on a tall gable."
+    },
+    {
+      "q": "Our new garage will have board and batten. Does the framing need anything special?",
+      "a": "Ask the framer to add horizontal blocking between studs, or plan for furring strips over the sheathing. Deciding this before the walls are closed saves rework."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); manufacturer installation guides for vertical panels",
+  "derived": {"33": "13 (1980s) + 7 (1990s) + 6 (2000s) + 6 (2010s) + 1 (2020s)"}
+}

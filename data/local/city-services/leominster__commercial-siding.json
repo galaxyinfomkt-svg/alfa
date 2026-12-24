@@ -1,0 +1,55 @@
+{
+  "meta": "Commercial siding in Leominster, MA: apartment buildings with 5,129 homes, rentals, mill-era districts, permits, phasing and cladding choice.",
+  "answer": "Leominster has 5,129 homes in buildings with five or more units, about 27% of its housing, and 38% of all homes are rented. Re-cladding a building of that size is a logistics job as much as a carpentry one, and several of the city's National Register districts grew up around its old shirt, toy and carriage makers, so the setting can matter too.",
+  "sections": [
+    {
+      "heading": "Sequencing a large building",
+      "paragraphs": [
+        "Work moves around the building side by side. A crew opens a single face, inspects and repairs the sheathing, wraps and flashes it, and finishes the cladding before stripping the next. Rain never reaches more than one open wall, and residents keep most of their entrances.",
+        "Lifts or staging are set where they leave fire lanes and walkways clear, and the dumpster is emptied before it overflows. Residents should hear in advance which side of the building is active and on which days their windows will sit behind staging.",
+        "A five-story or larger block may need a lift rather than staging, and that equipment takes parking spaces for days. Agree with the property manager on where it will sit and which spaces stay open for deliveries and emergency vehicles."
+      ]
+    },
+    {
+      "heading": "Industrial heritage and nearby districts",
+      "paragraphs": [
+        "MACRIS lists National Register districts in Leominster including Cluett Peabody and Company, the W. S. Reed Toy Company and Wachusett Shirt Company district and the F. A. Whitney Carriage Company Complex. Many buildings in such complexes are brick, but wood-frame additions, outbuildings and nearby housing can carry siding.",
+        "Listing alone does not usually trigger review for private work, but projects using historic tax credits or public funds are held to preservation standards. If financing is involved, ask early."
+      ]
+    },
+    {
+      "heading": "Old paint, fire ratings and permits",
+      "paragraphs": [
+        "On buildings from before 1978, disturbed paint is handled lead-safe and the owner keeps the documentation. Old mineral shingles that test positive for asbestos come off under the MassDEP rule, 310 CMR 7.15, and the job itself needs a building permit under 780 CMR.",
+        "Meters, fire escapes, exterior stairs and signage all need to be detached, protected or re-flashed as the wall is redone. List each in the scope.",
+        "Larger buildings may also have fire-rated wall assemblies, especially near stairs and at property lines. If the original wall used a rated sheathing or a specific cladding to meet code, the replacement has to keep that rating, so ask the building department which details it will check at inspection."
+      ]
+    },
+    {
+      "heading": "Which cladding for an apartment block",
+      "paragraphs": [
+        "Color and profile carry more weight on a large building, because a single long wall shows every shade difference. Order material for the whole building from one run where possible and keep a few spare boxes or boards for future repairs.",
+        "Fiber cement will not burn and keeps paint for a long time. Commercial-grade vinyl is light and goes up fast. Insulated vinyl lowers heat loss through the framing where the owner pays for heat. Compare them on the [commercial siding service page](/services/commercial-siding), see a [commercial building re-clad](/projects/commercial-siding-windows-massachusetts), and check the [Leominster city page](/massachusetts/leominster) for housing data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do residents of a Leominster apartment building have to leave during the work?",
+      "a": "Almost never. All of the work is outside, and only one side is open at once. What residents need is advance warning, a clear route to their door and tolerance for daytime noise."
+    },
+    {
+      "q": "Does a building near a National Register district need special approval?",
+      "a": "Usually not for private work, unless tax credits or public money are involved. Check with the building department and any lender before ordering material."
+    },
+    {
+      "q": "What should a multifamily siding proposal include?",
+      "a": "Removal and disposal, regulated material handling, sheathing repair allowance, wrap, flashing, trim, cladding, staging, meter and fixture work, and the order in which elevations will be done."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); MACRIS via MassGIS; 780 CMR 10th ed.; MassDEP 310 CMR 7.15",
+  "derived": {
+    "27": "5129 of 19255 homes",
+    "38": "100 - 62 owner-occupied"
+  }
+}

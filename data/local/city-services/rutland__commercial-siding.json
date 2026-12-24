@@ -1,0 +1,50 @@
+{
+  "meta": "Commercial and condo siding in Rutland, MA: townhouse rows, apartment blocks, association votes and re-cladding planned around residents' daily routines.",
+  "answer": "Rutland has more attached and multi-unit housing than its farm image suggests: 336 homes in attached townhouse-style units and 168 in apartment buildings with at least five units, by the Census estimate. Re-siding them usually means a condo association or a landlord as the client, a permit under 780 CMR and a sequence that keeps every resident's door usable.",
+  "sections": [
+    {
+      "heading": "Townhouse rows and association decisions",
+      "paragraphs": [
+        "In a condominium, the exterior walls are usually common property, so the association, not each owner, chooses the cladding, color and timing. That decision often takes longer than the work. A clear proposal helps a board vote: material, color, trim details, the order in which buildings will be done, and how each unit is affected on each day.",
+        "Townhouse rows share walls, so the siding on one unit runs straight into the next. Re-siding unit by unit leaves vertical seams and color shifts down the row; doing a whole building, or a whole face of it, gives one continuous wall."
+      ]
+    },
+    {
+      "heading": "Getting a crew up a three-story wall",
+      "paragraphs": [
+        "Apartment blocks are taller than houses, so pump jacks give way to frame scaffolding or a boom lift, and any doorway beneath the work needs a covered path. On a lot built around shared parking, the dumpster, the lift and delivery trucks compete with residents' cars, and a parking plan agreed with the manager in advance saves daily friction.",
+        "A good sequence finishes one side of the building completely, from tear-off through wrap, flashing and new cladding, before scaffolding moves to the next. Residents on the active side should expect noise during working hours and keep those windows shut while boards are being cut."
+      ]
+    },
+    {
+      "heading": "Shared walls, fire and the permit file",
+      "paragraphs": [
+        "Where units share walls or buildings stand close together, the cladding's fire behavior becomes part of the conversation. Fiber cement is non-combustible, which simplifies that discussion; commercial-grade vinyl is the lower-cost route many rental owners still pick. Expect the building department to ask for the product name and a description of the wall layers with the application. Rutland's stretch energy code only comes into play if an addition or major renovation rides along with the re-side.",
+        "The [commercial siding service](/services/commercial-siding) explains how the two claddings compare on multi-unit buildings."
+      ]
+    },
+    {
+      "heading": "Rental units built before 1978",
+      "paragraphs": [
+        "About 11% of Rutland homes are rented. If a rental building predates 1978, federal lead rules apply: the contractor works lead-safe under the EPA RRP rule and gives each household the federal Renovate Right booklet ahead of time. A one-page letter to tenants with dates, the side being worked on and parking changes prevents most calls to the landlord.",
+        "Alfa Construction, HIC #192348, drives 32 miles from Bellingham to Rutland; the crew works in English or Portuguese, and estimates are free and broken out building by building. The [Rutland town page](/massachusetts/rutland) has local housing numbers."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our association wants to re-side one building a year. Will the colors match?",
+      "a": "Colors from different production runs can vary slightly. Keeping each building uniform hides that. Factory-finished fiber cement tends to stay closer from batch to batch than site-painted material."
+    },
+    {
+      "q": "Who signs the permit for a condominium building?",
+      "a": "The contractor usually applies, with the association's authorization as owner of the common elements. The building department can confirm what documentation it needs from the board."
+    },
+    {
+      "q": "Will residents need to move cars or patio furniture?",
+      "a": "Cars near the active side usually need to move, and items on decks or against the walls should be cleared. A written schedule tells each resident which days apply to them."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR 10th ed.; Mass. DOER code list; EPA RRP rule",
+  "derived": {"11": "100% minus 89% owner-occupied"}
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten in Paxton, MA: vertical siding on newer custom homes, Cape gables and detached garages, with blocking, flashing and batten layout.",
+  "answer": "About a fifth of Paxton's homes, 19% by the Census estimate, went up in the 1990s or 2000s, and newer custom builds in town often use vertical board and batten on gables, entries or the whole house. Vertical siding needs horizontal blocking or furring to nail into and a flashing at every horizontal break, two details a lap-siding wall never asks for.",
+  "sections": [
+    {
+      "heading": "What a vertical wall is nailed to",
+      "paragraphs": [
+        "Wall studs run up and down, the same direction as the boards, so a vertical panel crosses very few of them. Horizontal nailers fix that: blocking set between the studs during framing, or furring strips fastened over the wrap at regular heights. Furring has a second benefit, a small air space behind the panels that lets water drain and the back of the siding dry.",
+        "On a house from the 1990s or 2000s, the sheathing is usually OSB or plywood, and how well it holds a nail varies. Ask whether the estimate assumes fastening into sheathing alone, into blocking, or into furring, and how that matches the panel maker's instructions."
+      ]
+    },
+    {
+      "heading": "Every place the wall changes direction",
+      "paragraphs": [
+        "Water runs straight down the seams of vertical siding, so anything that interrupts the wall must send it back out. At a window head, a drip cap or head flashing laps over the trim. Where board and batten on a gable sits above lap siding on the main wall, a Z-flashing at the floor line carries water past the joint. At a belly band, the top of the band is flashed and sloped.",
+        "Skipping any of those turns a horizontal joint into a ledge that holds water against the sheathing, and that is where rot shows up first on vertical walls."
+      ]
+    },
+    {
+      "heading": "Spacing, proportion and the Paxton lot",
+      "paragraphs": [
+        "Narrow batten spacing reads traditional and barn-like; wider spacing feels modern. Battens look intentional when they line up with window edges and are centered on a gable, which takes planning on paper before the first panel goes up. On the town's Capes, board and batten is often limited to the gable ends, with lap or shingles below, while a ranch may use it as an accent at the entry or across the face of a detached garage or shed.",
+        "A [board and batten new construction project](/projects/board-batten-siding-new-construction-ma) shows a full vertical exterior, and the [board and batten service](/services/board-and-batten-siding) compares fiber cement, LP SmartSide and vinyl versions."
+      ]
+    },
+    {
+      "heading": "Gable ends and a 116 mph design wind",
+      "paragraphs": [
+        "The state code sets Paxton's design wind at 116 mph, and gable ends take the strongest suction on a house. Tall vertical panels high on a gable need the fastener spacing the maker lists for that wind, not a generic pattern. Alfa Construction, HIC #192348, is 28 miles away in Bellingham and gives free estimates in writing, broken out line by line. See the [Paxton town page](/massachusetts/paxton) for local housing data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we put board and batten only on the gables of our Paxton Cape?",
+      "a": "Yes, and it is a common pairing. The key is the transition: a flashing where the gable siding meets the wall below, and trim that makes the change look deliberate rather than patched."
+    },
+    {
+      "q": "Do the battens need to line up with the studs?",
+      "a": "They need to land on something solid. With blocking or furring in place, battens can follow the spacing you choose for the look, and they are fastened through the panel into that backing."
+    },
+    {
+      "q": "Will re-siding our detached garage in board and batten need a permit?",
+      "a": "Re-siding usually does under the state building code, and outbuildings are no exception in most towns. Ask the building department before work starts; it is a short call and avoids a stop order."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024); 780 CMR 10th ed., Table 301.2(2); LP and James Hardie vertical siding guides",
+  "derived": {"19": "9% built in the 1990s + 10% built in the 2000s"}
+}

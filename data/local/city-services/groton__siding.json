@@ -1,0 +1,43 @@
+{
+  "meta": "Siding replacement in Groton, MA: four local historic districts, large wooded lots, and how a full re-side is planned on an owner-occupied house.",
+  "answer": "Groton has four local historic districts, Districts 1, 2 and 3 plus the Groton Inn district, and a house inside one usually needs a review before its exterior changes. Outside them, most re-sides here happen on large detached houses set back on wooded or agricultural land, so access, staging and tree work shape the job as much as the choice of material.",
+  "sections": [
+    {
+      "heading": "First question: is the house inside a district?",
+      "paragraphs": [
+        "Inside Groton's districts, changes visible from a public way generally go to the historic district commission. A like-for-like replacement may be handled quickly, while a change of material, profile or trim usually needs a full application. Check the district map with the town before collecting proposals, since the answer changes which materials are realistic.",
+        "Within a district, cedar clapboard or shingles at the original exposure is the usual expectation, and smooth fiber cement on less visible walls is a question to raise with the commission early. Painted surfaces on any house built before 1978 are handled lead-safe under the federal RRP rule, which most district houses will be."
+      ]
+    },
+    {
+      "heading": "Big lots, long driveways and trees close to the walls",
+      "paragraphs": [
+        "Single-family homes make up 80% of Groton's housing, and many sit on deep, wooded or open lots. That helps and complicates a re-side at the same time. There is room for a dumpster and a material drop, but the dumpster may need to sit well away from the house to protect a septic field or a soft lawn, and long carries add hours.",
+        "Branches touching the roof or walls keep siding damp and scrape it in wind. Pruning before the crew arrives makes room for ladders and staging, lets the new wall dry and removes the most common source of dents and stains. On sloped lots, the downhill side may need taller staging than the front suggests."
+      ]
+    },
+    {
+      "heading": "Three eras under the old siding",
+      "paragraphs": [
+        "Groton's pre-1940 houses, 17% of the total, tend to have plank sheathing and layers of old paint. The large late-century building wave left plywood or strand-board walls, often with an early wrap and windows flashed with tape that has since let go. The newest homes, from the 2000s and 2010s, usually have a modern wrap but may show trouble where roofs meet walls without kick-out flashing.",
+        "A written estimate should carry removal, a unit repair allowance for sheathing, wrap, flashing, trim and cladding as separate lines. Alfa Construction, Home Improvement Contractor #192348, is based in Bellingham, 37 miles from Groton, and its crew speaks English and Portuguese. The [siding replacement service](/services/siding) compares materials, and the [Groton town page](/massachusetts/groton) covers local housing in more detail."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do we find out if our Groton house is in a local historic district?",
+      "a": "Ask the town's historic district commission or the building department for the district map, or look the address up on the town's GIS map. Do it before ordering any material, since approval can change the scope."
+    },
+    {
+      "q": "Do the trees near our house need to come down before a re-side?",
+      "a": "Rarely the whole tree. Pruning limbs that touch the roof or walls, and clearing space for ladders and staging, is usually enough. An arborist should handle large limbs over the house."
+    },
+    {
+      "q": "Our Groton house is on a hill. Does that change the siding job?",
+      "a": "It changes staging and the bottom course. The downhill wall is taller, and the siding has to step with the grade to keep its clearance from soil all the way along."
+    }
+  ],
+  "sources": "Town of Groton historic districts via MACRIS/MassGIS; Census ACS 2020-24 (B25024, B25034); EPA RRP",
+  "derived": {}
+}

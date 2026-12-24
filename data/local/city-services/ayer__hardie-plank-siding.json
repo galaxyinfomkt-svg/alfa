@@ -1,0 +1,49 @@
+{
+  "meta": "HardiePlank in Ayer, MA: fitting heavy, rigid fiber cement to Italianate and Victorian walls that are often older than 1960 and rarely flat or plumb.",
+  "answer": "About 35% of Ayer's homes were built before 1960, and the state inventory lists 27 Victorian Eclectic and 19 Italianate buildings in town, the tall, ornamented houses that cluster near downtown. HardiePlank is a stiff board that shows every dip and bow in the wall behind it, so on those older frames the real work is getting the wall flat before the first plank goes up.",
+  "sections": [
+    {
+      "heading": "A rigid board on a wall that has moved",
+      "paragraphs": [
+        "Vinyl flexes over an uneven wall and hides it. Fiber cement does the opposite: a twelve-foot plank bridges the low spots and rocks on the high ones, and the shadow line along its bottom edge makes any wave obvious from the street. Older balloon-framed houses commonly have studs that have twisted, sheathing boards that have cupped, and corners that are out of plumb by a noticeable margin over two stories.",
+        "Before installing, the crew should check the wall with a long straightedge and a level. Low areas are brought out with shims or furring strips, high spots are planed down where possible, and the corner boards are set plumb even if the frame is not. That prep is real labor and should appear on its own line in the estimate."
+      ]
+    },
+    {
+      "heading": "Brackets, bays and tall gables",
+      "paragraphs": [
+        "Italianate and Victorian houses carry decorative brackets under the eaves, bay windows, and gables that rise well above a second floor. Fiber cement has to be cut around each of those, and every cut releases crystalline silica dust. The safe routine is a fiber cement blade on a saw with a dust shroud and vacuum, or shears, at a cutting station set up outdoors and away from open windows, including the neighbors' windows on close downtown lots.",
+        "Original brackets and carved trim are usually kept, repaired and repainted rather than replaced. The planks then die into new trim boards sized so the old details still stand proud of the wall."
+      ]
+    },
+    {
+      "heading": "Weight, fastening and the frame behind it",
+      "paragraphs": [
+        "HardiePlank weighs considerably more than vinyl or engineered wood, and James Hardie's instructions tie the nail type and spacing to the design wind speed and to what the nail lands in. The state code assigns Ayer a 116 mph design wind, so nailing into studs matters, which is harder on an old frame where stud spacing is irregular. Marking each stud line on the new wrap before siding keeps the nails out of empty sheathing.",
+        "Boards should meet James Hardie's clearances: roughly 6 inches above grade and about 2 inches above roofs and decks, with flashing behind every butt joint and a kick-out wherever a roof meets a wall. The material standard for the board itself is ASTM C1186."
+      ]
+    },
+    {
+      "heading": "The Main Street district and the paperwork",
+      "paragraphs": [
+        "Houses inside the Ayer Main Street Historic District are on the National Register, which by itself does not usually restrict a private owner's siding choice, but it is worth confirming with the town before ordering. A building permit and a registered Home Improvement Contractor are required for a re-side. Our [HardiePlank service](/services/hardie-plank-siding) explains factory color versus site paint, the [Ayer town page](/massachusetts/ayer) has local housing data, and a [whole-home James Hardie plank installation in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma) shows the finished look."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will HardiePlank make our old Ayer Victorian look too perfect?",
+      "a": "It can if the reveal and trim are wrong. Matching the original exposure, keeping deep corner boards and preserving the brackets keeps the house reading as a Victorian. Smooth-finish planks are closer to old painted clapboard than the woodgrain texture."
+    },
+    {
+      "q": "How long does it take to flatten an old wall before fiber cement?",
+      "a": "It depends on the wall. Some elevations need almost nothing, others need furring across most of the face. Ask for the straightedge check during the estimate so the shimming is priced and not discovered later."
+    },
+    {
+      "q": "Is fiber cement too heavy for an old frame?",
+      "a": "A sound wood frame carries it without trouble. The concern is rot at sills and studs, which a tear-off exposes. Damaged framing should be repaired before any new cladding goes on."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; Census ACS 2020-24 (B25034); 780 CMR Table 301.2(2); ASTM C1186",
+  "derived": {}
+}

@@ -1,0 +1,47 @@
+{
+  "meta": "Insulated vinyl siding in Princeton, MA: oil heat in 71% of homes, no gas utility, the ASTM D7793 foam backer, trim build-outs and the stretch code.",
+  "answer": "Oil heats 71% of occupied Princeton homes, 943 houses, and the town has no natural gas utility, so heat escaping through the walls is a real cost for most owners. Insulated vinyl, covered by ASTM D7793, puts a rigid foam backer over the studs at the same moment the siding is replaced, provided the deeper wall is matched by rebuilt window and door trim.",
+  "sections": [
+    {
+      "heading": "Oil, propane and wood: where the gain lands",
+      "paragraphs": [
+        "Beyond oil, 8% of homes run on bottled gas and 11% burn wood, while electricity, supplied by the Princeton Municipal Light Department, heats only 3%. In houses that pay for delivered fuel, slowing the heat that leaks out through studs and rim joists helps every winter. The foam backer does that across the whole wall, yet it is a supplement: cavities that are empty or slumped should be filled while the siding is off."
+      ]
+    },
+    {
+      "heading": "Planning around 1970s and 1980s windows",
+      "paragraphs": [
+        "A large share of the town's houses was built in those decades, often with windows that sit almost flush with the old siding. Foam-backed panels push the wall face outward, so casings need extensions, or the windows are replaced and set with new extension jambs. Each opening also gets fresh sill and head flashing tied into the wrap.",
+        "If window replacement is a year or two away, it is usually worth moving it up. Fitting new units into a finished insulated wall means cutting back siding that was just installed."
+      ]
+    },
+    {
+      "heading": "Keeping water from hiding behind foam",
+      "paragraphs": [
+        "Rigid foam over a wet wall keeps that wall wet. A taped weather barrier, flashing tape at every opening and a kick-out wherever a roof edge meets the wall form the base. The panels still hang loose as standard vinyl does, nails centered and ends gapped, and the contoured backer leaves small channels so stray water can reach the bottom of the wall and leave."
+      ]
+    },
+    {
+      "heading": "The stretch code and the paperwork",
+      "paragraphs": [
+        "Princeton adopted the stretch energy code in July 2020. A straight re-side generally falls outside new-construction energy rules, but an addition or a deep renovation may not, so check with the building department before the wall design is fixed. A useful estimate lists the panel line, the foam, trim build-outs, wrap and flashing separately. More on the panel is on our [insulated siding service page](/services/insulated-siding); see the [Princeton town page](/massachusetts/princeton) for local data, or [vinyl siding in Princeton](/massachusetts/princeton/vinyl-siding) for standard panels."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We heat with oil and a wood stove. Is insulated siding worth adding?",
+      "a": "Homes on delivered fuel usually gain more from lower wall heat loss than homes on gas. The return depends on what is in the walls now, and opening a few cavities at tear-off shows whether to add insulation there too."
+    },
+    {
+      "q": "Is insulated siding tougher against branches and hail?",
+      "a": "The foam backer supports the panel, so it dents and cracks less easily than hollow vinyl, which helps on wooded lots. It is still vinyl, though, and a heavy limb can damage it."
+    },
+    {
+      "q": "Will the foam trap moisture against an old wall?",
+      "a": "Not when the wall has a weather barrier and the panels can drain. Trouble comes from walls that already leak at windows or roof edges, which is why that flashing is fixed before the panels go on."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); ASTM D7793; Mass. DOER stretch code list; MassGIS utility layers",
+  "derived": {}
+}

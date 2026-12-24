@@ -1,0 +1,49 @@
+{
+  "meta": "Multi-family siding in Chelmsford, MA: apartment and condo buildings, townhouse associations, permits under 780 CMR and phasing by elevation.",
+  "answer": "The Census counts 2,652 Chelmsford homes in buildings with five or more units, about one in five homes in town, plus 1,114 attached townhouses. Re-siding those buildings is planned around residents who stay home, a board or manager who signs off, and a building permit under 780 CMR.",
+  "sections": [
+    {
+      "heading": "Condo boards, managers and who approves what",
+      "paragraphs": [
+        "Most multi-unit buildings in Chelmsford are run by an association, and the siding decision usually passes through a board vote and sometimes a vote of owners. Before any contractor is chosen, the board needs to settle the material, color, trim scope and whether windows or decks are part of the job, because changing those midway affects every unit.",
+        "A proposal written for a board should be easy to compare: one price structure per building, with removal, sheathing repair as a unit allowance, wrap, flashing, trim and cladding listed separately. Ask for a sample panel mounted on one wall so owners can see color and profile in daylight before the vote."
+      ]
+    },
+    {
+      "heading": "Working one face at a time with people inside",
+      "paragraphs": [
+        "On an occupied building, each elevation is stripped, inspected, wrapped, flashed and closed before the next is opened, so no wall sits exposed overnight in bad weather. Residents get a schedule by building and side, with notice before staging goes up near their windows or balconies. Parking areas under the work zone are blocked off while material is being lifted or debris lowered.",
+        "Balconies and decks attached to the wall are a common source of hidden rot. Where a ledger meets the building, the old flashing often failed long ago. The estimate should say how those connections will be opened, inspected and reflashed."
+      ]
+    },
+    {
+      "heading": "Permits, fire separation and the townhouse row",
+      "paragraphs": [
+        "Re-siding a multi-family building needs a building permit, and the work must meet 780 CMR, the state building code. On townhouse rows, the wall where units meet may be part of a fire separation, so trim and cladding at those lines follow the approved assembly. Buildings put up before 1978 also bring the federal lead-safe rules into play on painted surfaces, including handing occupants the lead hazard pamphlet before work starts.",
+        "The Census also lists 376 homes in two-unit buildings and 219 in three- and four-unit buildings in town. Those smaller rentals often fall between residential and commercial practice: a single owner, tenants in place and a permit like any re-side."
+      ]
+    },
+    {
+      "heading": "Materials suited to shared buildings",
+      "paragraphs": [
+        "Fiber cement and commercial-grade vinyl are the usual choices, and boards often choose fiber cement near grade and walkways where impact is likely. Two finished examples are a [commercial siding project](/projects/commercial-siding-massachusetts) and a [commercial building re-clad with new windows](/projects/commercial-siding-windows-massachusetts). The [commercial siding service page](/services/commercial-siding) explains how jobs are phased, and the [Chelmsford town page](/massachusetts/chelmsford) has local housing data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Chelmsford condo association wants to re-side in stages over several years. Is that workable?",
+      "a": "Yes, as long as each stage finishes complete elevations or whole buildings and the same product line is still available later. Buying attic stock or confirming the color will stay in production protects the match."
+    },
+    {
+      "q": "What should owners be told before work starts on their building?",
+      "a": "Which side will be worked on and when, where to park, what to remove from balconies and walls, and who to call with questions. A written notice per building is clearer than one email to the whole complex."
+    },
+    {
+      "q": "Does a townhouse association need a different permit than a single house?",
+      "a": "The permit process is similar, but the building department may look more closely at fire separations between units and at egress. The contractor pulls the permit as a registered Home Improvement Contractor or under the applicable commercial rules."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024); 780 CMR 10th ed.; EPA RRP",
+  "derived": {"one in five": "2652 / 13942 = 19%"}
+}

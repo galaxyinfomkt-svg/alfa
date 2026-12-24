@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Ayer, MA: vertical accents on homes built since 1980, furring over OSB, and flashing at every horizontal break.",
+  "answer": "About 45% of Ayer's homes were built between 1980 and 2019, including new construction at Devens, and those are the houses where board and batten most often appears, as gables, garage faces or a whole-house modern look. Vertical siding cannot be nailed into studs the way lap siding is, so each job starts with horizontal furring or blocking and a flashing plan for every place the wall changes direction.",
+  "sections": [
+    {
+      "heading": "Why newer Ayer houses take vertical siding",
+      "paragraphs": [
+        "Houses from the 1980s onward tend to have large gables, attached garages and bonus rooms over them. Running battens up those surfaces breaks a big plain wall into a rhythm of vertical lines, and pairing it with lap siding on the main body gives the farmhouse look many owners want. Fully vertical exteriors, in white, black or dark green, are also showing up on contemporary designs.",
+        "These houses usually have OSB or plywood sheathing in good condition, which simplifies the base, but sheathing alone does not hold vertical panels well. Nails need solid wood at regular heights."
+      ]
+    },
+    {
+      "heading": "Furring and the drainage space behind it",
+      "paragraphs": [
+        "The standard approach is horizontal furring strips screwed through the wrap into the studs at a spacing set by the panel maker. The strips give each panel and batten something solid to bite into, and the small air gap they create lets water that gets behind the boards drain and the wall dry. On a gable, that gap has to be open at the bottom and screened against insects, and closed at the top with a vent or trim that keeps rain out.",
+        "Where furring makes the wall thicker, windows and doors need deeper trim so the casing still sits proud of the siding. That is easier to plan at the start than to fix after."
+      ]
+    },
+    {
+      "heading": "Horizontal breaks, where vertical walls leak",
+      "paragraphs": [
+        "Water runs straight down the seams of vertical siding, so any horizontal line in the wall is a place it can enter: the head of every window, a floor line where gable siding meets the lap below, and the bottom edge of the wall. Each of those needs a Z-flashing or drip cap lapped under the weather barrier above and over the siding below.",
+        "Batten spacing is a design choice. Battens around 12 inches apart give a traditional barn look, while wider spacing reads more modern. Spacing should be laid out from the center of the gable so both edges end at matching widths."
+      ]
+    },
+    {
+      "heading": "Materials and next steps",
+      "paragraphs": [
+        "In Ayer, board and batten is usually installed in fiber cement panels with fiber cement battens, LP SmartSide engineered wood, or vinyl. Our [board and batten service page](/services/board-and-batten-siding) compares them, the [Ayer town page](/massachusetts/ayer) has local housing data, and a [board and batten new construction project](/projects/board-batten-siding-new-construction-ma) shows a finished house. Alfa Construction, based in Bellingham, gives free written estimates with each step listed."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can board and batten go only on the gables of our Ayer Colonial?",
+      "a": "Yes, and it is one of the most common uses. The key detail is the flashing where the vertical siding above meets the lap siding below, usually with a trim band that hides the transition."
+    },
+    {
+      "q": "Will vertical siding change how our garage looks from the street?",
+      "a": "It tends to make a garage face look taller and more finished. Lining up battens with the edges of the garage door and windows keeps the pattern from looking random."
+    },
+    {
+      "q": "Is fiber cement or engineered wood easier on a big gable?",
+      "a": "Engineered wood panels are lighter to lift onto staging, and fiber cement resists moisture and fire. Both need sealed or painted cut edges and the correct clearance above roofs."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); LP SmartSide and James Hardie installation guides",
+  "derived": {"45": "11% 1980s + 12% 1990s + 11% 2000s + 11% 2010s", "2019": "end of the 2010s decade"}
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Siding replacement in Shirley, MA: a 1984 median build year, early vinyl and untaped wrap on 1980s to 2000s homes, and what a tear-off exposes.",
+  "answer": "Shirley's housing is younger than most of the towns around it: the Census median build year is 1984, and close to half the homes, 48%, went up in the 1980s, 1990s and 2000s. On those houses a re-side is usually the first one, so the questions are how the original siding, wrap and window flashing were done, and what thirty or forty New England winters have done behind them.",
+  "sections": [
+    {
+      "heading": "The 1980s house: first-generation vinyl and felt",
+      "paragraphs": [
+        "Houses from the 1980s, 17% of Shirley's stock, were often built with early vinyl or hardboard lap siding over plywood or the first OSB, with asphalt felt or no barrier at all behind it. Windows of that era were nailed through a flange and sealed with caulk, sometimes with a strip of felt tucked around them. When that siding comes off, the usual findings are stained or soft sheathing under the lower corners of windows, at the bottom of walls behind shrubs, and beneath roof edges that drained against the wall.",
+        "Hardboard siding of that period is worth noting on its own. It swells and breaks down where water reaches it, and a wall of it in poor condition generally points to moisture problems behind it as well."
+      ]
+    },
+    {
+      "heading": "1990s and 2000s: wrap that was never finished",
+      "paragraphs": [
+        "Houses from the next two decades, 31% of the town together, usually have housewrap, but it was often installed as a dust cover rather than a drainage layer: seams untaped, laps running the wrong way under windows, and wrap cut flush around openings without flashing tape. Vinyl hides those mistakes for years. A replacement is the moment to fix them, because new siding over the same wrap inherits the same leaks.",
+        "Expect to replace the wrap entirely, tape every seam, and flash every window with a sill pan, side tapes and a head flashing lapped in the right order."
+      ]
+    },
+    {
+      "heading": "The older fifth of town",
+      "paragraphs": [
+        "Another 20% of Shirley's homes predate 1940, and the state inventory reaches back to a building dated 1720. Those houses come apart differently: plank sheathing, layers of earlier siding, painted trim that must be treated as lead, and sometimes asbestos-cement shingles that come off under MassDEP rules. Their scope is closer to restoration than replacement."
+      ]
+    },
+    {
+      "heading": "Putting the scope in writing",
+      "paragraphs": [
+        "A re-side in Shirley requires a building permit and a registered Home Improvement Contractor. The estimate should list removal, disposal, a sheathing repair allowance, new wrap, flashing at each opening and roof line, trim and the new cladding as separate items. Alfa Construction, HIC #192348, is based in Bellingham, 36 miles from Shirley, and has given free written estimates since 2006. The [siding replacement service](/services/siding) compares materials, the [Shirley vinyl siding page](/massachusetts/shirley/vinyl-siding) covers the most common choice in town, and the [Shirley town page](/massachusetts/shirley) has more local housing data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Shirley Colonial is from the 1990s. Can the new siding go over the old wrap?",
+      "a": "Usually not. Wrap from that era is often torn, untaped and sun-damaged after years behind vinyl, and the window flashing rarely meets current practice. A new barrier is a small share of the job and fixes the most common leak paths."
+    },
+    {
+      "q": "How do I know if our siding is hardboard?",
+      "a": "Hardboard looks like painted wood but is dense and uniform, often with an embossed grain. Swollen bottom edges and soft, crumbling spots near the ground are typical. A contractor can confirm by looking at a cut edge or the back of a loose piece."
+    },
+    {
+      "q": "Is there any reason to keep our original 1980s windows during a re-side?",
+      "a": "Only if they are in good shape. Replacing windows before the new siding goes on lets them be flashed properly into the new barrier, which is much harder to do later."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MACRIS via MassGIS; MassDEP 310 CMR 7.15",
+  "derived": {"48": "17% 1980s + 13% 1990s + 18% 2000s", "31": "13% 1990s + 18% 2000s"}
+}

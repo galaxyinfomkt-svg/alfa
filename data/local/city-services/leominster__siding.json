@@ -1,0 +1,52 @@
+{
+  "meta": "Siding replacement in Leominster, MA: what lies under the old cladding on prewar and postwar homes, lead and asbestos steps, and scoping a re-side.",
+  "answer": "Leominster's housing splits into two big groups: 23% built before 1940 and another 36% built across the 1950s, 1960s and 1970s, with a typical year of 1967. A re-side on either group starts by finding out what is under the current siding, because prewar and postwar houses hide very different things behind their walls.",
+  "sections": [
+    {
+      "heading": "Prewar houses: layers on layers",
+      "paragraphs": [
+        "A Leominster house from before 1940 was usually built with wood clapboard over board sheathing. In the decades since, many received asphalt or mineral shingle siding, then aluminum or vinyl on top. A tear-off can uncover three generations of cladding, each nailed through the last.",
+        "Under all of that, the original clapboard often still carries lead paint, and the boards beneath it may have gaps, rot at sills or missing sections where windows were moved. Expect an allowance in the estimate for sheathing repair, and expect it to be used."
+      ]
+    },
+    {
+      "heading": "Postwar houses: plywood and first-generation vinyl",
+      "paragraphs": [
+        "Homes from the 1950s through the 1970s more often have plywood or fiberboard sheathing and, on many, cement-asbestos shingles or early aluminum. The ranches and Capes of that era tend to have simpler walls but lower eaves and less foundation showing, so ground clearance for the new siding needs attention.",
+        "Cement-asbestos shingles fall under MassDEP's 310 CMR 7.15 and need their own removal plan. Any painted surface on a home built before 1978 is handled with EPA lead-safe practices, regardless of what covers it now."
+      ]
+    },
+    {
+      "heading": "Choosing the replacement",
+      "paragraphs": [
+        "Vinyl and fiber cement are the common choices across the city, and clapboard profiles in either material suit the older streets. Fiber cement holds paint and a sharp edge on a Victorian; vinyl keeps upkeep minimal on a ranch or multifamily. Either way, the wall gets a continuous water-resistive barrier and flashed openings before the first course.",
+        "Our [siding replacement service](/services/siding) compares materials, the [HardiePlank page for Leominster](/massachusetts/leominster/hardie-plank-siding) covers fiber cement on taller buildings, and the [Leominster city page](/massachusetts/leominster) has local housing figures."
+      ]
+    },
+    {
+      "heading": "How to read the estimate",
+      "paragraphs": [
+        "A clear proposal gives separate lines to removal and disposal, any regulated material, sheathing repair, wrap, flashing, trim and cladding. Alfa Construction, HIC #192348, is based in Bellingham, 34 miles from Leominster, and provides free written estimates itemized line by line, with a crew that speaks English and Portuguese.",
+        "If the house holds two or three units, make sure porches, exterior stairs and meter locations are priced on their own lines, since each adds flashing and trim work a single-family wall does not have. On a postwar ranch, look instead for a line covering grade work or a trim band where very little foundation shows above the soil."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many layers of old siding are typical on a prewar Leominster house?",
+      "a": "It varies, but two or three is common: original clapboard, a mid-century shingle and a later aluminum or vinyl layer. All of it comes off in a full replacement so the wall can be inspected and properly wrapped."
+    },
+    {
+      "q": "Can we keep the original clapboard and put new siding over it?",
+      "a": "It is possible but rarely wise. The old wood hides rot, holds lead paint and adds thickness that complicates window trim. A tear-off lets the sheathing be repaired and flashed correctly."
+    },
+    {
+      "q": "What happens if asbestos shingles are found mid-job?",
+      "a": "Work on that section stops until the material is tested and a compliant removal is arranged. To avoid that delay, have any suspect shingles sampled before the job is scheduled."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); EPA RRP; MassDEP 310 CMR 7.15",
+  "derived": {
+    "36": "1950s 13 + 1960s 12 + 1970s 11"
+  }
+}

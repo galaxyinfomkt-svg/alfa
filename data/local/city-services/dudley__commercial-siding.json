@@ -1,0 +1,51 @@
+{
+  "meta": "Re-siding apartment and multi-unit buildings in Dudley, MA: triple-deckers, older rentals, stacked porches, lead rules and keeping residents housed.",
+  "answer": "Dudley has 574 homes in buildings with three or four units in the Census estimate, more than it has in larger apartment blocks, and 27% of its occupied homes are rented. Re-cladding one of those buildings means a permit, lead-safe handling of old paint, stacked porches and stairs to work around, and residents who keep living there while the walls are open.",
+  "sections": [
+    {
+      "heading": "The three- and four-family building",
+      "paragraphs": [
+        "Buildings of this type are usually taller than a single-family home and often have stacked porches on the front or back, with exterior stairs serving each floor. Those porches are where most of the trouble hides: ledgers fastened through old siding, roof-to-wall joints without kick-outs, and rot at porch ceilings and floors. A proper re-side opens those areas and flashes them before closing the wall.",
+        "Three stories mean staging or lifts on every elevation, and on narrow lots there may be little room between the building and the next one. Access along each side should be planned with the owner and, where needed, with the neighbor."
+      ]
+    },
+    {
+      "heading": "Rental property and lead",
+      "paragraphs": [
+        "Two-thirds of Dudley's housing went up before 1980. For a rental built prior to 1978, old paint on siding, trim and porches is presumed to contain lead, so federal renovation rules call for lead-safe methods and for occupants to receive the required pamphlet before work begins. Plastic sheeting under each work area, containment at windows and a cleanup before people use porches and yards again belong inside the price, not added later.",
+        "Should asbestos-cement shingles turn up on the building, MassDEP regulations decide how they are taken down, wrapped and hauled away."
+      ]
+    },
+    {
+      "heading": "Keeping residents housed during the work",
+      "paragraphs": [
+        "Crews take the building one wall at a time. A side is stripped, repaired, wrapped and flashed, then closed up before work moves around the corner. Residents should hear ahead of time which wall the crew is on, which days their windows stay shut and when a porch or stair is off limits. Because every unit needs a way out at all hours, porch and stair work waits until a second exit is available.",
+        "Dudley's 284 homes in bigger apartment buildings follow the same pattern with more logistics around parking, deliveries, trash pickup and one named contact for residents."
+      ]
+    },
+    {
+      "heading": "Permit, cladding choice and finished work",
+      "paragraphs": [
+        "Re-cladding a multi-unit or commercial building requires a permit under 780 CMR. Owners usually decide between fiber cement and heavy commercial vinyl. A wall near a lot line may need a fire-resistant assembly, which tips the decision toward cement board because it does not burn. Two finished buildings are on our site: a [commercial siding job](/projects/commercial-siding-massachusetts) and a [re-clad that included new windows](/projects/commercial-siding-windows-massachusetts). Read how we run these jobs on the [commercial siding page](/services/commercial-siding), and see Dudley's housing figures on the [Dudley town page](/massachusetts/dudley)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Dudley three-family has wooden porches on every floor. Are they part of the siding job?",
+      "a": "The walls behind them are. Ledgers, flashing and porch ceilings are usually opened and repaired as the siding goes on. Structural porch work is scoped separately and should be listed in the estimate."
+    },
+    {
+      "q": "What must tenants be told before an older Dudley rental is re-sided?",
+      "a": "If the building dates from before 1978, the EPA lead rule calls for occupants to get the lead pamphlet ahead of the work. Beyond that, residents appreciate a written schedule with parking and window instructions."
+    },
+    {
+      "q": "Which side of the building should be done first?",
+      "a": "Often the most weathered elevation, or the one with the worst leaks. Access, entrances and the season also play a part. The plan should be written into the proposal."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003, B25034); 780 CMR 10th ed.; EPA RRP; MassDEP 310 CMR 7.15",
+  "derived": {
+    "27": "100% - 73% owner-occupied"
+  }
+}

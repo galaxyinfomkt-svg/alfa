@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Rutland, MA: what comes off a 1970s or 1990s house, from builder vinyl and stapled wrap to OSB and nail-flange windows.",
+  "answer": "The typical Rutland home was built in 1990, and the 1970s and the 1990s each account for 18% of the town's housing in the Census estimate. Re-siding a house from either era usually means stripping its first, builder-grade cladding and finding out how well the original wrap and window flashing did their job.",
+  "sections": [
+    {
+      "heading": "Taking apart a 1990s builder job",
+      "paragraphs": [
+        "Houses from the 1990s were commonly sided in thin vinyl over OSB sheathing, with house wrap stapled on in a hurry and windows set by their nailing flanges. When that siding comes off, the wrap often shows tears that were never taped, laps running the wrong way so water is steered behind the sheet, and window flanges with no flashing tape at all, or tape that has let go.",
+        "The places to look closely are below the lower corners of windows and under any roof edge that ends against a wall. OSB that stayed wet swells at the edges and goes soft. A sound sheet can stay; a swollen one gets cut out and replaced, and the estimate should carry that as a per-sheet allowance."
+      ]
+    },
+    {
+      "heading": "What the 1970s houses tend to hide",
+      "paragraphs": [
+        "The 1970s houses are a different tear-off. Many started with textured plywood panels, stained cedar boards or aluminum lap, and some were sheathed in asphalt-impregnated fiberboard, which holds a nail poorly. If the tear-off finds fiberboard, new cladding may need plywood or OSB over it, or fastening into studs only, and that choice changes the price.",
+        "Painted surfaces on houses from before 1978 bring the EPA RRP rule into play, with containment, ground covers and cleanup. With 44% of Rutland homes built before 1980, ask every bidder how they will handle it."
+      ]
+    },
+    {
+      "heading": "Rebuilding the wall the right way round",
+      "paragraphs": [
+        "New wrap goes on shingle-fashion, each upper sheet lapped over the one below, with seams taped. Windows get flashing tape at the sides and a head flashing tucked under the wrap above. Every roof-to-wall corner gets a kick-out, and a starter strip at the bottom sets the first course straight. Those steps cost little compared with the siding and decide whether the next tear-off finds dry sheathing.",
+        "Rutland adopted the stretch energy code in 2018. A straight re-side is not new construction and generally does not trigger it, but an addition built at the same time does, so tell the building department about both."
+      ]
+    },
+    {
+      "heading": "Material and next steps",
+      "paragraphs": [
+        "For houses of the 1990s and 2000s, the [Rutland vinyl siding page](/massachusetts/rutland/vinyl-siding) explains what to look for in a replacement panel, and the [siding replacement service](/services/siding) compares fiber cement, engineered wood, cedar and vinyl. Alfa Construction, HIC #192348, is based in Bellingham, about 32 miles from Rutland, and gives free written estimates split by line item. The [Rutland town page](/massachusetts/rutland) has more about local housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our 1990s house has OSB sheathing. Will some of it need replacing?",
+      "a": "Usually only in spots, mostly below window corners and where roof runoff hits a wall. Sound OSB stays. The estimate should price replacement per sheet so you only pay for what the tear-off actually finds."
+    },
+    {
+      "q": "Can we re-side one or two walls a year instead of the whole house?",
+      "a": "It can be done, but colors from different production runs rarely match, and wrap and flashing are harder to tie together across a seam. If budget forces stages, finish whole elevations and buy all the material at once."
+    },
+    {
+      "q": "Should our original 1990s windows be replaced at the same time?",
+      "a": "If they are fogged, drafty or hard to operate, yes. A window installed into an open wall can be flashed properly into the new wrap, which is far harder once the new siding is up."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); Mass. DOER stretch code list; EPA RRP rule; 780 CMR 10th ed.",
+  "derived": {}
+}

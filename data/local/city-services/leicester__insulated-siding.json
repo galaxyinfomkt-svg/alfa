@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated vinyl siding in Leicester, MA: 59 percent of homes heat with oil, what a foam-backed panel adds, window depth, and wall work worth doing first.",
+  "answer": "Fuel oil heats about 59 percent of occupied Leicester homes, around 2,377 houses, with propane in another 10 percent, so a draft through the walls is felt every time the tank is refilled. Insulated vinyl adds a continuous foam layer over the studs and stiffens each panel, and in this town it is often the upgrade owners choose when older vinyl wears out.",
+  "sections": [
+    {
+      "heading": "Oil, propane and a wall that bleeds heat",
+      "paragraphs": [
+        "In a house heated by delivered fuel, every bit of air leakage and every uninsulated stud shows up on the delivery slip. Studs are solid wood with no insulation, and in a typical stud wall they make up a meaningful share of the surface. Foam fused to the back of each panel covers those studs in a thin, unbroken blanket that cavity insulation alone cannot provide.",
+        "The panel's foam is tested under ASTM D7793, which requires a minimum R-value for the backer. That figure is modest. Insulated siding adds to what is in the walls; it does not stand in for it. The bigger savings come when the open wall is also sealed at the sill, the rim joist and around windows."
+      ]
+    },
+    {
+      "heading": "Before the foam goes on",
+      "paragraphs": [
+        "Close to half of Leicester homes predate 1960, and many walls from that era were built with little or no insulation. With the old siding stripped, there is a chance to dense-pack cellulose through small holes in the sheathing, then patch and wrap. Doing it from outside spares the plaster inside.",
+        "The weather barrier still matters. Foam does not shed water, and moisture that gets behind the panels has to drain down the wrap and out at the base. Tape the seams and lap the wrap over every flashing."
+      ]
+    },
+    {
+      "heading": "Deeper walls, deeper window returns",
+      "paragraphs": [
+        "Foam-backed panels stand further off the sheathing than standard vinyl, so the trim around windows and doors must grow to match. Without extension jambs or deeper J-channel, the panel ends sit proud of the casing and the openings look sunk. Check the depth at the electric meter, hose bibs, dryer vent and exterior lights as well, since each needs a mounting block sized for the new wall.",
+        "Leicester joined the stretch energy code in July 2017. A simple re-side generally does not trigger new insulation rules, but if the work is part of an addition, ask the building department what the wall must meet."
+      ]
+    },
+    {
+      "heading": "Utility programs and next steps",
+      "paragraphs": [
+        "National Grid is Leicester's electric utility. Before you set the schedule, ask the utility whether a home energy assessment, air sealing or wall insulation done alongside the siding qualifies for any program, since that work is easiest while the wall is open. Our [insulated siding page](/services/insulated-siding) explains panel options, and the [Leicester page](/massachusetts/leicester) has local housing data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will insulated siding fix cold rooms in our oil-heated Leicester Cape?",
+      "a": "It helps, but cold rooms usually come from air leaks and empty wall cavities. Combine the siding with air sealing and, if needed, blown-in insulation for a noticeable change."
+    },
+    {
+      "q": "Do we need new windows when we install insulated siding?",
+      "a": "Not necessarily. Existing windows can stay if they are sound, as long as the trim is extended to the new wall depth and the openings are reflashed."
+    },
+    {
+      "q": "Does the foam make the siding harder to repair?",
+      "a": "No. A damaged panel unlocks and slides out like standard vinyl. Keep a few spare panels from the same run so the color matches."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040, B25034); Mass. DOER; MassGIS utilities; ASTM D7793",
+  "derived": {}
+}

@@ -1,0 +1,43 @@
+{
+  "meta": "Board and batten siding in Spencer, MA: barns and farm buildings, open framing with girts, snow drifts at the base and vertical siding on the house.",
+  "answer": "Spencer's working farmsteads keep vertical siding in use on barns, sheds and equipment buildings, and some owners want the house or an addition to echo that look. On a farm building framed with horizontal girts, board and batten nails straight to the framing. On a house, it needs furring or blocking behind it and flashing at every horizontal break.",
+  "sections": [
+    {
+      "heading": "Barns and girt framing",
+      "paragraphs": [
+        "Many agricultural buildings are framed with posts and horizontal girts rather than studs and sheathing. Vertical boards nail across those girts, which is why board and batten became the traditional barn siding. When a barn is re-sided, check each girt for rot near the ground and where water collects at window and door openings, and replace weak sections before new boards go up.",
+        "A barn without sheathing usually has no weather barrier. If the building stores feed, tools or vehicles, adding a breathable wrap behind the boards keeps dust and wind-driven rain out without trapping moisture."
+      ]
+    },
+    {
+      "heading": "Snow drifts at the base",
+      "paragraphs": [
+        "The state code assigns Spencer a 50 psf ground snow load, and on an open farm lot wind piles that snow against the lower walls. Vertical boards draw water up their end grain, so the bottom edge needs to sit well above grade, cut with a drip bevel and sealed. A treated skirt board or a concrete curb at the base lifts the siding out of the drift line.",
+        "Where a barn roof sheds snow onto a lower shed roof, the wall above that roof needs its own clearance and flashing, or the bottom of the boards will stay wet all winter."
+      ]
+    },
+    {
+      "heading": "Bringing the look to the house",
+      "paragraphs": [
+        "On a house, board and batten is most often used on a gable, a garage, a porch wall or an addition. Unlike a barn, the house wall has sheathing and studs that run vertically, so horizontal furring strips or blocking are needed for nailing. The furring also creates a gap where water can drain behind the boards.",
+        "Every horizontal break, such as the line between a lap-sided first floor and a vertical gable, needs a Z-flashing or water table that kicks water out. For an example on new work, see the [board and batten new construction project](/projects/board-batten-siding-new-construction-ma). Material options are on our [board and batten page](/services/board-and-batten-siding), and the [Spencer page](/massachusetts/spencer) has town data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should our Spencer barn get wood or engineered board and batten?",
+      "a": "Rough-sawn wood suits a working barn and is easy to patch. Engineered wood or fiber cement panels last longer on a building you plan to paint. Consider how the barn is used and how often you want to maintain it."
+    },
+    {
+      "q": "Do farm buildings in Spencer need a permit for new siding?",
+      "a": "It depends on the building and its use. Ask the building department before work starts. Agricultural buildings may be treated differently from houses."
+    },
+    {
+      "q": "What spacing should the battens have on our addition?",
+      "a": "Match the barn if you want the two to relate, or choose a spacing that fits the window layout so battens do not land awkwardly beside the trim. Lay it out before ordering material."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); MassGIS; manufacturer installation guides",
+  "derived": {}
+}

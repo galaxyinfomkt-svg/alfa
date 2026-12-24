@@ -1,0 +1,43 @@
+{
+  "meta": "Board and batten siding in Leicester, MA: gables, garages and additions on 1980s to 2000s homes, furring for vertical nailing and flashing each break.",
+  "answer": "About 27 percent of Leicester's houses went up between 1980 and 2009, and on those Colonials, raised ranches and newer Capes, board and batten most often appears on a gable, a garage face or an addition rather than the whole house. Vertical siding there works when the wall behind it is furred for nailing and every horizontal break is flashed so water running down the seams has a way out.",
+  "sections": [
+    {
+      "heading": "Studs run the wrong way for vertical boards",
+      "paragraphs": [
+        "Lap siding nails into studs that stand upright behind it. Vertical panels need something horizontal to grab, and on a house framed in the 1980s or later the sheathing is usually OSB or plywood, which alone does not hold nails well enough for tall boards. Horizontal furring strips or blocking at a regular spacing give every panel and batten solid wood to bite into.",
+        "Furring also creates a drainage space. Water that passes the batten seams runs down the face of the wrap, behind the boards, and exits at the bottom through an insect screen. Without that gap, moisture sits where the panel meets the sheathing."
+      ]
+    },
+    {
+      "heading": "Where a Leicester gable meets the wall below",
+      "paragraphs": [
+        "A frequent layout on houses of that period pairs lap siding on the first floor with vertical boards in the gable above. That line between them is the critical detail. A Z-flashing or a water table board with a drip edge has to carry everything that drains from the gable out past the lap siding, and the wrap above must lap over that flashing, never tuck behind it.",
+        "The same rule applies at window heads and at any belly band. Water travels straight down vertical seams faster than it does on lapped courses, so a missing head flashing on board and batten shows rot sooner than the same mistake on clapboard."
+      ]
+    },
+    {
+      "heading": "Garages, sheds and the rural lot",
+      "paragraphs": [
+        "On a rural Leicester lot the outbuildings, from a detached garage to a shed or small barn, are natural candidates for vertical siding. Keep the bottom edge clear of gravel and splash, cap the ends with a drip, and seal any cut edge on engineered wood or fiber cement. For a full vertical exterior on a new build, see [this board and batten project](/projects/board-batten-siding-new-construction-ma).",
+        "Batten spacing sets the character. Wider spacing reads calm and farmhouse-like, while tighter spacing looks more modern. Lay it out from the center of the gable so the ends match at both corners."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can board and batten go over the OSB on our 1990s Leicester Colonial without furring?",
+      "a": "Some manufacturers allow it with specific fasteners into studs, but furring is the safer path. It gives a solid nailing base and a drainage gap, and the estimate should state which method is used."
+    },
+    {
+      "q": "Should the battens be the same material as the boards?",
+      "a": "Usually. Fiber cement battens on fiber cement panels, or engineered wood on engineered wood, move and take paint the same way. Mixing materials can lead to joints that open as each part expands differently."
+    },
+    {
+      "q": "Will vertical siding on our garage clash with lap siding on the house?",
+      "a": "Not if the color and trim tie them together. Many owners use the same paint color and corner board width on both buildings. More options are on our [board and batten service page](/services/board-and-batten-siding) and on the [Leicester page](/massachusetts/leicester)."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed.; LP SmartSide and James Hardie installation guides",
+  "derived": {"27": "1980s 9% + 1990s 6% + 2000s 12%", "2009": "end of the 2000s decade in ACS B25034"}
+}

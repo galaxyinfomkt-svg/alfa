@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated siding in Lunenburg, MA: half the town heats with oil, how foam-backed vinyl changes the wall, window depth and moisture control.",
+  "answer": "In Lunenburg 51% of occupied homes heat mainly with fuel oil, and another 11% use bottled gas, so most households pay for every unit of heat delivered by truck. Insulated siding adds a continuous foam layer over the studs during a re-side, which reduces the heat lost through the framing, but it pays off only when the openings and water path are rebuilt for the thicker wall.",
+  "sections": [
+    {
+      "heading": "Where the foam layer helps on an oil-heated house",
+      "paragraphs": [
+        "Wall cavities can be full of insulation and still lose heat through the studs, plates and headers, which run straight from inside to outside. Foam-backed vinyl laid over that framing puts a thin break across all of it at once. In a town where 2,424 households fill an oil tank each winter, that framing is the part of the wall the cavity insulation never reached.",
+        "The foam also stiffens each panel, so long walls stay flatter and the panel resists dents better than hollow vinyl. ASTM D7793 is the standard for these products and sets a minimum R-value for the foam."
+      ]
+    },
+    {
+      "heading": "Deeper walls at every opening",
+      "paragraphs": [
+        "The foam adds thickness, which means window and door trim that once sat flush now sits recessed. A good layout plans new trim or extension jambs at each opening so the J-channel or casing has room. Skipping that step leaves panels jammed against old trim and water directed toward the window.",
+        "Entry doors, dryer vents, hose bibs and outdoor lights need mounting blocks sized for the new depth. On a typical Cape or ranch that is a dozen small details, and each should appear in the estimate."
+      ]
+    },
+    {
+      "heading": "Drying behind the panel",
+      "paragraphs": [
+        "Insulated panels still need a continuous water-resistive barrier with flashing at every window, door and roof-wall joint. Most foam backers are grooved to let water drain, and the bottom starter strip must leave that path open.",
+        "Lunenburg adopted the stretch energy code in 2014, which governs new construction and major renovation. A straight re-side normally falls outside it, but if siding is part of an addition, ask what the code requires for the new walls."
+      ]
+    },
+    {
+      "heading": "Before you choose it",
+      "paragraphs": [
+        "Insulated siding makes most sense when the house is getting a full tear-off and you plan to stay. If the wall cavities are empty, dense-pack insulation through the open sheathing may give more benefit, and it can be done before the panels go on. See the [insulated siding service page](/services/insulated-siding), the [vinyl siding page for Lunenburg](/massachusetts/lunenburg/vinyl-siding) and the [Lunenburg town page](/massachusetts/lunenburg)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will insulated siding lower our oil use in Lunenburg?",
+      "a": "It reduces heat loss through the framing, but the effect depends on the house: existing insulation, air leaks, windows and the boiler. Nobody can promise a number without measuring. A blower-door test before the re-side shows where the larger losses are."
+    },
+    {
+      "q": "Our walls have no insulation. Is insulated siding enough?",
+      "a": "No. Its foam is thin compared with a filled cavity. If the walls are empty, insulate them first, ideally while the old siding is off, and treat the foam-backed panel as an addition."
+    },
+    {
+      "q": "Does insulated vinyl handle the cold here any differently from standard vinyl?",
+      "a": "The foam backing makes it more resistant to impact cracks on cold days. It still expands and contracts, so it is nailed loose and gapped at channels like any vinyl."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); ASTM D7793; Mass. DOER stretch code list",
+  "derived": {}
+}

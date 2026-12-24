@@ -1,0 +1,50 @@
+{
+  "meta": "Board and batten in Rutland, MA: newer homes built under the stretch code, vertical panels over foam or furring, and flashing at every horizontal break.",
+  "answer": "Rutland is still building: 16% of its homes date from 2010 or later in the Census estimate, and new houses in farm country often take vertical board and batten. Rutland has been on the stretch energy code since July 2018, and on new construction that code shapes the wall the siding hangs on, so nailers, furring and flashing should be planned before the first panel goes up.",
+  "sections": [
+    {
+      "heading": "A stretch-code wall under vertical siding",
+      "paragraphs": [
+        "New houses built under the stretch code often carry rigid foam over the sheathing, or thicker walls, to meet energy targets. Vertical panels cannot simply be nailed through foam into thin air. The usual solution is horizontal furring strips screwed through the foam into the studs, which gives the panels a solid nail base and leaves a drainage gap behind them.",
+        "That changes fastener length, trim depth at windows and how the bottom of the wall is closed off against insects. The builder, the energy rater and the siding installer should agree on those details at the framing stage, not after the foam is on."
+      ]
+    },
+    {
+      "heading": "Window heads, floor lines and drip edges",
+      "paragraphs": [
+        "Water travels straight down the seams of vertical siding, so each horizontal interruption needs a way out. Window and door heads get a drip cap lapped under the wrap above. A floor line between stories, or a band where board and batten meets lap siding, gets a Z-flashing. At the base, a starter or drip trim directs water off the foundation.",
+        "Battens are fastened through the panel into the furring or blocking, and their tops are cut or capped so water does not collect in the end grain."
+      ]
+    },
+    {
+      "heading": "House, garage and workshop as one design",
+      "paragraphs": [
+        "Rutland's rural lots often hold a detached garage or workshop near the house. Using the same batten spacing and color across the buildings ties a property together, even if the outbuilding uses a simpler panel. Decide the spacing on the main house first, centered on the gables and aligned with window edges, then repeat it on the smaller buildings.",
+        "The [board and batten new construction project](/projects/board-batten-siding-new-construction-ma) shows the look on a finished home, and the [board and batten service](/services/board-and-batten-siding) explains spacing options."
+      ]
+    },
+    {
+      "heading": "Materials for vertical siding",
+      "paragraphs": [
+        "Fiber cement panels with matching battens give a crisp, painted face that does not burn. LP SmartSide panels are lighter and cut with carpentry tools, which helps on tall gables. Vinyl board and batten is the low-cost route. Each has its own rules for blocking and nail spacing, and the estimate should name the product so those rules can be checked.",
+        "Alfa Construction, HIC #192348, operates from Bellingham, 32 miles from Rutland, and gives free written estimates that separate panels, battens, furring and flashing. The [Rutland town page](/massachusetts/rutland) has more on local homes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can board and batten go over rigid foam on our new Rutland house?",
+      "a": "Yes, with furring strips fastened through the foam into the studs. The panels nail to the furring, and the gap behind them drains. The foam maker's and siding maker's instructions both apply."
+    },
+    {
+      "q": "How should battens be laid out on a gable?",
+      "a": "Center a batten or a panel joint on the peak and work outward, so both sides match. Then check how that spacing lands at the windows below and adjust slightly before committing."
+    },
+    {
+      "q": "What batten spacing suits a long farmhouse wall?",
+      "a": "Tighter spacing reads more traditional and barn-like, wider spacing more modern. A sample board or a quick sketch at full scale on the wall is the easiest way to judge it."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); Mass. DOER stretch code adoption list; LP and James Hardie vertical siding guides",
+  "derived": {"16": "13% built in the 2010s + 3% built in the 2020s"}
+}

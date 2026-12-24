@@ -1,0 +1,48 @@
+{
+  "meta": "Insulated vinyl siding in Fitchburg, MA: oil and electric-heated homes, the ASTM D7793 foam backer, deeper window returns and the stretch code.",
+  "answer": "About 4,300 Fitchburg homes heat with oil and another 2,961 with electricity, and in an old house with drafty walls those owners feel every cold night on the bill. Insulated vinyl, covered by ASTM D7793, adds a rigid foam backer over the studs during a re-side, but it also thickens the wall, so window and door trim has to be rebuilt deeper to match.",
+  "sections": [
+    {
+      "heading": "Who in Fitchburg gains most from foam-backed panels",
+      "paragraphs": [
+        "The foam on each panel covers the studs, which carry heat out through the wall even when the cavities between them are filled. The effect matters most on balloon-framed Victorian houses and on 1950s homes whose cavity insulation is missing or has slumped. Gas heats half the city's homes; the oil and electric households, about 44% together, usually have the most to gain from any cut in heat loss.",
+        "Insulated siding adds to the insulation inside the wall and does not stand in for it. If the tear-off shows empty bays, filling them while the wall is open is the cheaper moment to do it."
+      ]
+    },
+    {
+      "heading": "A thicker wall at every window",
+      "paragraphs": [
+        "Foam-backed panels sit farther out than standard vinyl, so the J-channel and the window casing have to come out with them. On older Fitchburg houses with flat wood casings, that means building the trim out with PVC or wrapped extensions, or fitting extension jambs if new windows go in at the same time. Skip it, and the panels stand proud of the trim with gaps that let rain behind."
+      ]
+    },
+    {
+      "heading": "Drainage behind the foam",
+      "paragraphs": [
+        "Foam slows heat, not water. A continuous housewrap goes on first with taped seams, and flashing tape at window sills and heads. The contoured backer usually has grooves that let moisture escape, but only if the base of the wall has an open path out above the starter strip.",
+        "Expansion gaps at the channels follow the same rules as plain vinyl, because the panel still shrinks and grows through the long frost season here."
+      ]
+    },
+    {
+      "heading": "Code questions and the written estimate",
+      "paragraphs": [
+        "Fitchburg has been on the stretch energy code since 2017. A re-side by itself is not new construction, but a project that adds space or guts walls can bring energy requirements into play, so raise it with the building department early. A written estimate should list removal, wrap, window trim build-outs, accessories and the panel line on separate rows. The [insulated siding service page](/services/insulated-siding) explains the panel, [vinyl siding in Fitchburg](/massachusetts/fitchburg/vinyl-siding) covers standard panels, and the [Fitchburg city page](/massachusetts/fitchburg) has local figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Fitchburg two-family has two oil boilers. Does insulated siding help both units?",
+      "a": "It wraps the whole building, so both units lose heat through the walls more slowly. How much depends on what is in the cavities now, so check a few spots during the tear-off and add insulation where it is missing."
+    },
+    {
+      "q": "Will insulated siding change how the house looks?",
+      "a": "The panels look like regular vinyl lap but sit flatter on wavy old walls, since the foam stiffens them. The extra thickness shows mostly at window and door trim, which is why that trim gets rebuilt."
+    },
+    {
+      "q": "Is insulated siding worth it if we heat with gas?",
+      "a": "It still reduces heat loss, though with gas the payback is usually slower than in an oil or electric home. Some owners choose it mainly for the stiffer, straighter wall and its better resistance to dents."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); ASTM D7793; Mass. DOER code adoption list",
+  "derived": {"44": "26% oil + 18% electric"}
+}

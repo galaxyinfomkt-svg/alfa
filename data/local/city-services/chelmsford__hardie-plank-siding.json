@@ -1,0 +1,43 @@
+{
+  "meta": "HardiePlank in Chelmsford, MA: a 117 mph design wind, older walls that are not flat, board weight, nailing into studs and dust control on tight lots.",
+  "answer": "Chelmsford's design wind speed under the state building code is 117 mph, and nearly a third of its homes, 32%, were built before 1960. For HardiePlank, that pairing matters more than anything else: a stiff cement board has to be nailed to framing on James Hardie's wind tables, and it will telegraph every bow in an older wall unless the wall is trued first.",
+  "sections": [
+    {
+      "heading": "A rigid plank on a wall that has moved",
+      "paragraphs": [
+        "Vinyl flexes over a wavy wall and hides it. Fiber cement does the opposite. Each board is straight and unforgiving, so on a pre-1960 Chelmsford house with settled framing or cupped plank sheathing, the shadow line will wander unless someone checks the wall with a string line before the first course goes on. Low spots get shimmed, high studs get planed, and sometimes the right answer is a furring layer over the whole wall, which also gives water a path to drain behind the siding.",
+        "Furring changes the depth of the wall, so window and door trim must come out to meet it. A good proposal says whether furring is included and how the trim will be built out, rather than leaving it to be discovered on day three."
+      ]
+    },
+    {
+      "heading": "What 117 mph means for the nail schedule",
+      "paragraphs": [
+        "James Hardie publishes fastening tables that tie nail type, length and spacing to the design wind and to what the nail lands in. At Chelmsford's figure, nailing into studs is the dependable route. On older houses the studs are not always where you expect them, so they should be located and marked on the wrap before siding starts.",
+        "Gable ends, outside corners and the tall rear wall of a Colonial take the strongest suction in a storm. Those are the places to look when the job is checked. Nails should sit snug and flush; a head driven below the surface breaks the face of the board and weakens its grip."
+      ]
+    },
+    {
+      "heading": "Weight on the staging and dust in the driveway",
+      "paragraphs": [
+        "A full-length plank is heavy and floppy when carried flat, so it moves with two people and is set in place rather than flexed. On the closely spaced lots of Chelmsford's mid-century neighborhoods, where the cutting station may end up a few steps from the neighbor's patio, dust control is part of the job. Cutting fiber cement releases crystalline silica, so the saw should carry a fiber cement blade with a shroud and vacuum, or the crew should use shears, and cuts should happen outdoors and downwind.",
+        "Cut ends are then primed or sealed, butt joints get a flashing strip behind them, and the bottom course stays clear of grade and of any lower roof. The [HardiePlank service page](/services/hardie-plank-siding) lays out those clearances, and a [whole-home James Hardie installation in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma), one town over, shows the finished result. For local housing data, see the [Chelmsford page](/massachusetts/chelmsford)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Chelmsford ranch has a few bowed walls. Will HardiePlank show them?",
+      "a": "Yes, more than vinyl would. Ask the estimator to check each elevation with a straightedge or string line and to say in writing how low and high spots will be corrected, whether by shimming, planing studs or furring the wall."
+    },
+    {
+      "q": "Can fiber cement be blind nailed on a Chelmsford house?",
+      "a": "Within the limits of James Hardie's tables for the local design wind, yes, and it gives a cleaner face. Where the tables call for it, face nailing is used instead. The installer should know which applies to each wall."
+    },
+    {
+      "q": "Is HardiePlank too heavy for an older house?",
+      "a": "A sound wood-framed house carries it without trouble. The concern on older homes is flatness and stud location, which affect how the boards look and hold, more than the added weight."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); Census ACS 2020-24; ASTM C1186; James Hardie installation instructions",
+  "derived": {}
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Siding replacement in Fitchburg, MA: what usually sits under the cladding of a 1950-era house, asbestos and lead rules, and how to scope a tear-off.",
+  "answer": "The typical Fitchburg home dates to about 1950, and 62% of the city's housing was already standing before 1960, so most re-sides here peel back more than one layer. Expect original wood clapboard or board sheathing under mid-century cement shingles, aluminum or early vinyl, and build the estimate around what that tear-off is likely to uncover.",
+  "sections": [
+    {
+      "heading": "Reading the layers on a mid-century Fitchburg wall",
+      "paragraphs": [
+        "Houses from the 1940s and 1950s, which together make up 19% of the city's homes, often went through two siding campaigns before this one. The first owners painted wood clapboard. A later owner covered it with gray or green cement shingles, or with aluminum during the 1960s and 1970s, and a third round may have put vinyl over everything. Each layer was nailed through the one beneath it, so the sheathing ends up peppered with old holes and soft spots wherever water found a way in.",
+        "The prewar buildings go deeper still. Victorian two- and three-family houses were often balloon framed, with plank sheathing and no wrap of any kind behind the clapboard. Stripping to the sheathing is the only way to see the condition of those boards and repair them before new cladding hides them for another few decades."
+      ]
+    },
+    {
+      "heading": "Asbestos shingles and old paint change the schedule",
+      "paragraphs": [
+        "Cement shingles from the middle of the century frequently contain asbestos. Their removal, wrapping and disposal fall under MassDEP's 310 CMR 7.15, and that step is planned separately from the carpentry. Lead is the other constant: houses built before 1978 get lead-safe setup under the EPA RRP rule, and with 79% of Fitchburg homes built before 1980, most jobs in the city are covered.",
+        "Ask that the estimate name who handles any asbestos layer, how a doubtful material gets tested, and where the dumpster and the ground containment will sit on a narrow city lot with a neighbor a few steps away."
+      ]
+    },
+    {
+      "heading": "Choosing the new cladding once the walls are open",
+      "paragraphs": [
+        "Owners of two-families and triple-deckers in Fitchburg lean toward fiber cement or vinyl for complete re-sides, mostly for durability and low upkeep on buildings that are also rentals. A single-story ranch from the 1950s or 1960s can take almost any material, while a Queen Anne or Italianate front deserves a profile and trim depth that keep its lines. The [HardiePlank page for Fitchburg](/massachusetts/fitchburg/hardie-plank-siding) covers the fiber cement side, and the [siding replacement guide](/services/siding) lays the options side by side."
+      ]
+    },
+    {
+      "heading": "Putting the scope in writing",
+      "paragraphs": [
+        "A useful estimate separates the removal of each layer, disposal, sheathing repair as a per-sheet allowance, housewrap, flashing at windows and roof lines, trim and the new siding. Fitchburg has been on the stretch energy code since 2017, so if the re-side rides along with an addition or a gut renovation, check with the building department what the wall has to meet. Alfa Construction, 39 miles away in Bellingham, gives free written estimates itemized line by line, and the [Fitchburg city page](/massachusetts/fitchburg) has local housing figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We found asbestos shingles under the vinyl on our Fitchburg house. Can they stay?",
+      "a": "Covering them again is sometimes done, but nailing through brittle cement shingles cracks them, and the sheathing behind stays out of sight. Most owners choose removal, which follows MassDEP rules and should be its own line on the estimate."
+    },
+    {
+      "q": "Does a 1950 Cape need new sheathing when the siding is replaced?",
+      "a": "Not always. Plank sheathing from that era is often sound and can stay once loose boards are refastened and rotted sections cut out. Plywood patches go where boards have failed, and a continuous weather barrier then covers the whole wall."
+    },
+    {
+      "q": "How much of the old trim on our house can be saved?",
+      "a": "Window casings and corner boards in decent shape can be scraped lead-safe, primed and kept, or wrapped. Rotted sills and drip caps are usually replaced. Settle which pieces stay before work starts, because the thickness of the new siding changes how much the trim stands out."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MassDEP 310 CMR 7.15; EPA RRP; Mass. DOER code list",
+  "derived": {"19": "7% built in the 1940s + 12% in the 1950s"}
+}

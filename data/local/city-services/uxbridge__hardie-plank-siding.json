@@ -1,0 +1,49 @@
+{
+  "meta": "HardiePlank in Uxbridge, MA: fastening fiber cement for a 120 mph design wind, corners and rakes, snow at the wall base, silica-safe cutting.",
+  "answer": "The state code gives Uxbridge a 120 mph design wind and a 40 psf ground snow load, and 3,486 of its 5,588 homes are detached houses open to weather on all four sides. On a two-story Colonial or Victorian, the HardiePlank nailing method and the corner details decide whether the boards stay tight through a nor'easter.",
+  "sections": [
+    {
+      "heading": "Finding the right row in the fastening table",
+      "paragraphs": [
+        "James Hardie publishes fastener tables that pair nail type, spacing and what lies behind the plank with a design wind speed. At 120 mph, blind nailing into sheathing alone may fall outside the allowed range for some plank widths, and face nailing into studs becomes the normal method. A written estimate should state which fastener and pattern will be used, so you can compare bids on equal terms.",
+        "Face nails go in snug, with the head flat against the board. Driving them too deep breaks the surface and cuts their holding power, which shows up first on the windward wall."
+      ]
+    },
+    {
+      "heading": "Corners and rakes, where suction peaks",
+      "paragraphs": [
+        "Wind pressure on a wall climbs near the outside corners and along the gable rakes, and that is where planks loosen first on poorly fastened jobs. Tight joints to the corner trim, full nailing at the end of each board and trim fastened to framing rather than sheathing keep those zones secure."
+      ]
+    },
+    {
+      "heading": "Snow piled at the foot of the wall",
+      "paragraphs": [
+        "A 40 psf ground load means drifts and plow piles that stay for weeks. Hardie asks for clearance above grade and above lower roofs; where Uxbridge driveways push snow against a garage wall, a little extra height at the base or a trim board kick plate is worth considering. Kick-out flashing at every roof-to-wall line moves meltwater into the gutter instead of onto the plank.",
+        "Butt joints get a flashing strip behind them rather than a bead of caulk, and every field cut is sealed before installation, so water that does reach an edge has nowhere to soak in."
+      ]
+    },
+    {
+      "heading": "Silica, weight and finish",
+      "paragraphs": [
+        "Cutting fiber cement releases respirable crystalline silica, so cuts belong outside with a dust-collecting saw or with shears. Long planks are heavy and flexible enough to snap if carried flat, so two-person handling is normal. ColorPlus factory finish and field paint over primed plank are both options. The [HardiePlank siding service](/services/hardie-plank-siding) explains the finishes, and the [Uxbridge page](/massachusetts/uxbridge) covers local housing.",
+        "Plank width also affects wind behavior. Wider planks have fewer courses and fewer fasteners per wall, so they rely more on each nail; narrower planks spread the load over more courses. On an exposed Uxbridge hilltop or open field lot, discuss plank width and fastener spacing together rather than choosing width by looks alone."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is HardiePlank too heavy for an older Uxbridge house?",
+      "a": "A sound wall carries it without trouble. Older houses may need sheathing or framing repairs first, and the plank must be nailed into solid wood, which on an antique frame can mean adding strapping to create nailing points."
+    },
+    {
+      "q": "Does fiber cement need caulk at every joint?",
+      "a": "No. James Hardie's instructions rely on flashing behind butt joints and gaps at trim in many places, and too much caulk can trap water. Ask the installer to follow the current instructions rather than habit."
+    },
+    {
+      "q": "Can HardiePlank match the narrow exposure on an old Colonial?",
+      "a": "Yes. Narrower plank widths can be installed at a tighter reveal, and the courses can be laid out to land evenly at window heads and sills. Smooth plank looks closer to painted wood than the deep wood-grain texture."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); Census ACS 2020-24 (B25024); ASTM C1186; James Hardie instructions",
+  "derived": {}
+}

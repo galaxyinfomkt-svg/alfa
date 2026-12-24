@@ -1,0 +1,47 @@
+{
+  "meta": "Board and batten in Northbridge, MA: vertical siding on gables, garages and additions of post-1980 homes, blocking, Z-flashing and batten spacing.",
+  "answer": "Northbridge added a large share of its housing after 1980: homes built in the 1980s through the 2010s make up 44 percent of the town today. On those Colonials, raised ranches and newer Capes, board and batten mostly goes on gables, garages and additions next to lap siding, and the vertical boards need blocking behind them and a flashing detail at every horizontal break.",
+  "sections": [
+    {
+      "heading": "A vertical accent on a lap-sided house",
+      "paragraphs": [
+        "The typical board and batten job in town is a gable end, a front bump-out or a garage face, with horizontal siding on everything else. Where the two meet, a Z-flashing or drip cap keeps water that runs down the vertical seams from slipping behind the lap below. A band board at that line gives the change in direction a clean edge and hides the flashing."
+      ]
+    },
+    {
+      "heading": "Nailing vertical boards on a house framed for horizontal siding",
+      "paragraphs": [
+        "Studs run up and down, so a vertical panel has nothing to grab between them except the sheathing. Most manufacturers call for horizontal furring or blocking at set intervals, or a sheathing thickness that meets their fastening rules. On a 1980s or 1990s house with thin OSB, strapping over the house wrap is often the practical fix, and it leaves a small drainage space behind the boards as a bonus.",
+        "Strapping also pushes the siding face outward, so window and door trim may need build-outs to stay proud of the new wall. Settle that before the strapping goes up, not after the first panel is hung."
+      ]
+    },
+    {
+      "heading": "Spacing that suits the house",
+      "paragraphs": [
+        "Batten spacing changes the look more than the panel material does. Narrow spacing reads traditional and farm-like; wide spacing reads modern. On a gable, ending the layout evenly at both rakes matters more than holding a fixed module, and a batten centered over the peak usually looks deliberate. A [board and batten new construction project](/projects/board-batten-siding-new-construction-ma) shows a complete vertical layout."
+      ]
+    },
+    {
+      "heading": "Materials and the bottom edge",
+      "paragraphs": [
+        "Fiber cement panels with matching battens, LP SmartSide panels and battens, and vinyl board and batten are the usual choices. With wood-based panels the bottom edge is the weak point: it needs clearance above grade and any roof, a sealed cut, and a drip edge so water leaves the wall instead of wicking up. The [board and batten siding service](/services/board-and-batten-siding) covers each material, and the [Northbridge page](/massachusetts/northbridge) has the town's housing figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a whole Northbridge house be done in board and batten, not just the gables?",
+      "a": "Yes. Full vertical siding works well on simple shapes such as a Cape or a modern farmhouse. Houses with many bump-outs and roof lines get busy in all-vertical siding, which is why many owners keep it to accents."
+    },
+    {
+      "q": "Will vertical siding on the garage clash with the lap on the house?",
+      "a": "Not if the color and trim tie them together. Using the same color with matching corner boards and a shared band height makes the change in profile look planned."
+    },
+    {
+      "q": "Should the battens be the same material as the panels?",
+      "a": "Usually yes. Matching materials expand, take paint and age at the same rate. Mixing a PVC batten over an engineered wood panel, for example, can lead to uneven paint wear and different movement in summer heat."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); manufacturer installation guides",
+  "derived": {"44": "14 + 13 + 10 + 7 percent of homes built in the 1980s, 1990s, 2000s and 2010s"}
+}

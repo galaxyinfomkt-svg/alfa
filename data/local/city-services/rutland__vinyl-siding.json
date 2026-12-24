@@ -1,0 +1,50 @@
+{
+  "meta": "Vinyl siding in Rutland, MA: replacing thin 1990s builder panels, a 116 mph design wind on open hill lots, nail hems and ASTM D3679 wind ratings.",
+  "answer": "Rutland built heavily in the 1990s and 2000s, 35% of its homes by the Census estimate, and much of that first siding was thin builder-grade vinyl. Replacing it is a chance to choose panels certified to ASTM D3679 and rated for the 116 mph design wind the state code assigns here, which matters on open lots near the top of a hill.",
+  "sections": [
+    {
+      "heading": "Why the original vinyl is wearing out",
+      "paragraphs": [
+        "Builder-grade panels from that era were often the thinnest on the market. After a few decades of sun they fade, especially on south and west walls, and become brittle enough that a stone thrown by a mower cracks them. Many also show ripples where nails were driven tight against the hem, which keeps the panel from sliding as it warms.",
+        "A replacement is not just a thicker panel. It is a chance to fix the parts that made the first job look tired: straighter starter strip, properly sized J-channel, corner posts set plumb and nails left a little proud of the hem."
+      ]
+    },
+    {
+      "heading": "Wind, hems and fasteners",
+      "paragraphs": [
+        "ASTM D3679 includes a wind load test, and manufacturers publish a design pressure rating for each panel. On an exposed Rutland lot with fields or a slope upwind, pick a panel whose rating covers the 116 mph design speed, and look for a rolled or double-thick nail hem, which resists tearing over the nail heads in a gust.",
+        "Fastener spacing comes from the maker's instructions, and nails should reach the framing or solid sheathing to the depth they specify. Gable ends and outside corners take the highest suction, so those are the walls to watch on a windy hilltop."
+      ]
+    },
+    {
+      "heading": "The pieces that hold the panels",
+      "paragraphs": [
+        "Starter strip, J-channel, corner posts, utility trim under windows and mounting blocks for lights and vents all carry or frame the panels. Builder jobs often skipped mounting blocks, cutting panels tight around fixtures, which pins them in place. New blocks give each fixture a flat, flashed base and let the panels move freely around them.",
+        "Soffit and fascia are usually redone at the same time, since old aluminum fascia coil tends to loosen and rattle in wind."
+      ]
+    },
+    {
+      "heading": "Movement still rules",
+      "paragraphs": [
+        "Rutland sees roughly 143 frost nights a year, and every panel needs space at its ends to shrink and grow through those swings. That applies equally to thick premium vinyl. For a stiffer, flatter wall with some added insulation, see the [Rutland insulated siding page](/massachusetts/rutland/insulated-siding). The [vinyl siding service](/services/vinyl-siding) lists colors and profiles.",
+        "Alfa Construction, HIC #192348, travels 32 miles from its Bellingham shop on Pearl Street and offers free estimates, written and broken out by item. The [Rutland town page](/massachusetts/rutland) has local housing data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I know if a vinyl panel is rated for Rutland's wind?",
+      "a": "Ask for the product's design pressure or wind speed rating from the manufacturer's literature and compare it with the 116 mph figure in the state code. A good estimate names the exact product line, so you can check it."
+    },
+    {
+      "q": "A few panels blew off one wall. Can we replace only those?",
+      "a": "You can, but old panels fade, so new ones of the same color often look brighter. Some owners move salvaged panels from a hidden wall to the visible one and put the new ones in back."
+    },
+    {
+      "q": "Should we pay more for thicker vinyl or for insulated vinyl?",
+      "a": "Thicker panels resist wind and waviness. Insulated panels add a foam backer that also stiffens the wall and covers the studs with insulation. On an oil-heated house, the insulated version is worth pricing side by side."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed., Table 301.2(2); ASTM D3679; NOAA normals",
+  "derived": {"35": "18% built in the 1990s + 17% built in the 2000s"}
+}

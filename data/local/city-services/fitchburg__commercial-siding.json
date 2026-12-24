@@ -1,0 +1,47 @@
+{
+  "meta": "Commercial and multi-family siding in Fitchburg, MA: apartment buildings, mill conversions and mixed-use blocks, phased by elevation under a permit.",
+  "answer": "Fitchburg has 3,534 homes in buildings of five or more units, from converted mill lofts to apartment blocks, and another 3,205 in three- and four-family buildings. Re-cladding buildings like these is planned one elevation at a time under a building permit, with tenants living inside, lead-safe rules on older painted surfaces and a cladding chosen for decades of hard use.",
+  "sections": [
+    {
+      "heading": "Mill conversions, apartment blocks and storefront rows",
+      "paragraphs": [
+        "Large buildings in the city fall into a few types. Brick mill buildings converted to lofts usually need siding only on additions, penthouses or stair towers. Wood-framed apartment blocks need the whole envelope. Mixed-use buildings around commercial areas such as the Moran Square historic district have shops below and apartments above. Each calls for a different staging plan and a different conversation with whoever manages the property."
+      ]
+    },
+    {
+      "heading": "Elevation by elevation, with people inside",
+      "paragraphs": [
+        "With 46% of Fitchburg homes rented, most multi-unit re-sides happen around tenants. A sound plan strips, wraps, flashes and closes one face before the next is opened, so no wall sits exposed in bad weather. It also covers written notice before work reaches each unit's windows, entrances and parking that stay usable, and dumpsters and chutes placed away from doors.",
+        "Order matters. The elevation in the worst shape, or the one facing the prevailing weather, usually goes first, and the busiest entrance is scheduled for the hours when the fewest people use it."
+      ]
+    },
+    {
+      "heading": "What the permit and the lead rule ask",
+      "paragraphs": [
+        "A re-side on a building this size runs under a permit per 780 CMR, and the building department may ask about the cladding's fire performance where buildings stand close together. Fiber cement, under ASTM C1186, is non-combustible, which simplifies that question; commercial-grade vinyl is lighter and needs no painting on large flat walls. In rental housing built before 1978, EPA RRP lead-safe practice applies to every painted surface the work disturbs."
+      ]
+    },
+    {
+      "heading": "Writing the proposal",
+      "paragraphs": [
+        "A proposal for a multi-unit building should break out each elevation, staging or lift access, removal and disposal, sheathing replacement counted by the sheet, wrap and flashing, trim, cladding and daily cleanup. Alfa Construction, based in Bellingham 39 miles away, writes those estimates line by line at no cost. Past work includes a [commercial building re-clad with new windows](/projects/commercial-siding-windows-massachusetts), and our [commercial siding service](/services/commercial-siding) and the [Fitchburg city page](/massachusetts/fitchburg) have more detail."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is a Fitchburg triple-decker handled like a commercial job?",
+      "a": "The permit path can differ from a single-family house, so ask the building department which part of 780 CMR applies. The planning looks a lot like any occupied building: tenants inside, tall walls, porch stacks and work phased by side."
+    },
+    {
+      "q": "What happens to the brick on a converted mill building?",
+      "a": "Brick walls are not sided. Work on mill buildings usually covers the framed parts, such as rooftop additions, stair and elevator towers and rear additions, where the new cladding meets masonry with proper flashing and sealant joints."
+    },
+    {
+      "q": "Can one elevation be done this year and the rest later?",
+      "a": "Yes, as long as each phase ends at a corner or trim line with the wrap and flashing fully closed. Ordering enough material for the whole building at the start helps the later phases match."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR 10th ed.; EPA RRP; MACRIS",
+  "derived": {"46": "100% minus 54% owner-occupied"}
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Siding replacement in Princeton, MA: what sits behind 1970s and 1980s siding, grooved panels and stained wood, and how to plan a full tear-off.",
+  "answer": "The typical Princeton house was built around 1975, and 40% of the town's homes date from the 1970s and 1980s. Re-sides here often strip grooved plywood panels, stained cedar or hardboard lap from houses that went up with little flashing, so the estimate should expect sheathing repair, new window flashing and a full weather barrier as much as new cladding.",
+  "sections": [
+    {
+      "heading": "What 1970s and 1980s walls tend to reveal",
+      "paragraphs": [
+        "Houses of that period were commonly clad in grooved plywood panels, stained cedar boards or shingles, or hardboard lap, often nailed straight over the sheathing with tar paper or nothing at all behind. Window flanges were sometimes left without flashing, and roof edges had no kick-outs. After decades on a wooded lot the damage gathers at the bottoms of panels, under windows and wherever a roof dumps water onto a wall.",
+        "Hardboard lap from those years swells and flakes once its paint lets go, and plywood panel siding can delaminate along its lower edge. Both are a sign that the wall behind needs inspecting, not just the surface."
+      ]
+    },
+    {
+      "heading": "The farmhouses are a different tear-off",
+      "paragraphs": [
+        "Princeton's antique farmhouses and village houses carry their own layers: original clapboard, sometimes mid-century asbestos-cement shingles, then aluminum or vinyl on top. Old painted surfaces on any house built before 1978 call for lead-safe setup, and cement shingles that contain asbestos come off under MassDEP's 310 CMR 7.15. Plank sheathing on these houses is usually sound but rarely flat, which affects how straight the new courses will run."
+      ]
+    },
+    {
+      "heading": "Deciding what goes back on",
+      "paragraphs": [
+        "On exposed lots, owners here often pick fiber cement or heavy-gauge vinyl rated for high winds, fastened to the maker's wind specifications. A contemporary can go back to vertical boards or panels, this time over proper wrap and flashing, and a farmhouse usually returns to lap. The [clapboard page for Princeton](/massachusetts/princeton/clapboard-siding) goes into reveal and trim on the older houses, and our [siding replacement overview](/services/siding) sets the materials side by side."
+      ]
+    },
+    {
+      "heading": "A written scope for a rural parcel",
+      "paragraphs": [
+        "Large wooded lots make access part of the job. A good estimate says where the dumpster will sit, how far material travels from the driveway to the wall, and how lawns, gardens and septic areas are protected from trucks and debris. Beyond that, ask for each layer's removal, disposal, sheathing repair priced by the sheet, wrap, flashing, trim and siding as separate lines.",
+        "Alfa Construction is 33 miles away in Bellingham and gives free written estimates. The [Princeton town page](/massachusetts/princeton) has more on local homes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our 1980s Princeton contemporary has stained plywood panels. Can we keep the vertical look?",
+      "a": "Yes. Fiber cement or engineered wood panels with battens, or vertical boards, keep that style while adding the weather barrier and flashing the original wall never had."
+    },
+    {
+      "q": "How can we tell if the sheathing is bad before the old siding comes off?",
+      "a": "Soft spots when you press on the siding, stains inside closets on outside walls and swollen panel bottoms are all clues. Most of it only becomes certain at tear-off, which is why sheathing repair is listed by the sheet."
+    },
+    {
+      "q": "Should we re-side before or after replacing windows?",
+      "a": "At the same time, if both are on the list. New windows flashed into a new weather barrier make the tightest wall, while doing them later means cutting into fresh siding."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MassDEP 310 CMR 7.15; EPA RRP",
+  "derived": {"40": "17% built in the 1970s + 23% in the 1980s"}
+}

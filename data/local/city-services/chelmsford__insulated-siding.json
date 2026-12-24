@@ -1,0 +1,48 @@
+{
+  "meta": "Insulated vinyl siding in Chelmsford, MA: electric and oil heated homes, thin-walled 1950s and 1960s houses, window extensions and water behind the foam.",
+  "answer": "In Chelmsford 2,471 occupied homes heat with electricity or fuel oil rather than gas, and many of them are 1950s and 1960s houses with little insulation in their walls. Insulated vinyl siding, built to ASTM D7793, adds a continuous foam layer over the studs during a re-side, which is why owners of those houses ask about it most.",
+  "sections": [
+    {
+      "heading": "Who in Chelmsford gets the most out of the foam",
+      "paragraphs": [
+        "The Census counts 1,409 Chelmsford homes on electric heat and 1,062 on oil. For those households, every bit of heat that leaks through the wall is expensive. Gas heats most of town, 77% of homes, so on a gas-heated house the case for insulated siding leans more on comfort and a flatter wall than on fuel savings.",
+        "The foam backer covers the wood studs, which in an uninsulated or thinly insulated wall are a direct path for heat to escape. It complements cavity insulation and does not replace it. If the walls are empty, the tear-off is a chance to have insulation blown in from the outside before the new wrap goes on, which usually does more than the siding alone."
+      ]
+    },
+    {
+      "heading": "Window and door openings get deeper",
+      "paragraphs": [
+        "A foam-backed panel stands farther from the sheathing than standard vinyl, so the existing window trim may end up flush with or behind the new face. On a mid-century Chelmsford ranch with original or early replacement windows, each opening needs a decision: extend the jamb with new trim, use a deeper J-channel or a window surround made for insulated siding, or replace the window while the wall is open.",
+        "Doors, hose bibs, dryer vents, outlets and the gas meter all need the same thought. Light blocks and utility mounts made for thicker panels keep those penetrations flashed and neat."
+      ]
+    },
+    {
+      "heading": "Keeping water moving behind the foam",
+      "paragraphs": [
+        "The foam is shaped to the back of the panel, and the better products have grooves that let water drain down and out. That only works over a continuous water barrier lapped like shingles, with flashing at every opening and roof line. Insulated vinyl still moves with temperature like standard vinyl, so nails go in the center of the slots and panel ends get their expansion gap."
+      ]
+    },
+    {
+      "heading": "Codes and next steps",
+      "paragraphs": [
+        "Chelmsford has followed the stretch energy code since 2011 and moved to the municipal opt-in code in July 2024. Those rules aim at new construction and major renovations, and a re-side on its own is generally outside them, but an addition built at the same time may not be. The [insulated siding service page](/services/insulated-siding) explains R-values, and the [Chelmsford town page](/massachusetts/chelmsford) has more local housing figures. For a thinner panel, compare with our [vinyl siding notes for Chelmsford](/massachusetts/chelmsford/vinyl-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We heat with electric baseboard in Chelmsford. Is insulated siding worth considering?",
+      "a": "It is one of the situations where it makes the most sense, along with cavity insulation if the walls are empty. Ask for a blower door or energy assessment to see where the house loses most of its heat before deciding."
+    },
+    {
+      "q": "Can Mass Save help with wall insulation before the re-side?",
+      "a": "National Grid customers can request a home energy assessment through the Mass Save program, which reviews insulation and air sealing. Schedule it before the siding comes off so any wall work can be coordinated."
+    },
+    {
+      "q": "Will insulated siding make our ranch look different?",
+      "a": "The panel is stiffer, so walls look flatter, and trim around windows will look shallower unless it is built out. Most owners notice the straighter lines more than the added depth."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); Mass. DOER adoption list; ASTM D7793",
+  "derived": {"2471": "1409 electric + 1062 oil"}
+}

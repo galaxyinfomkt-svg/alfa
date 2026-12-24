@@ -1,0 +1,43 @@
+{
+  "meta": "Engineered wood siding in Leicester, MA: LP SmartSide on 1970s and 1980s homes, replacing old hardboard, snow clearances and sealing every cut end.",
+  "answer": "Houses from the 1970s and 1980s make up about 23 percent of Leicester's homes, and raised ranches and garrison Colonials of that period were often first sided in hardboard or plywood panels. LP SmartSide is a natural successor on them, lighter than fiber cement and workable with carpentry tools, provided every cut end is sealed and the bottom edge stays clear of Leicester's deep snowbanks.",
+  "sections": [
+    {
+      "heading": "What the 1970s siding tells you",
+      "paragraphs": [
+        "Older hardboard lap and grooved plywood panels were widely used in that period, and both fail in a familiar way: swollen drip edges, flaking paint along the bottom of each board and mushy spots where a downspout splashes. When those boards come off, the sheathing behind the worst spots usually needs repair, and it is worth checking the rim joist and sill plate in the same areas.",
+        "Today's engineered wood is a different product. LP SmartSide strands are coated with resin and treated through LP's SmartGuard process, which uses zinc borate to resist fungal decay and termites. The face is embossed with a cedar grain or left smooth, and it comes primed or prefinished."
+      ]
+    },
+    {
+      "heading": "Snow load and the bottom course",
+      "paragraphs": [
+        "The state code assigns Leicester a 50 psf ground snow load, which means plowed piles and drifts that sit against the base of a wall for weeks. LP calls for a set gap between the lowest board and finished grade, and a smaller one above any roof, deck or step. Keep those gaps, and plan where snow is pushed so it does not land on the siding.",
+        "At roof-to-wall lines, a kick-out flashing turns melting water into the gutter instead of letting it soak the boards below. Where a deck ledger meets the wall, flash above it and leave the required space between the deck boards and the siding."
+      ]
+    },
+    {
+      "heading": "Cutting, sealing and painting on site",
+      "paragraphs": [
+        "Each saw cut opens the strand core to water. Every field cut, including the short pieces around windows and the notches at soffits, gets a coat of primer or an edge sealer before it goes up. Nails go in flush, never countersunk, and any that sink below the surface get filled and sealed.",
+        "Engineered wood is impact-tolerant, which helps on a busy lot where a snow blower, a basketball or a mower can strike the wall. It also cuts and nails with ordinary tools, so there is no silica dust to manage. A finish coat within the time LP specifies protects primed boards."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is LP SmartSide just an updated version of the hardboard on our 1970s Leicester house?",
+      "a": "Both are wood-based, but SmartSide uses treated strands bonded with resin rather than pressed fibers, which makes it far more resistant to swelling. It still needs sealed cut ends and proper clearances to perform."
+    },
+    {
+      "q": "How does engineered wood compare with fiber cement for a raised ranch?",
+      "a": "Engineered wood is lighter, easier to handle and more impact-tolerant. Fiber cement is non-combustible and holds factory color longer. The [fiber cement page for Leicester](/massachusetts/leicester/hardie-plank-siding) covers that option in detail."
+    },
+    {
+      "q": "What should a written estimate for LP SmartSide list?",
+      "a": "Removal and disposal of the old siding, sheathing repairs, wrap and flashing, trim, the siding product and finish, and how cut ends are sealed. Our [engineered wood service page](/services/engineered-wood-siding) and the [Leicester page](/massachusetts/leicester) have more detail."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed., Table 301.2(2); LP SmartSide installation guide",
+  "derived": {"23": "1970s 14% + 1980s 9%"}
+}

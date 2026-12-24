@@ -1,0 +1,43 @@
+{
+  "meta": "Clapboard siding in Chelmsford, MA: reading the Italianate, Greek Revival and Federal houses on the state inventory, and setting the reveal to match.",
+  "answer": "Most of the older Chelmsford buildings on the state's historic inventory are nineteenth-century: 223 of the 345 recorded are dated to the 1800s, and the most common styles are Italianate, Greek Revival and Federal. All three were clapboarded, and each sets its own rules for reveal, corner boards and trim that a new lap wall should follow.",
+  "sections": [
+    {
+      "heading": "What each style expects from the boards",
+      "paragraphs": [
+        "Federal houses, of which the inventory counts 31 in town, carry narrow exposures and thin, flat trim, so the wall reads as a fine, even texture. Greek Revival, with 35 entries, steps up to wide corner boards, sometimes built as pilasters, and a broad frieze under the eaves. Italianate, the most recorded style at 39, adds bracketed cornices and tall window heads with heavy caps.",
+        "The shadow line has to sit comfortably against those elements. A modern stock plank with a wide exposure, laid on a Federal house, makes the windows look small and the trim look thin. On older Chelmsford houses the old boards themselves are the guide: measure several courses before any are removed and keep that exposure."
+      ]
+    },
+    {
+      "heading": "Laying out courses around the windows",
+      "paragraphs": [
+        "Good clapboard work starts with a story pole, a stick marked with every course from the sill plate to the eaves. The layout is adjusted a little at a time so a full board lands just above each window head and just below each sill, avoiding thin slivers that trap water and look patched. Courses then run level from corner to corner on all four walls.",
+        "Butt joints should be staggered and backed by a flashing strip, and every window head gets a cap flashing lapped under the wrap above it. Where an addition meets the original house, the new courses ought to line up with the old ones, which takes planning on a house that settled over a century or more."
+      ]
+    },
+    {
+      "heading": "Material choices on a Chelmsford lap wall",
+      "paragraphs": [
+        "Clapboard is a profile, so the same layout can be built in cedar, fiber cement (ASTM C1186), engineered wood or vinyl (ASTM D3679). On a house in the Chelmsford Center Historic District, the local commission usually favors wood or a smooth-faced fiber cement board at a historic exposure. On a 1960s or 1970s house outside the district, any of the four can work, and the choice comes down to maintenance and budget.",
+        "The [clapboard siding service page](/services/clapboard-siding) compares the four materials, and the [Chelmsford town page](/massachusetts/chelmsford) has more on local districts. For a fiber cement version, see our notes on [HardiePlank in Chelmsford](/massachusetts/chelmsford/hardie-plank-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Greek Revival in Chelmsford has wide corner boards. Should we keep them?",
+      "a": "Yes. They are part of the style and give the clapboard a clean edge to stop against. If they are rotten, have them rebuilt to the same width and profile rather than replaced with narrow stock trim."
+    },
+    {
+      "q": "Can new clapboard match the exposure of the old boards?",
+      "a": "In wood, any exposure is possible. Fiber cement and vinyl come in fixed widths, so ask which product gets closest to the measured reveal on your house before choosing."
+    },
+    {
+      "q": "We found square nails and hand-cut boards under our vinyl. What now?",
+      "a": "That is the original nineteenth-century wall. If it is sound, it can be repaired and painted, or covered again properly. If it is too far gone, record the exposure and trim before it is removed so the replacement follows it."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; ASTM C1186; ASTM D3679",
+  "derived": {}
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Board and batten in Fitchburg, MA: vertical siding on ranch homes, gables and additions, blocking or furring, and flashing at each horizontal break.",
+  "answer": "Fitchburg has 7,522 detached single-family homes, and many of the ranches and split-levels among them went up in the 1960s and 1970s, which together account for 17% of the city's housing. Board and batten is a common way to freshen those low, wide houses, usually on gables, a garage face or an addition, and it needs solid wood to nail into plus a flashed break at every horizontal line.",
+  "sections": [
+    {
+      "heading": "Why a ranch wall needs extra wood behind vertical boards",
+      "paragraphs": [
+        "Lap siding nails into a stud at every course. Vertical panels and battens run parallel to the studs, so between them there is nothing to hold a nail unless horizontal blocking or furring goes on first. On a 1960s ranch with plank or fiberboard sheathing, furring over the wrap also leaves a small air gap that lets the back of the boards dry, useful in a city at 452 feet that spends long stretches of winter below freezing.",
+        "Battens nailed only into the panel, with nothing solid behind, tend to loosen over a few seasons. The nailing pattern belongs in the plan before the first board is cut."
+      ]
+    },
+    {
+      "heading": "Breaking the wall where the gable begins",
+      "paragraphs": [
+        "The most common layout here keeps lap or shingles on the main body and switches to vertical in the gable triangle. That change of direction is where vertical walls leak: water running down a batten seam meets the horizontal line and needs a Z-flashing or a sloped band board to carry it out past the siding below. The same detail goes above every window and door head and at the floor line of a two-story addition."
+      ]
+    },
+    {
+      "heading": "Spacing, width and the material",
+      "paragraphs": [
+        "Wide boards with battens far apart read as a farmhouse or barn; tighter spacing gives a crisper, more modern rhythm on a low ranch. Fiber cement panels with fiber cement battens, LP SmartSide and vinyl all work. Fiber cement and engineered wood hold paint for darker colors, and vinyl keeps upkeep low on a detached garage.",
+        "For a finished example, see [board and batten on a new-construction home](/projects/board-batten-siding-new-construction-ma), and the [board and batten service page](/services/board-and-batten-siding) covers each material in more depth."
+      ]
+    },
+    {
+      "heading": "Additions and garages behind the older blocks",
+      "paragraphs": [
+        "Converted mill lofts and Victorian multi-family buildings fill Fitchburg's older streets, and vertical siding rarely belongs on their main facades. It does suit rear additions, carriage barns and detached garages behind those buildings, where a vertical face sets the new work apart from the old. The [Fitchburg city page](/massachusetts/fitchburg) describes the city's housing mix, and [engineered wood in Fitchburg](/massachusetts/fitchburg/engineered-wood-siding) explains LP's panel and lap options."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we put board and batten on just the gables of our Fitchburg ranch?",
+      "a": "Yes, and that is its most common use in the city. The siding below stays, a flashed band board marks the change, and the vertical boards start above it."
+    },
+    {
+      "q": "Do battens hide the seams between panels completely?",
+      "a": "They cover the joints, but the panel edges behind still need the gap and the sealant or flashing the manufacturer calls for. The batten is trim over a sealed joint, not the seal itself."
+    },
+    {
+      "q": "Which way should the furring run behind vertical siding?",
+      "a": "Horizontally, so every board crosses several strips. Solid horizontal strips can dam water, so strips with gaps cut in them, or a drainage mat, leave a path for water to run down behind the boards."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25034); manufacturer installation instructions",
+  "derived": {"17": "10% built in the 1960s + 7% in the 1970s"}
+}

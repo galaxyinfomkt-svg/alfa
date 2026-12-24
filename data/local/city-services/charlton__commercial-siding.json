@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial and multi-family siding in Charlton, MA: apartment buildings, three- and four-family houses, permits, tenants and phasing a re-clad.",
+  "answer": "Charlton is mostly single-family, but the Census counts 351 homes in buildings of five or more units and another 299 in three- and four-family buildings. Re-siding those buildings is a different job from a house: it runs under a building permit, it is phased one elevation at a time, and the people who live inside have to keep using their entrances, parking and windows throughout.",
+  "sections": [
+    {
+      "heading": "Charlton's apartment and multi-unit stock",
+      "paragraphs": [
+        "Those 650 units in larger buildings, plus 154 in two-family houses, make up roughly 15% of the town's homes. Most of the rest of the town is owner-occupied single-family housing, so each multi-unit building is a case of its own, whether it is an apartment block, a condominium or an older house divided into units. Each has an owner or association that has to approve the scope, the schedule and the color, sometimes through a board vote.",
+        "For a condominium, the documents usually say who owns the exterior walls and who pays for them. Settling that before the estimate is requested saves weeks of back and forth."
+      ]
+    },
+    {
+      "heading": "Working elevation by elevation with people at home",
+      "paragraphs": [
+        "A building with tenants is re-clad one face at a time. Each elevation is stripped, inspected, repaired, wrapped, flashed and closed before the next is opened, so no wall is left exposed overnight to rain or a sudden drop in temperature. Residents get notice of which side is active, when windows should stay closed and where to park.",
+        "Entrances need protected walkways under staging, and debris chutes or lifts are placed away from doors and play areas. Window air conditioners, satellite dishes and other items attached to the wall are a recurring complication and should be listed with the owner beforehand."
+      ]
+    },
+    {
+      "heading": "Permit, code and lead on rental property",
+      "paragraphs": [
+        "Commercial and multi-family re-siding runs under a building permit following the state building code (780 CMR), and the drawings or scope may need more detail than a house job. Fire separation between units and the fire rating of exterior walls close to a property line are among the questions the building department can raise. Non-combustible fiber cement makes some of those answers simpler.",
+        "In the Census estimate, 40% of Charlton's housing predates 1980. On rental property built before 1978, painted surfaces are treated as lead, and the EPA's lead-safe rules for renovation apply, including notice to occupants."
+      ]
+    },
+    {
+      "heading": "Material, access and examples",
+      "paragraphs": [
+        "Fiber cement and commercial-grade vinyl are the usual choices, with the decision driven by budget, fire separation and how much maintenance the owner wants to carry. Charlton's location next to the Mass Pike makes deliveries of material and dumpsters straightforward. A [commercial siding job](/projects/commercial-siding-massachusetts) and a [commercial building re-clad with new windows](/projects/commercial-siding-windows-massachusetts) show finished work, the [commercial siding service](/services/commercial-siding) describes the process, and the [Charlton town page](/massachusetts/charlton) covers the local housing mix."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Charlton condo association is planning a re-side. What should we have ready?",
+      "a": "The documents that define exterior responsibility, any reserve study, a list of known leaks or damage and a decision on who signs off on color and scope. That makes estimates comparable from the start."
+    },
+    {
+      "q": "Do tenants in a Charlton apartment building have to move out during re-siding?",
+      "a": "No. Work is phased by elevation so units stay occupied. Residents need notice of which side is active, and access to entrances is kept open with protected walkways."
+    },
+    {
+      "q": "Does a fire-rated wall change the siding choice?",
+      "a": "It can. Walls close to a property line or between units may need a non-combustible cladding or a specific assembly. Fiber cement is often chosen for that reason. Confirm requirements with the building department before choosing."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25034); 780 CMR 10th ed.; EPA RRP",
+  "derived": {"650": "351 in 5+ units + 299 in 3-4 units", "15": "(351+299+154) / 5,197 = 15.5%"}
+}

@@ -1,0 +1,50 @@
+{
+  "meta": "Engineered wood siding in Northbridge, MA: LP SmartSide on Capes and ranches, ground and deck clearance, sealed cuts and painting in cold weather.",
+  "answer": "Cape Cod and ranch homes fill many Northbridge neighborhoods, and on those one-story walls the siding sits close to the lawn, the deck and the driveway. LP SmartSide engineered wood takes bumps better than fiber cement, but on these houses it is the low clearances, not the board, that decide how long the wall lasts.",
+  "sections": [
+    {
+      "heading": "One-story walls, close to everything",
+      "paragraphs": [
+        "Homes built in the 1950s and 1960s make up 19 percent of the town, and on a ranch from those decades the bottom course is often only a short step above the soil, with a back deck tucked under the kitchen windows. LP's instructions call for a gap between the siding and finished grade and another above any roof, deck or patio. Where mulch and topsoil have crept up over the years, regrading or a stone strip may be needed before the boards go back on.",
+        "Deck ledgers bolted through the wall need their own flashing over the top and a clear gap between the deck boards and the siding, so splash and snowmelt do not sit against the board ends."
+      ]
+    },
+    {
+      "heading": "Every cut sealed, every time",
+      "paragraphs": [
+        "SmartSide strands are treated with zinc borate, but a fresh saw cut exposes the core. Each field cut gets primer or paint before the board is fastened, including notches around outlets, hose bibs and dryer vents. Butt joints use factory-finished ends or sealed cuts, with flashing behind them.",
+        "Nail placement matters as much as sealing. Fasteners should sit snug with the surface; a nail gun set too hot punches the head below the face and opens a small cup that holds water. Those dimples need to be filled and touched up before the paint goes on."
+      ]
+    },
+    {
+      "heading": "Paint timing in a cold town",
+      "paragraphs": [
+        "Engineered wood arrives primed or prefinished. Primed boards need their finish coats within the window LP sets, and most exterior paints list a minimum application temperature. Northbridge averages 5 nights a year at or below zero and a long, chilly shoulder season, so site painting should be scheduled for stretches that stay above the paint's minimum through the night."
+      ]
+    },
+    {
+      "heading": "When to choose it over fiber cement",
+      "paragraphs": [
+        "Engineered wood is lighter, cuts with ordinary carpentry blades and avoids the silica dust of fiber cement, which makes it practical on small houses with tight side yards. Fiber cement resists fire and tolerates standing water better. The [HardiePlank page for Northbridge](/massachusetts/northbridge/hardie-plank-siding) explains that option, the [engineered wood siding service](/services/engineered-wood-siding) covers SmartSide in depth, and the [Northbridge page](/massachusetts/northbridge) has local housing data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Northbridge ranch has a deck right up against the siding. What changes there?",
+      "a": "The siding should stop above the deck surface with the gap LP specifies, and the ledger needs flashing over it. Sometimes the bottom row of deck boards next to the house is removed or the siding is trimmed back to create that space."
+    },
+    {
+      "q": "Can engineered wood be painted a dark color?",
+      "a": "Yes. Unlike vinyl, it does not distort from heat buildup, though dark paint fades faster on sunny walls. LP's prefinished colors are another option if you want a factory coat."
+    },
+    {
+      "q": "How can I tell if engineered wood was installed correctly?",
+      "a": "Look for sealed cut ends, clearances at grade and above roofs and decks, nail heads flush rather than driven into the surface, and kick-out flashing where roofs meet walls. Those are the details worth checking first."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); NOAA RCC-ACIS 1991-2020; LP SmartSide installation guide",
+  "derived": {
+    "19": "10 percent built in the 1950s + 9 percent built in the 1960s"
+  }
+}
