@@ -3,6 +3,7 @@ import { getCoreCitySlugs } from "@/data/cities";
 import { getAllServiceSlugs } from "@/data/services";
 import { getAllProjectSlugs } from "@/data/projects";
 import { getAllBlogSlugs } from "@/data/blog";
+import cityServicePairs from "@/lib/cityServicePairs.generated.json";
 
 const BASE_URL = "https://alfapaintingcarpentry.com";
 const SITE_CONTENT_UPDATED = "2026-10-16";
@@ -70,10 +71,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
+  // ─── Cidade x material (fase 3, 23/12/2026): so os pares com texto proprio ───
+  const cityServicePages: MetadataRoute.Sitemap = (cityServicePairs as string[]).map((k) => ({
+    url: `${BASE_URL}/massachusetts/${k.replace("__", "/")}`,
+    lastModified: "2026-12-23",
+    changeFrequency: "monthly" as const,
+    priority: 0.75,
+  }));
+
   return [
     ...staticPages,
     ...servicePages,
     ...cityPages,
+    ...cityServicePages,
     ...projectPages,
     ...blogPages,
   ];

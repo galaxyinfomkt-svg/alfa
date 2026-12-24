@@ -56,6 +56,30 @@ def local_text(slug, d):
 
 
 
+LABEL = dict(re.findall(r'"?([a-z-]+)"?:\s*"([^"]+)"', open(os.path.join(R, "lib/cityServiceLabels.ts"), encoding="utf-8").read()))
+
+
+def pair_text(c, s, d):
+    """Texto visivel do molde cidade x servico (app/massachusetts/[city]/[service]); nav fica de fora."""
+    name = ficha.city_entry(c)["name"]; lab = LABEL[s]
+    out = [f"{lab} in {name} , MA", plain(d["answer"]), "Call (508) 590-9193"]
+    for sec in d["sections"]:
+        out.append(sec["heading"]); out += [plain(p) for p in sec["paragraphs"]]
+    out.append(f"{lab}: {name} questions")
+    for f in d["faqs"]:
+        out += [f["q"], plain(f["a"])]
+    out.append("Sources: " + d["sources"])
+    out.append(f"Get a free siding estimate in {name} {NEW_CTA} Prefer to talk? Call (508) 590-9193")
+    return " ".join(out)
+
+
+def key_of(u):
+    p = u.replace(BASE, "")
+    if p.startswith("/massachusetts/") and p.count("/") == 3:
+        return p.split("/", 2)[2].replace("/", "__")
+    return p.rsplit("/", 1)[1]
+
+
 def block(d):
     out = [plain(d["answer"])]
     for s in d["sections"]:
@@ -133,6 +157,13 @@ def load():
         s = os.path.basename(f)[:-5]; u = f"{BASE}/projects/{s}"
         if u in pages:
             pages[u] = local_project(json.load(open(f, encoding="utf-8")), pages[u]); local.add(u)
+    for f in glob.glob(os.path.join(R, "data/local/city-services/*.json")):
+        k = os.path.basename(f)[:-5]; c, s = k.split("__", 1)
+        try:
+            pages[f"{BASE}/massachusetts/{c}/{s}"] = pair_text(c, s, json.load(open(f, encoding="utf-8")))
+            local.add(f"{BASE}/massachusetts/{c}/{s}")
+        except Exception as e:
+            print("ERRO lendo", k, e)
     if f"{BASE}/about" in pages:
         pages[f"{BASE}/about"] = ABOUT_REV.sub("Read what homeowners wrote about us on Google.", pages[f"{BASE}/about"])
     return pages, local
@@ -161,7 +192,7 @@ if __name__ == "__main__":
     lw = sorted(((worst[u][0], u, worst[u][1]) for u in local), reverse=True)
     lok = sum(1 for x in lw if x[0] < 0.10)
     print(f"cidades com texto proprio: {len(lw)}; passam: {lok}")
-    sel = [x for x in lw if not only or x[1].rsplit('/', 1)[1] in only]
+    sel = [x for x in lw if not only or key_of(x[1]) in only]
     for jac, u, v in sel[:top if not only else len(sel)]:
         print(f"  {jac*100:5.1f}%  {u.replace(BASE,'')}  x  {(v or '').replace(BASE,'')}")
     allw = max(worst.items(), key=lambda x: x[1][0])
@@ -169,5 +200,5 @@ if __name__ == "__main__":
     json.dump({u.replace(BASE, ''): [round(worst[u][0], 4), (worst[u][1] or '').replace(BASE, '')] for u in urls},
               open(os.path.join(R, "scripts/conteudo/_pares.json"), "w"), indent=0)
     if gate is not None:
-        bad = [x for x in lw if x[0] >= gate and (not only or x[1].rsplit('/', 1)[1] in only)]
+        bad = [x for x in lw if x[0] >= gate and (not only or key_of(x[1]) in only)]
         sys.exit(1 if bad else 0)

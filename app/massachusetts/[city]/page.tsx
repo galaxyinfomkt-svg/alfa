@@ -16,6 +16,8 @@ import FormEmbed from "@/components/FormEmbed";
 import SiteVideo from "@/components/SiteVideo";
 import RichText from "@/components/RichText";
 import { localCities } from "@/lib/localCities.generated";
+import { localCityServices } from "@/lib/localCityServices.generated";
+import { SERVICE_LABEL, SERVICE_ORDER } from "@/lib/cityServiceLabels";
 
 /* So fotos deitadas com 1600px+ de largura e sem lixo/escada/obra na cena:
    as menores e as em pe ficam borradas em tela cheia. A rotacao e por cidade, entao duas
@@ -92,6 +94,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
   ];
 
   const local = localCities[city.slug];
+  const pairLinks = SERVICE_ORDER.filter((x) => localCityServices[`${city.slug}__${x}`]);
   if (local) {
     const pageFaqs = local.faqs;
     const faqSchema = {
@@ -164,8 +167,9 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
                 </div>
               ))}
             </article>
+            <div className="self-start lg:sticky lg:top-32 space-y-6">
             {profile && (
-              <figure className="bg-card shadow-soft rounded-[2rem] p-6 md:p-8 self-start lg:sticky lg:top-32">
+              <figure className="bg-card shadow-soft rounded-[2rem] p-6 md:p-8">
                 <dl className="grid grid-cols-2 gap-x-6 gap-y-5">
                   <div><dt className="text-sm text-ink-soft">Median year built</dt><dd className="text-3xl font-bold text-ink tabular-nums">{profile.h.medianYearBuilt}</dd></div>
                   <div><dt className="text-sm text-ink-soft">Homes</dt><dd className="text-3xl font-bold text-ink tabular-nums">{fmtInt(profile.h.housingUnits)}</dd></div>
@@ -175,6 +179,16 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
                 <figcaption className="mt-6 pt-4 border-t border-line text-xs text-ink-soft">Census ACS 2020-2024</figcaption>
               </figure>
             )}
+            {pairLinks.length > 0 && (
+              <nav aria-label={`Siding by material in ${city.name}`} className="bg-card shadow-soft rounded-[2rem] p-6 md:p-8">
+                <ul className="space-y-2">
+                  {pairLinks.map((x) => (
+                    <li key={x}><Link href={`/massachusetts/${city.slug}/${x}`} className="font-semibold text-ink underline underline-offset-2 decoration-alfa-gold decoration-2">{SERVICE_LABEL[x]} in {city.name}</Link></li>
+                  ))}
+                </ul>
+              </nav>
+            )}
+            </div>
           </div>
         </section>
 

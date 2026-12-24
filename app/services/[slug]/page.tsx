@@ -11,6 +11,8 @@ import { fitTitle, fitDescriptionWithTail, stripTrailingPhone } from "@/lib/serp
 import { getServiceBySlug, getAllServiceSlugs, getAllServices } from "@/data/services";
 import RichText from "@/components/RichText";
 import { localServices } from "@/lib/localPages.generated";
+import { localCityServices } from "@/lib/localCityServices.generated";
+import { cities } from "@/data/cities";
 
 /* Normas e materiais POR material. Antes havia um bloco unico em todas as 9
    paginas, que falava de Hardie e de janelas Andersen ate na pagina de vinyl
@@ -96,6 +98,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   const summary = getAllServices().find((s) => s.slug === slug)?.cardSummary ?? service.description;
   const std = standards[slug] ?? standards.siding;
   const others = getAllServices().filter((s) => s.slug !== slug);
+  const pairCities = cities.filter((c) => localCityServices[`${c.slug}__${slug}`]);
   // Texto proprio (data/local/services/<slug>.json): substitui visao geral, problemas, processo,
   // beneficios, avaliacoes e FAQ, que se repetiam nas 9 paginas de servico.
   const local = localServices[slug];
@@ -316,6 +319,15 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             <h2 className="text-2xl md:text-3xl font-bold text-ink mb-3">Where we install</h2>
             <p className="text-ink-soft mb-5">We install {service.shortName.toLowerCase()} across MetroWest, Worcester County and Norfolk County.</p>
             <Link href="/massachusetts" className="font-bold text-ink underline underline-offset-4 decoration-alfa-gold decoration-2">See the full service area</Link>
+            {pairCities.length > 0 && (
+              <nav aria-label={`${service.shortName} by town`} className="mt-6">
+                <ul className="flex flex-wrap gap-x-4 gap-y-2">
+                  {pairCities.map((c) => (
+                    <li key={c.slug}><Link href={`/massachusetts/${c.slug}/${slug}`} className="text-ink-soft hover:text-ink underline underline-offset-2">{c.name}</Link></li>
+                  ))}
+                </ul>
+              </nav>
+            )}
           </div>
           <div>
             <h2 className="text-2xl md:text-3xl font-bold text-ink mb-5">Other siding we install</h2>

@@ -1,4 +1,6 @@
 import type { NextConfig } from "next";
+import fs from "fs";
+import path from "path";
 
 const nextConfig: NextConfig = {
   images: {
@@ -152,13 +154,21 @@ const nextConfig: NextConfig = {
       "clapboard-siding", "board-and-batten-siding", "insulated-siding",
       "engineered-wood-siding", "commercial-siding",
     ];
-    const cityServiceMatrixRedirects = [
-      {
-        source: `/massachusetts/:city/:service(${SIDING_SERVICE_SLUGS.join("|")})`,
-        destination: "/massachusetts/:city",
+    // FASE 3 (23/12/2026, ordem da Rhai "pode recriar"): o par cidade x material volta a existir
+    // quando tem texto proprio (data/local/city-services/<cidade>__<servico>.json -> gera_pares.py).
+    // So os pares AINDA sem texto seguem indo (308) para a pagina da cidade.
+    const publishedPairs = new Set<string>(
+      JSON.parse(fs.readFileSync(path.join(process.cwd(), "lib/cityServicePairs.generated.json"), "utf-8")),
+    );
+    const cityServiceMatrixRedirects = CITY_SLUGS.flatMap((city) => {
+      const pending = SIDING_SERVICE_SLUGS.filter((svc) => !publishedPairs.has(`${city}__${svc}`));
+      if (pending.length === 0) return [];
+      return [{
+        source: `/massachusetts/${city}/:service(${pending.join("|")})`,
+        destination: `/massachusetts/${city}`,
         permanent: true,
-      },
-    ];
+      }];
+    });
 
     // Projetos sem nenhum siding (escada de deck, estrutura, janelas) sairam do
     // portfolio na mesma auditoria.
