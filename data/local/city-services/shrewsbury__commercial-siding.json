@@ -1,0 +1,53 @@
+{
+ "meta": "Commercial siding in Shrewsbury, MA: re-cladding apartment and condo buildings, two-families and small multi-family, permits under 780 CMR, phasing.",
+ "answer": "Shrewsbury has 3,152 homes in buildings with five or more units, plus 1,213 attached townhouse units, so much of its exterior work happens on apartment and condominium buildings rather than single houses. Re-siding those buildings runs under a building permit per 780 CMR and is planned face by face, with residents living inside the whole time.",
+ "sections": [
+  {
+   "heading": "Apartment complexes and condo associations",
+   "paragraphs": [
+    "Larger buildings in town range from garden apartments to multi-building condominium complexes. One decision covers many units, so the board or owner needs a clear scope: which elevations, which buildings, which trim and soffit, and whether balconies and stair towers are included. A written estimate broken out by building and elevation makes phasing over more than one season realistic.",
+    "The 1970s and 1980s produced 27% of the town's current housing, and a complex from those decades getting its first full re-clad tends to uncover the same problems found on houses of that age: untaped wrap, missing sill pans and rot at the lowest course. Budget a contingency for sheathing and say how it will be priced per sheet."
+   ]
+  },
+  {
+   "heading": "Permit and plan review",
+   "paragraphs": [
+    "Commercial and multi-family re-siding requires a building permit. Plan review may ask about fire separations at unit lines and the combustibility of the cladding on larger buildings, which is one reason fiber cement, a non-combustible board, is common on this kind of work. Alfa Construction Inc is registered as a Massachusetts Home Improvement Contractor, HIC #192348.",
+    "A good proposal names the cladding, the weather barrier, the flashing at each opening and the sealant, so the owner and the inspector are reading the same scope."
+   ]
+  },
+  {
+   "heading": "Two-families and small multi-family",
+   "paragraphs": [
+    "Shrewsbury also has 653 homes in two-unit buildings and 262 in three- or four-unit buildings. These sit between a house and a commercial job: often owner-occupied on one floor and rented on the other, and frequently built before 1978 with painted wood under later siding. Lead-safe rules under EPA's RRP program apply to rental units too, and occupants must be notified before work begins.",
+    "About 28% of the town's homes are renter-occupied, so tenant notice and access planning come up on many jobs."
+   ]
+  },
+  {
+   "heading": "Keeping a building in use",
+   "paragraphs": [
+    "Work should proceed elevation by elevation: strip, inspect, repair sheathing, wrap, flash, side and close. Entrances get covered walkways, parking near the active face is blocked off, and residents get a schedule by building. Dumpster placement and lift access belong in the plan from the first meeting.",
+    "Our [commercial siding project](/projects/commercial-siding-massachusetts) and the [commercial siding](/services/commercial-siding) page show how that staging works. For the town's housing figures, see the [Shrewsbury overview](/massachusetts/shrewsbury)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a condo association re-side one building at a time?",
+   "a": "Yes. Phasing by building is common, but lock in the product line and color first so the last building matches the first."
+  },
+  {
+   "q": "What cladding holds up on a busy apartment building?",
+   "a": "Fiber cement resists impact and fire and holds paint well. Commercial-grade vinyl is lighter and needs no painting, but it can crack if struck hard in cold weather."
+  },
+  {
+   "q": "Who handles the building permit for a multi-family re-side?",
+   "a": "The contractor normally pulls it. The association or owner should keep a copy and confirm the final inspection is signed off."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25024, B25003); 780 CMR; EPA RRP",
+ "derived": {
+  "28": "100% minus 72% owner-occupied",
+  "27": "14% 1970s + 13% 1980s"
+ }
+}

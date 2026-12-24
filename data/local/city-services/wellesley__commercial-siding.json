@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial and multi-family siding in Wellesley, MA: apartment buildings, condos and village storefronts, approvals, lead rules, permits and phasing.",
+  "answer": "Wellesley has 1,005 homes in buildings of five or more units, plus 409 in two- to four-unit buildings, and its village centers add commercial blocks with storefronts at street level. Re-siding those buildings is a permitted, phased job planned around residents, businesses and an owner or condo board who has to approve each step.",
+  "sections": [
+    {
+      "heading": "Who signs off",
+      "paragraphs": [
+        "On a condominium, the board and its property manager control the exterior, and the contract normally waits on a vote or a budget approval before anything is scheduled. On a rental building the owner decides, but tenants need notice of access, staging and any lead-safe work near their units.",
+        "Sixteen percent of Wellesley homes are renter-occupied. In rental buildings constructed before 1978, federal lead rules require the renovator to hand occupants the EPA's lead pamphlet before work begins and to keep records of it."
+      ]
+    },
+    {
+      "heading": "Permits and code on a larger building",
+      "paragraphs": [
+        "Exterior wall covering on multi-family and mixed-use buildings falls under the state building code, 780 CMR, with the permit filed through the local building department. Combustibility and fire-separation rules weigh more on larger buildings, one reason non-combustible fiber cement is often specified on walls close to a lot line. Taller walls also see higher wind pressure at corners and parapets, which shows up in the fastening schedule."
+      ]
+    },
+    {
+      "heading": "Phasing around residents and businesses",
+      "paragraphs": [
+        "Work proceeds one elevation at a time: strip, repair, wrap, flash and close each face before the next is opened, so no unit sits behind bare sheathing overnight in bad weather. Storefronts need clear entries and covered passage under any overhead work, with debris hauled daily. Parking, dumpsters and lifts are planned with the property manager and, where a sidewalk is affected, with the town.",
+        "Older apartment blocks sometimes carry asbestos-cement shingles or panels. Under MassDEP 310 CMR 7.15 they come off whole and wetted after notice to the agency, which adds days to the schedule and belongs on its own line in the proposal."
+      ]
+    },
+    {
+      "heading": "Choosing cladding for a building",
+      "paragraphs": [
+        "Fiber cement and commercial-grade vinyl are the usual options for Wellesley's apartment and mixed-use buildings, with fiber cement preferred where fire separation or a painted look matters. Our [commercial siding page](/services/commercial-siding) explains both, the [Commercial Building Re-Clad](/projects/commercial-siding-windows-massachusetts) shows a phased job with new windows, and the [Wellesley page](/massachusetts/wellesley) has the town's housing breakdown.",
+        "Alfa Construction Inc works Monday through Saturday from Bellingham, 18 miles away, and an estimate for a building lists each elevation, the access equipment and any regulated removal separately."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Wellesley condo association re-side one building at a time?",
+      "a": "Yes, and many spread the cost that way. Pick a product line and color likely to remain available for later phases, and document the trim and flashing details so every building matches."
+    },
+    {
+      "q": "How should residents be told about the work?",
+      "a": "Through the owner or manager, in writing, with dates for each elevation, access needs and any lead-safe precautions. Clear notice cuts complaints and lost access days."
+    },
+    {
+      "q": "Does a mixed-use building in a Wellesley village need anything special?",
+      "a": "Shop entries have to stay open, so overhead protection and staging are planned around business hours. Signs, awnings and wall lights usually come down and go back up, and that work should appear in the estimate."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR; MassDEP 310 CMR 7.15; EPA RRP",
+  "derived": {"409": "210 two-unit + 199 three- or four-unit", "16": "100% minus 84% owner-occupied"}
+}

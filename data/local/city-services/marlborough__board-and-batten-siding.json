@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Marlborough, MA: vertical panels on 1980s to 2010s houses and townhouses, blocking, horizontal breaks and wind fastening.",
+  "answer": "Board and batten in Marlborough tends to land on the city's newer houses. About 41% of homes were built from 1980 through 2019, and among them are contemporaries, townhouse rows and additions where vertical siding is used on a gable, a garage or a full elevation. Because water runs straight down every seam, the framing behind it and the flashing at each break decide how the wall holds up.",
+  "sections": [
+    {
+      "heading": "Nailing surface that studs do not provide",
+      "paragraphs": [
+        "Vertical panels need something to fasten into across their width, not just at studs running the same direction. On a newer Marlborough house with OSB sheathing, that means horizontal furring strips over the barrier or blocking added between studs during an addition. Furring also creates a small drainage gap behind the boards, which vertical siding needs more than lap siding does.",
+        "Spacing for the strips and the fasteners comes from the panel maker. With the 780 CMR design wind for Marlborough set at 118 mph, tall gable walls are where that schedule earns its keep."
+      ]
+    },
+    {
+      "heading": "The breaks where water stops running",
+      "paragraphs": [
+        "Every point where a vertical run ends is a ledge for water: window heads, the line between floors, the top of a stone base, the transition to lap siding below a gable. Each gets a Z-flashing or a formed metal drip lapped under the barrier above and over the siding below. Caulk alone at these joints fails within a few winters.",
+        "Battens hide the seams between panels, but they are not the waterproofing. Panel edges are sealed or gapped according to the instructions, and battens are fastened through to the furring so they do not cup."
+      ]
+    },
+    {
+      "heading": "Townhouses and newer colonials",
+      "paragraphs": [
+        "Marlborough has 1,271 single-family attached homes, many in complexes built from the 1980s on, where a board-and-batten accent on gables or end walls is part of the original design. Re-siding those buildings means matching batten spacing and color across units that may be done in phases, and working with an association on a single specification.",
+        "On detached colonials from the same decades, a common update keeps lap siding on the main body and puts vertical panels on the gables or a garage. Our [new-construction board and batten job](/projects/board-batten-siding-new-construction-ma) shows the vertical layout on a full house."
+      ]
+    },
+    {
+      "heading": "Materials and spacing",
+      "paragraphs": [
+        "Board and batten is installed in fiber cement panels with matching battens, LP SmartSide engineered wood or vinyl. Batten spacing from about 8 to 12 inches gives a classic farmhouse rhythm; wider spacing reads more modern. Details are on the [board and batten siding](/services/board-and-batten-siding) page, and city housing figures on the [Marlborough page](/massachusetts/marlborough)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Marlborough townhouse association wants board and batten on all end walls. Can it be done one building at a time?",
+      "a": "Yes, if the association fixes the panel, batten size, spacing and color in writing first. Phasing works when every building follows the same drawing, so the first and last buildings match."
+    },
+    {
+      "q": "Can vertical siding go on a 1980s Marlborough house with no furring?",
+      "a": "Some panels allow direct fastening into blocking, but on older OSB walls furring is usually the cleaner route. It gives solid nailing and a gap for drainage without opening the wall cavities."
+    },
+    {
+      "q": "Where does board and batten look wrong?",
+      "a": "On a Queen Anne or Italianate with wide trim, vertical siding clashes with the original design. It fits better on contemporaries, barns, garages and the gables of newer colonials."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024); 780 CMR 10th ed. Table 301.2(2)",
+  "derived": {"41": "16% (1980s) + 11% (1990s) + 7% (2000s) + 7% (2010s)"}
+}

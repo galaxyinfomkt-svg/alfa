@@ -1,0 +1,45 @@
+{
+  "meta": "Commercial siding in Bellingham, MA: apartment blocks, two- to four-family rentals and businesses along I-495, phased under a 780 CMR permit.",
+  "answer": "Commercial and multi-family siding in Bellingham covers a smaller but real share of the town: 635 homes sit in buildings of five or more units, another 500 are in two- to four-family houses, and the business strips along the I-495 corridor add retail and office walls. These jobs are planned around occupants, a building permit under 780 CMR, and one elevation open at a time.",
+  "sections": [
+    {
+      "heading": "The buildings in question",
+      "paragraphs": [
+        "Census figures count 296 Bellingham homes in two-family houses and 204 in three- and four-unit buildings. Most of those are rentals or owner-occupied with tenants upstairs, and about 21% of the town's occupied homes are renter-occupied overall. Add the 635 units in larger complexes and the commercial buildings that grew with highway access, and there is steady demand for cladding work that cannot shut a building down.",
+        "Each type has its own constraint. A two-family has one owner and two households to keep informed. An apartment block has a management company, fire separations and a schedule set around move-ins. A shop or office needs its entrance and signage reachable every business day."
+      ]
+    },
+    {
+      "heading": "Opening one face of the building at a time",
+      "paragraphs": [
+        "The safe sequence is to strip, repair, wrap, flash and close one elevation before opening the next, so no side of the building is left without a barrier overnight. Staging or lifts go on the side being worked, and walkways under them are covered or rerouted. Dumpsters and material drops are placed so tenant parking and fire lanes stay clear.",
+        "Fiber cement and commercial-grade vinyl are the usual choices; fiber cement is non-combustible, which can matter where buildings sit close together. Whatever the product, the barrier and the flashing at each window and penetration are what keep water out of occupied units."
+      ]
+    },
+    {
+      "heading": "Paperwork and rules for Bellingham rentals",
+      "paragraphs": [
+        "Re-siding a multi-unit building requires a building permit under 780 CMR, the state building code. Pre-1978 rental housing falls under the EPA's lead renovation rule, which brings tenant notification and lead-safe work practices. Older asbestos-cement siding, if found, follows MassDEP's 310 CMR 7.15 before the carpenters start."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much notice should the tenants in my Bellingham three-family get?",
+      "a": "Give each unit a written schedule a few days before staging goes up, naming which wall is being worked each day. Entrances stay open, but windows on the active side may need to stay shut during tear-off and cutting, and anything on porches or against the walls should be moved inside."
+    },
+    {
+      "q": "Who pulls the permit and handles the lead paperwork on a rental re-side?",
+      "a": "The registered contractor doing the work pulls the building permit, and the lead renovation rule requires pre-renovation information to reach the occupants of pre-1978 units. Ask that both appear in the scope. Alfa's estimates are free, written and itemized; the [commercial siding service page](/services/commercial-siding) and the [commercial re-clad project](/projects/commercial-siding-windows-massachusetts) show how larger buildings are handled."
+    },
+    {
+      "q": "Does a small retail building near the highway need a different material?",
+      "a": "Not always, but impact and fire resistance count more on a busy lot. The [Bellingham town page](/massachusetts/bellingham) describes how the town has grown around I-495."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR; EPA RRP; MassDEP 310 CMR 7.15",
+  "derived": {
+    "500": "296 two-family + 204 three-to-four-unit",
+    "21": "100% minus 79% owner-occupied"
+  }
+}

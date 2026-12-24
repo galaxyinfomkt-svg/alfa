@@ -1,0 +1,51 @@
+{
+  "meta": "Board and batten siding in Milford, MA: vertical accents on the town's 1980s to 2010s homes and ranch additions, furring behind boards and flashing at breaks.",
+  "answer": "About 36% of Milford's homes date from 1980 or later, and those houses, along with older ranches getting new additions, are where board and batten usually shows up: on gables, garage faces and dormers. Vertical boards drain straight down their seams, so the work is in the furring behind them and the flashing at each horizontal joint.",
+  "sections": [
+    {
+      "heading": "Additions and garages on Milford ranches",
+      "paragraphs": [
+        "Ranch-style houses are part of Milford's housing mix, and owners who outgrow them often add a garage, a family room or a second floor. Board and batten is a popular way to set the new section apart, or to tie a garage to the main house with a farmhouse look.",
+        "Where vertical siding on an addition meets lap siding on the original house, the joint needs a trim board and flashing that keep water from running behind either wall. A clean vertical break at a corner or trim board looks better than trying to blend the two profiles."
+      ]
+    },
+    {
+      "heading": "Furring and blocking behind vertical boards",
+      "paragraphs": [
+        "Vertical panels cannot be nailed to studs along their full length the way lap boards can. They need horizontal nailing at regular spacing, either solid blocking between studs on new framing or furring strips over the sheathing on existing walls. Furring also gives a drainage space so water behind the panels can escape at the bottom.",
+        "On homes from the 1980s through the 2010s, the sheathing is usually OSB or plywood. Check it during tear-off for swelling at window corners and soft spots, and replace damaged sections before furring goes on."
+      ]
+    },
+    {
+      "heading": "Horizontal joints and the bottom edge",
+      "paragraphs": [
+        "Every place a vertical wall is interrupted needs flashing: window and door heads, a band between floors, and any joint where one panel stacks on another. Z-flashing behind the upper panel and over the lower one keeps water moving outward. Without it, water runs straight down the seam and into the wall below.",
+        "At the bottom, the end grain of vertical boards faces the weather. Keep panels above grade and above roofs by the manufacturer's clearance, and seal cut ends on fiber cement and engineered wood. Our [board and batten new-construction project](/projects/board-batten-siding-new-construction-ma) shows these details on a finished house."
+      ]
+    },
+    {
+      "heading": "Choosing the product",
+      "paragraphs": [
+        "Fiber cement panels with matching battens, LP SmartSide engineered wood and vinyl board and batten all work in Milford. Fiber cement is heaviest and most fire-resistant; engineered wood is lighter and easier to cut; vinyl needs the least upkeep. Compare them on the [board and batten page](/services/board-and-batten-siding) and see local house types on the [Milford page](/massachusetts/milford)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can board and batten be used on an entire Milford house?",
+      "a": "Yes, though it is more common as an accent. A full vertical exterior needs careful flashing at every floor line and opening. It suits newer or modern-style houses better than older Victorian or Colonial fronts."
+    },
+    {
+      "q": "Should battens cover the joints between panels?",
+      "a": "With most fiber cement and engineered wood systems, yes. The batten hides and protects the panel joint. Spacing should be planned so battens fall on joints and frame windows evenly."
+    },
+    {
+      "q": "Vinyl or fiber cement for a garage addition?",
+      "a": "Vinyl is lighter and lower maintenance. Fiber cement is more rigid, holds paint and resists impact from bikes, cars and snow equipment better. Many owners choose fiber cement on garage walls."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25034, B25024); manufacturer installation guides",
+  "derived": {
+    "36": "100% minus 64% built before 1980"
+  }
+}

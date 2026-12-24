@@ -1,0 +1,43 @@
+{
+  "meta": "Commercial siding in Franklin, MA: two- to four-family rentals, college-area buildings and apartment blocks, phased re-cladding under 780 CMR.",
+  "answer": "Commercial siding work in Franklin starts with its smaller multi-family buildings: the Census finds 554 units in duplexes and 663 more in buildings of three or four apartments, more than 1,200 units in all, plus apartment blocks and the buildings around the commuter rail station and the Dean College campus. Each of those buildings needs a state building permit and a schedule that lets people keep living and working inside.",
+  "sections": [
+    {
+      "heading": "Two-, three- and four-family buildings",
+      "paragraphs": [
+        "About 22% of Franklin's housing is not owner-occupied. The smaller multi-family houses in that mix often have several layers of siding, shared porches and stairways that must stay usable, and separate utility meters for each unit. A re-side here involves the owner and every household, so a posted calendar tells each tenant when their side of the building will be open.",
+        "The age of many of these buildings brings two rules into play. Units built before 1978 are covered by federal lead renovation requirements: occupants get written notice and the crew contains dust and debris. Asbestos-cement shingles, if found under the newer layers, are removed under MassDEP's 310 CMR 7.15."
+      ]
+    },
+    {
+      "heading": "Larger buildings and the Dean College area",
+      "paragraphs": [
+        "Franklin also counts 2,341 apartments in complexes with five or more units and the Dean College campus near the center. Near a campus, ask that work be planned around move-in weeks, commencement and the academic calendar. Staging, lifts and dumpsters are placed to keep sidewalks, fire lanes and accessible entrances clear, and each elevation is closed before the next one opens.",
+        "Alfa's [commercial siding job](/projects/commercial-siding-massachusetts) gives a sense of the scale involved."
+      ]
+    },
+    {
+      "heading": "Materials and the permit",
+      "paragraphs": [
+        "Cement board will not burn and keeps paint a long time, a good fit for buildings set tight to the sidewalk or to a neighbor. Heavier vinyl made for larger buildings needs less upkeep. Either way, the cladding goes over a continuous weather barrier with flashed openings.",
+        "The permit is issued under the state building code, and the registered Home Improvement Contractor on the permit is the one responsible for the work. Alfa Construction holds MA HIC #192348."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How should a Franklin landlord prepare tenants for a re-side?",
+      "a": "Give written notice with dates, explain which windows may stay closed while old siding is stripped, and ask tenants to clear porches and walls on the working side. The [Franklin town page](/massachusetts/franklin) breaks down Franklin's housing by building type."
+    },
+    {
+      "q": "Can a three-family be sided one floor at a time?",
+      "a": "It is usually done one elevation at a time, top to bottom, so each face is wrapped and flashed in one sequence. Floor-by-floor work leaves awkward joints in the barrier. The [commercial siding service page](/services/commercial-siding) explains phasing."
+    },
+    {
+      "q": "Which steps protect tenants from old paint and asbestos dust?",
+      "a": "The contractor follows lead-safe practices and coordinates any asbestos removal with a qualified abatement contractor under MassDEP rules. Both should appear in the written scope."
+    }
+  ],
+  "sources": "ACS 5-year (B25024, B25003); Mass. building code; federal RRP rule; MassDEP asbestos rule",
+  "derived": {"1200": "554 + 663 = 1,217 units, rounded down", "22": "100% minus 78% owner-occupied"}
+}

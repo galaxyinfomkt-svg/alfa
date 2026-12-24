@@ -1,0 +1,45 @@
+{
+  "meta": "Cedar shake siding in Bellingham, MA: 50 inches of yearly rain and snow, inland exposure, old Capes and how to let the wood dry.",
+  "answer": "Cedar shakes in Bellingham fail or last on moisture. The town averages about 50 inches of precipitation a year, and the shingles must be able to dry from the back after every storm. Sitting 31 miles inland, the walls see far less salt than coastal cedar, so the issues here are wet shade, snow piled against the bottom course and the nails used to hang each piece.",
+  "sections": [
+    {
+      "heading": "Fifty inches of water and a wall that has to breathe",
+      "paragraphs": [
+        "NOAA's 1991 to 2020 normals put roughly 50 inches of rain and melted snow on Bellingham each year. Cedar handles getting wet; it suffers when it stays wet. Shingles nailed tight to sheathing or to an old layer of siding trap water behind each course, the back cups and splits, and the nails rust out. A drainage mat or thin battens behind the courses leave a gap so the backs dry within a day or two of a storm.",
+        "Shade makes it worse. On lots with tall pines on the north side, moss and mildew start on the lowest courses first. Trimming branches and keeping the bottom course well above the soil and mulch line help more than any coating."
+      ]
+    },
+    {
+      "heading": "Old Bellingham houses that were shingled from the start",
+      "paragraphs": [
+        "The Massachusetts Historical Commission records 15 Bellingham buildings dated before 1800, the oldest from 1702, and Federal style appears 11 times in the town inventory. Many early houses in the region carried wood shingles on side and rear walls, and Capes from later decades copied the look. When an old wall is opened, expect board sheathing, square nails, and sometimes two generations of shingles layered on top of each other.",
+        "Matching what is there means choosing the exposure, the shingle grade and the corner treatment (woven or boarded) to suit the original. A grade with clear, vertical grain cups less and takes stain evenly."
+      ]
+    },
+    {
+      "heading": "Fasteners, finish and the first winter",
+      "paragraphs": [
+        "Each shingle gets two stainless steel nails, placed so the next course covers them. Galvanized or plain steel reacts with the tannins in cedar and leaves dark streaks under each nail head within a season or two. Back-priming or a factory-dipped finish on all faces slows cupping, and a finish chosen before installation saves stripping later.",
+        "Bare cedar weathers to silver gray in a few years; a semi-transparent stain keeps the brown longer but needs recoating. Either way, keep the bottom course clear of roof runoff and the snow banks that sit against Bellingham foundations for weeks."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can new cedar match the shingles on part of my house?",
+      "a": "New cedar is lighter at first and blends as it weathers. Matching the exposure, grade and stain closes most of the gap. Alfa's [cedar shake match on a porch addition in Webster](/projects/cedar-shake-siding-porch-addition-webster-ma) shows that kind of work."
+    },
+    {
+      "q": "My cedar is black near the ground. Is the wall rotten?",
+      "a": "Often it is surface mildew from splashback and shade, but press the shingles with a screwdriver. Soft wood and wet sheathing mean those courses come off. The [Bellingham town page](/massachusetts/bellingham) covers what older houses here tend to show when opened."
+    },
+    {
+      "q": "How soon will new cedar turn gray on a Bellingham house?",
+      "a": "Unfinished cedar on a sunny south wall changes color within the first couple of years; a shaded north wall goes slower and less evenly. If you want an even tone, decide on stain or a factory finish up front. The [cedar shake siding service page](/services/cedar-shake-siding) compares the options."
+    }
+  ],
+  "sources": "NOAA RCC-ACIS 1991-2020; MACRIS via MassGIS",
+  "derived": {
+    "1991": "NOAA normals period 1991-2020"
+  }
+}

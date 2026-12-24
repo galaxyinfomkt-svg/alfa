@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Needham, MA: vertical siding on rebuilds, garages and additions, furring, batten layout and flashed horizontal breaks.",
+  "answer": "About 21% of Needham's homes were built since 2000, and vertical board and batten shows up on many of them, on gables, garages, entry bays and whole walls. Done right, it needs a nailing base behind the panels, a planned batten layout and flashing at each horizontal break, because vertical seams send water straight down.",
+  "sections": [
+    {
+      "heading": "Mixed with lap: a common Needham pattern",
+      "paragraphs": [
+        "Many newer Needham houses pair lap siding on the main walls with board and batten on the gables or a projecting bay. The line where they meet is where water gathers. A trim band with a drip edge, or a Z-flashing over the lap below tucked under the barrier above, throws it outward. Without it, water running down the battens ends up behind the top lap course.",
+        "The same break is needed above every window and door head inside a vertical field, and at any floor line where the wall steps."
+      ]
+    },
+    {
+      "heading": "Furring, blocking and the drainage gap",
+      "paragraphs": [
+        "Vertical panels need fastening points across the wall. On new framing, horizontal blocking between studs can be added; on an existing wall, horizontal furring strips over the barrier do the job and leave an air space behind the cladding. That space dries the back of the panels and is closed at the bottom with an insect screen while staying open to drain.",
+        "Furring thickens the wall, so window and door trim must be built out, and trim at the eaves and rakes must cover the new depth."
+      ]
+    },
+    {
+      "heading": "Laying out the battens",
+      "paragraphs": [
+        "Spacing should look intentional: equal bays between corners, with battens centered on or aligned to windows where possible. Drawing the layout on the elevation before ordering avoids a narrow leftover strip at one corner. Wide spacing gives a modern look; tight spacing reads more traditional. On a garage, battens often line up with the edges of the doors."
+      ]
+    },
+    {
+      "heading": "Choosing the material",
+      "paragraphs": [
+        "Fiber cement panels and battens are durable and non-combustible. Engineered wood panels are lighter and easier on tall gables. Vinyl board and batten suits detached garages and sheds, and with 8,869 detached houses in town, plenty of Needham lots have one. Compare them on the [board and batten page](/services/board-and-batten-siding), see a new build finished in vertical siding in [this board and batten project](/projects/board-batten-siding-new-construction-ma), and read about the town on the [Needham page](/massachusetts/needham).",
+        "Every Alfa estimate is free and in writing, with furring, flashing and trim build-out listed apart from the panels so the extra work of vertical siding is visible."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we put board and batten only on our Needham garage?",
+      "a": "Yes. A garage is a good place to use vertical siding without changing the house. Keep the bottom edge above the slab and driveway, and flash the head of the garage door."
+    },
+    {
+      "q": "Is board and batten more work to install than lap siding?",
+      "a": "Usually: a nailing base, more trim and careful layout. That appears in the estimate as extra labor, not only as material."
+    },
+    {
+      "q": "Does vertical siding stand up to wind-driven rain?",
+      "a": "Yes, when the horizontal breaks are flashed and the wall has a drainage gap. Driven rain gets in at seams; the gap and the barrier carry it down and out."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024); 780 CMR",
+  "derived": {"21": "8% built in the 2000s + 13% in the 2010s"}
+}

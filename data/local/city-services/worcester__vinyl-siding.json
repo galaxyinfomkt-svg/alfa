@@ -1,0 +1,43 @@
+{
+  "meta": "Vinyl siding in Worcester, MA: 138 frost nights, cold-weather brittleness, and what landlords should weigh when re-siding rental buildings in vinyl.",
+  "answer": "Worcester averages about 138 frost nights a year and around 5 nights at or below zero, colder than most of eastern Massachusetts, and vinyl panels stiffen and shrink in that cold. With 57 percent of homes rented, many of the walls going into vinyl here belong to landlords who need siding that survives tenants, plows and long winters with little upkeep.",
+  "sections": [
+    {
+      "heading": "Cold makes vinyl brittle and short",
+      "paragraphs": [
+        "NOAA's 1991-2020 normals for the Worcester grid show between 115 and 162 frost nights in a typical year, averaging 138. In that cold, PVC loses much of its flexibility, and a ladder foot, a thrown chunk of ice or a snowblower's spray can crack a panel that would only have flexed in summer.",
+        "Cold also shortens each panel. Installers working on a freezing day should leave larger gaps at J-channels and corner posts, because the panel will lengthen when spring sun hits it. Nails sit in the center of each slot with room to slide. A crew that hammers panels tight in January leaves a wall that ripples by June."
+      ]
+    },
+    {
+      "heading": "Choosing panels for a rental building",
+      "paragraphs": [
+        "Only 43 percent of Worcester homes are owner-occupied, so many vinyl buyers are owner-landlords balancing cost against years of tenant wear. A thicker panel resists dents and cracks from bikes, bins and shovels, and a deeper profile holds its line better on tall walls. Insist on panels certified to ASTM D3679, and ask for the thickness and wind rating in writing.",
+        "Lighter colors run cooler on a south wall and hide fading better. Darker panels need a formulation the maker rates for that color, or they can warp under direct sun. On buildings with porches at every floor, where vinyl meets decking and rails, plan generous gaps and keep panels clear of horizontal surfaces that hold water and ice."
+      ]
+    },
+    {
+      "heading": "Trim, soffits and the details tenants notice",
+      "paragraphs": [
+        "A vinyl job is judged at the edges. Corner posts should be sized for the panel profile, window trim wide enough to look deliberate, and J-channel at roof lines held off the shingles. Ventilated vinyl soffit under eaves and porch ceilings replaces rotted wood that often hides squirrel and water damage.",
+        "Before the panels go on, the old layers come off and the wall gets a weather barrier and taped window flashing. For more on the material, see [vinyl siding](/services/vinyl-siding); for the city's building types and districts, see the [Worcester page](/massachusetts/worcester)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can vinyl siding be installed in Worcester in the middle of winter?",
+      "a": "Yes, but the crew should handle cold panels gently, cut them with the right tools and leave wider end gaps so they can expand once temperatures rise."
+    },
+    {
+      "q": "Our tenants keep cracking the vinyl near the driveway. What helps?",
+      "a": "A thicker or foam-backed panel on that wall, or a tougher material such as fiber cement on the lower section, with a trim board separating the two."
+    },
+    {
+      "q": "What should a landlord ask for in a Worcester vinyl estimate?",
+      "a": "Panel brand, line and thickness, ASTM D3679 certification, trim and soffit details, removal of old siding, new barrier and flashing, and how work around occupied apartments will be scheduled."
+    }
+  ],
+  "sources": "NOAA RCC-ACIS 1991-2020; Census ACS 2020-24 (B25003); ASTM D3679",
+  "derived": {"57": "100% minus 43% owner-occupied"}
+}

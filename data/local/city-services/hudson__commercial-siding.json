@@ -1,0 +1,43 @@
+{
+  "meta": "Commercial and multi-family siding in Hudson, MA: apartment buildings, Main Street storefronts, phasing, permits and meter coordination with the town utility.",
+  "answer": "Census counts put 1,912 Hudson homes in buildings with five or more units, and downtown Main Street adds storefronts and older commercial blocks from the shoe-factory years. Re-cladding any of them is permitted work under the state building code, sequenced so the people living or trading inside never lose a usable entrance.",
+  "sections": [
+    {
+      "heading": "Who owns and uses these buildings",
+      "paragraphs": [
+        "About 27% of Hudson's occupied homes are rented, and many larger buildings answer to a property manager or a condominium board. Their owners juggle leases, board votes and reserve budgets, so the proposal has to be readable by a property manager as well as a building inspector. Breaking the price out by building face, or by building within a complex, makes approval easier and lets the work be split across seasons.",
+        "Along Main Street the concern is different. A restaurant or shop cannot close for a week, so the street-facing wall is usually scheduled first or last, on the quietest days, with a covered path to the door."
+      ]
+    },
+    {
+      "heading": "Factory-era blocks and newer additions",
+      "paragraphs": [
+        "Hudson's commercial core grew up around shoe factories driven by the Assabet River. Where a surviving building from that period is masonry, the cladding job is often limited to a rear addition, a stair tower or an upper story framed in wood. Where new siding meets old brick, the joint needs a flashed transition and properly backed sealant, since water running down masonry will find any gap at that line.",
+        "Flat and low-slope roofs are common on these buildings. Hudson's code value for flat roof snow is 35 psf, and drifts collect where a taller wall rises above a lower roof. The bottom of the cladding stays clear of the membrane there, with counterflashing let into the wall."
+      ]
+    },
+    {
+      "heading": "Meters, permits and lead",
+      "paragraphs": [
+        "Hudson runs its own electric utility, the Hudson Light and Power Department. A multi-family building often has a row of meters on one exterior wall, and pulling them away from the wall to slide new siding behind requires the department's involvement. Book that early, because tenants lose power while it happens.",
+        "The building permit for commercial cladding brings questions about combustibility and distance to the lot line; fiber cement, which does not burn, answers several of them directly. Painted wood on buildings from before 1978 is removed under EPA lead-safe practices, and tenants should be told when that work is outside their windows."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Hudson Main Street storefront stay open during re-siding?",
+      "a": "Usually. The street face is done in a short, planned window, the doorway stays protected, and the rest of the building is worked around business hours where possible."
+    },
+    {
+      "q": "Who arranges the electric meters on a Hudson apartment building?",
+      "a": "The contractor should call the Hudson Light and Power Department before the start date and give tenants notice of any short outage. Outside utilities are not involved, since the town supplies the power."
+    },
+    {
+      "q": "How should a condo association in Hudson compare proposals?",
+      "a": "Ask for pricing by building or by face, the cladding and trim materials, how flashing is handled at roofs and masonry, the order of work, staging locations, who holds the permit, and lead-safe steps on older paint. See Alfa's [commercial siding page](/services/commercial-siding), the [commercial siding project](/projects/commercial-siding-massachusetts) and the [Hudson page](/massachusetts/hudson)."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR 10th ed.; MassGIS utility layers; EPA RRP rule",
+  "derived": {"27": "100 - 73 (pctOwnerOccupied)"}
+}

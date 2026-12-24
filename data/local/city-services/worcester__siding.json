@@ -1,0 +1,43 @@
+{
+  "meta": "Siding replacement in Worcester, MA: what tear-off finds on homes from around 1951, fiberboard sheathing that will not hold nails, and planning repairs.",
+  "answer": "Half of Worcester's homes were built before 1951, and 75 percent before 1980, so a siding replacement here often uncovers mid-century wall sheathing that was never meant to hold a nail. Knowing what each era of house tends to hide lets you price the repairs before the old siding comes down instead of after.",
+  "sections": [
+    {
+      "heading": "Mid-century walls and the soft black board",
+      "paragraphs": [
+        "Many Worcester houses from the late 1940s through the 1970s were sheathed with asphalt-impregnated fiberboard instead of planks or plywood. It is light, dark and slightly spongy, and it adds a little insulation, but a siding nail driven into it alone has almost no grip. Where fiberboard turns up, the new siding must be fastened through it into the studs, or the wall gets a layer of new structural sheathing first.",
+        "Fiberboard also softens wherever water has been getting in for years: below windows, at inside corners and along the bottom few feet of the wall. Those sections crumble when the old siding comes off and have to be cut out and patched before any weather barrier goes on."
+      ]
+    },
+    {
+      "heading": "Capes, ranches and the houses from the 1970s and 1980s",
+      "paragraphs": [
+        "The Census puts 8 percent of Worcester homes in the 1940s and 10 percent in the 1950s, and another 19 percent in the 1970s and 1980s together. Owners of the older group often find original wood clapboard under aluminum installed decades later, with paint layers that have to be treated as lead under the EPA renovation rule. The newer group usually has plywood or particleboard sheathing and first-generation vinyl that has gone brittle and chalky.",
+        "In both cases, look closely at the band joist where the house sits on the foundation. Worcester's elevation of 484 feet brings long winters, and snow piled against that bottom course feeds rot there more than anywhere else on the wall."
+      ]
+    },
+    {
+      "heading": "An estimate that plans for the unknown",
+      "paragraphs": [
+        "No one can see through siding, so a fair proposal prices what is visible and sets a unit price for what is not: per sheet of sheathing, per linear foot of rotted sill or trim. Ask for those unit prices in writing before signing. Request a line for new window and door flashing too, since mid-century openings were rarely flashed with anything better than felt.",
+        "Before choosing a product, compare the options on the [siding replacement page](/services/siding). Many Worcester owners settle on [insulated vinyl for a drafty Worcester wall](/massachusetts/worcester/insulated-siding), while others prefer fiber cement or wood. The [Worcester city page](/massachusetts/worcester) covers the triple-deckers, porches and historic districts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "The sheathing under our old Worcester siding is black and soft. What is it?",
+      "a": "Most likely asphalt-impregnated fiberboard, common on mid-century houses. It is not rot by itself, but it cannot hold siding nails, so new siding is fastened into studs or the wall gets new structural sheathing."
+    },
+    {
+      "q": "Our 1950s Worcester cape has aluminum siding. Is there anything to watch for underneath?",
+      "a": "Often original wood clapboard with old paint, which should be handled as lead under EPA rules. The aluminum, the wood and any felt all come off so the wall can be inspected and flashed."
+    },
+    {
+      "q": "How can we avoid surprise charges once the old siding is off?",
+      "a": "Ask for unit prices for sheathing, sill and trim replacement in the written estimate. Then any hidden damage is priced by a rule both sides agreed to before the work began."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); EPA RRP",
+  "derived": {"19": "9% built in the 1970s + 10% in the 1980s"}
+}

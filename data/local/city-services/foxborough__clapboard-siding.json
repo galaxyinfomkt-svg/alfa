@@ -1,0 +1,48 @@
+{
+  "meta": "Clapboard siding in Foxborough, MA: matching the reveal, corner boards and trim of the town's Italianate, Queen Anne and Colonial Revival houses.",
+  "answer": "Foxborough's state inventory dates 200 buildings to the 1800s and 71 more to the years between 1900 and 1949, and on most of them the clapboard reveal is part of the design. Italianate, Queen Anne and Colonial Revival houses each use a different board width and trim depth, so a new clapboard wall is laid out from the old one before any product is chosen.",
+  "sections": [
+    {
+      "heading": "Reveal: the measurement taken first",
+      "paragraphs": [
+        "Before tear-off, record the exposed height of the old boards on each elevation, the width of the corner boards and the depth of the window casings. On many nineteenth-century houses the exposure changes at the second floor, and windows were set so a course lines up with each sill and head. Reproducing that alignment keeps a re-sided front from looking flat.",
+        "Modern boards come in fixed widths, so the installer adjusts exposure by a fraction across the wall until courses land evenly at the window heads and frieze. That planning happens with a story pole marked off for each wall, before the first board is nailed."
+      ]
+    },
+    {
+      "heading": "Italianate, Queen Anne and Victorian Eclectic fronts",
+      "paragraphs": [
+        "The inventory counts 19 Italianate, 21 Queen Anne and 22 Victorian Eclectic buildings in town. Italianate houses usually pair narrow clapboard with wide trim and bracketed cornices. Queen Anne houses often mix clapboard on the first floor with shingles or patterned boards above, separated by a belt course that needs its own flashing.",
+        "Where two claddings meet, a drip cap and a flashing tucked behind the wrap above the belt course send water outward instead of behind the lower boards. Casings and corner boards rebuilt in PVC or primed wood at the original thickness keep the shadow lines these houses depend on."
+      ]
+    },
+    {
+      "heading": "Colonial Revival and early twentieth-century houses",
+      "paragraphs": [
+        "There are 27 Colonial Revival buildings on the list, and many more in that style around town that were never inventoried. These houses tend to have more regular clapboard, plain corner boards and symmetrical fronts. Smooth-faced fiber cement or primed engineered wood suits them; a heavy woodgrain texture often looks off on a painted Colonial Revival facade."
+      ]
+    },
+    {
+      "heading": "Picking the board for an older Foxborough house",
+      "paragraphs": [
+        "Clapboard can be fiber cement meeting ASTM C1186, engineered wood, cedar, or vinyl meeting ASTM D3679. On a house with original detail, fiber cement and cedar hold crisp edges and take paint like the old wood; vinyl fits simpler later homes. Butt joints should be staggered and flashed, and boards should stop short of roofs and decks by the maker's clearance.",
+        "See the [clapboard siding page](/services/clapboard-siding) for the layout method, [cedar shake in Foxborough](/massachusetts/foxborough/cedar-shake-siding) for shingled gables, and the [Foxborough page](/massachusetts/foxborough) for permit notes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Foxborough house has wider boards on the first floor than the second. Should new siding copy that?",
+      "a": "If the change is original, yes, because it was likely deliberate. Measure each floor and reproduce both exposures; the extra cost is mostly layout time."
+    },
+    {
+      "q": "Is smooth or woodgrain clapboard right for an older house?",
+      "a": "Painted wood clapboard of that era was planed smooth, so smooth fiber cement or engineered wood reads closer to the original. Woodgrain textures look more at home on newer houses."
+    },
+    {
+      "q": "Can we replace clapboard on the street side only?",
+      "a": "It can work if the new boards match the reveal and profile of the other walls, though paint and texture rarely match exactly. Many owners do the most weathered walls first and schedule the rest."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; ASTM C1186; ASTM D3679"
+}

@@ -1,0 +1,43 @@
+{
+  "meta": "HardiePlank in Hudson, MA: swapping builder-grade vinyl on 2000s Colonials for fiber cement, trim and depth changes, wind and snow details.",
+  "answer": "One in eight Hudson homes went up in the 2000s, and many of them still wear the builder-grade vinyl they were sold with. Moving those houses to HardiePlank fiber cement is a common upgrade, but it changes trim depth, fastening and how the walls are cut and protected during the job.",
+  "sections": [
+    {
+      "heading": "From thin vinyl to a heavier, painted board",
+      "paragraphs": [
+        "Builder-grade vinyl from that decade tends to be thin and loosely profiled, and by now it has faded and loosened at the seams. Fiber cement is a different material: a cement, sand and cellulose board that meets ASTM C1186, does not burn, and holds a painted finish. It also weighs far more, so every fastener has to hit a stud or sheathing rated for the load, and nails are set flush rather than left loose as with vinyl.",
+        "The thickness changes too. Vinyl usually sits in J-channel against the window frame, while fiber cement looks right with real trim boards around windows and at the corners. That often means new casings, so the window and door openings should be part of the estimate rather than an afterthought."
+      ]
+    },
+    {
+      "heading": "Wind and snow numbers for Hudson walls",
+      "paragraphs": [
+        "Hudson's design wind speed under 780 CMR is 117 mph, and James Hardie ties its nailing schedule to wind exposure. Ground snow is set at 50 psf, which matters wherever a garage roof or porch meets the wall of a Colonial. Hardie requires clearance between the planks and the roof shingles, step flashing behind the boards, and a kick-out where the roof edge meets the siding.",
+        "Taller two-story walls on these houses also call for good staging. Fiber cement planks are long and flexible enough to break if carried flat, so they are carried on edge and set from scaffolding rather than one person on a ladder."
+      ]
+    },
+    {
+      "heading": "Cutting, sealing and finish",
+      "paragraphs": [
+        "Cutting fiber cement creates silica dust, so ask whether the crew cuts with shears or a dust-collecting saw. Every field cut gets primed or touched up before installation. Factory-finished ColorPlus boards keep their color for many years; primed boards need paint soon after installation. Either way, the proposal should say which.",
+        "Alfa's [HardiePlank page](/services/hardie-plank-siding) covers the material in detail, and the [Hudson page](/massachusetts/hudson) describes the town. A finished example is the [whole-home James Hardie project in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can HardiePlank replace the vinyl on my 2000s Hudson Colonial?",
+      "a": "Yes. The vinyl and channels come off, the wall gets checked and wrapped, and fiber cement goes up with trim boards at windows and corners. Expect new casings, since vinyl rarely leaves trim that suits fiber cement."
+    },
+    {
+      "q": "Do I need different trim with fiber cement?",
+      "a": "Usually. Fiber cement planks look right against solid trim boards, often fiber cement or PVC, instead of J-channel. That gives the wall clean shadow lines and a flashed detail at every opening."
+    },
+    {
+      "q": "How long before I need to repaint fiber cement in Hudson?",
+      "a": "Factory-finished boards hold color for many years. Primed boards painted on site depend on the paint and exposure. Ask what the manufacturer says about the finish you choose."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed., Table 301.2(2); ASTM C1186; James Hardie instructions",
+  "derived": {}
+}

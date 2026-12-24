@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Foxborough, MA: vertical siding on the town's 1980s to 2010s houses, furring over OSB, and flashing at every horizontal break.",
+  "answer": "About 45% of Foxborough's homes were built in 1980 or later, including newer construction near Patriot Place, and those Colonials and Capes are where board and batten usually appears: on gables, garages and additions above a lap-sided body. Vertical siding sends water straight down its seams, so the job is decided by what sits behind the boards and by flashing at every horizontal break.",
+  "sections": [
+    {
+      "heading": "The houses that take vertical siding",
+      "paragraphs": [
+        "Census figures show 14% of local homes from the 1980s, 13% from the 1990s, 10% from the 2000s and 7% from the 2010s. Most were sheathed in OSB or plywood with a wrap from day one. Owners updating them often keep horizontal siding on the main walls and switch the gables, a garage face or a bump-out to board and batten for a farmhouse look.",
+        "That mix works when the transition is designed. A belly band or frieze board at the floor line, with a Z-flashing above it lapped under the wrap, separates the vertical section from the lap courses below and gives water a clear exit."
+      ]
+    },
+    {
+      "heading": "Fastening into OSB, studs and furring",
+      "paragraphs": [
+        "Vertical panels cross the studs only at their edges, so they need horizontal nailing points. Some products allow fastening into sheathing alone, but on long walls and tall gable ends the sounder detail is horizontal furring at set spacing. Furring also opens a drainage gap behind the boards, a help on gables that face north.",
+        "On houses from the 1980s and 1990s, check the OSB first. Swollen edges at window corners and under gable vents are common where early wraps stopped short. Soft panels come out before anything else goes on."
+      ]
+    },
+    {
+      "heading": "Window heads, vents and the bottom edge",
+      "paragraphs": [
+        "Every window head in a vertical wall needs a head flashing that kicks water past the boards, since nothing laps over it the way a clapboard course would. Gable vents, light fixtures and hose bibs need mounting blocks and flashing of their own.",
+        "At the base, vertical boards expose their end grain to splash and snow. Hold them above grade and roofs by the manufacturer's clearance and seal every cut end on fiber cement and engineered wood. Our [new-construction board and batten project](/projects/board-batten-siding-new-construction-ma) shows battens lined up with the openings."
+      ]
+    },
+    {
+      "heading": "Spacing and product",
+      "paragraphs": [
+        "Close batten spacing reads traditional; wider spacing reads modern. Pick a spacing that lands battens on both sides of each window rather than across the glass. Fiber cement panels with matching battens, LP SmartSide or vinyl board and batten all work here; the [board and batten page](/services/board-and-batten-siding) compares them, and our [Foxborough overview](/massachusetts/foxborough) covers local permits."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we add board and batten only to the gables of our 1990s Foxborough Colonial?",
+      "a": "Yes. It is one of the most common ways to use it. The key is a band board with flashing where the gable meets the lap siding, so water from the vertical section cannot run behind the courses below."
+    },
+    {
+      "q": "Will OSB sheathing hold the nails for vertical siding?",
+      "a": "It depends on the product and the wall. Many makers call for fastening into framing or furring at specified spacing. Ask the installer to show the fastening schedule for the product being quoted."
+    },
+    {
+      "q": "Does board and batten need more upkeep than lap siding?",
+      "a": "Not much, but the bottom ends and window heads deserve a look each spring. Paint on fiber cement or engineered wood lasts longer when cut ends were sealed during installation."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25034); manufacturer installation guides; 780 CMR",
+  "derived": {"45": "100% minus 55% built before 1980"}
+}

@@ -1,0 +1,42 @@
+{
+  "meta": "Insulated siding in Franklin, MA: gas and electric heated homes, flatter walls on 1990s Colonials, ASTM D7793 foam backer and trim depth.",
+  "answer": "In Franklin, insulated vinyl is chosen as much for straight walls as for warmth. Natural gas heats 60% of the town's occupied homes and electricity another 16%, so the payoff from foam-backed panels shows up on the utility bill for some owners and in flatter, quieter walls for most. The foam backer is covered by ASTM D7793, and it adds depth that every window, door and fixture must account for.",
+  "sections": [
+    {
+      "heading": "How Franklin homes are heated, and what that means for the wall",
+      "paragraphs": [
+        "Census data lists 7,435 Franklin homes on utility gas, 1,981 on electricity, 2,425 on oil and 402 on bottled gas. Electric heat, including newer heat pumps, makes every bit of wall loss visible on the monthly bill, so those owners tend to value the continuous foam layer most. Gas-heated owners often pick insulated siding mainly because it stiffens the panel and hides the minor bows common in OSB-sheathed walls from the 1980s and 1990s.",
+        "Either way, the foam covers the studs, which are the weak points in an insulated wall. The standard requires a minimum R-value for that backer, and the rest of the wall assembly still does most of the work."
+      ]
+    },
+    {
+      "heading": "Trim depth on a Franklin Colonial",
+      "paragraphs": [
+        "Insulated panels project further from the sheathing than standard vinyl. On a two-story Colonial that adds up across a lot of openings: front door surround, garage door jambs, a dozen or more windows, dryer and bath vents, hose bibs and light fixtures. Each one needs a deeper receiver, an extension jamb or a mounting block sized for the new face.",
+        "The gas meter at the side of the house, supplied by Eversource in Franklin, and the National Grid electric meter both sit on bases that must be built out and flashed. Utility companies have their own rules about meter clearance, so plan those locations before panels go up."
+      ]
+    },
+    {
+      "heading": "Drainage behind the foam",
+      "paragraphs": [
+        "The foam is shaped to the panel, and most products include small channels to let water drain. Housewrap remains behind it, lapped shingle fashion and taped at windows, because the foam is not a water barrier. Panels still need expansion room at every channel and corner, since the vinyl face moves with temperature while the foam barely changes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We switched to a heat pump. Does insulated siding make more sense now?",
+      "a": "It can, because electric heat makes wall losses easier to see on the bill. Get an energy assessment to see where the house loses heat first. The [Franklin town page](/massachusetts/franklin) lists how homes in town are heated."
+    },
+    {
+      "q": "Can insulated siding go over the existing vinyl on my 1990s house?",
+      "a": "The old vinyl should come off so the barrier and window flashing can be checked and repaired. Installing over it traps old problems and adds too much depth. The [insulated siding service page](/services/insulated-siding) explains the full tear-off."
+    },
+    {
+      "q": "Will the deeper trim look odd on my windows?",
+      "a": "Not when the receivers or extension jambs are sized for it. The result is a slightly deeper shadow around each window, which many owners like."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); ASTM D7793; MassGIS utility layers",
+  "derived": {}
+}

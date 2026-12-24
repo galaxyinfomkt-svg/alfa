@@ -1,0 +1,48 @@
+{
+  "meta": "Insulated siding in Worcester, MA: foam-backed vinyl for the 11,115 oil-heated and 2,884 propane-heated homes, with deeper trim at every opening.",
+  "answer": "In Worcester, 11,115 homes heat mainly with fuel oil and another 2,884 with bottled gas, fuels that make every lost unit of heat expensive. For those households, insulated siding laid over a re-sheathed, air-sealed wall adds a continuous foam layer across the studs, at the cost of extra trim work around windows and doors.",
+  "sections": [
+    {
+      "heading": "Oil and propane homes",
+      "paragraphs": [
+        "Census data for Worcester show 14 percent of occupied homes on fuel oil and 4 percent on bottled gas. When the old siding on one of these houses is coming off anyway, adding foam over the studs costs much less than doing it later as a separate project.",
+        "The panels are covered by ASTM D7793, which sets a minimum R-value for the bonded foam. The gain comes mostly from covering the framing, since each stud is a path for heat to escape. Cavity insulation, air sealing and attic work usually do more for comfort; insulated siding is one piece of that package."
+      ]
+    },
+    {
+      "heading": "Extending trim at windows and doors",
+      "paragraphs": [
+        "A foam-backed panel stands farther off the wall than plain vinyl, so the wall face moves outward. Existing window and door casings may end up nearly flush with the siding, leaving no room for a proper J-channel or trim pocket. Installers handle this with deeper window surrounds or by building out the casing with a filler strip, then capping it with trim.",
+        "With every opening exposed, each window gets a new sill pan, side flashing taped over the barrier in the right order and a head flashing. That is also when to replace any window whose sill has rotted."
+      ]
+    },
+    {
+      "heading": "Keeping water moving behind foam",
+      "paragraphs": [
+        "Foam does not stop water that gets behind the siding. The panel must still sit over a continuous weather barrier, and many products have grooves in the foam that let water drain to the bottom. Starter strips and J-channels must leave those paths open, and the bottom edge must not be sealed shut.",
+        "Expansion rules are the same as for any vinyl. The panels need room at every end and loose nailing, which matters in a city that sees deep cold every winter."
+      ]
+    },
+    {
+      "heading": "Code and permits",
+      "paragraphs": [
+        "Worcester adopted the opt-in energy code effective July 2024. A straight re-side is usually permitted as siding work, but adding exterior insulation as part of a bigger renovation may draw questions about the whole wall assembly. Read the [insulated siding page](/services/insulated-siding) for the product, and the [Worcester page](/massachusetts/worcester) for the city's housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Worcester house heats with oil and feels drafty. Where should we start?",
+      "a": "An energy assessment first, to find the largest leaks. If the siding is due for replacement, insulated siding combined with air sealing and wall insulation addresses the walls in one job."
+    },
+    {
+      "q": "Will insulated siding fix our cold rooms on its own?",
+      "a": "Not by itself. It covers the studs with foam, but empty wall cavities and air leaks usually matter more. Ask about filling cavities while the wall is open."
+    },
+    {
+      "q": "Does insulated siding work on Worcester houses with fiberboard sheathing?",
+      "a": "Yes, if the sheathing is sound and nails reach the studs. Damaged fiberboard should be replaced before the barrier and panels go on."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); Mass. DOER code list; ASTM D7793"
+}

@@ -1,0 +1,43 @@
+{
+  "meta": "Vinyl siding in Hudson, MA: long ranch and Cape walls from the 1960s and 1970s, seam placement, room for 137 frost nights of movement, and panel grade.",
+  "answer": "About 29% of Hudson's homes date from the 1960s and 1970s, many of them ranches and Capes with long, uninterrupted walls. Vinyl suits them well, but on a long wall the way each panel is overlapped, nailed and given room to move through Hudson's 137 average frost nights decides whether the siding stays straight.",
+  "sections": [
+    {
+      "heading": "Long walls and where the seams land",
+      "paragraphs": [
+        "A ranch front can run most of the length of the house without a window break. On a wall like that, the overlap where two panels meet is visible from the street, so seams are staggered course to course and turned away from the main viewing angle, usually the driveway or the front walk. Some manufacturers offer extra-long panels to reduce the number of seams on these elevations.",
+        "Capes have shorter walls but steep gables, where angled cuts at the rake are the details that give a job away. Those cuts should leave room to move inside the J-channel."
+      ]
+    },
+    {
+      "heading": "Movement across a Hudson year",
+      "paragraphs": [
+        "Hudson averages 137 nights at or below freezing, and the count ranges from about 115 to 156 depending on the winter. Vinyl lengthens on hot days and shortens in the cold, and on a long panel that movement adds up. Nails go in the center of the slot and stop short of tight, panel ends get a gap inside each channel sized for the season of installation, and nothing is caulked to the panel.",
+        "A wavy vinyl wall almost always traces back to panels nailed tight or ends jammed against the trim. On a long ranch wall that waviness is hard to miss."
+      ]
+    },
+    {
+      "heading": "Panel grade and what sits behind it",
+      "paragraphs": [
+        "Every panel should be certified to ASTM D3679. Beyond that, thicker panels and stiffer profiles hide minor wall waves better, which matters on ranches whose walls may have settled over time. Starter strip set level along the whole wall, a weather-resistive barrier lapped shingle style, and taped flashing at windows complete the system.",
+        "Older ranches and Capes in Hudson may still carry aluminum or original wood under the current cover. The [Hudson siding replacement page](/massachusetts/hudson/siding) covers what a tear-off tends to find. Alfa's [vinyl siding page](/services/vinyl-siding) explains panel choices, and the [Hudson page](/massachusetts/hudson) describes the town's housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does the vinyl on my Hudson ranch look wavy?",
+      "a": "Usually because the panels were nailed tight or the ends were jammed into the channels. The wall cannot absorb the movement, so it bows. Re-hanging the panels loose often fixes it if they are not damaged."
+    },
+    {
+      "q": "Can I avoid visible seams on the long front of my ranch?",
+      "a": "Staggering the overlaps and facing them away from the main view helps. Longer panels from some manufacturers reduce the number of seams. Ask the installer to plan the seam layout before starting."
+    },
+    {
+      "q": "Is thicker vinyl worth it on an older Hudson house?",
+      "a": "Often. A thicker, stiffer panel hides minor waves in older walls and resists dents better. It also stays straighter on long runs. The difference is most visible on the front of a ranch."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); NOAA RCC-ACIS / PRISM 1991-2020; ASTM D3679",
+  "derived": {"29": "19 + 10 (1960s + 1970s)"}
+}

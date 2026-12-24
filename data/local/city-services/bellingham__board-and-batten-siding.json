@@ -1,0 +1,45 @@
+{
+  "meta": "Board and batten siding in Bellingham, MA: gables, garages and newer homes, nailing grid, flashing at breaks and mixing vertical with lap.",
+  "answer": "Board and batten in Bellingham usually shows up on newer houses and on parts of older ones: about 16% of the town's homes were built in the 2000s and 2010s, and on those Colonials and farmhouse-style builds vertical siding often dresses the gables, the garage or an addition while lap siding covers the main walls. The vertical boards need a nailing grid and a flashed break where they meet the horizontal courses.",
+  "sections": [
+    {
+      "heading": "Where vertical siding lands on a Bellingham house",
+      "paragraphs": [
+        "Census counts put 8% of Bellingham homes in the 2000s and another 8% in the 2010s. Builders in those years leaned on vinyl lap for the body of the house, and many owners now want texture on the parts the street sees most: a front gable, the face of an attached garage, a bump-out over the entry. Board and batten does that without changing the whole exterior.",
+        "On an older ranch, it can mark a new addition so it reads as intentional rather than as a mismatch. The [board and batten new construction job](/projects/board-batten-siding-new-construction-ma) shows the profile on a full build."
+      ]
+    },
+    {
+      "heading": "Studs run the wrong way for vertical boards",
+      "paragraphs": [
+        "Wall studs are vertical, so a vertical board only crosses them at its edges. To fasten each board and batten at the spacing the manufacturer requires, the wall needs horizontal nailers: solid blocking between studs on new framing, or horizontal furring strips over the sheathing on an existing house. Furring has a second benefit in Bellingham's wet climate, since the gap behind it lets water drain and the boards dry.",
+        "That added depth pushes the finished face outward, so window and door trim, the rake board and the drip edge at the eaves have to be set for the new thickness before the boards go up."
+      ]
+    },
+    {
+      "heading": "The horizontal break: where vertical siding leaks first",
+      "paragraphs": [
+        "Water runs straight down a vertical seam with nothing to turn it. At every point where the boards stop, over a window head, at a floor line or where a gable meets lap siding below, a Z-flashing or drip cap has to send that water out over the next material. Skip it and the water ends up in the top course of the lap siding, or behind the window casing.",
+        "Batten spacing is a look you choose: tight spacing reads modern, wider spacing reads rural. Lay it out from the center of a gable or garage door so both sides finish with equal boards."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I keep insects out of the gap behind furred board and batten?",
+      "a": "The open drainage space behind furring strips needs an insect screen or vented strip at the bottom and top, where it meets the soffit or a flashing. Water still drains out; wasps and mice stay out. The [board and batten service page](/services/board-and-batten-siding) describes the full assembly."
+    },
+    {
+      "q": "Can I add board and batten to only the gables of my Bellingham Colonial?",
+      "a": "Yes. That is one of the most common uses. The key is the flashing where the gable siding meets the lap siding below, and a trim band that makes the change look planned. See the [Bellingham town page](/massachusetts/bellingham) for the range of house types in town."
+    },
+    {
+      "q": "Does vertical siding need a permit?",
+      "a": "A re-side or an addition in Bellingham falls under the state building code, 780 CMR, and the building department issues the permit to a registered Home Improvement Contractor."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed.",
+  "derived": {
+    "16": "8% (2000s) + 8% (2010s)"
+  }
+}

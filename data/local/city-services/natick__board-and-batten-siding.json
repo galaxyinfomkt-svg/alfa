@@ -1,0 +1,50 @@
+{
+  "meta": "Board and batten siding in Natick, MA: vertical siding on newer infill homes and townhouses, layout, nailing base and flashing at each break.",
+  "answer": "Natick built 10 percent of its housing in the 2010s, much of it infill homes, townhouses and condominiums, the kind of building where designers often pair lap siding with board and batten on gables, entries or whole facades. Vertical siding needs a nailing base across the studs and flashing at every horizontal break, details that decide whether the wall stays dry.",
+  "sections": [
+    {
+      "heading": "Where vertical siding shows up in Natick",
+      "paragraphs": [
+        "Newer houses and townhouse complexes often mix lap siding with board and batten to break up long facades, and some modern farmhouse designs use it on the whole house. On Natick's older homes it tends to appear on additions, garages and dormers.",
+        "Spacing changes the character. Close battens read as rustic barn siding. Wider spacing with slim battens looks clean and modern. A drawn elevation shows where battens will fall relative to windows, doors and corners before any board is cut."
+      ]
+    },
+    {
+      "heading": "Nailing base for a vertical board",
+      "paragraphs": [
+        "Vertical panels need fastening across the wall, not just at studs. Sheet panels can be nailed to studs along their long edges with battens over the seams. Narrow boards require horizontal blocking between studs or furring over the barrier, with drainage behind it.",
+        "On newer houses with exterior foam, the furring and fasteners are sized to pass through the foam into framing. That detail is drawn before installation, not improvised on the wall."
+      ]
+    },
+    {
+      "heading": "Flashing every horizontal break",
+      "paragraphs": [
+        "Water running down vertical seams finds every ledge. A Z-flashing goes at each change in material, each floor line, over window and door heads, and wherever a lower roof meets the wall. Each flashing slips under the barrier above and lies over the siding below.",
+        "Battens are fastened through the panel into the nailing base and stop just above the flashing, leaving room for water to drain.",
+        "Inside corners deserve the same care. Where two vertical walls meet, a trim board or a folded metal piece covers the joint, and the barrier behind it is lapped around the corner rather than cut short, since that seam collects runoff from both faces."
+      ]
+    },
+    {
+      "heading": "Materials and an example",
+      "paragraphs": [
+        "Fiber cement panels with matching battens, engineered wood and vinyl are all available. The [board and batten new construction project](/projects/board-batten-siding-new-construction-ma) shows the finished look. The [board and batten service page](/services/board-and-batten-siding) explains profiles, and the [Natick town page](/massachusetts/natick) covers permits and districts. To compare a lighter material, see [engineered wood siding in Natick](/massachusetts/natick/engineered-wood-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "My Natick townhouse association wants to add board and batten to the gables. What should we check?",
+      "a": "Confirm the nailing base behind the gables, the flashing where the gable meets the lap siding below, and that every unit gets the same spacing and color."
+    },
+    {
+      "q": "Is board and batten harder to keep dry than lap siding?",
+      "a": "It needs more flashing at horizontal breaks, but installed correctly it sheds water well. Problems come from missing flashing, not from the vertical orientation."
+    },
+    {
+      "q": "Can I add board and batten to an older Natick house?",
+      "a": "Yes, often on additions, dormers or gables. The trim where it meets the existing siding needs careful design so the two look intentional."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR; manufacturer installation guides",
+  "derived": {}
+}

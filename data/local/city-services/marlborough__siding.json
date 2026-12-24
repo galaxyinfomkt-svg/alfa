@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Marlborough, MA: what a tear-off finds on 1980s, postwar and pre-1940 walls, and how each changes the plan and the estimate.",
+  "answer": "A siding replacement in Marlborough is planned around the year the house was framed. Census figures put the typical Marlborough home at 1974, yet the stock splits into very different walls: 21% went up before 1940 and 16% in the 1980s alone, and each era hides its own layers under the cladding. Alfa Construction Inc drives in from Bellingham, 19 miles south, to open those walls and rebuild them before new siding goes on.",
+  "sections": [
+    {
+      "heading": "The 1980s wall: sheathing, felt and early vinyl",
+      "paragraphs": [
+        "The 1980s were Marlborough's busiest building decade after the prewar years, and those houses tend to come apart in a predictable way. Under the first-generation vinyl or hardboard there is usually plywood or early OSB sheathing, sometimes covered with asphalt felt, sometimes with nothing at all. Panels from that period were thin and were often nailed tight, so the sheathing behind a buckled run may be stained where water sat against it.",
+        "On these walls the tear-off is a diagnosis. Soft OSB at window corners and under the first course gets cut out and replaced with new panels before any wrap goes on. Then a continuous housewrap is lapped shingle-fashion, each window gets taped flashing at the sill, jambs and head, and the new cladding is fastened through to the studs rather than into whatever is left of the old sheathing."
+      ]
+    },
+    {
+      "heading": "Postwar capes and the gray shingles under the vinyl",
+      "paragraphs": [
+        "About 9% of Marlborough homes date from the 1940s and 1950s. Many of those small capes and ranches were finished in asbestos-cement shingles, and plenty still have them, hidden under aluminum or vinyl added later. Massachusetts treats that material under 310 CMR 7.15: the shingles come off whole and wetted, they are not broken or sanded, and MassDEP is notified before removal starts.",
+        "That is why a sound plan for a postwar house begins with a look under a corner of the existing siding. If gray, pressed shingles show up, the removal method, disposal and schedule change, and the written estimate should say so as its own line."
+      ]
+    },
+    {
+      "heading": "Prewar houses: board sheathing and layers of paint",
+      "paragraphs": [
+        "The older fifth of the city, built before 1940, was sheathed in boards, not panels. Those boards can be sound for another century, but gaps between them and old nail holes mean the new barrier has to do all the work. These houses also carry lead paint almost without exception, so removal follows EPA lead-safe practice, with ground covers, containment and cleanup verified before the crew leaves.",
+        "Walls on houses this age are rarely flat. Shimming or furring the low spots before the first course keeps long lap lines straight, and it is far easier to do once everything down to the boards is exposed."
+      ]
+    },
+    {
+      "heading": "Choosing what goes back on",
+      "paragraphs": [
+        "Once the wall is rebuilt, the cladding choice is open. Owners in Marlborough most often weigh fiber cement against vinyl, with insulated panels on houses that run cold. The full list of materials we install, and how a complete tear-off is sequenced, is on our [siding replacement](/services/siding) page, and local housing figures are on our [Marlborough page](/massachusetts/marlborough)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "My Marlborough house has two layers of old siding. Do both come off?",
+      "a": "For a full replacement, yes. Stacking a third layer hides rot, pushes the trim out of line and leaves nothing solid to fasten into. Stripping to the sheathing lets the barrier, the flashing and the fasteners go where the manufacturer expects them."
+    },
+    {
+      "q": "How do I know whether the shingles under my siding contain asbestos?",
+      "a": "Shingles that look gray, pressed and stiff on a house built in the 1940s or 1950s should be treated as suspect until a lab test says otherwise. A contractor can lift a small section so you can see the layer, and the estimate should explain the removal steps that apply if the test comes back positive."
+    },
+    {
+      "q": "Will the estimate change once the old siding is off?",
+      "a": "It can, which is why a written estimate should list sheathing repair as a separate line with a unit price per sheet or per board. That way the cost of anything found behind the cladding is agreed before work begins, not argued about afterward."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; EPA RRP rule",
+  "derived": {"9": "2% (1940s) + 7% (1950s)"}
+}

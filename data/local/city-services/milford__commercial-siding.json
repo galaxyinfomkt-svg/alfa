@@ -1,0 +1,52 @@
+{
+  "meta": "Commercial siding in Milford, MA: apartment buildings with 5+ units, flat-roof snow loads at parapets, 780 CMR permits and downtown mixed-use blocks.",
+  "answer": "Milford has 1,628 homes in buildings with five or more units, and about 35% of its homes are rented, so apartment and mixed-use re-siding is a regular job in town. The state building code sets a 35 psf flat-roof snow load here, which puts parapets and low-slope roof-to-wall joints at the top of the detail list.",
+  "sections": [
+    {
+      "heading": "Flat roofs, parapets and wall flashing",
+      "paragraphs": [
+        "Many apartment and commercial buildings have flat or low-slope roofs. Snow piles against parapets and walls that rise above the roof, and melting snow can sit there for days. The siding on those walls must stop above the roof surface, with counterflashing over the roof membrane and a cap on the parapet that sheds water outward.",
+        "When re-siding, the roofer and siding crew need to coordinate. Pulling back the roof membrane to install new flashing, then sealing it again, is part of the scope. Leaving the old flashing in place and siding over it is a common source of leaks."
+      ]
+    },
+    {
+      "heading": "Shops below, apartments above",
+      "paragraphs": [
+        "Where a building has shops on the first floor and apartments above, re-siding means working around storefronts, signs, awnings and customer entrances. Staging often stands on the sidewalk, which can require permission from the town, and pedestrian protection may be needed.",
+        "Work is usually scheduled to keep businesses open: one elevation at a time, with protected walkways and clear signage. Signs and lights are taken down and reinstalled by the owners' trades.",
+        "Older storefront blocks may also have wood or metal cornices, pilasters and display-window framing that are part of the building's character. Those pieces are usually repaired and painted rather than covered, and the new cladding is held back from them with a trim edge and its own flashing. A proposal should list which trim stays, which is replaced, and who handles any sign permit when signs go back up."
+      ]
+    },
+    {
+      "heading": "Choosing cladding for apartments",
+      "paragraphs": [
+        "On buildings regulated by the commercial chapters of 780 CMR, combustible claddings such as vinyl can be limited by height and distance to property lines. Fiber cement is non-combustible and often used on larger buildings for that reason. Commercial-grade vinyl may be allowed on smaller ones.",
+        "The permit application should name the cladding, the weather barrier and any fire-rated details. Confirm the code path with the building department before ordering."
+      ]
+    },
+    {
+      "heading": "Older rental buildings and lead",
+      "paragraphs": [
+        "With 64% of Milford homes built before 1980, many rental buildings have lead paint on trim and old siding. Under the EPA renovation rule, work on pre-1978 buildings needs lead-safe practices and a certified renovator. See the [commercial siding page](/services/commercial-siding), our [commercial siding project](/projects/commercial-siding-massachusetts), and the [Milford page](/massachusetts/milford) for more."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we re-side a Milford mixed-use building while the stores stay open?",
+      "a": "Usually, yes. Work moves one elevation at a time, entrances stay protected, and noisy work can be scheduled around peak hours. Plan sign removal and reinstallation in advance."
+    },
+    {
+      "q": "What does the 35 psf flat-roof snow load mean for the siding?",
+      "a": "It means snow will sit against walls above flat roofs. Siding there needs proper clearance above the roof and counterflashing over the membrane so meltwater cannot get behind it."
+    },
+    {
+      "q": "Who approves staging on the sidewalk?",
+      "a": "Ask the town before work starts. Sidewalk use often needs a separate permit and pedestrian protection. The contractor should handle the application with the building permit."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25024, B25003, B25034); 780 CMR 10th ed., Table 301.2(2); EPA RRP rule",
+  "derived": {
+    "35": "100% minus 65% owner-occupied"
+  }
+}

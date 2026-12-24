@@ -1,0 +1,42 @@
+{
+  "meta": "Insulated siding in Bellingham, MA: oil-heated homes, cold exterior walls, foam-backed vinyl under ASTM D7793 and the extra depth at windows and meters.",
+  "answer": "Insulated vinyl makes the most sense in Bellingham on houses that lose heat through their walls, and oil is still the main fuel in 43% of the town's occupied homes, some 2,713 households. The foam backing adds a continuous layer over the studs, but it also thickens the wall, so every window, door, meter and spigot needs new depth around it.",
+  "sections": [
+    {
+      "heading": "Oil heat and walls built before insulation was routine",
+      "paragraphs": [
+        "Census data shows oil heating 2,713 Bellingham homes, more than natural gas in town, plus 289 on bottled gas and 846 on electricity. Many of those houses are 1960s and 1970s ranches and Capes whose stud cavities hold thin batts or nothing at all, and every stud is a small path for heat to escape. When the old siding comes off, the wall is as exposed as it will be in the life of the house.",
+        "Insulated siding covers those studs with a foam backer fused to each panel. ASTM D7793 is the standard that governs it, and it requires a minimum R-value for that foam. The backer also stiffens the panel, so walls with slight dips look straighter than they would under thin vinyl."
+      ]
+    },
+    {
+      "heading": "Every opening gets deeper",
+      "paragraphs": [
+        "A foam-backed panel stands farther off the sheathing than standard vinyl. Window and door trim that sat flush now sits recessed, so the installer either uses deeper J-channel and accessory pieces made for insulated siding or builds out the casings. Storm windows, shutters and light fixtures need longer mounting blocks.",
+        "Check the utility side of the house as well. The electric meter, whether the account is with Eversource or National Grid, sits on a base that has to be packed out to the new face, and the outdoor oil fill and vent pipes need flashed collars. Ask the estimate to list these by name."
+      ]
+    },
+    {
+      "heading": "Moisture behind a warmer wall",
+      "paragraphs": [
+        "Foam slows heat flow but does not stop water. The house wrap stays behind it, lapped shingle style, and the foam profile on most products includes channels that let water drain out the bottom. Panels still need room to expand at every channel, the same as plain vinyl, because the vinyl face moves while the foam behind it barely does."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We heat with oil and the rooms on the north side stay cold. Is the siding the place to start?",
+      "a": "It can be part of the answer, but walls are only one route for heat. Attic insulation and air leaks around windows and sills often matter as much, and nobody can quote a saving without an energy assessment. If the siding is due anyway, sealing those leaks while the wall is open is a small addition to the job."
+    },
+    {
+      "q": "Will the house look different after switching to insulated panels?",
+      "a": "Slightly. Walls read flatter because the foam stiffens each panel, and trim around windows looks deeper. Most profiles mimic standard lap. The [insulated siding service page](/services/insulated-siding) shows how the panel is built."
+    },
+    {
+      "q": "Does the extra thickness affect a ranch with low eaves?",
+      "a": "Sometimes the soffit and frieze need adjustment where the new face meets them. The [Bellingham town page](/massachusetts/bellingham) describes the ranch and Cape houses where this comes up most."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); ASTM D7793; MassGIS utility layers",
+  "derived": {}
+}

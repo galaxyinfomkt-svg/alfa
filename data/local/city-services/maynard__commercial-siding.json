@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial and multi-family siding in Maynard, MA: re-cladding apartment buildings and mixed-use blocks, flat roof snow, permits and tenant planning.",
+  "answer": "Maynard has 828 homes in buildings of five or more units and another 185 in three- and four-unit buildings, plus the mixed-use spaces around the old mill. Re-siding them under 780 CMR means a building permit, work phased one elevation at a time, and a plan for the people who live or work inside.",
+  "sections": [
+    {
+      "heading": "The building types Maynard has",
+      "paragraphs": [
+        "The census shows a quarter of Maynard's homes rented and a large share in multi-unit buildings, from three- and four-family houses on side streets to larger apartment blocks. The largest commercial landmark in town is Mill & Main, the former Assabet woolen mill that later housed Digital Equipment Corporation. Mixed-use buildings, small offices and storefronts near downtown round out the commercial side.",
+        "Each type changes the plan. A three-family needs access to every porch and stairway. An apartment block needs staging for taller walls and a schedule tenants can live with. A storefront needs the front elevation done in the fewest possible days."
+      ]
+    },
+    {
+      "heading": "Flat roofs, parapets and snow",
+      "paragraphs": [
+        "Maynard's code figure for flat roof snow is 35 psf, and on a commercial building snow piles at parapets and against any wall that rises above a lower roof. Siding at those spots needs clearance above the roof membrane, counterflashing tied into the roof edge, and cladding that will not wick water. Fiber cement and commercial-grade vinyl both work when those details are drawn before the job starts.",
+        "Where a roof drains through scuppers in the wall, the cladding around each scupper gets its own flashing. Those openings leak first on a re-clad that was rushed."
+      ]
+    },
+    {
+      "heading": "Permit and code",
+      "paragraphs": [
+        "A commercial or multi-family re-side runs under a building permit per the Massachusetts State Building Code. The building department may ask about fire separation, the cladding's fire rating near property lines, and the weather barrier. Fiber cement is non-combustible, which simplifies some of those questions. Buildings from before 1978 also fall under EPA lead-safe rules if painted surfaces are disturbed."
+      ]
+    },
+    {
+      "heading": "One face at a time, with people inside",
+      "paragraphs": [
+        "Phasing by elevation keeps each wall closed before the next is opened. Tenants should get notice of which days staging will be outside their windows, how balconies and entrances will be kept usable, and where debris will be stored. Businesses need a clear sign path to the door while the front is being worked on.",
+        "Alfa's [commercial siding page](/services/commercial-siding) explains the approach, and the [commercial building re-clad project](/projects/commercial-siding-windows-massachusetts) shows a completed job. The [Maynard page](/massachusetts/maynard) covers the town."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Maynard apartment building be re-sided with tenants living there?",
+      "a": "Yes. Working one elevation at a time keeps most of the building closed and quiet. Notices to tenants, protected entries and a clear schedule for each face make the difference."
+    },
+    {
+      "q": "What does a commercial siding proposal need for a Maynard building?",
+      "a": "The cladding and its fire rating, the weather barrier, flashing at roofs, parapets and scuppers, the phasing plan by elevation, staging and access, permit responsibility, and lead-safe steps for older painted surfaces."
+    },
+    {
+      "q": "Is fiber cement or vinyl better for a Maynard multi-family building?",
+      "a": "Fiber cement is non-combustible and holds paint well, which helps near property lines. Commercial-grade vinyl never needs paint. The building's height, separation distances and the owner's plans decide between them."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR 10th ed.; EPA RRP rule",
+  "derived": {}
+}

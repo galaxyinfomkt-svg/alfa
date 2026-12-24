@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated vinyl siding in Wellesley, MA: foam-backed panels for oil- and electric-heated homes, wall upgrades while open, and deeper window trim.",
+  "answer": "In Wellesley, 1,373 homes heat with oil and 1,176 with electricity, together 28% of occupied homes, and those owners feel drafty walls on every bill. Insulated vinyl adds a continuous foam layer across the studs, and on a Wellesley house it pays off most when the wall is sealed and insulated during the same tear-off.",
+  "sections": [
+    {
+      "heading": "What the foam does on an older wall",
+      "paragraphs": [
+        "Studs move heat faster than the insulation between them, and in an older house the cavities are often empty or slumped. The contoured foam backer of insulated siding covers the studs as well, cutting that bridging, and it stiffens each panel so it lies flatter over uneven walls. ASTM D7793 sets a minimum R-value for the backer; compare the published figures for each panel line you are quoted.",
+        "The foam itself adds a modest R-value. The bigger gain on many Wellesley houses comes from work done while the cladding is off: blown-in insulation through small holes in the sheathing, sealing at the sill and rim joist, and a taped barrier over everything."
+      ]
+    },
+    {
+      "heading": "Window and door depth",
+      "paragraphs": [
+        "Insulated panels stand thicker than standard vinyl, so ordinary J-channel may be too shallow. Windows need deeper receivers or new surrounds so the panels tuck in neatly, and storm windows, sills and exterior door casings may need build-outs to keep their proportions. Get those items priced on the estimate rather than discovered halfway through."
+      ]
+    },
+    {
+      "heading": "Keeping water moving behind the foam",
+      "paragraphs": [
+        "Foam behind vinyl can hold water against the wall if the system has no way out. Grooved backers that let water drain, a properly lapped barrier, and open weep slots along the bottom course matter more than the R-number printed on the carton. The panel still expands and contracts like any vinyl, so it is hung loosely with room at every channel.",
+        "On houses built before 1978, painted trim and old siding are handled under lead-safe rules when they come off, with ground protection and cleanup each day."
+      ]
+    },
+    {
+      "heading": "Is it right for your Wellesley house",
+      "paragraphs": [
+        "Insulated siding suits a postwar Cape, ranch or split-level where vinyl fits the style and the owner wants a flatter wall and a smaller heating load. On a Colonial Revival facade where trim depth carries the design, fiber cement over a separate layer of rigid insulation may serve better. Our [insulated siding page](/services/insulated-siding) explains the panels, and the [Wellesley page](/massachusetts/wellesley) covers the town's housing types.",
+        "Fabio visits the house and the estimate comes free and in writing, with insulation, air-sealing and trim extensions listed as their own items."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will insulated siding pay for itself on an oil-heated Wellesley house?",
+      "a": "No honest payback figure exists without knowing your walls, windows and heating system. The foam helps most when the cavities are also filled and the house is air-sealed during the same job."
+    },
+    {
+      "q": "Does insulated siding still need a house wrap?",
+      "a": "Yes. The foam backer is not a water barrier. A continuous wrap, lapped and taped at the openings, still does that job behind it."
+    },
+    {
+      "q": "Can insulated vinyl go over the existing siding?",
+      "a": "It is better not to. Removing the old layer lets the wall be inspected, insulated and flashed, and keeps window trim at a workable depth."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); ASTM D7793; EPA RRP",
+  "derived": {"2549": "1373 oil + 1176 electric", "28": "2549 / 9174 occupied homes"}
+}

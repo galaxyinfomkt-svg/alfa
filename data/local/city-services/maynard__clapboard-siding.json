@@ -1,0 +1,43 @@
+{
+  "meta": "Clapboard siding in Maynard, MA: setting the reveal on Colonial Revival and Italianate houses, corner boards, and houses dated back to 1764.",
+  "answer": "Colonial Revival is the style the state recorded most often in Maynard, 267 buildings, with 68 Italianate houses close behind, and both were designed around painted lap siding. A clapboard job here is mostly about proportion: choosing the reveal that matches the original, laying courses to line up with windows, and keeping corner boards and trim wide enough to look like the house was built that way.",
+  "sections": [
+    {
+      "heading": "Reading the reveal before tear-off",
+      "paragraphs": [
+        "The reveal is the visible height of each board. Colonial Revival houses in Maynard usually carry a modest, even reveal that makes the wall look finely textured from the street. Before the old siding comes off, the crew should measure it at several heights. Older walls sometimes have a slightly tighter reveal near the foundation, where boards took the most splashback.",
+        "Then the layout is planned on a story pole: courses adjusted a hair up or down so that a full board lands at the top of each window head and the bottom of each sill. Done well, nobody notices it. Skipped, you get slivers of board over every window."
+      ]
+    },
+    {
+      "heading": "Italianate trim sets the limits",
+      "paragraphs": [
+        "Italianate houses stand out for bracketed eaves, tall narrow windows with heavy hoods, and wide corner boards. New clapboard has to stop cleanly against all of it. Thick fiber cement or cedar boards can make the corners look recessed if the trim is not packed out to suit, so the corner boards and window casings may need building up before the first course goes on.",
+        "That is also where water gets in. Every window head needs a drip cap with flashing tucked behind the wrap above, and every butt joint between two boards needs a flashing shim or joint flashing behind it. Clapboard that leaks almost always leaks at these spots."
+      ]
+    },
+    {
+      "heading": "Very old houses and the material question",
+      "paragraphs": [
+        "The state's survey dates 5 Maynard buildings before 1800, the oldest to 1764, and 270 more to the 1800s. Maynard has no local historic district in the state inventory, so material choice usually rests with the owner rather than a commission. On a house of that age, though, many owners still prefer real wood, and cedar clapboard that is back-primed before installation can last for generations. Fiber cement holds paint longer and will not rot; engineered wood is lighter and cuts with regular tools; vinyl comes in clapboard profiles but cannot copy the deep shadow line.",
+        "Alfa's [clapboard siding page](/services/clapboard-siding) compares those profiles. The [Maynard page](/massachusetts/maynard) describes the town's houses, and for owners leaning toward fiber cement, [HardiePlank in Maynard](/massachusetts/maynard/hardie-plank-siding) covers the local details."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a Maynard Colonial Revival need wood clapboard to look right?",
+      "a": "Not necessarily. Smooth fiber cement at the original reveal, with wide trim, reads correctly from the street. What gives a replacement away is a wrong reveal, thin corners, or a vinyl profile with a shallow shadow."
+    },
+    {
+      "q": "Why do the clapboards on my old house have different reveals?",
+      "a": "Builders often tightened the reveal near the bottom of the wall and adjusted it so courses met windows cleanly. Measure in several spots before deciding on a single number for the new siding."
+    },
+    {
+      "q": "Will a Maynard commission review my clapboard choice?",
+      "a": "The state inventory lists no local historic district in Maynard, so a commission review is unlikely. A building permit is still needed, and it is worth asking the building department if anything else applies to your street."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; 780 CMR; ASTM C1186 and D3679 for non-wood lap profiles",
+  "derived": {}
+}

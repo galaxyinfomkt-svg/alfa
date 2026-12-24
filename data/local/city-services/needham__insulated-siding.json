@@ -1,0 +1,49 @@
+{
+  "meta": "Insulated vinyl siding in Needham, MA: 28% of homes heat with oil, foam-backed panels, wall upgrades while the siding is off, and pipes through the wall.",
+  "answer": "Oil heats 3,195 Needham homes, 28% of those occupied, and bottled gas another 338. For those households, insulated vinyl siding is one way to cut heat loss through the walls, and it pays off most when cavities and air leaks are fixed during the same tear-off.",
+  "sections": [
+    {
+      "heading": "Heat loss you can reach from outside",
+      "paragraphs": [
+        "With the siding off, the outside of the wall is open: gaps at the sill plate, the band joist between floors and the cavities behind the sheathing. Dense-pack insulation can be blown into empty or settled cavities through small holes, and the rim joist sealed and insulated, before wrap and foam-backed panels go on. For a house burning oil or propane, that combination often matters more than any single product."
+      ]
+    },
+    {
+      "heading": "How the foam backer works",
+      "paragraphs": [
+        "Insulated vinyl panels carry a contoured rigid foam laminated or clipped to the back. ASTM D7793 requires that backer to reach a minimum R-value, and makers publish their tested figures. The foam runs across the studs, trimming the heat that slips past cavity insulation through the framing, and it supports the panel so it resists dents and lies straighter.",
+        "Panels still expand and contract like ordinary vinyl, so they hang loosely, with room at every channel and corner post."
+      ]
+    },
+    {
+      "heading": "Pipes, vents and openings",
+      "paragraphs": [
+        "An oil-heated house has a fill pipe and a vent pipe through the wall, sometimes a direct-vent boiler outlet, plus a dryer vent, hose bibs and cable entries. Each needs a mounting block sized for the thicker panel, with flashing behind it, so the panel can move without cracking around the opening.",
+        "Windows and doors need deeper receivers or new surround trim so the panels meet them cleanly. Price these details on the estimate instead of finding them mid-job."
+      ]
+    },
+    {
+      "heading": "Matching the house",
+      "paragraphs": [
+        "Insulated vinyl suits Needham's postwar Capes, ranches and split-levels, where a clean lap profile fits. Owners of older Colonials with complex trim may prefer fiber cement over a separate layer of rigid insulation. Eversource supplies both electricity and gas in Needham, and meters may need resetting on new blocks to suit the thicker wall; that is arranged with the utility.",
+        "Read more on our [insulated siding page](/services/insulated-siding) and on the [Needham page](/massachusetts/needham). For the full tear-off on older houses, see [Needham siding replacement](/massachusetts/needham/siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should we insulate the walls before insulated siding goes on?",
+      "a": "If the cavities are empty or settled, yes. The open wall during re-siding is the easiest time to dense-pack them and seal the sill and band joist."
+    },
+    {
+      "q": "Does insulated siding need a plastic vapor barrier?",
+      "a": "No. The wrap behind it is vapor-open and the foam has drainage channels. Plastic sheeting on the outside of the wall can trap moisture in the framing."
+    },
+    {
+      "q": "Is insulated vinyl harder to repair?",
+      "a": "A little. A damaged panel is unlocked from the one above with a zip tool and replaced, foam and all. Keep a few spare panels from the same run in the garage."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25040); ASTM D7793; MassGIS utility layers",
+  "derived": {}
+}

@@ -1,0 +1,52 @@
+{
+  "meta": "Vinyl siding in Natick, MA: replacing first-generation vinyl on 1980s to 2000s houses, what aged panels show, and what a newer panel and install change.",
+  "answer": "Natick built 29 percent of its homes between 1980 and 2009, the years when vinyl became a common choice on new houses and on re-sides of older ones. Panels from that period are now often chalky, faded or cracked, so in Natick a vinyl job is frequently a vinyl-for-vinyl replacement, and the real work is correcting what the earlier install got wrong underneath.",
+  "sections": [
+    {
+      "heading": "What aging vinyl tells you",
+      "paragraphs": [
+        "Older vinyl loses pigment and plasticizer to sunlight. The south and west walls fade first and leave a powdery chalk on your hand. Panels grow brittle, so a lawn mower stone or a hockey puck leaves a hole instead of a dent. Waves along a wall usually mean nails were driven tight, and panels that have slipped out of their locks point to missing or weak fastening.",
+        "None of those faults can be fixed by replacing a few pieces, because new panels will not match faded ones. A full tear-off gives the chance to look at what was installed beneath."
+      ]
+    },
+    {
+      "heading": "Under the old panels",
+      "paragraphs": [
+        "Houses from the 1980s and 1990s were often wrapped with early housewrap or felt that was cut loose at the windows, with little or no flashing tape. Where water got past the vinyl, it ran behind the window flanges and into the sheathing. Expect soft spots below windows and at inside corners.",
+        "Replacement starts at the sheathing: rot repaired, a continuous barrier lapped shingle-fashion, every window flanged and taped in the right order, then starter strip, corners and channel. Panels are hung loosely in the center of each slot so they slide freely."
+      ]
+    },
+    {
+      "heading": "Picking a newer panel",
+      "paragraphs": [
+        "Current panels certified to ASTM D3679 come thicker, with longer nail hems, deeper profiles and better color retention than much of what went on houses forty years ago. Thicker panels lie flatter on long walls. Dark colors are now offered in heat-resistant formulas.",
+        "New England winters still shrink every panel, so the installer leaves room at each end and stops every nail a hair short of the slot. That part of the craft has not changed."
+      ]
+    },
+    {
+      "heading": "Insulation while the wall is open",
+      "paragraphs": [
+        "A vinyl-for-vinyl job is a good time to add foam. [Insulated siding in Natick](/massachusetts/natick/insulated-siding) fuses a foam backer to each panel, which makes walls flatter and warmer. The [vinyl siding service page](/services/vinyl-siding) covers products, and the [Natick town page](/massachusetts/natick) covers permits."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can damaged panels on my 1990s Natick house be replaced individually?",
+      "a": "Single panels can be swapped, but faded originals rarely match new stock. If damage is spread over several walls, full replacement usually gives a better result."
+    },
+    {
+      "q": "Should the old vinyl be removed or can new vinyl go over it?",
+      "a": "Remove it. Layering hides any rot behind it, and the new panels need a flat, solid surface with proper flashing."
+    },
+    {
+      "q": "Why is my old vinyl chalky?",
+      "a": "Sunlight breaks down the surface of older formulations and releases pigment as powder. Newer panels with better UV stabilizers hold color longer."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); ASTM D3679; Vinyl Siding Institute installation manual",
+  "derived": {
+    "29": "15 (1980s) + 7 (1990s) + 7 (2000s)",
+    "2009": "last year of the 2000s decade"
+  }
+}

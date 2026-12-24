@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Framingham, MA: reveals, corner boards and course layout for the Federal, Greek Revival and Italianate houses in the state inventory.",
+  "answer": "The state inventory lists 457 Framingham buildings from the 1800s, including 57 Federal houses along with Greek Revival, Italianate and later Classical Revival work. Replacing clapboard on them is mostly a layout question: the exposure, the corner boards and how the courses meet window trim decide whether the new wall reads like the original or like a copy.",
+  "sections": [
+    {
+      "heading": "Reading the reveal on a Federal house",
+      "paragraphs": [
+        "Federal-era clapboard is narrow, often four inches or less to the weather, and on some early New England houses the exposure is graduated, tighter near the sill and wider toward the eaves. Corner boards are slim or the boards meet at a mitered or capped corner. Widening the reveal to a standard modern size changes the texture of the whole facade, so the old exposure should be measured on a protected wall before tear-off.",
+        "Clapboard on these houses was usually riven or sawn pine or cedar, back-primed and painted. A smooth fiber cement or engineered wood board in a narrow width can hold the same line where wood is not wanted."
+      ]
+    },
+    {
+      "heading": "Greek Revival and Italianate trim sets the courses",
+      "paragraphs": [
+        "Greek Revival houses carry wide corner boards shaped like pilasters and a deep frieze under the eaves. Italianate houses add bracketed cornices and tall windows with heavy caps. On both, the clapboard is the field between trim, and the courses look right when a board edge lines up with the top of each window head and the bottom of each sill.",
+        "A story pole takes care of that. The installer marks the window heights on a straight board, then adjusts the exposure a fraction from course to course so the lines land on those marks without a sliver course at the top."
+      ]
+    },
+    {
+      "heading": "Butt joints and where water gets in",
+      "paragraphs": [
+        "Old clapboard fails first at the joints. Ends that meet over open sheathing let water run straight in, and caulk alone opens up after a few winters. New work staggers joints so no two line up within a few courses, lands each one over a stud, and slips a flashing piece behind it. Joints never sit directly above a window corner, where water already concentrates.",
+        "Painted surfaces on pre-1978 houses come off with lead-safe practices, and the permit goes through the city before work starts."
+      ]
+    },
+    {
+      "heading": "Choosing the board",
+      "paragraphs": [
+        "For the most detailed houses, cedar or primed wood keeps the closest match. Owners who want less painting often pick [fiber cement lap in Framingham](/massachusetts/framingham/hardie-plank-siding) in a smooth finish. The [clapboard siding service page](/services/clapboard-siding) compares materials, and the [Framingham city page](/massachusetts/framingham) lists the local and National Register districts where review applies."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I find the original exposure on my Framingham house?",
+      "a": "Measure on a wall that was never re-sided, often behind a later porch or addition, or under the bottom of an existing layer. Measure several courses and divide, since single boards vary."
+    },
+    {
+      "q": "Can vinyl clapboard work on a Greek Revival house?",
+      "a": "It can be installed, but wide corner boards and a deep frieze are hard to reproduce with vinyl trim pieces. If the trim stays in wood or composite and the vinyl profile matches the old reveal, the result is closer."
+    },
+    {
+      "q": "Why do some clapboard walls show a thin course right under the eaves?",
+      "a": "The installer ran a fixed exposure from the bottom and let the top fall where it did. Laying out the courses with a story pole first avoids that leftover strip."
+    }
+  ],
+  "sources": "MACRIS (MHC) via MassGIS; EPA RRP rule; ASTM C1186",
+  "derived": {}
+}

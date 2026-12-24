@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Hudson, MA: vertical siding on homes built since 2000 and on townhouses, plus the furring and flashing it requires.",
+  "answer": "Roughly 21% of Hudson's housing dates from 2000 onward, and those newer homes, with steep gables, farmhouse massing and attached garages, are the natural place for board and batten in town. Because rain travels straight down a vertical seam, the job is decided by what holds the panels and by the flashing at each horizontal line.",
+  "sections": [
+    {
+      "heading": "Newer Hudson houses and townhouse rows",
+      "paragraphs": [
+        "The census puts 12% of Hudson homes in the 2000s and 8% in the 2010s. A typical candidate keeps lap siding on the main body and switches to vertical boards on a gable, the garage front or a bump-out, giving texture without turning the house into something else.",
+        "Hudson also counts 633 single-family attached homes. On a row of townhouses, vertical siding sometimes marks the end units or the top floor to break up a long front. An association will usually want every unit treated the same way, so approval comes before ordering material."
+      ]
+    },
+    {
+      "heading": "Backing for a vertical panel",
+      "paragraphs": [
+        "Since studs stand upright, a vertical board has nothing to grab between them. On an existing Hudson house the fix is horizontal strapping fastened over the sheathing at the spacing the panel maker lists. The strapping also leaves an open channel behind the boards where trapped moisture can drain and dry.",
+        "Strapping moves the wall face outward, so windows and doors need jamb extensions or deeper casings, and outlets, spigots and vents need thicker mounting blocks. A proposal that skips these items will cost more once the job is underway."
+      ]
+    },
+    {
+      "heading": "Stopping water at every horizontal line",
+      "paragraphs": [
+        "Rain that enters a vertical seam keeps going down until something turns it outward. Head flashing over each window, a capped band board where vertical meets lap siding, flashing over a deck ledger and step flashing at roof lines all do that job. Where two panels meet end to end, a Z-flashing sends the water back out.",
+        "Battens go on last and are nailed through to the strapping. Fiber cement edges get sealed after cutting, LP SmartSide cuts get primed, and vinyl vertical panels still float with room to expand."
+      ]
+    },
+    {
+      "heading": "Setting the batten spacing",
+      "paragraphs": [
+        "Tight spacing looks tailored; wide spacing looks agricultural. Laying the battens out from the center of a gable window or garage door keeps both edges even. Alfa's [board and batten page](/services/board-and-batten-siding) covers the material choices, the [new construction board and batten project](/projects/board-batten-siding-new-construction-ma) shows a completed wall, and the [Hudson page](/massachusetts/hudson) has the local housing figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I put board and batten on just my garage or gable in Hudson?",
+      "a": "Yes, that is one of the most common uses. A capped band board separates it from the lap siding below, and the color can match or contrast."
+    },
+    {
+      "q": "Will a Hudson condo association allow board and batten?",
+      "a": "It depends on the association's rules. Most want a consistent look across the row, so bring a sample and a drawing to the board before signing a contract."
+    },
+    {
+      "q": "Why does vertical siding need strapping on an existing house?",
+      "a": "Studs run vertically, so a vertical panel has nothing to fasten into between them. Horizontal strapping gives every board solid backing and opens a drainage gap behind it."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25024); manufacturer installation instructions",
+  "derived": {"21": "12 + 8 + 1 (2000s + 2010s + 2020s)"}
+}

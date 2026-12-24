@@ -1,0 +1,43 @@
+{
+  "meta": "Clapboard siding in Franklin, MA: Greek Revival and Colonial Revival houses, period reveals, corner pilasters and materials for a matched lap wall.",
+  "answer": "Clapboard in Franklin is tied to its long building record: MACRIS dates 234 of the town's inventoried buildings to the 1800s and 21 to before 1800, the oldest to 1710. Greek Revival (34 records) and Colonial Revival (38) houses are where lap siding matters most, because the reveal, the wide corner boards and the cornice return define those styles.",
+  "sections": [
+    {
+      "heading": "Greek Revival: boards set against heavy trim",
+      "paragraphs": [
+        "A Greek Revival house turns its gable to the street and frames it like a temple, with wide corner pilasters, a deep frieze under the eaves and a cornice that returns across the gable end. The clapboard between those pieces is narrow and even. Re-siding one means the new boards stop cleanly against the pilasters, and the pilasters themselves stay at their original width and projection, even if they have to be rebuilt in wood or cellular PVC.",
+        "Measure the reveal on the original boards in several places before anything comes off, and photograph every trim profile. Those records guide the layout and help the crew rebuild details that rot has damaged."
+      ]
+    },
+    {
+      "heading": "Colonial Revival: wider spans and symmetry",
+      "paragraphs": [
+        "Colonial Revival houses, built from the late 1800s into the middle of the next century, have broad symmetrical facades and simpler trim. The clapboard covers more wall area and the eye reads the straightness of each course across the whole front. A layout that sets courses so board edges align with window heads and sills, and that keeps the reveal identical from corner to corner, is what makes the new wall look original.",
+        "Many of these houses also have a later layer of asbestos-cement shingles or aluminum on top. If asbestos-cement is present, it comes off under MassDEP's 310 CMR 7.15 procedures."
+      ]
+    },
+    {
+      "heading": "Picking the lap material for a Franklin facade",
+      "paragraphs": [
+        "Cedar clapboard is the truest match on an 1800s house and needs back-priming and paint upkeep. Fiber cement (ASTM C1186) and primed engineered wood offer narrow lap widths that hold paint well and resist rot. Vinyl lap (ASTM D3679) is easier to maintain but has a thinner butt edge and a lighter shadow line, which shows most on formal facades.",
+        "Whatever the board, butt joints get a flashing piece behind them and are staggered course to course, and the wall goes over a continuous weather barrier. On houses from before 1978, the old paint is lead-safe work."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a Franklin house in a National Register district need approval for new clapboard?",
+      "a": "The state inventory shows no local historic district in Franklin, only two National Register districts. Ask the building department whether any review applies before ordering material, and pull the permit as usual. The [Franklin town page](/massachusetts/franklin) names both districts."
+    },
+    {
+      "q": "My Greek Revival has two different reveals on the front and sides. Should I match both?",
+      "a": "Yes. Builders often used tighter exposure on the facade and wider on secondary walls. Keeping that difference is part of the house's character. The [clapboard siding service page](/services/clapboard-siding) explains reveal choices."
+    },
+    {
+      "q": "Can rotted corner pilasters be rebuilt instead of capped?",
+      "a": "They can, and they should be on a house of that period. Capping with coil stock hides the rot and flattens the profile. Rebuilt pilasters in wood or PVC keep the original lines."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; MassDEP 310 CMR 7.15; ASTM C1186, D3679",
+  "derived": {}
+}

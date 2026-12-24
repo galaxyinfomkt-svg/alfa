@@ -1,0 +1,43 @@
+{
+  "meta": "Vinyl siding in Franklin, MA: replacing builder-grade panels on 2000s and 2010s homes, cold-weather handling and choosing a thicker panel.",
+  "answer": "New vinyl in Franklin is often a second round on houses that are not old at all: 21% of the town's homes date from the 2000s and 2010s, and much of that builder-grade panel is already fading and loosening. Franklin's winters add their own test, with up to 152 frost nights in a cold year and about 24 days that never get above freezing, so the replacement has to be thicker and hung with room to move.",
+  "sections": [
+    {
+      "heading": "Builder-grade panel on young Franklin houses",
+      "paragraphs": [
+        "Census figures count 11% of Franklin homes from the 2000s and 10% from the 2010s. Subdivisions from those years were often finished in the thinnest vinyl that met the code, in one or two light colors. Owners now see what the town page describes for older vinyl: chalky south walls, panels that have dropped out of their locks, and dents from snowblowers and balls.",
+        "The upgrade is the panel, not the idea. A thicker vinyl certified to ASTM D3679 resists impact better, spans small bumps in the wall, and comes in a wider range of colors and profiles, including Dutch lap, beaded and shake-style trim pieces for gables."
+      ]
+    },
+    {
+      "heading": "Handling vinyl in Franklin's cold months",
+      "paragraphs": [
+        "NOAA's normals show between 115 and 152 frost nights a year in Franklin, with about 4 nights at or below zero. Vinyl stiffens as it cools. Below freezing it cuts cleanly only with care, and a dropped bundle or a careless hammer blow can crack a panel that would have flexed in May. Crews keep cold panels flat, cut with fine-tooth blades, and avoid snapping pieces into place by force.",
+        "Temperature at installation also sets the gap at each end. A panel hung in winter is at its shortest and needs the larger end clearance; a summer panel is already long. The nails stay in the center of the slots and loose enough for the panel to slide."
+      ]
+    },
+    {
+      "heading": "What stays behind when the old vinyl comes off",
+      "paragraphs": [
+        "On a house this young, the sheathing is usually sound, so the decision is about the barrier. If the original housewrap is intact and well lapped, it can be patched; if it was torn during removal or never taped at windows, a new layer goes over it. Kick-out flashing belongs at the bottom of every roof edge that meets a wall, a piece often missing on houses from that period.",
+        "Light trim pieces, outside corners and J-channel come off with the old panels and are replaced to match the new profile and color."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "My Franklin house went up in the early 2000s. Does it really need new siding already?",
+      "a": "If the panels have only faded, maybe not. If they are cracking, loose or wavy, or water is getting behind them at windows, replacing them with a heavier panel and fixing the flashing is the lasting answer. The [Franklin town page](/massachusetts/franklin) covers the town's newer subdivisions."
+    },
+    {
+      "q": "Is dark vinyl a good idea on a sunny Franklin lot?",
+      "a": "Choose a product rated for dark colors, which uses pigments that reflect heat. Standard dark vinyl on a south wall can warp in summer. The [vinyl siding service page](/services/vinyl-siding) explains panel options."
+    },
+    {
+      "q": "What else should I compare besides vinyl?",
+      "a": "Owners in town often look at fiber cement or [insulated siding in Franklin](/massachusetts/franklin/insulated-siding). Insulated panels lie flatter and add a thin layer of foam over the studs."
+    }
+  ],
+  "sources": "NOAA RCC-ACIS 1991-2020; Census ACS 2020-24 (B25034); ASTM D3679",
+  "derived": {"21": "11% (2000s) + 10% (2010s)"}
+}

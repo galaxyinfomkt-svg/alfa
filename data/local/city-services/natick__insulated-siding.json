@@ -1,0 +1,54 @@
+{
+  "meta": "Insulated vinyl siding in Natick, MA: what foam-backed siding does for houses on oil or propane, trim depth, moisture and when another path is better.",
+  "answer": "In Natick, 3,465 occupied homes burn fuel oil and 613 use bottled gas such as propane, about 27 percent of the total, and both fuels come by truck at a price that shifts every season. Foam-backed vinyl puts an unbroken insulating skin over the studs as part of a re-side, trimming what escapes through framing on those houses, as long as trim, flashing and drainage are reworked for the deeper wall.",
+  "sections": [
+    {
+      "heading": "Delivered fuel and a leaky wall",
+      "paragraphs": [
+        "Homes on oil or propane register every draft in the size and frequency of deliveries. Studs, plates and headers bypass whatever sits in the cavities, and in an older house that fill may have slumped or never been blown in. Foam fused to the back of every course covers that wood, so the wall behaves more evenly from corner to corner.",
+        "ASTM D7793 sets a floor on the R-rating of that foam. The layer helps, though filling empty bays and sealing sheathing seams usually help more, and an open wall makes all three possible at once.",
+        "A blower door test before and after the work shows how much air leakage the wall project removed. An energy assessment of the whole house can also show whether the attic or the walls leak more, which helps decide whether foam-backed siding belongs on every elevation or only where it pays back."
+      ]
+    },
+    {
+      "heading": "Thicker wall, deeper trim",
+      "paragraphs": [
+        "Once foam sits behind the panels, the siding face projects further from the sheathing. Casings that used to stand out from the old cladding can end up level with it. Jamb extensions or broader trim bring back the step, and the receiving channel at each opening is chosen for that added thickness.",
+        "Oil fill pipes, propane regulators and vent hoods are remounted on blocks that match the new face, so fittings stay sealed and accessible."
+      ]
+    },
+    {
+      "heading": "Moisture behind foam",
+      "paragraphs": [
+        "The backs of these panels are grooved to let water drain, and the wrap beneath them runs unbroken from sill to eaves. Window flanges are taped before any trim is set. Skip either step and water caught behind foam stays there.",
+        "Vinyl's movement rules carry over unchanged: fasteners centered in each slot, left slightly loose, and panel ends held back from the bottom of every channel.",
+        "At the base of the wall, a starter strip sized for the foam depth keeps the first course aligned, and a drip edge or flashing above the foundation keeps water off the top of the concrete."
+      ]
+    },
+    {
+      "heading": "Other options",
+      "paragraphs": [
+        "A gas-heated home whose walls were already filled may gain little from the foam, and plain [vinyl siding in Natick](/massachusetts/natick/vinyl-siding) over a good wrap could do the job. For how the panels are built, read the [insulated siding page](/services/insulated-siding); the [Natick town page](/massachusetts/natick) covers the energy code."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is foam-backed siding worth it on a propane-heated Natick house?",
+      "a": "It cuts some heat loss at the studs, but the return depends on how much fuel the house burns, what is already in the walls and where air sneaks in. Pairing it with blown-in fill and sealing gives the clearest result."
+    },
+    {
+      "q": "Does insulated siding affect the oil fill pipe?",
+      "a": "The pipe and its cap are remounted at the new wall depth with a sealed block, so delivery drivers can still reach it."
+    },
+    {
+      "q": "Is insulated vinyl harder to repair than regular vinyl?",
+      "a": "Slightly. Replacement panels come with the foam attached, so stock in the same profile and color is worth keeping."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25040); ASTM D7793",
+  "derived": {
+    "4,078": "3,465 oil + 613 bottled gas",
+    "27": "4,078 / 15,287 occupied homes"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "HardiePlank fiber cement in Newton, MA: the 119 mph design wind, heavy boards on pre-1960 walls, and silica dust control on close village lots.",
+  "answer": "HardiePlank in Newton is installed against a design wind of 119 mph and a ground snow load of 40 psf under the state code, mostly on walls that were framed before 1960. That combination makes fastening into framing, straightening old walls and keeping the cutting dust contained the parts of the job that decide how the boards look years later.",
+  "sections": [
+    {
+      "heading": "Wind, snow and the nailing schedule",
+      "paragraphs": [
+        "Table 301.2(2) of 780 CMR gives Newton a design wind speed of 119 mph. James Hardie publishes fastener type and spacing for each wind zone and sheathing type, and the installer should follow the column that matches this wall, with nails driven into studs where the instructions call for it and set flush, never countersunk. An overdriven head in fiber cement loses holding power, and on an exposed hilltop lot that is the board that loosens first.",
+        "Snow matters at the bottom of the wall and under roof edges. With 40 psf of ground snow in the design tables, drifts sit against the lowest course and roof runoff lands on the same few feet of siding every winter. Keep the manufacturer's clearance above grade, decks and roofing, flash every horizontal transition, and add kick-out flashing wherever a roof edge dies into a sidewall."
+      ]
+    },
+    {
+      "heading": "Heavy boards on walls that have settled",
+      "paragraphs": [
+        "About 67 percent of Newton homes were built before 1960. Walls of that age bow, lean and dip, and fiber cement is stiff: it will not bend to hide a hollow the way thin vinyl does. A crew that strings a line across each wall before hanging the first course can shim low studs, plane high spots or add furring so the shadow lines run straight.",
+        "Weight is the other half. A square of HardiePlank weighs far more than vinyl, so rotten sheathing and soft corners must be rebuilt rather than covered. Two people carry each long board to avoid snapping it, and boards stored on the lawn stay flat and dry under cover."
+      ]
+    },
+    {
+      "heading": "Cutting dust in a city of thirteen villages",
+      "paragraphs": [
+        "Fiber cement contains crystalline silica, and cutting it with an ordinary saw throws fine dust. In Newton the next house is often a short walk away, across a narrow side yard or a shared drive. Ask how the crew will cut: shears for most crosscuts, a fiber cement blade on a saw with dust collection for the rest, the cutting station set downwind and away from open windows, and cleanup with a vacuum rather than a broom."
+      ]
+    },
+    {
+      "heading": "Finish choices for a painted-clapboard city",
+      "paragraphs": [
+        "Factory-finished HardiePlank arrives with its color baked on and needs only touch-up at cut ends. Primed board is painted on site, which allows any color a historic commission or a neighbor's house suggests. Both meet ASTM C1186. For the material in general, see the [HardiePlank service page](/services/hardie-plank-siding); for districts and village character, the [Newton city page](/massachusetts/newton). A [whole-home James Hardie job in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma) shows the finished look on a full house."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Newton house is on an exposed hill. Does fiber cement need extra fastening?",
+      "a": "It needs the fastening James Hardie lists for the wind zone, which in Newton is set by a 119 mph design wind. Ask the installer which table they are following and whether nails go into studs or into sheathing alone."
+    },
+    {
+      "q": "The walls on our prewar Newton house are wavy. Will HardiePlank show that?",
+      "a": "Yes, more than vinyl would, because the boards are rigid. Straightening the wall with shims or furring before installation is part of a careful fiber cement job and should appear in the estimate."
+    },
+    {
+      "q": "Is the dust from cutting fiber cement a concern for our neighbors?",
+      "a": "It can be if cutting is done with a dry saw and no collection. Shears and dust-extracting saws keep silica down, and the cutting area should be placed away from neighboring windows."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); Census ACS 2020-24 (B25034); ASTM C1186",
+  "derived": {"301.2": "780 CMR table number"}
+}

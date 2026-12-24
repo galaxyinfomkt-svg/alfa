@@ -1,0 +1,44 @@
+{
+  "meta": "Siding replacement in Bellingham, MA: what a tear-off uncovers on pre-1960, mid-century and newer houses, and how to read the estimate.",
+  "answer": "Replacing siding in Bellingham usually means working on a mid-century house: the typical home in town dates to 1973, and only 38% were built in 1980 or later. The age of the wall decides what turns up once the old cladding is off, so a good estimate is written around those likely findings and not only around the square footage of new material.",
+  "sections": [
+    {
+      "heading": "Three generations of wall hiding under Bellingham siding",
+      "paragraphs": [
+        "Census data puts 25% of Bellingham homes before 1960. On those houses the sheathing is often solid boards rather than panels, there is rarely any wrap behind the clapboard, and the original paint almost certainly contains lead. Some were later covered with gray asbestos-cement shingles, which changes the whole job: that material is removed under MassDEP's asbestos rule (310 CMR 7.15) before any carpentry begins.",
+        "Houses from the 1960s and 1970s, the ranches and raised ranches on the side streets, tend to have plywood or fiberboard sheathing, an aluminum or early vinyl skin, and window openings that were trimmed out with coil stock instead of being flashed. Expect soft spots under sills and at the bottom of door jambs, where decades of small leaks had nowhere to drain.",
+        "Homes from 1980 onward usually have OSB sheathing and a first-generation housewrap stapled up with loose laps. The sheathing is younger but less forgiving: OSB that stayed wet swells at the edges and has to be cut out, not patched."
+      ]
+    },
+    {
+      "heading": "How to read a Bellingham siding estimate before the wall is open",
+      "paragraphs": [
+        "Nobody can see through the old siding, so the honest way to price hidden damage is a unit price. Ask for a line that says what each replaced sheet of sheathing costs and how rotted sill or band board will be charged, so a surprise on the north wall does not turn into an argument. If the house predates 1978, the lead-safe setup (ground plastic, containment, cleanup) should appear as its own item rather than being buried in labor.",
+        "Alfa's estimates are free, written and itemized, and Fabio walks the house before writing one. Use that walk to point out stains on interior walls, swollen window stools and ice dam history; each of those tells the crew where to open first."
+      ]
+    },
+    {
+      "heading": "Picking the new skin for the house you actually own",
+      "paragraphs": [
+        "A single-story ranch with simple rooflines is well suited to vinyl or insulated vinyl. A two-story Colonial facing a busy road often justifies [fiber cement plank](/massachusetts/bellingham/hardie-plank-siding), which resists dents from snowblowers and holds paint for many years. The older farmhouses near the town center deserve a clapboard profile with a reveal close to the original. Whatever goes on, Alfa installs it over a continuous weather-resistant barrier with flashing at every opening.",
+        "For a look at finished work in town, see the [exterior siding job in Bellingham](/projects/exterior-siding-bellingham). The [siding replacement service page](/services/siding) explains the tear-off sequence, and the [Bellingham town page](/massachusetts/bellingham) covers the local housing picture in more depth."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "There is a brittle gray shingle under the old siding on my Bellingham house. What is it?",
+      "a": "On houses from before 1960 it is often asbestos-cement siding added decades ago. Do not cut or break it. Have a sample tested; if it contains asbestos, removal follows MassDEP's 310 CMR 7.15 procedures, and that work is scheduled before the new siding crew starts."
+    },
+    {
+      "q": "Can I re-side the worst wall now and the rest of the house later?",
+      "a": "Yes, as long as the profile and color are still made when you finish. The new wall needs its wrap and flashing lapped into the old walls at the corners. Expect the color to differ a little where new meets weathered, which is why many owners stop at an outside corner."
+    },
+    {
+      "q": "Why does my estimate list sheathing separately from siding?",
+      "a": "Because nobody knows how much is rotten until the old cladding is off. A per-sheet price lets you see exactly what the repair added, instead of a padded lump sum that assumes the worst."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MassDEP 310 CMR 7.15; EPA RRP rule",
+  "derived": {"38": "100% minus 62% built before 1980"}
+}

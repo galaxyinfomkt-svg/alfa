@@ -1,0 +1,49 @@
+{
+  "meta": "Clapboard siding in Westborough, MA: Federal and Second Empire houses, graduated exposure, corner boards, and how the Vintonville area shapes choices.",
+  "answer": "Clapboard in Westborough carries the town's oldest look. The state inventory lists 721 buildings, with Federal houses recorded 63 times and Second Empire 40, and on both the clapboard was laid with a fine, even reveal against slender trim. Replacing it well means copying that exposure and keeping the trim proportions, not just choosing a material.",
+  "sections": [
+    {
+      "heading": "Federal walls: thin boards, tight lines",
+      "paragraphs": [
+        "Federal houses from the late 1700s and early 1800s were sided with narrow, smooth clapboard, often graduated so the exposure widens slightly toward the top of the wall. Corner boards are thin, window casings are flat and modest, and the frieze is shallow. Anything chunkier on replacement reads instantly as new.",
+        "Before tear-off, photograph each elevation with a tape measure in the frame. That record gives the installer the reveal at the base, at mid-wall and under the eave, so the replacement can reproduce the graduation instead of flattening it."
+      ]
+    },
+    {
+      "heading": "Second Empire and the mansard line",
+      "paragraphs": [
+        "Second Empire houses put a steep mansard roof above a clapboard body. The clapboard stops at a heavy cornice, and the place where wall meets mansard is a water trap: snow on the lower roof slope melts against the cornice and finds any gap. Flashing there is rebuilt before the top course goes back.",
+        "The windows on these houses are tall with molded caps. Clapboard dies into the casing, and the cap gets a metal head flashing tucked under the barrier above."
+      ]
+    },
+    {
+      "heading": "Joints and the first course",
+      "paragraphs": [
+        "Every butt joint is backed with a flashing tab and staggered from the courses around it. The first course sits on a starter or a water table board capped with flashing, held above grade. These steps are the same whether the board is cedar, fiber cement, LP SmartSide or vinyl, but the gaps at joints and trim differ by material and follow the maker's instructions."
+      ]
+    },
+    {
+      "heading": "Vintonville, West Main Street and old paint",
+      "paragraphs": [
+        "The Vintonville and West Main Street areas are listed on the National Register, and Westborough has no local historic district on the state list. National Register listing alone does not usually require review of privately funded work, but confirming with the town building department before ordering material is wise. Old clapboard on these houses carries lead paint, so tear-off follows EPA lead-safe practice.",
+        "Material and joint details are on our [clapboard siding](/services/clapboard-siding) page, and the town's figures are on the [Westborough page](/massachusetts/westborough). For a vertical look on a barn or addition, see [board and batten in Westborough](/massachusetts/westborough/board-and-batten-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What exposure should new clapboard have on a Westborough Federal house?",
+      "a": "Match the original. Measure the existing boards at several heights before removal, since many Federal walls are graduated. Stock exposure on every course is the most common reason a restored front looks off."
+    },
+    {
+      "q": "Is fiber cement acceptable on an old house in the Vintonville area?",
+      "a": "Because the town has no local district, the decision is usually the owner's. Smooth fiber cement with the original reveal and trim kept can look appropriate; cedar is the more traditional choice."
+    },
+    {
+      "q": "The cornice on our Second Empire leaks onto the top clapboards. What fixes it?",
+      "a": "Rebuilding the flashing where the mansard meets the wall, and making sure the cornice sheds water outward, before new clapboard goes back on that top course."
+    }
+  ],
+  "sources": "MACRIS inventory via MassGIS; EPA RRP; ASTM C1186 and D3679",
+  "derived": {}
+}

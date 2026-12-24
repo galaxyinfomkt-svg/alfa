@@ -1,0 +1,50 @@
+{
+  "meta": "Commercial and multi-family siding in Needham, MA: apartment buildings, condo complexes and town center blocks, permits, phasing and meter banks.",
+  "answer": "Needham counts 1,995 homes in buildings with five or more units and 625 attached single-family homes, many of them condos run by an association. Re-siding at that scale is a permitted, phased project in which the board, the manager and the residents all need a schedule before the first elevation opens.",
+  "sections": [
+    {
+      "heading": "Condo complexes and townhouse rows",
+      "paragraphs": [
+        "Associations often re-side one building or one row at a time over several years. That only works if the product line, profile, color and trim details are fixed in writing at the start so later phases match. Reserve funds and special assessments usually set the pace, and the contract follows a board vote.",
+        "Buying extra material from the first production run, stored on site or by the association, protects against color drift if a later phase is delayed."
+      ]
+    },
+    {
+      "heading": "Permits and inspections",
+      "paragraphs": [
+        "Re-siding a multi-family or mixed-use building requires a building permit under 780 CMR, and the building department may inspect barrier and flashing before cladding covers them. Larger buildings can also face fire-separation rules that favor non-combustible fiber cement on certain walls.",
+        "Buildings older than 1978 bring federal lead rules into play, including written notice to occupants of rental units. With 17% of Needham homes renter-occupied, that step comes up often."
+      ]
+    },
+    {
+      "heading": "Working around residents and shops",
+      "paragraphs": [
+        "Each elevation is stripped, repaired, wrapped, flashed and sided before the next opens. Entrances stay usable under overhead protection, parking used for staging is coordinated with the manager, and debris leaves daily. In and around Needham's town center, buildings with shops on the ground floor also need storefront access kept clear during business hours.",
+        "Meters on multi-unit buildings are often grouped on one wall. Resetting them on new blocking is coordinated with Eversource, which supplies both electricity and gas in Needham."
+      ]
+    },
+    {
+      "heading": "Cladding, and a finished example",
+      "paragraphs": [
+        "Fiber cement and commercial-grade vinyl are the standard choices. Fiber cement is non-combustible and holds a painted look; vinyl costs less and never needs paint. See our [commercial siding page](/services/commercial-siding), a [commercial siding job in Massachusetts](/projects/commercial-siding-massachusetts), and the [Needham page](/massachusetts/needham) for the town's housing mix.",
+        "Alfa Construction Inc has operated from Bellingham since 2006, and a building estimate breaks out each elevation, staging and access so a board can vote on a clear scope."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Needham condo association wants to phase the work over three years. What should we lock in now?",
+      "a": "Product line, profile, color, trim size and flashing details, all in writing. Buy extra material from the first run in case the color shifts."
+    },
+    {
+      "q": "Who coordinates the meter banks during re-siding?",
+      "a": "The contractor schedules with Eversource and the building's electrician, and the manager tells residents about any short power interruption."
+    },
+    {
+      "q": "Does a mixed-use building in Needham need a different permit?",
+      "a": "It still needs a building permit, but the department may ask for more detail on fire separation and exits. Expect the application to include the wall assembly and the cladding product data."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25003); 780 CMR; EPA RRP; MassGIS utility layers",
+  "derived": {"17": "100% minus 83% owner-occupied"}
+}

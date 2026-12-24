@@ -1,0 +1,43 @@
+{
+  "meta": "Siding replacement in Hudson, MA: what comes off a 1970s or 1980s house (T1-11, hardboard, aluminum), what the wall needs underneath, and how to plan it.",
+  "answer": "The median Hudson home was built in 1970, and the 1970s and 1980s together account for nearly a quarter of the town's housing. A re-side on those houses usually means removing panel or hardboard siding from that era, fixing the edges where it soaked up water, and adding the weather barrier the original builder left out.",
+  "sections": [
+    {
+      "heading": "Siding Hudson's builders used in the 1970s and 1980s",
+      "paragraphs": [
+        "The census credits 10% of Hudson's homes to the 1970s and 14% to the 1980s. Builders in those years often used T1-11 plywood panels with vertical grooves, hardboard lap siding pressed from wood fiber, or aluminum and early vinyl over sheathing with no housewrap. Each one ages in its own way.",
+        "T1-11 delaminates at the bottom edge and at butt joints where water sits. Hardboard swells and softens at drip edges, around windows and near the ground, and once it has swollen it does not go back. Early vinyl and aluminum fade and dent but usually hide drier sheathing, because they shed water from the face. The surprises come at windows, where flashing in that period was minimal or absent."
+      ]
+    },
+    {
+      "heading": "What the tear-off shows on these houses",
+      "paragraphs": [
+        "With 60% of Hudson's housing built before 1980, the wall behind the old siding is often plywood or fiberboard sheathing. Plywood generally holds up; fiberboard that has been wet turns soft and will not hold nails. Window rough openings commonly show rot at the lower corners, where water ran down the frame with nothing to stop it.",
+        "Houses from before 1978 also need lead-safe work under the EPA RRP rule when painted surfaces are disturbed, which covers much of the 1970s stock. T1-11 and hardboard were usually painted, so the old paint is part of the plan."
+      ]
+    },
+    {
+      "heading": "Rebuilding the wall before the new cladding",
+      "paragraphs": [
+        "After removal, soft sheathing is replaced, then a continuous weather-resistive barrier goes on, lapped so each upper course overlaps the one below. Windows get flashing tape at the sill, jambs and head in that order, and kick-out flashing is added where a roof edge meets a wall. Only then does the new siding start.",
+        "On a ranch or split-level from this period, the choice of cladding is open. Vinyl and insulated vinyl suit the simple walls; fiber cement suits owners who want a painted look. Alfa's [siding replacement page](/services/siding) compares them, and the [Hudson town page](/massachusetts/hudson) describes the local housing. For a split-level that needs a stiffer, flatter wall, [insulated siding in Hudson](/massachusetts/hudson/insulated-siding) covers the local details."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I know if my Hudson house has hardboard siding?",
+      "a": "Hardboard lap siding looks like painted wood with an embossed grain, but the cut ends show compressed fiber instead of real wood. Swollen, soft bottom edges and paint that peels in patches are typical signs of moisture damage."
+    },
+    {
+      "q": "Can T1-11 panels be left on and covered?",
+      "a": "Covering them hides delamination and rot at the bottom edges and leaves no room to flash windows properly. Removing them is the usual recommendation, especially if the panels act as both siding and sheathing."
+    },
+    {
+      "q": "What should a Hudson siding estimate include?",
+      "a": "Removal and disposal of the old siding, a unit rate for any sheathing replacement, the weather barrier, flashing at every opening, trim details, the new cladding, permit responsibility, and lead-safe steps where needed."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); EPA RRP rule; 780 CMR",
+  "derived": {"24": "10 + 14 (1970s + 1980s)"}
+}

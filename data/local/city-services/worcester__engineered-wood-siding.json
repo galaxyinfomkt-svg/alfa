@@ -1,0 +1,49 @@
+{
+  "meta": "Engineered wood siding in Worcester, MA: LP SmartSide on 1960s and 1970s ranches and splits, impact near driveways, sealed cuts and snow clearance.",
+  "answer": "Worcester has 27,107 detached houses and 4,984 attached ones, and a good share of the detached stock is ranches and split-levels from the 1960s and 1970s. LP SmartSide engineered wood suits those houses: it looks like painted lumber, takes knocks from driveways and yards, and handles easily, as long as every cut end is sealed and the boards are kept above snow and soil.",
+  "sections": [
+    {
+      "heading": "Ranches, splits and raised ranches",
+      "paragraphs": [
+        "The Census puts 8 percent of Worcester homes in the 1960s and 9 percent in the 1970s, for 17 percent together. Houses from those years often wear wide lap boards, textured plywood panels or early aluminum. Engineered wood comes in lap, vertical panel and matching trim, so it can reproduce a wide-lap look or replace tired panel siding on a split-level's lower floor.",
+        "Split-levels and raised ranches have one more trouble spot: the lower level sits close to grade, often under a deck or beside a driveway. That is where engineered wood's impact resistance and the clearance rules both matter most."
+      ]
+    },
+    {
+      "heading": "Sealed ends and the strand board inside",
+      "paragraphs": [
+        "LP SmartSide is made from wood strands bonded with resin, treated against fungal decay and termites with zinc borate, and finished with a resin-saturated overlay. The face and factory edges are protected; a fresh saw cut is not. Every field cut should be primed or sealed before the board is installed, and butt joints need the gap and joint treatment LP calls for.",
+        "Nails should be driven snug and flush. An overdriven nail breaks the overlay and lets water into the board, and on a wall that freezes as often as Worcester's, that small opening can swell the board around it within a few winters."
+      ]
+    },
+    {
+      "heading": "Clearance from snow, decks and roofs",
+      "paragraphs": [
+        "LP publishes minimum clearances between the siding and the ground, decks, patios and roofs. In a city where design tables show 50 psf of ground snow, the bottom of the wall spends much of the winter against snow, and a driveway wall catches plowed piles too. Keeping the bottom course above those levels, with a metal flashing and a clean starter at the base, protects the board ends.",
+        "Where a roof meets a sidewall, step flashing and a kick-out send water away from the siding. On decks, the siding should stop above the deck boards with flashing behind the ledger."
+      ]
+    },
+    {
+      "heading": "Paint and color",
+      "paragraphs": [
+        "Boards come primed for site painting or prefinished from the factory. Painting on site allows any color; prefinished saves a step and arrives with an even coat. The [engineered wood siding page](/services/engineered-wood-siding) covers the material, and the [Worcester page](/massachusetts/worcester) covers the city's housing types."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can engineered wood replace the textured panel siding on our Worcester split-level?",
+      "a": "Yes. LP makes panel and lap products. Many owners use lap on the upper floor and a panel or vertical profile on the lower one, divided by a band board."
+    },
+    {
+      "q": "Our driveway wall gets hit by snowblowers and bikes. Will engineered wood hold up?",
+      "a": "It resists impact better than vinyl and is less brittle than fiber cement. Keep the bottom edge above the snow pile and repaint any chips promptly."
+    },
+    {
+      "q": "Does engineered wood swell if it gets wet?",
+      "a": "Sealed boards installed with the right clearances shed water well. Swelling shows up at unsealed cut ends and where boards sit in snow or against a roof."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25024, B25034); 780 CMR 10th ed.; LP SmartSide installation instructions",
+  "derived": {"17": "8% built in the 1960s + 9% in the 1970s"}
+}

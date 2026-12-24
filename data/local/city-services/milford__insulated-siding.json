@@ -1,0 +1,48 @@
+{
+  "meta": "Insulated siding in Milford, MA: foam-backed vinyl on pre-1940 houses with empty walls, homes heated by electricity, and deeper trim at the windows.",
+  "answer": "Nearly a quarter of Milford's homes, 23%, were built before 1940, and many of those walls were framed with little or no insulation. Insulated vinyl adds a continuous foam layer outside the studs during a tear-off, and with 1,409 homes heated by electricity, the comfort gain near outside walls is what most owners are after.",
+  "sections": [
+    {
+      "heading": "Old walls with empty cavities",
+      "paragraphs": [
+        "Houses built before the 1940s often have open stud cavities or only scraps of old insulation. When the siding comes off, those cavities can be filled with dense-pack cellulose through holes in the sheathing, which are then patched before the wrap goes on. That step does more for comfort than the siding itself, and it is easiest to do while the wall is open.",
+        "Air sealing matters just as much. Gaps around old wiring, plumbing and window frames let cold air in. Sealing them before the foam-backed panels go up makes the whole wall work better."
+      ]
+    },
+    {
+      "heading": "Foam panels on houses with detailed trim",
+      "paragraphs": [
+        "Insulated panels are thicker than regular vinyl. On an older house with detailed casings, the new wall surface can end up flush with or beyond the trim, which looks wrong. Window and door casings often need to be built out with PVC so the panels finish inside the trim, not on top of it.",
+        "On Victorian or Greek Revival fronts with decorative trim, some owners use insulated vinyl on the sides and back and a different material on the street side. The estimate should show how each opening will be trimmed."
+      ]
+    },
+    {
+      "heading": "Drainage on a balloon-framed wall",
+      "paragraphs": [
+        "Many pre-1940 houses are balloon framed, with studs running from sill to roof and no fire blocking at the floors. Once insulation goes into those tall cavities, the wall dries more slowly, so the wrap and window flashing outside become the main defense. Lap the wrap shingle-style, tape the window heads, and leave the grooves on the back of the foam panels free to drain at the bottom edge.",
+        "Before closing up, add fire blocking where the cavities open into the attic or basement if the building department asks for it, and check the old sills for rot. A soft sill under a new insulated wall is a repair you will want made now, not found later."
+      ]
+    },
+    {
+      "heading": "Energy code and utilities in Milford",
+      "paragraphs": [
+        "Milford is on the state's base energy code, according to the DOER adoption list. Electricity comes from National Grid and natural gas, used by 48% of homes, from Eversource. ASTM D7793 sets the minimum R-value for insulated vinyl. More on the product is on the [insulated siding page](/services/insulated-siding), and local housing data is on the [Milford page](/massachusetts/milford)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can insulation be blown into our Milford walls during the re-side?",
+      "a": "Often, yes. With the siding off, small holes are drilled in the sheathing, cellulose is packed into each cavity and the holes are patched. Ask for it as a separate line on the estimate."
+    },
+    {
+      "q": "Is insulated siding appropriate on a Victorian house?",
+      "a": "It can work on simpler walls, but trim depth and profile need attention. Many owners keep a narrow clapboard profile and rebuild the trim. On key facades, fiber cement or wood may look more authentic."
+    },
+    {
+      "q": "We heat with gas. Will insulated siding still help?",
+      "a": "It reduces heat loss through the framing no matter the fuel. The difference is usually felt as fewer cold spots near outside walls."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25034, B25040); Mass. DOER code list; MassGIS utilities; ASTM D7793"
+}

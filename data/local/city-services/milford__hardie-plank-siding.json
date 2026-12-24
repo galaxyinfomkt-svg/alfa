@@ -1,0 +1,48 @@
+{
+  "meta": "Hardie plank siding in Milford, MA: a 40 psf ground snow load, 120 mph design wind, heavy boards on 1800s walls and silica control on tight lots.",
+  "answer": "Under the state building code Milford carries a ground snow load of 40 pounds per square foot and a design wind of 120 mph, so HardiePlank here is detailed for snow at roof lines and for fastening at corners and gables. The town's many nineteenth-century houses add a third concern: walls that must be trued up before a rigid fiber cement board will sit straight.",
+  "sections": [
+    {
+      "heading": "Forty pounds of snow and the lowest courses",
+      "paragraphs": [
+        "Heavy snow piles against walls under porch roofs, behind chimneys and where an ell meets the main house. Fiber cement does not rot, but cut ends that sit in slush for weeks absorb water and can swell, and paint at the bottom edge fails first. James Hardie's instructions set a minimum gap above the ground and above any roof the siding meets, and keeping those gaps costs almost nothing at install time.",
+        "Each roof-to-wall joint needs step flashing lapped under the wrap and a kick-out where the roof edge ends against the wall. Snow that melts on a sunny afternoon and refreezes at night will find a missing kick-out by the end of the first winter."
+      ]
+    },
+    {
+      "heading": "Fastening for a 120 mph design wind",
+      "paragraphs": [
+        "Wind pressure is highest at outside corners, gable ends and the eave line. Hardie publishes fastening schedules by wind zone, and in higher zones they can call for closer nail spacing, longer nails or face nailing near corners instead of blind nailing. The installer should name which schedule applies to your house.",
+        "Nails go into framing or approved sheathing, set flush and never overdriven, because a crushed board surface weakens the hold. Trim boards and corners get the same attention as the planks."
+      ]
+    },
+    {
+      "heading": "Old walls under a stiff new board",
+      "paragraphs": [
+        "The state inventory dates 401 Milford buildings to the 1800s, and many more of that age were never listed. Their walls have settled and bowed over generations. A rigid plank shows every dip, so a crew straightens the surface first with shims, furring or new sheathing, and checks that window and door casings still line up once the new wall thickness is added. A [whole-home James Hardie job in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma) shows the finished look on a re-sided house."
+      ]
+    },
+    {
+      "heading": "Cutting fiber cement on a close downtown lot",
+      "paragraphs": [
+        "Dry-cutting fiber cement releases crystalline silica. On Milford's tighter lots, where the next house can be a driveway away, dust control is a courtesy to neighbors as well as a federal OSHA requirement for the crew. Shears, score-and-snap tools or saws with a vacuum shroud keep it down, and the cutting station should sit away from open windows.",
+        "HardiePlank meets ASTM C1186. The [HardiePlank service page](/services/hardie-plank-siding) explains joints and finishes, and the [Milford page](/massachusetts/milford) covers local house types."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a 40 psf snow load change the Hardie details on a Milford house?",
+      "a": "It raises the stakes on clearance and flashing. Expect a measured gap above every roof the siding meets, kick-outs at each roof edge, and sealed cut ends where snow collects."
+    },
+    {
+      "q": "Do I need to straighten the walls of my 1800s house first?",
+      "a": "Usually some. Fiber cement is stiff and highlights bows and dips. The estimate should list furring, shimming or sheathing replacement separately so you can see what the wall needs."
+    },
+    {
+      "q": "Will Hardie be face nailed or blind nailed on my house?",
+      "a": "Most lap boards are blind nailed, hidden by the course above. In higher wind zones or near corners, the manufacturer's schedule may call for face nailing. Ask which pattern applies and why."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); MACRIS via MassGIS; ASTM C1186; OSHA construction silica rule"
+}

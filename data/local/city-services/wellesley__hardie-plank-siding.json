@@ -1,0 +1,48 @@
+{
+  "meta": "HardiePlank fiber cement in Wellesley, MA: nailing for a 119 mph design wind, snow at roof lines, and rigid boards on older walls that are out of plumb.",
+  "answer": "Wellesley builds to a 119 mph design wind speed and a 40 psf ground snow load under the state code, and 57% of its houses predate 1960. For HardiePlank, that combination puts the real work into the fastening schedule, the clearances where snow piles against walls, and straightening old framing before a rigid board goes on.",
+  "sections": [
+    {
+      "heading": "Wind numbers and the nailing pattern",
+      "paragraphs": [
+        "The 119 mph figure comes from the state building code table for Wellesley and sets how cladding must resist suction at the corners and gable ends of a house. James Hardie publishes fastener types, spacing and placement for each wind exposure, and those instructions should govern the job rather than crew habit. Blind nailing through the top of the board is normal on lap siding, but at exposed corners and tall gables the tables may call for face nailing or tighter spacing.",
+        "Nails go into studs or into structural sheathing rated for the load, driven flush with the surface. An overdriven head breaks the face of the board and cuts holding power, and a pneumatic gun set too hot can do that across a whole wall in one afternoon. A close look at a finished course tells you a great deal about the crew."
+      ]
+    },
+    {
+      "heading": "Snow sitting against the wall",
+      "paragraphs": [
+        "A 40 psf ground snow load means drifts that lean on sidewalls for weeks wherever a lower roof meets a taller wall, beside dormers and behind chimneys. Fiber cement has to stop short of the shingles at those intersections, with step flashing underneath and a kick-out at the eave, so meltwater never soaks into a cut edge. The same logic applies at the foundation: keep the bottom course several inches above soil and mulch, and higher still over a patio or walk that holds slush."
+      ]
+    },
+    {
+      "heading": "Heavy boards on an old frame",
+      "paragraphs": [
+        "A HardiePlank board weighs far more than vinyl or cedar of the same size, and it will not flex to follow a crooked wall. The state inventory alone records 634 Wellesley buildings from the first half of the twentieth century, and walls of that age are rarely flat or plumb. Before the first course, each elevation should be checked with a long straightedge, studs shimmed or planed where needed, and the reveal held steady from corner to corner so a bowed wall does not show through the courses.",
+        "Cutting is the other difference from wood. Fiber cement contains crystalline silica, so cuts belong outdoors with shears or a saw hooked to a dust collector, never dry-cut with an open blade beside a neighbor's window. Every cut end is sealed or coated, and each butt joint gets a flashing strip behind it."
+      ]
+    },
+    {
+      "heading": "Fiber cement on a Wellesley street",
+      "paragraphs": [
+        "Smooth HardiePlank at a narrow exposure suits Colonial Revival and Georgian facades, while a cedar-grain texture can work on rear and side walls. Compare it with other options on the [HardiePlank service page](/services/hardie-plank-siding), see how the housing stock breaks down on the [Wellesley page](/massachusetts/wellesley), and look at a finished example in our [James Hardie re-side in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma). Our crew works in English and Portuguese, and the estimate arrives in writing with the fastening and flashing items listed."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is fiber cement too heavy for my century-old Wellesley house?",
+      "a": "Rarely for the framing, which has carried plaster and wood cladding for a century. The concern is flatness. Old studs that bow or lean telegraph through rigid boards, so plan time to true the walls before the first course."
+    },
+    {
+      "q": "Does wind exposure change how HardiePlank is nailed?",
+      "a": "It can. The manufacturer's tables tie fastener size and spacing to design wind speed and wall height. Ask which table the contractor is following for Wellesley's 119 mph value and have it named in the proposal."
+    },
+    {
+      "q": "Where do Hardie walls usually go wrong first?",
+      "a": "Along the lowest edge: boards set too close to a roof, deck or grade, with raw cut ends that drink water. Correct clearances and sealed edges prevent most of these failures."
+    }
+  ],
+  "sources": "780 CMR 10th ed. Table 301.2(2); MACRIS via MassGIS; ASTM C1186; James Hardie install instructions",
+  "derived": {}
+}

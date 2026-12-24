@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial siding in Westborough, MA: phased re-cladding of apartment and condo complexes, uniform color across buildings, permits and lead rules.",
+  "answer": "Commercial siding in Westborough mostly means apartment and condominium complexes. The census counts 2,612 homes in buildings of five or more units, about 31% of the town's housing, many near the I-495 and Mass Pike interchange. Re-siding a complex is less about one wall and more about phasing several buildings while keeping color and details uniform from the first to the last.",
+  "sections": [
+    {
+      "heading": "One complex, many buildings",
+      "paragraphs": [
+        "A condominium board or property manager rarely re-sides every building at once. Budget, reserve funds and resident disruption push the work into phases, sometimes across more than one season. The risk is that the first buildings and the last ones do not match: different dye lots, a revised trim profile, a product line discontinued halfway through.",
+        "The fix is a written specification fixed before phase one: manufacturer, product line, color name and code, trim material and profile, flashing details and fastener type. Ordering enough material for the later phases at once, or confirming the line will stay in production, saves arguments later."
+      ]
+    },
+    {
+      "heading": "Working around residents",
+      "paragraphs": [
+        "Inside a phase, the crew opens a single side of a building, wraps and flashes it, and closes it again before stripping the next side. Residents get notice of dates for their side, parking and walkways are shifted as staging moves, and patios or balconies are cleared ahead of time.",
+        "With 57% of Westborough homes built before 1980, many complexes are old enough to fall under the 1978 line. Disturbing paint on those buildings requires lead-safe practices and notice to occupants under the EPA rule, and the contractor should be certified for it."
+      ]
+    },
+    {
+      "heading": "Code, permit and wind",
+      "paragraphs": [
+        "Re-cladding a multi-family building runs under a building permit in Westborough per 780 CMR. The code's design wind for the town is 118 mph, which sets fastener spacing on tall walls and at corners, and fire separation requirements can steer the cladding choice between fiber cement and commercial-grade vinyl.",
+        "Plans for the permit should show the wall section from sheathing to cladding, including the barrier and how windows are flashed. On three-story walls, the corner and top-of-wall zones get closer fastening than the middle of the facade, and the drawings should mark where that change happens so inspectors and installers read the same thing."
+      ]
+    },
+    {
+      "heading": "Materials for a complex",
+      "paragraphs": [
+        "For a condo board the trade-off is upkeep against fire rating: cement board will not burn and takes paint for decades, while heavy-gauge vinyl is washed rather than painted. Our [commercial building re-clad](/projects/commercial-siding-windows-massachusetts) and the process on the [commercial siding](/services/commercial-siding) page show how a multi-unit job is run. Town data is on the [Westborough page](/massachusetts/westborough)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Westborough condo association plans to re-side over three years. How do we keep the buildings matching?",
+      "a": "Lock a written specification with product line, color code and trim details before the first building, and confirm supply for the later phases. Keep a few boxes of spare material from each phase for repairs."
+    },
+    {
+      "q": "Who notifies residents about lead paint work?",
+      "a": "On buildings from before 1978, the renovator must give occupants the EPA lead information pamphlet before work starts. Coordinate with the property manager so notices reach every unit on the affected side."
+    },
+    {
+      "q": "Can balconies stay in use during re-siding?",
+      "a": "Expect the balconies on the side being worked to be off limits for those days. Units facing the other directions carry on as usual."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25024); 780 CMR 10th ed. Table 301.2(2); EPA RRP",
+  "derived": {"31": "2,612 of 8,342 homes in 5+ unit buildings"}
+}

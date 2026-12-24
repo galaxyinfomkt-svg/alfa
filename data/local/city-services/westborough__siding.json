@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement in Westborough, MA: what comes off 1990s and 2000s colonials versus pre-1960 homes, and how a full tear-off is scoped here.",
+  "answer": "A siding replacement in Westborough splits along two kinds of houses. A quarter of the town's 8,342 homes were built in the 1990s and 2000s, mostly large colonials now on their first re-side, while 26% predate 1960 and are on their second or third. Alfa Construction Inc comes 15 miles from Bellingham, and the tear-off plan for each group is different.",
+  "sections": [
+    {
+      "heading": "First re-side on a 1990s colonial",
+      "paragraphs": [
+        "A Westborough colonial from the 1990s usually comes out of the ground with builder-grade vinyl over OSB and a housewrap that was stapled up fast. Roughly three decades on, the vinyl is faded and brittle, and the real questions are behind it: was the wrap lapped the right way, were the windows taped or only caulked, and did the sheathing under the window corners stay dry.",
+        "The common findings are local. Dark stains below the sill corners of the largest windows, soft spots where a deck ledger was bolted on without flashing, and swollen sheathing behind a gutter that overflowed for years. Those sections are cut back to solid wood and patched before new wrap goes on."
+      ]
+    },
+    {
+      "heading": "Older homes and the layers they carry",
+      "paragraphs": [
+        "The 26% of Westborough homes built before 1960 are a different job. Under one or two later layers there may be original wood clapboard, asbestos-cement shingles from the postwar years, or fiberboard backer left by an aluminum installer. Each layer is identified before it comes off. Cement shingles are removed whole under the MassDEP rule, 310 CMR 7.15, and lead paint on the old wood is handled with EPA lead-safe methods.",
+        "Below those layers the walls are often board sheathing that is still sound. Gaps and nail holes are covered by the new barrier, and walls that have bowed are shimmed so the new courses run true."
+      ]
+    },
+    {
+      "heading": "What a complete scope should cover",
+      "paragraphs": [
+        "Whatever the house age, a full replacement in Westborough includes tear-off to the sheathing, sheathing repair priced per sheet or per board, continuous housewrap, flashed windows and doors, a kick-out at each roof-to-wall corner, and new trim where the old has rotted. Exhaust vents, outlets and light blocks are reset as the wall closes. A written estimate should list each of these as its own line so nothing is left to assumption.",
+        "Debris goes into a dumpster on the driveway, and the yard is swept with a magnet for nails at the end of each day."
+      ]
+    },
+    {
+      "heading": "Matching the material to the house",
+      "paragraphs": [
+        "On the newer colonials, owners often weigh fiber cement against cedar-look vinyl. On older houses, clapboard profiles that keep the original lines are more common. All materials we install are on the [siding replacement](/services/siding) page, and the town's housing figures are on our [Westborough page](/massachusetts/westborough). For the foam-backed option, see [insulated siding in Westborough](/massachusetts/westborough/insulated-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Westborough colonial was built in the late 1990s. Is it too early to replace the siding?",
+      "a": "Age alone is not the test. Look for brittle or cracked panels, fading on the sunny sides, loose sections after wind, and stains or soft drywall inside under windows. Any of those means it is worth opening a section to check the sheathing."
+    },
+    {
+      "q": "Can only one side of the house be re-sided?",
+      "a": "It can, but new panels rarely match faded old ones, and the barrier has to tie into the existing wrap at the corners. A full replacement avoids both problems."
+    },
+    {
+      "q": "What happens if rot is found behind the siding?",
+      "a": "The damaged sheathing or framing is cut out and replaced before the new barrier goes on. A good estimate prices that work per unit in advance, so you approve the cost before the wall is opened."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; EPA RRP",
+  "derived": {"25": "15% (1990s) + 10% (2000s)"}
+}

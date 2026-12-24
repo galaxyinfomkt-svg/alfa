@@ -1,0 +1,51 @@
+{
+  "meta": "Engineered wood siding in Milford, MA: LP SmartSide on newer homes and additions, older composite siding, and sealing cut ends through freezing weather.",
+  "answer": "About 13% of Milford's homes were built since 2000, and engineered wood such as LP SmartSide is a frequent pick for newer houses and for garages and additions built onto older ones. In a town averaging 23 days that never rise above freezing, its weak points are moisture at cut ends and bottom edges, so sealing and clearances decide how it ages.",
+  "sections": [
+    {
+      "heading": "New construction and additions",
+      "paragraphs": [
+        "Engineered wood is light, cuts with ordinary saws and comes in long lengths, which makes it popular on new houses and on additions where a crew is framing and siding at the same time. On a garage beside an older home it can be painted to match the existing clapboard.",
+        "LP's instructions set clearances above grade, roofs, decks and patios, and require sealed cut ends and proper nail placement. A board that skips those steps tends to swell at the bottom edge or around nails."
+      ]
+    },
+    {
+      "heading": "Cut ends, primer and cold weather",
+      "paragraphs": [
+        "Every field cut removes the factory coating and exposes wood strands. Those edges must be primed or painted before or soon after installation. NOAA normals show Milford with 4 nights a year at or below zero, and many primers and paints cannot be applied in that cold.",
+        "In winter, ask how the crew handles cuts: a low-temperature primer, or temporary protection with a finish coat when the weather warms. Store boards off the ground, covered and dry, because wet boards can trap moisture under the paint."
+      ]
+    },
+    {
+      "heading": "Older composite siding from the 1980s and 1990s",
+      "paragraphs": [
+        "Milford built 12% of its homes in the 1980s and 11% in the 1990s. Some houses from those decades were sided with hardboard or early composite products that swell, soften and lose paint at the bottom edge. That is a different product from current LP SmartSide, which is treated against rot and termites.",
+        "If your house has swollen or crumbling lap boards, a full replacement is usually needed. The tear-off also lets the crew check the sheathing and wrap, which may have been damaged by the same moisture."
+      ]
+    },
+    {
+      "heading": "Matching other materials",
+      "paragraphs": [
+        "On an addition, engineered wood can be painted to match vinyl or old clapboard, but profile and shadow line will differ. Choosing a lap width close to the existing siding and separating the two with a corner board or trim gives the cleanest result. See the [engineered wood siding page](/services/engineered-wood-siding), [board and batten in Milford](/massachusetts/milford/board-and-batten-siding) for vertical options, and the [Milford page](/massachusetts/milford)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our 1990s Milford house has swelling lap siding. Is that LP SmartSide?",
+      "a": "Probably not. Hardboard and early composite sidings from that period often swell at the bottom. Current LP SmartSide is a different product. A look at the back of a board or its markings usually tells which it is."
+    },
+    {
+      "q": "Can engineered wood match vinyl on the rest of the house?",
+      "a": "It can be painted close to the vinyl color, but the texture and shadow line will differ. A trim board or corner separating the two keeps the change from looking like a mistake."
+    },
+    {
+      "q": "How often does engineered wood need repainting?",
+      "a": "Prefinished boards last longer before repainting than field-painted ones. Sun exposure matters most. Check south and west walls first and touch up any chips or cut ends as they appear."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25034); NOAA RCC-ACIS 1991-2020; LP SmartSide installation instructions",
+  "derived": {
+    "13": "6% 2000s + 6% 2010s + 1% 2020s"
+  }
+}

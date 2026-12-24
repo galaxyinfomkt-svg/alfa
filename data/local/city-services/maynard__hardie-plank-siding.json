@@ -1,0 +1,49 @@
+{
+  "meta": "HardiePlank fiber cement siding in Maynard, MA: fastening for a 118 mph design wind, snow at porch roofs and dormers, and heavy boards on older walls.",
+  "answer": "Maynard's building code numbers are a 118 mph design wind and a 50 psf ground snow load, and both shape a HardiePlank job more than the color chart does. The wind sets how each board is fastened under James Hardie's instructions, and the snow decides how much clearance the bottom courses need wherever a porch roof or dormer meets a wall.",
+  "sections": [
+    {
+      "heading": "Fastening a heavy board for Maynard's wind rating",
+      "paragraphs": [
+        "James Hardie publishes its fastener schedule by wind exposure, so the 118 mph figure from 780 CMR is the starting point for nail type, spacing and whether a course is blind nailed through the lap or face nailed. Fasteners have to land in studs or in sheathing rated for that load, and they are set flush. A nail driven too deep breaks the face of the board and loses its hold; one left high keeps the next course from lying flat.",
+        "Fiber cement is far heavier than vinyl, and that weight shows every flaw in the wall behind it. Many Maynard houses are old enough that their walls bow between floors. Planks follow the bow, so a long wall needs shimming or furring checked with a straightedge before the first course. Ask how the crew will deal with a wall that is out of plane."
+      ]
+    },
+    {
+      "heading": "Bungalow porch roofs and dormers",
+      "paragraphs": [
+        "The state inventory records 46 Bungalows in Maynard, and the town also has the Craftsman houses the site describes, with low eaves, shed dormers and deep porch roofs. Each of those is a place where a roof surface runs into a wall. Under a 50 psf ground snow load, the snow on that lower roof can sit against the siding for weeks and then melt slowly into it.",
+        "James Hardie requires a gap between the bottom of the plank and the roof shingles, with step flashing behind the boards and a kick-out where the roof edge ends against the wall. The cut edge at that gap is the most exposed part of the board, so it gets primed or painted before installation. Shortcuts there show up as swollen, flaking ends within a few winters."
+      ]
+    },
+    {
+      "heading": "Keeping cut dust away from the house next door",
+      "paragraphs": [
+        "Cutting fiber cement releases crystalline silica. On a compact lot the cutting station can end up a few feet from a neighbor's window, so it is worth asking where the saw will sit and whether it uses shears, a shroud with a vacuum, or a blade designed for low dust. Wind direction on the day matters too."
+      ]
+    },
+    {
+      "heading": "Finish, trim and what a proposal should state",
+      "paragraphs": [
+        "Factory-finished ColorPlus boards arrive painted and need touch-up only at cuts and nail heads; primed boards get painted on site, ideally soon after hanging. A written proposal should name which one, the trim material at corners and windows, the house wrap, and the flashing at every opening. Alfa's [fiber cement siding page](/services/hardie-plank-siding) explains the product itself, and the [Maynard page](/massachusetts/maynard) covers the town's housing.",
+        "For a sense of a finished job, the [whole-home James Hardie plank installation in Carlisle, MA](/projects/james-hardie-whole-home-siding-carlisle-ma) shows the full process on a single house."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is fiber cement too heavy for an older Maynard house?",
+      "a": "Usually not for the framing, which carries far more load than the siding adds. The issue is flatness. Older walls that bow or lean need furring or shims so the planks read straight. Sheathing that has softened should be replaced before the heavier boards go on."
+    },
+    {
+      "q": "Why does the bottom course need a gap above a porch roof?",
+      "a": "Snow and meltwater sit on that roof surface. A plank resting directly on the shingles wicks water into its cut edge. James Hardie specifies a clearance there, and the kick-out flashing at the roof edge sends runoff away from the wall below."
+    },
+    {
+      "q": "Does the design wind speed change how HardiePlank is nailed?",
+      "a": "Yes. The manufacturer ties fastener type and spacing to wind exposure. In Maynard the code figure is 118 mph, so the crew should follow the matching schedule and keep each nail flush with the face."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); MACRIS via MassGIS; ASTM C1186; James Hardie installation instructions",
+  "derived": {}
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Commercial siding in Marlborough, MA: re-cladding apartment buildings and offices, 35 psf flat-roof snow, parapets, permits and tenant phasing.",
+  "answer": "Commercial siding work in Marlborough centers on apartment buildings and the office and retail stock along its highway corridors. The census counts 4,941 homes in buildings of five or more units, about 29% of the city's housing, and many of those buildings have low-slope roofs designed for a 35 psf flat-roof snow load, which shapes how cladding meets the roof edge.",
+  "sections": [
+    {
+      "heading": "Where wall meets flat roof",
+      "paragraphs": [
+        "On a flat or low-slope building, snow sits on the roof for weeks and drifts against parapets and taller walls. Cladding that runs down into that drift stays wet all winter. A re-clad should hold the siding above the roof membrane, install counterflashing that laps over the membrane's upturn, and cap parapets with metal that sheds water outward on both faces.",
+        "Mechanical curbs, roof hatches and penthouse walls get the same treatment. These details are worked out with the roofer who installed the membrane, since cutting into it without a plan can leave the owner arguing over who is responsible for the next leak."
+      ]
+    },
+    {
+      "heading": "Wind on tall, open elevations",
+      "paragraphs": [
+        "The state code sets Marlborough's design wind at 118 mph, and buildings three or more stories tall see higher pressure at corners and near the roof line. Fastener spacing for fiber cement or commercial vinyl tightens in those zones according to the manufacturer's tables, and the building permit drawings should show it.",
+        "Long walls also need planned expansion joints and control lines so panels do not crack or buckle across a hundred feet of facade."
+      ]
+    },
+    {
+      "heading": "Phasing around tenants",
+      "paragraphs": [
+        "Apartment buildings are re-sided elevation by elevation: one face is stripped, the barrier and flashing are installed and the cladding closed before the next face is opened. Entrances, parking and dumpster access are scheduled so residents can come and go, and notices go out before each phase. Buildings put up before 1978 call for lead-safe practices and written notice to occupants before painted surfaces are disturbed.",
+        "Office and retail buildings follow the same pattern around business hours, with staging, lifts or scaffolding placed away from storefronts during open hours where possible."
+      ]
+    },
+    {
+      "heading": "Permit and scope",
+      "paragraphs": [
+        "Commercial re-cladding runs under a building permit through the Marlborough building department per 780 CMR, with the contractor's registration on file. Our [commercial siding job](/projects/commercial-siding-massachusetts) shows a finished building. Materials and process are on the [commercial siding](/services/commercial-siding) page, and housing figures are on the [Marlborough page](/massachusetts/marlborough)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our Marlborough apartment building has a flat roof with ice at the parapet every winter. Will new siding fix that?",
+      "a": "Siding alone will not, but a re-clad is the right moment to rebuild the parapet cap and counterflashing. Holding the cladding above the roof and capping the parapet properly keeps that wall from staying wet."
+    },
+    {
+      "q": "Can residents stay home while the building is re-sided?",
+      "a": "Yes. Work moves one elevation at a time, and each face is closed before the next opens. Residents should get notice of the dates for the side of the building where they live."
+    },
+    {
+      "q": "Which cladding is common on Marlborough apartment buildings?",
+      "a": "Fiber cement and commercial-grade vinyl are the usual choices. Fiber cement is non-combustible and holds paint; vinyl costs less to maintain. The choice often follows the building's fire separation and what the owner wants to repaint."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25024); 780 CMR 10th ed. Table 301.2(2); EPA RRP",
+  "derived": {"29": "4,941 of 17,247 homes in 5+ unit buildings"}
+}

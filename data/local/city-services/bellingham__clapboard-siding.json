@@ -1,0 +1,46 @@
+{
+  "meta": "Clapboard siding in Bellingham, MA: reveal, corner boards and profile for 1800s and early 1900s houses, with no local historic district.",
+  "answer": "Clapboard in Bellingham is mostly a question of proportion. The state inventory dates 73 of the town's recorded buildings to the 1800s and 30 more to 1900 through 1949, and on those houses the narrow reveal, the corner boards and the window casings set the character. Bellingham has no local historic district, so owners choose the profile and material themselves, which makes getting the reveal right their call.",
+  "sections": [
+    {
+      "heading": "Reveal: the number that changes the whole facade",
+      "paragraphs": [
+        "Reveal, or exposure, is how much of each board shows below the one above. Old hand-planed clapboard in this part of Massachusetts was often laid with a tight exposure, sometimes narrowing toward the sill line, while a stock modern plank shows much more. Replace a narrow-reveal wall with a wide one and the house reads newer and flatter, even when the color is perfect.",
+        "Before tear-off, measure the existing exposure in several places, especially near the foundation and under the eaves. A good layout then spaces courses so a board edge lines up with the window head and sill, instead of leaving a sliver of plank above a window."
+      ]
+    },
+    {
+      "heading": "Queen Anne, Italianate and the trim around the boards",
+      "paragraphs": [
+        "MACRIS lists Queen Anne 7 times and Italianate 5 times in Bellingham, with a few Victorian Eclectic houses as well. On those styles the clapboard is the background; the frieze board, the brackets and the deep window caps are the design. If new siding is thicker than the old boards, the trim has to come forward with it, or the casings end up sunk behind the face of the wall. Ask how each casing will be built out before choosing a thicker product.",
+        "Corner boards are part of the same decision. Metal outside corners and J-channel suit vinyl on a 1970s ranch, but they look out of place on a house from the 1800s. Wood or cellular PVC corners sized like the originals keep the proportions."
+      ]
+    },
+    {
+      "heading": "Which clapboard material for which Bellingham house",
+      "paragraphs": [
+        "Fiber cement and primed engineered wood both come in narrow lap widths and hold paint well. Cedar clapboard is the closest match to the original and asks for the most care. Vinyl lap profiles exist with narrow reveals, but the panel butt is thinner and the shadow line lighter.",
+        "Butt joints between boards need a flashing piece behind them, staggered so joints never stack on consecutive courses. Old painted boards from before 1978 come off with lead-safe containment."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Bellingham require approval for changing the siding on an old house?",
+      "a": "The state inventory shows no local historic district in town, so there is no historic commission review of the profile. A building permit is still pulled under 780 CMR. The [Bellingham town page](/massachusetts/bellingham) has more on the local housing stock."
+    },
+    {
+      "q": "Can I keep part of the old wood clapboard and replace the rest?",
+      "a": "Yes, if the new boards match the reveal and thickness. Patching is easiest on one full wall at a time, finishing at a corner board so the transition is not in the middle of a facade."
+    },
+    {
+      "q": "Why does the paint on my old clapboard peel in long strips?",
+      "a": "Usually moisture pushing out from behind: no barrier, leaks at window heads, or indoor humidity escaping through the wall. Repainting will not stop it. A re-side with a proper barrier and flashed openings does, and the [clapboard siding service page](/services/clapboard-siding) shows the details."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; 780 CMR 10th ed.; EPA RRP",
+  "derived": {
+    "1949": "MACRIS band 1900 to 1949",
+    "1900": "MACRIS band 1900 to 1949"
+  }
+}

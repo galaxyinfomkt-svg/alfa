@@ -1,0 +1,47 @@
+{
+  "meta": "Insulated siding in Foxborough, MA: what foam-backed vinyl does for homes heated with electricity or propane, the base energy code and deeper window trim.",
+  "answer": "About 15% of occupied Foxborough homes heat with electricity and another 6% with bottled gas, and owners on those fuels tend to feel every drafty wall. Insulated vinyl adds a continuous foam layer over the studs during a tear-off, which slows heat lost through the framing. The town follows the state's base energy code rather than the stretch code, so ask the building department what a re-side permit requires.",
+  "sections": [
+    {
+      "heading": "Heat that leaves through the studs",
+      "paragraphs": [
+        "Cavity insulation sits between studs, but the studs, plates and headers are solid wood that carries heat straight through the wall, and together they cover a large share of its surface. A foam backer bonded to each panel bridges over all of it, which is why insulated siding helps even where the cavities are already full.",
+        "ASTM D7793 sets the minimum R-value for that foam and how it is tested. The figure is modest next to a full layer of rigid board, so the realistic gain is comfort and steadier temperatures along outside walls. Foxborough has 1,043 homes on electric heat and 393 on bottled gas; their owners usually notice the change most in rooms with several exterior walls."
+      ]
+    },
+    {
+      "heading": "Deeper walls at every window and door",
+      "paragraphs": [
+        "Insulated panels are thicker than standard vinyl, so ordinary J-channel and narrow window trim may not hold them. Installers use deeper channel or build out casings in PVC so panel ends tuck in cleanly. Dryer vents, hose bibs, outlets and light fixtures need extension blocks so they finish flush.",
+        "Ask how the estimate handles this. Opening trim is where insulated siding jobs most often run long or end up looking clumsy, and it should appear as its own line."
+      ]
+    },
+    {
+      "heading": "Water still has to drain behind the foam",
+      "paragraphs": [
+        "The foam backer is not a weather barrier. Water that slips past panel joints must still run down a continuous wrap, taped at the seams and lapped over the window flashing. Many insulated panels have grooves molded into the back of the foam to help that drainage; laying them over a smooth, intact wrap keeps those channels open."
+      ]
+    },
+    {
+      "heading": "Base code, National Grid and the open wall",
+      "paragraphs": [
+        "According to the state DOER adoption list, Foxborough is on the base energy code, and its electricity comes from National Grid. With the walls stripped, it is the moment to air-seal around old wiring and plumbing penetrations and to fill any cavity found empty. Product details are on the [insulated siding page](/services/insulated-siding), local housing data on the [Foxborough page](/massachusetts/foxborough), and [vinyl siding in Foxborough](/massachusetts/foxborough/vinyl-siding) explains how panels move in the local cold."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We heat with electric baseboard in Foxborough. Will insulated siding make a noticeable difference?",
+      "a": "Rooms with several outside walls often feel steadier and less drafty, especially if air leaks are sealed while the wall is open. Results vary by house, so treat insulated siding as one part of an envelope upgrade."
+    },
+    {
+      "q": "Does insulated siding change how my window trim looks?",
+      "a": "Usually. Thicker panels need deeper trim or channel, so casings may look wider than before. A careful layout keeps the proportions balanced."
+    },
+    {
+      "q": "Does the town's energy code require insulated siding on a re-side?",
+      "a": "Ask the building department what applies to your permit. In most cases the choice of insulated siding is the owner's, made for comfort rather than to satisfy a code line."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25040); Mass. DOER code adoption list; MassGIS utilities; ASTM D7793"
+}

@@ -1,0 +1,51 @@
+{
+  "meta": "Siding replacement in Foxborough, MA: what a mid-1970s wall usually hides, how winter changes a tear-off, and what a re-side estimate should list.",
+  "answer": "Foxborough's median home was built in 1976, and only 9% of its housing dates from 2010 or later, so a siding replacement here nearly always means stripping cladding that has been on the wall for decades. The tear-off is where the true scope shows up: old felt or no barrier at all, tired window flashing and soft sheathing along the lower courses.",
+  "sections": [
+    {
+      "heading": "What a 1976 wall usually looks like once it is open",
+      "paragraphs": [
+        "Houses framed in the middle of the 1970s went up before plastic house wraps were routine. Behind the first cladding a crew usually finds asphalt felt, sometimes only in strips around the windows, over plywood or board sheathing. Many of these homes have since had their original sash swapped for replacement units caulked into the old opening instead of flashed.",
+        "Plenty were later covered again with aluminum or an early vinyl, leaving the first wood siding underneath. Taking everything down is the only way to inspect the sheathing along the sill plate and under each window, where slow leaks do the most harm. Rotted sections get cut back to sound framing before any new barrier goes up."
+      ]
+    },
+    {
+      "heading": "Opening walls between December and March",
+      "paragraphs": [
+        "NOAA's 1991-2020 normals for the town center show 127 frost nights in an average year, anywhere from 107 to 145, and 26 days when the thermometer never climbs above freezing. A re-side can still run in that season, but the sequence tightens: strip only what can be wrapped, taped and closed by late afternoon, and leave the weather side buttoned up when a storm is forecast.",
+        "Cold also limits the products. Many flashing tapes, primers and sealants print a minimum application temperature on the label, and some need a dry, frost-free surface to bond. Ask which tape your contractor plans to use around the windows and what happens on a morning when the sheathing is white with frost."
+      ]
+    },
+    {
+      "heading": "Living in the house while the walls are open",
+      "paragraphs": [
+        "Roughly 74% of Foxborough homes are owner-occupied, and most families stay put through a re-side. Settle the order of elevations up front: which door stays usable, where the dumpster sits so the garage is not blocked, and how foundation plantings are shielded from falling debris.",
+        "A written estimate for a full replacement should break out each step: tear-off and disposal, sheathing repair priced per sheet, house wrap, window and door flashing, trim, the new cladding and cleanup. Alfa Construction prices jobs that way, free and in writing, from its shop at 34 Pearl Street in Bellingham, a 12-mile drive. Local permit notes and house types are on our [Foxborough page](/massachusetts/foxborough)."
+      ]
+    },
+    {
+      "heading": "Picking the cladding once the wall is sound",
+      "paragraphs": [
+        "Material choice comes after the wall has been checked. The [siding replacement overview](/services/siding) compares vinyl, insulated vinyl, fiber cement, engineered wood and cedar. If the windows are near the end of their life too, doing them in the same job lets new flashing tie into the house wrap as one continuous layer; our [full re-side with new windows](/projects/siding-window-installation-massachusetts) shows that order of work on a Massachusetts house."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Foxborough house be re-sided in the middle of winter?",
+      "a": "Yes, within limits. The crew opens only as much wall as it can wrap and close the same day and watches the temperature ratings on tapes and sealants. Vinyl turns brittle in deep cold, so some installers wait for milder days to cut and hang it."
+    },
+    {
+      "q": "Our house went up in the 1970s. Do lead rules apply to the tear-off?",
+      "a": "If it was built before 1978, the federal EPA renovation rule presumes the paint contains lead unless a test shows otherwise. With the town's median house dated 1976, many Foxborough re-sides fall under it, which means ground sheeting, dust control and a certified renovator on site."
+    },
+    {
+      "q": "What if the sheathing turns out to be rotten in places?",
+      "a": "That is common at the bottom of walls and below windows. Damaged pieces are cut out and replaced before the wrap goes on. Ask for the per-sheet repair price in writing before work starts so that line is settled ahead of time."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25034, B25035, B25003); NOAA RCC-ACIS 1991-2020; EPA RRP rule",
+  "derived": {
+    "9": "7% built in the 2010s + 2% in the 2020s"
+  }
+}

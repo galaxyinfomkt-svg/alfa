@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Wellesley, MA: vertical siding on newer houses, gables and garages, blocking, furring over insulation, and flashed breaks.",
+  "answer": "About 13% of Wellesley homes were built since 2010, and many newer houses and additions use vertical board and batten on gables, garages or the whole body. Vertical siding needs horizontal backing to nail into and a flashed break wherever the wall changes, details that have to be planned while the wall is still being framed or sheathed.",
+  "sections": [
+    {
+      "heading": "Something solid to nail into",
+      "paragraphs": [
+        "Vertical panels and battens cross the studs only at their ends. Unless the sheathing is rated to hold siding fasteners by itself, the wall needs horizontal blocking between studs or horizontal furring strips over the barrier, spaced to the panel maker's fastening schedule. On a new Wellesley build that is planned in framing; on an existing house it usually means furring over the wrap, which also leaves a drainage gap behind the panels.",
+        "Furring changes the wall thickness, so window and door casings must be built out to suit, and the bottom of the gap needs an insect screen that keeps it open to drainage and closed to wasps and mice."
+      ]
+    },
+    {
+      "heading": "Thicker walls under newer energy codes",
+      "paragraphs": [
+        "Wellesley adopted the Stretch Code in 2012 and took on the state's strictest opt-in energy code in 2024. Many newer houses and additions meet those rules with rigid foam or mineral wool outside the sheathing. Board and batten over exterior insulation needs longer fasteners that reach the framing, furring attached through the foam, and windows set in deeper openings with extended sills and head flashing that carries out to the face of the cladding."
+      ]
+    },
+    {
+      "heading": "Where a vertical wall stops",
+      "paragraphs": [
+        "Water runs down a vertical seam with nothing to slow it. Wherever the cladding changes direction, at a floor line, where a gable meets lap siding below, or above a window, a Z-flashing or a sloped water table has to throw it out. Unflashed breaks are the most common failure on vertical siding.",
+        "Batten spacing sets the character. Close spacing reads traditional and barn-like; wider spacing feels modern. Lay it out so battens land evenly at corners and clear the windows, instead of leaving a skinny strip at one edge."
+      ]
+    },
+    {
+      "heading": "Materials, and an example",
+      "paragraphs": [
+        "In fiber cement, panels and battens come from one product line, primed or factory-finished. LP SmartSide panels weigh less and handle more easily on high gables. Vinyl board and batten is the low-upkeep pick for outbuildings. Our [board and batten siding page](/services/board-and-batten-siding) compares the three, and [new construction board and batten](/projects/board-batten-siding-new-construction-ma) shows the details on a finished house. For how Wellesley's older and newer housing compare, see the [Wellesley page](/massachusetts/wellesley).",
+        "Alfa Construction Inc, based in Bellingham since 2006, gives a free written estimate that lists blocking or furring, flashing and trim build-outs separately from the panels."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can board and batten go on just the gables of my Wellesley Colonial?",
+      "a": "Yes, and it is a common way to add texture. The line between the lap body and the vertical gable needs a flashed break, often a trim band with a drip edge."
+    },
+    {
+      "q": "What batten spacing should I choose?",
+      "a": "There is no single rule; wall width and style decide it. Draw the spacing on an elevation first so battens fall evenly between corners and openings."
+    },
+    {
+      "q": "Does board and batten suit a 1950s Cape?",
+      "a": "On the whole body it can look out of place on a traditional Cape. On a rear addition, garage or dormer it often works well and sets the new part apart without competing with the original."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); Mass. DOER code adoption list; 780 CMR",
+  "derived": {"13": "10% built in the 2010s + 3% since 2020"}
+}

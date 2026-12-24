@@ -1,0 +1,49 @@
+{
+  "meta": "HardiePlank fiber cement in Framingham, MA: fastening for a 119 mph wind zone, older out-of-plumb walls, roof clearances and silica dust on tight lots.",
+  "answer": "Framingham sits in a 119 mph design wind zone with a 40 psf ground snow load under the state building code, and 40 percent of its houses were built before 1960. HardiePlank handles both loads when it is fastened into framing on the schedule James Hardie ties to that wind speed, and when older, often out-of-plumb walls are trued up before the rigid boards go on.",
+  "sections": [
+    {
+      "heading": "Fastening for a 119 mph wind zone",
+      "paragraphs": [
+        "James Hardie publishes fastener tables that change with design wind speed and stud spacing. At the 119 mph figure that 780 CMR assigns to Framingham, nails or screws need to bite into studs rather than sheathing alone, and the spacing per plank follows the table for that row. Blind nailing near the top of each board, hidden by the course above, is the usual method; face nailing is kept to the spots the instructions permit.",
+        "Wind suction runs strongest near outside corners and at the top of tall gable walls. Those are the places where a loose plank shows itself after a winter storm, so they deserve an extra look while the crew is still on the staging."
+      ]
+    },
+    {
+      "heading": "Old walls under a rigid board",
+      "paragraphs": [
+        "Fiber cement weighs far more than vinyl and will not flex to follow a wavy wall. On the city's pre-1960 houses, studs have shrunk, settled or been notched for wiring over the decades, and a straightedge laid across the wall often finds dips. Those get shimmed or furred out before the first course, or every hollow will show in the lap lines.",
+        "Board sheathing on prewar houses needs loose boards refastened, and the barrier over it should be HardieWrap or an equivalent, lapped and taped at each opening. Snow sliding off an upper roof piles against lower walls, which is one reason the planks stop above any roof surface by the gap James Hardie specifies, with step flashing beneath, so meltwater cannot soak the bottom edge."
+      ]
+    },
+    {
+      "heading": "Cutting on a narrow city lot",
+      "paragraphs": [
+        "Sawing fiber cement releases crystalline silica. A careful crew uses shears or score-and-snap where it can, runs a saw only with a dust-collecting blade and shroud, and sets the cutting station downwind of open windows. Where a neighbor's house is a driveway away, ask where that station will go before work begins.",
+        "Field cuts are primed or sealed, and nails sit flush with the face. A head sunk below the surface breaks the coating and starts a crack."
+      ]
+    },
+    {
+      "heading": "Where it suits Framingham houses",
+      "paragraphs": [
+        "Painted fiber cement lap reads like wood clapboard from the street, which fits the two-story Colonials and Capes found across the city. Owners who want a lighter board cut with ordinary carpentry tools can compare [engineered wood siding in Framingham](/massachusetts/framingham/engineered-wood-siding). The [HardiePlank service page](/services/hardie-plank-siding) explains the product, the [Framingham city page](/massachusetts/framingham) covers permits, and the [whole-home James Hardie job in Carlisle](/projects/james-hardie-whole-home-siding-carlisle-ma) shows a finished house."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Framingham's wind rating change how many fasteners each plank gets?",
+      "a": "It can. The manufacturer's table links fastener type and spacing to design wind speed and stud spacing. Ask the installer which row of that table they are using for a 119 mph site and whether any corner zones get tighter spacing."
+    },
+    {
+      "q": "My prewar house has walls that are visibly out of plumb. Is fiber cement still an option?",
+      "a": "Yes, once the framing is corrected. Shims, furring strips or sistered studs bring the surface into one plane. Skipping that step leaves wavy courses that a rigid board cannot hide."
+    },
+    {
+      "q": "Will snow piled against the wall damage fiber cement?",
+      "a": "The board tolerates freezing, but a bottom edge buried in snow or touching a roof wicks water into the core. Keeping the specified gap above roofs and soil, with every cut edge primed, is what protects it."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); Census ACS 2020-24 (B25034); ASTM C1186; James Hardie installation instructions",
+  "derived": {}
+}

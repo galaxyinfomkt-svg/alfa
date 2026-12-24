@@ -1,0 +1,49 @@
+{
+  "meta": "Siding replacement on a Newton house built around 1942: the layers a tear-off usually finds, the repairs they lead to, and how to pick what goes back on.",
+  "answer": "The typical Newton home was built in 1942, and two out of three were standing by 1960, so replacing siding here usually means peeling back more than one layer before any new board goes up. What the tear-off reveals on each wall, from rotted sills to bare plank sheathing, should shape the scope and the material choice.",
+  "sections": [
+    {
+      "heading": "Three coverings deep on a wartime wall",
+      "paragraphs": [
+        "A Newton house from the 1940s rarely still wears only its first skin. The original wood clapboard or cedar shingle was painted many times, and in later decades a lot of owners hid it under aluminum or vinyl, sometimes with a layer of cement shingle in between. Every round added furring, nails and caulk over the last one.",
+        "Taking it all down to the sheathing is the only way to see the wall. On houses of this age that sheathing is usually solid boards, often laid on a diagonal, with tar paper or nothing at all behind the siding. Boards like these hold nails well but leave gaps that a modern weather barrier must cover, and any board that has gone soft around a window or at the sill should be replaced before wrap goes on."
+      ]
+    },
+    {
+      "heading": "The postwar capes and ranches",
+      "paragraphs": [
+        "The state inventory for Newton lists 704 buildings as Postwar Traditional and 522 as Ranch, and the Census places 18 percent of the city's housing in the 1940s and 1950s. These houses have plainer walls than the Victorian streets, but their short eaves and low rooflines put more rain directly on the siding, and the lowest course often sits close to soil and mulch.",
+        "That is where a replacement earns its keep. Expect the sill plate and rim joist near grade, the bottom corners of window openings and the wall under each roof edge to be the places that need carpentry. Window flashing on postwar houses was often a strip of felt or nothing, so the new job should include taped sill pans and head flashing at every opening, plus kick-out flashing where a roof meets a wall."
+      ]
+    },
+    {
+      "heading": "Two rules that change the tear-off",
+      "paragraphs": [
+        "Eighty percent of Newton homes predate 1980, so the old paint should be treated as lead under the EPA renovation rule: plastic on the ground, misting, and a cleanup check before the crew leaves. If one of the layers turns out to be cement shingle containing asbestos, MassDEP's 310 CMR 7.15 sets how it comes off, with notice filed first. The building permit under 780 CMR names the registered home improvement contractor."
+      ]
+    },
+    {
+      "heading": "Picking the new cladding after the wall is open",
+      "paragraphs": [
+        "Once the wall is sound, the choice is about the house and how much upkeep you want. Painted wood or [fiber cement on this Newton house type](/massachusetts/newton/hardie-plank-siding) suits a Colonial Revival street; vinyl and engineered wood suit owners who would rather not repaint; cedar belongs on walls that were shingled to begin with. The [siding replacement service page](/services/siding) compares all of them, and the [Newton overview](/massachusetts/newton) covers the villages and districts.",
+        "A written estimate should separate removal, sheathing repair by the sheet, new barrier and flashing, and the siding itself, so you can see where the money goes if the wall hides surprises."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our 1950s Newton ranch has aluminum over the original wood. Does all of it come off?",
+      "a": "For a full replacement, yes. Leaving the wood behind traps moisture and makes the new wall thicker, which throws off window and door trim. Stripping to the sheathing also shows you any rot before it is covered again."
+    },
+    {
+      "q": "The sheathing under our old siding is boards, not plywood. Is that a problem?",
+      "a": "Usually not. Board sheathing from the 1940s is often sound. Loose or rotted boards get replaced or covered with new sheathing, and a continuous weather barrier then goes over everything."
+    },
+    {
+      "q": "What should we settle before a Newton tear-off begins?",
+      "a": "The material and color, how trim at windows and corners will be handled, and how surprises will be priced. Ask for a unit price for sheathing replacement so an unexpected rotted section does not become a guess."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); MACRIS via MassGIS; EPA RRP; 310 CMR 7.15",
+  "derived": {"18": "6% built in the 1940s + 12% in the 1950s", "Eighty": "80% built before 1980"}
+}

@@ -1,0 +1,50 @@
+{
+  "meta": "Board and batten siding in Maynard, MA: vertical panels on newer homes, gables and additions, with the blocking and flashing details vertical siding requires.",
+  "answer": "About 31% of Maynard's homes were built in 1980 or later, and those newer houses and additions are where board and batten usually lands in town, on a full house or on a gable above lap siding. On an older frame, the job also needs horizontal blocking or furring inside the wall to fasten into, plus flashing at every horizontal break.",
+  "sections": [
+    {
+      "heading": "Newer houses, additions and gables",
+      "paragraphs": [
+        "The census counts 11% of Maynard's housing from the 1980s, 8% from the 1990s, and smaller slices from each decade since. Many of those houses have tall gable ends, attached garages and simple wall planes, which suit vertical siding. The town's older homes see it mainly on additions, mudrooms and garages, where a vertical texture separates the new part of the house from the original clapboard.",
+        "Mixing directions works when the break between them is deliberate: a band board at the floor line or under the gable, flashed on top, with lap siding below and board and batten above. A vertical gable over horizontal siding is one of the more common re-side choices on houses of that age."
+      ]
+    },
+    {
+      "heading": "Building the wall it hangs on",
+      "paragraphs": [
+        "Lap siding is nailed into studs that run up and down. Vertical panels need something running sideways to hold them. On new construction that is usually blocking between studs; on an existing Maynard house it is more often horizontal furring strips over the sheathing, spaced to the manufacturer's schedule. Furring also creates a small air gap that lets the back of the panel dry, which helps on walls facing a neighbor's house a few steps away.",
+        "Where furring is used, every window and door gets extended jambs or trim built out to the new depth. Skipping that leaves the panels standing proud of the casings, with an open edge for water at the head."
+      ]
+    },
+    {
+      "heading": "Where water goes on a vertical wall",
+      "paragraphs": [
+        "Water on board and batten runs straight down the seams instead of across overlapping boards. Every point where it meets something horizontal needs flashing: window heads, the band board between floors, the top of a deck ledger, and the line where a lower roof meets the wall. Battens are fastened through the panel into the framing or furring, never only into the panel.",
+        "In fiber cement, the panel and batten are both cut with silica dust controls and every cut edge is sealed. In LP SmartSide, cut ends are primed. Vinyl board and batten panels still hang loosely with expansion gaps, like horizontal vinyl."
+      ]
+    },
+    {
+      "heading": "Planning the batten layout",
+      "paragraphs": [
+        "Batten spacing changes the character of the wall. Closer spacing looks more formal, wider spacing more rural. The layout should be centered on the gable or on the main window, so the battens land evenly on either side rather than leaving a narrow strip at one corner.",
+        "Our [board and batten page](/services/board-and-batten-siding) compares the three materials, and the [board and batten new construction project](/projects/board-batten-siding-new-construction-ma) shows a finished wall. The [Maynard page](/massachusetts/maynard) summarizes the town's housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can board and batten go on just the gable of my Maynard Colonial?",
+      "a": "Yes. Use a flashed band board as the dividing line, keep clapboard below, and choose a batten spacing that centers on the gable window. Matching the colors or using a darker shade on the gable both work."
+    },
+    {
+      "q": "Do I need furring strips for vertical siding on an existing house?",
+      "a": "Usually. Unless the wall is opened to add blocking, horizontal furring gives each panel something to fasten into and leaves a drying gap behind it. The window and door trim must be built out to match."
+    },
+    {
+      "q": "What does an estimate for board and batten need to list?",
+      "a": "The material, the batten spacing, how the panels will be fastened (blocking or furring), extended jambs at openings, flashing at every horizontal break, and the trim at corners and band boards."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); manufacturer installation instructions (James Hardie, LP, vinyl panel makers)",
+  "derived": {"31": "11 + 8 + 4 + 5 + 3 (pctByDecade 1980s to 2020s)"}
+}

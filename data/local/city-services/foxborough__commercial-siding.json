@@ -1,0 +1,51 @@
+{
+  "meta": "Commercial siding in Foxborough, MA: re-siding apartment and condo buildings, 780 CMR permits, combustible cladding limits and the State Hospital district.",
+  "answer": "Foxborough has 1,500 homes in buildings with five or more units, about 20% of its housing, plus 556 in three- and four-unit buildings. Re-siding those structures runs under a building permit per 780 CMR, where the commercial chapters limit combustible cladding by height and distance to the lot line, so the material is settled with the code before the color.",
+  "sections": [
+    {
+      "heading": "Who owns the larger buildings",
+      "paragraphs": [
+        "Roughly 26% of Foxborough's homes are rented, and many of those units sit in apartment complexes and condominium buildings. Owners there are often associations or management companies, so decisions pass through boards, reserve studies and budgets. A proposal needs to read clearly to a committee that will meet on it more than once.",
+        "A useful proposal splits the building into elevations, prices each one, shows where staging and the dumpster go, and lists which other trades must return, such as an electrician to reset fixtures or a sprinkler contractor where heads pass through a wall."
+      ]
+    },
+    {
+      "heading": "Code questions that houses never raise",
+      "paragraphs": [
+        "Buildings outside the one- and two-family residential code fall under the commercial chapters of the Massachusetts State Building Code. Those chapters limit where combustible claddings such as vinyl and some foam-backed products may be used, based on building height, construction type and separation from property lines. Fiber cement is non-combustible, one reason it shows up so often on multi-story apartments.",
+        "The permit set should name the cladding, the water-resistive barrier and any fire-rated assemblies. Ask the contractor to confirm the code path with the building department before materials are ordered, since a late change can stall a job."
+      ]
+    },
+    {
+      "heading": "The State Hospital district and other listings",
+      "paragraphs": [
+        "The Foxborough State Hospital is listed as a National Register district. A National Register listing by itself does not usually restrict private work, but projects that involve state or federal funding, licenses or permits may trigger review by the Massachusetts Historical Commission. If your building lies inside the district, raise that question at the first meeting."
+      ]
+    },
+    {
+      "heading": "Keeping residents in place",
+      "paragraphs": [
+        "Residents normally stay home, so entrances get covered walkways, parking is shuffled around the staging, and notices go out before each wall is opened. Buildings from before 1978 need lead-safe containment wherever painted trim is disturbed. More on the approach is on the [commercial siding page](/services/commercial-siding) and in our [commercial building re-clad](/projects/commercial-siding-windows-massachusetts); local data is on the [Foxborough page](/massachusetts/foxborough)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our condominium association is in Foxborough. Who pulls the permit?",
+      "a": "The contractor normally pulls the building permit with the association's written authorization. Ask for the permit number and keep the inspection sign-offs with the association's records."
+    },
+    {
+      "q": "Is vinyl allowed on a three-story apartment building?",
+      "a": "Sometimes. It depends on height, construction type and separation from property lines under the commercial code. Have the contractor confirm with the building department before the cladding is chosen."
+    },
+    {
+      "q": "Does the State Hospital district listing limit our siding choice?",
+      "a": "Not on its own in most cases. Review usually comes into play when state or federal money or approvals are involved. Check with the Massachusetts Historical Commission if you are unsure."
+    }
+  ],
+  "sources": "ACS 2020-24 (B25024, B25003); 780 CMR 10th ed.; National Register listing via MACRIS",
+  "derived": {
+    "20": "1500 of 7394 homes",
+    "26": "100% minus 74% owner-occupied"
+  }
+}

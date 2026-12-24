@@ -1,0 +1,48 @@
+{
+  "meta": "Siding replacement in Franklin, MA: what comes off and what is found on mid-century houses versus 2000s builds, and how to plan the re-side.",
+  "answer": "Most siding replacements in Franklin are on fairly young houses: the typical home dates to 1985 and 59% were built in 1980 or later. That still leaves two very different groups to plan for, the mid-century ranches and Capes built from the 1940s through the 1970s and the newer homes from the 2000s on, and each hides a different set of problems behind its old cladding.",
+  "sections": [
+    {
+      "heading": "The mid-century group: 28% of Franklin's homes",
+      "paragraphs": [
+        "Census decade counts place 2% of Franklin homes in the 1940s, 8% in the 1950s, 11% in the 1960s and 7% in the 1970s. Those houses sit mainly on the older streets between the newer subdivisions. Many were sided once in cedar or wood clapboard and covered later with aluminum or an early vinyl, which means two layers to strip and a lot of nails to pull.",
+        "What the crew finds underneath varies: board or plywood sheathing, no housewrap, insulation that was blown into the cavities through holes drilled in the old siding, and window openings sealed only with caulk. Paint on any of those surfaces predates 1978, so the tear-off follows the EPA lead-safe rule, with ground covers and containment."
+      ]
+    },
+    {
+      "heading": "The newer group: homes from the 2000s onward",
+      "paragraphs": [
+        "Another 22% of Franklin's homes were built in the 2000s, the 2010s or since 2020. On those, the sheathing is OSB and a modern wrap is already there, so a re-side is less about rot and more about why the first cladding failed. Typical answers: panels nailed tight, missing kick-out flashing at roof-to-wall corners, and window flanges taped in the wrong order. Fixing those details is the reason to replace, not just to recolor."
+      ]
+    },
+    {
+      "heading": "Getting the order of work right",
+      "paragraphs": [
+        "Whatever the age, the sequence on a full re-side is: remove the old cladding one elevation at a time, repair sheathing, lap the weather barrier from the bottom up, flash every opening and roof junction, then hang the new material. Alfa installs every product over a continuous weather-resistant barrier with flashing at every opening.",
+        "Picking the material comes after you know the wall. On a 1990s Colonial with a busy south side, many owners look at [insulated siding](/massachusetts/franklin/insulated-siding) or fiber cement. On a 1950s Cape, a clapboard profile with a reveal close to the original keeps the proportions."
+      ]
+    },
+    {
+      "heading": "Four miles from the shop",
+      "paragraphs": [
+        "Alfa works from 34 Pearl Street in Bellingham, about 4 miles from Franklin, and the team speaks English and Portuguese. Fabio walks the house and prepares a free, written, itemized estimate. The [siding replacement service page](/services/siding) covers materials, and the [Franklin town page](/massachusetts/franklin) has the town's housing details."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "My 1960s Franklin ranch has small round plugs in the old wood siding. What are they?",
+      "a": "They usually cover holes drilled to blow insulation into the walls. They mean the cavities are filled, so the tear-off should avoid damaging the sheathing and let that insulation stay in place."
+    },
+    {
+      "q": "The siding on my 2000s house is only twenty-some years old. Why is it failing already?",
+      "a": "Most early failures trace to installation: tight nailing, poor flashing, or water entering at roof-wall intersections. A re-side should correct those, or the new siding will repeat the problem."
+    },
+    {
+      "q": "Can I replace siding and windows at the same time?",
+      "a": "Yes, and it is often easier: the openings are exposed, so each new window can be flashed into the new barrier. Coordinate the order so windows go in after the wrap and before the siding."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034, B25035); EPA RRP",
+  "derived": {"59": "100% minus 41% built before 1980", "28": "2% + 8% + 11% + 7% (1940s to 1970s)", "22": "11% + 10% + 1% (2000s, 2010s, 2020s)"}
+}

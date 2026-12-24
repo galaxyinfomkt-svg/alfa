@@ -1,0 +1,49 @@
+{
+  "meta": "Board and batten siding in Westborough, MA: vertical panels on post-1990 houses, barns and garages, furring, flashing at every break, rain exposure.",
+  "answer": "Board and batten in Westborough shows up most on houses built since 1990, about 35% of the town's homes, and on barns, detached garages and additions. Vertical siding sends rain straight down each seam, and with roughly 48 inches of precipitation a year, the framing behind it and the flashing at each horizontal break decide whether the wall stays dry.",
+  "sections": [
+    {
+      "heading": "Contemporary houses and gable accents",
+      "paragraphs": [
+        "Westborough's 1990s homes, 15% of the stock, and those from the 2000s and 2010s include contemporary designs with tall gables and large window walls. Board and batten suits them on a full elevation or as an accent above lap siding. On a colonial of the same era, the usual move is vertical siding in the gable triangles and on a garage wing, keeping lap on the main body.",
+        "Spacing of the battens sets the tone. Close spacing reads as farmhouse; wide spacing with slim battens reads modern. Choose on a sample board held against the house, not from a brochure."
+      ]
+    },
+    {
+      "heading": "Furring that gives nailing and drainage",
+      "paragraphs": [
+        "Vertical panels need horizontal nailing every so often up the wall. On sheathed framing, horizontal furring strips over the housewrap provide it, and they also open a small gap so water reaching the back of a panel can drain. On a barn or garage with open framing, blocking between posts does the same job.",
+        "How far apart the strips sit, and how many nails each panel takes, is printed in the maker's instructions. Battens are nailed into those same strips, which keeps them from twisting off the face."
+      ]
+    },
+    {
+      "heading": "Every horizontal break gets metal",
+      "paragraphs": [
+        "Window heads, the line between floors, the top of a stone base and the change from lap to vertical in a gable are all spots where water running down the wall meets an edge. At each of them a bent metal drip goes in, its upper leg slipped behind the wrap and its lower lip kicked out past the boards beneath. Rain that runs straight down vertical seams arrives at these breaks in volume, so caulk is no substitute.",
+        "Window heads on contemporaries are often long, sometimes a whole wall of glass, and the head flashing has to run the full width with end dams turned up at each side."
+      ]
+    },
+    {
+      "heading": "Barns, garages and the older property",
+      "paragraphs": [
+        "Where an older Westborough property still has a barn or carriage house, vertical boards are the traditional cladding for it. Re-cladding one is a good use of fiber cement or LP SmartSide panels, provided the framing is checked for rot at the sill first. Our [board and batten new-construction project](/projects/board-batten-siding-new-construction-ma) shows a finished vertical layout. The vertical products we hang are described on our [board and batten siding](/services/board-and-batten-siding) page, and town figures are on the [Westborough page](/massachusetts/westborough)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We want board and batten on our Westborough garage only. Will it look out of place?",
+      "a": "Usually not. A garage or barn in vertical siding next to a lap-sided house is a long tradition in New England. Matching the trim color ties the two together."
+    },
+    {
+      "q": "Is fiber cement or engineered wood better for a vertical barn wall?",
+      "a": "Both work. Engineered wood is lighter and cuts easily for tall walls; fiber cement is non-combustible. Choose based on how close the building is to the house and how often you plan to repaint."
+    },
+    {
+      "q": "Do battens need to line up with the studs?",
+      "a": "They need to land on furring or blocking, not necessarily studs. Planning the layout so battens fall evenly around windows matters more for the look."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); NOAA PRISM 1991-2020",
+  "derived": {"35": "15% (1990s) + 10% (2000s) + 8% (2010s) + 2% (2020s)"}
+}

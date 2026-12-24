@@ -1,0 +1,43 @@
+{
+  "meta": "Board and batten siding in Worcester, MA: vertical siding on newer infill, garages and additions, nailing support, and flashing at floor lines in heavy snow.",
+  "answer": "About 16 percent of Worcester homes date from the 1980s and 1990s, and newer urban infill keeps adding more, which is where board and batten most often appears in the city. Vertical boards need horizontal support behind them and a flashed break at each floor line, and in Worcester's snow the bottom edge needs extra clearance.",
+  "sections": [
+    {
+      "heading": "Infill houses and modern additions",
+      "paragraphs": [
+        "Census figures show 10 percent of Worcester homes built in the 1980s, 6 percent in the 1990s, 5 percent in the 2000s and 3 percent in the 2010s. Newer houses and additions on narrow city lots often use vertical siding to look current, frequently mixed with lap siding on lower floors or used only on a projecting bay or garage.",
+        "Board and batten also suits outbuildings: detached garages, carriage houses and workshops behind older homes. On those, simple vertical panels with battens over the seams give a barn-like look that suits a back lot."
+      ]
+    },
+    {
+      "heading": "Nailing support behind vertical panels",
+      "paragraphs": [
+        "Vertical boards run in the same direction as the studs, so most fasteners would land in sheathing alone. Manufacturers of fiber cement, LP SmartSide and vinyl vertical siding all require horizontal blocking between studs or horizontal furring on top of the sheathing at set intervals.",
+        "Horizontal strips create ledges where water can sit. Using perforated or notched strips, or a thin vertical layer under them, keeps a drainage path open behind the boards. On walls built under the city's newer energy code, where exterior foam is common, the furring is screwed through the foam into the framing and doubles as the rainscreen gap."
+      ]
+    },
+    {
+      "heading": "Floor lines, window heads and snow at the base",
+      "paragraphs": [
+        "Water runs straight down every seam of a vertical wall. Each window head and each break between floors needs a Z-flashing or drip cap that throws water outward past the boards below. A band board at the floor line both hides that flashing and gives the eye a horizontal rest on a tall wall.",
+        "With a ground snow load of 50 psf in the code tables, snow banks against Worcester walls for weeks. End grain at the bottom of vertical boards soaks up water faster than lap siding, so keep the base well clear of grade and seal or prime every cut end. The [board and batten page](/services/board-and-batten-siding) covers materials, and a [new construction job in Massachusetts](/projects/board-batten-siding-new-construction-ma) shows a finished wall."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we use board and batten on just the garage of our Worcester house?",
+      "a": "Yes. Many owners side the main house in lap and the garage or a rear addition in vertical boards. Match trim and paint colors so the two read as one property."
+    },
+    {
+      "q": "Does board and batten need extra framing on an existing wall?",
+      "a": "Usually horizontal furring strips over the sheathing, or blocking if the wall is open. The siding manufacturer specifies the spacing."
+    },
+    {
+      "q": "What happens where vertical siding meets the snow line?",
+      "a": "Keep the bottom edge clear of grade and seal the cut ends. See the [Worcester page](/massachusetts/worcester) for more on how winters affect walls in the city."
+    }
+  ],
+  "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed.",
+  "derived": {"16": "10% built in the 1980s + 6% in the 1990s"}
+}

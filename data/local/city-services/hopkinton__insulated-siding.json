@@ -1,0 +1,53 @@
+{
+ "meta": "Insulated siding in Hopkinton, MA: foam-backed vinyl for oil-heated 1970s and 1980s houses, deeper trim at openings, drainage and when to skip it.",
+ "answer": "A third of Hopkinton's occupied homes, 2,166 of them, heat with oil. On those houses insulated vinyl siding adds a continuous foam layer over the studs during a re-side, cutting heat loss through the framing. It changes trim depth at every opening and follows the same expansion rules as regular vinyl.",
+ "sections": [
+  {
+   "heading": "Which Hopkinton houses gain the most",
+   "paragraphs": [
+    "Insulated siding helps most on houses with cavity insulation but no exterior foam: the 1970s and 1980s houses, 26% of Hopkinton's homes, and older ones insulated later. On a house built since Hopkinton's 2025 move to the state's strictest energy code, the wall may already carry exterior insulation, and the backer adds less.",
+    "ASTM D7793 is the standard for these panels and sets a minimum R-value for the foam; the product sheet lists the figure for each line."
+   ]
+  },
+  {
+   "heading": "Fuel, utility and timing",
+   "paragraphs": [
+    "Gas heats 54% of homes and oil 33%, and Eversource supplies both electric and gas service in town. Efficiency programs run through the utility may cover insulation or air sealing; ask about them before the siding goes on, since walls are easiest to work on while they are open.",
+    "If the cavities are empty, dense-pack insulation through the open sheathing can be done in the same project, before the wrap goes back on."
+   ]
+  },
+  {
+   "heading": "Extra depth at windows, doors and fixtures",
+   "paragraphs": [
+    "Foam-backed panels stand farther off the sheathing than hollow vinyl, so every opening on a Hopkinton Colonial has to be detailed for the thicker wall. Some windows take a deeper receiver channel; others look better with a jamb extension and a wider flat casing. Porch lights, outlets, dryer vents and the gas meter bracket all need mounting blocks sized to the new face.",
+    "On a large house with many windows, this trim work is a real share of the job, so ask for it to be listed by opening instead of folded into the siding price."
+   ]
+  },
+  {
+   "heading": "Where the water goes",
+   "paragraphs": [
+    "The grooves molded into the foam let water find its way down, but they do not replace a weather barrier. Behind the panels the wrap is lapped like shingles, taped at seams and around each window flange, and the starter course is set so water can weep out at the bottom rather than sit on the sill plate.",
+    "A wooded Hopkinton lot keeps some walls damp, and foam slows drying from the outside, so the barrier and flashing matter even more here than on a sunny, open site.",
+    "Product details are on the [insulated siding](/services/insulated-siding) page, and the [Hopkinton overview](/massachusetts/hopkinton) covers the energy code and housing data."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is insulated siding worth it on our 2010s Hopkinton house?",
+   "a": "Usually less so. Newer homes have better insulated walls, and some already have exterior foam. On those houses, premium vinyl or fiber cement may make more sense."
+  },
+  {
+   "q": "Does insulated siding count toward the energy code?",
+   "a": "On a re-side the code question depends on the scope of work. Ask the building department how it treats added exterior insulation when the permit is filed."
+  },
+  {
+   "q": "Does foam-backed siding stand up to impacts better than regular vinyl?",
+   "a": "The foam supports the face, so a thrown ball or hail is less likely to dent it than hollow vinyl. A hard hit on a very cold day can still crack the panel."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25040, B25034); MassGIS utility layers; ASTM D7793; Mass. DOER",
+ "derived": {
+  "26": "12% 1970s + 14% 1980s"
+ }
+}
