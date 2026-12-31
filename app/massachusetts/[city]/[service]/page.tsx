@@ -10,7 +10,7 @@ import CTASection from "@/components/CTASection";
 import FormEmbed from "@/components/FormEmbed";
 import RichText from "@/components/RichText";
 import { localCityServices } from "@/lib/localCityServices.generated";
-import { SERVICE_LABEL, SERVICE_ORDER } from "@/lib/cityServiceLabels";
+import { GATED_SERVICES, SERVICE_LABEL, SERVICE_ORDER } from "@/lib/cityServiceLabels";
 
 /* Fase 3 da indexacao (23/12/2026): pagina cidade x material SO existe quando tem texto proprio em
    data/local/city-services/<cidade>__<servico>.json (gera_pares.py, trava de fatos). Par sem texto
@@ -54,6 +54,7 @@ export default async function CityServicePage({ params }: P) {
   const svc = getServiceBySlug(s);
   if (!city || !svc || !SERVICE_LABEL[s]) notFound();
   const local = localCityServices[`${c}__${s}`];
+  if (!local && GATED_SERVICES.includes(s)) notFound();
   if (!local) permanentRedirect(`/massachusetts/${c}`);
 
   const label = SERVICE_LABEL[s];
@@ -147,6 +148,9 @@ export default async function CityServicePage({ params }: P) {
               <li><Link href={`/services/${s}`} className="font-semibold text-ink underline underline-offset-2 decoration-alfa-gold decoration-2">{svc.shortName}</Link></li>
               {siblings.map((x) => (
                 <li key={x}><Link href={`/massachusetts/${c}/${x}`} className="text-ink-soft hover:text-ink underline underline-offset-2">{SERVICE_LABEL[x]}</Link></li>
+              ))}
+              {GATED_SERVICES.filter((x) => x !== s && !siblings.includes(x)).map((x) => (
+                <li key={x}><Link href={`/services/${x}`} className="text-ink-soft hover:text-ink underline underline-offset-2">{SERVICE_LABEL[x]}</Link></li>
               ))}
             </ul>
           </nav>

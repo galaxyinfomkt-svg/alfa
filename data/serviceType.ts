@@ -15,6 +15,13 @@ export interface Service {
   cta: string;
   ctaDescription: string;
   faqs: { question: string; answer: string }[];
+  /** Pagina presa a cidade-base ("Bellingham, MA") em vez de "Massachusetts". */
+  place?: string;
+  /** H1 e frase abaixo dele, quando nao seguem o padrao "<nome> in Massachusetts". */
+  heading?: string;
+  intro?: string;
+  photos?: { src: string; alt: string; caption: string }[];
+  photosNote?: { text: string; href: string; label: string };
   metaTitle: string;
   metaDescription: string;
 }

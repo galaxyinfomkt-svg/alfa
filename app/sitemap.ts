@@ -42,7 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // ─── Service Pages — siding + 3 sub-tipos ───
   const servicePages: MetadataRoute.Sitemap = serviceSlugs.map((slug) => ({
     url: `${BASE_URL}/services/${slug}`,
-    lastModified: now,
+    lastModified: slug === "siding-replacement" ? "2026-12-31" : now,
     changeFrequency: "weekly" as const,
     priority: 0.95,
   }));
@@ -74,7 +74,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // ─── Cidade x material (fase 3, 23/12/2026): so os pares com texto proprio ───
   const cityServicePages: MetadataRoute.Sitemap = (cityServicePairs as string[]).map((k) => ({
     url: `${BASE_URL}/massachusetts/${k.replace("__", "/")}`,
-    lastModified: "2026-12-23",
+    lastModified: k.endsWith("__siding-replacement") ? "2026-12-31" : "2026-12-23",
     changeFrequency: "monthly" as const,
     priority: 0.75,
   }));

@@ -151,8 +151,8 @@ def load():
             print("ERRO lendo", s, e)
     for f in glob.glob(os.path.join(R, "data/local/services/*.json")):
         s = os.path.basename(f)[:-5]; u = f"{BASE}/services/{s}"
-        if u in pages:
-            pages[u] = local_service(s, json.load(open(f, encoding="utf-8")), pages[u]); local.add(u)
+        if u in pages or s == "siding-replacement":  # pagina nova: ainda nao esta no rastreio
+            pages[u] = local_service(s, json.load(open(f, encoding="utf-8")), pages.get(u, "")); local.add(u)
     for f in glob.glob(os.path.join(R, "data/local/projects/*.json")):
         s = os.path.basename(f)[:-5]; u = f"{BASE}/projects/{s}"
         if u in pages:

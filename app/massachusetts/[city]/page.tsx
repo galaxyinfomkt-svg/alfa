@@ -17,7 +17,7 @@ import SiteVideo from "@/components/SiteVideo";
 import RichText from "@/components/RichText";
 import { localCities } from "@/lib/localCities.generated";
 import { localCityServices } from "@/lib/localCityServices.generated";
-import { SERVICE_LABEL, SERVICE_ORDER } from "@/lib/cityServiceLabels";
+import { GATED_SERVICES, SERVICE_LABEL, SERVICE_ORDER } from "@/lib/cityServiceLabels";
 
 /* So fotos deitadas com 1600px+ de largura e sem lixo/escada/obra na cena:
    as menores e as em pe ficam borradas em tela cheia. A rotacao e por cidade, entao duas
@@ -184,6 +184,9 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
                 <ul className="space-y-2">
                   {pairLinks.map((x) => (
                     <li key={x}><Link href={`/massachusetts/${city.slug}/${x}`} className="font-semibold text-ink underline underline-offset-2 decoration-alfa-gold decoration-2">{SERVICE_LABEL[x]} in {city.name}</Link></li>
+                  ))}
+                  {GATED_SERVICES.filter((x) => !pairLinks.includes(x)).map((x) => (
+                    <li key={x}><Link href={`/services/${x}`} className="font-semibold text-ink underline underline-offset-2 decoration-alfa-gold decoration-2">{SERVICE_LABEL[x]}</Link></li>
                   ))}
                 </ul>
               </nav>

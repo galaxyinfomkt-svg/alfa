@@ -22,6 +22,10 @@ const standards: Record<string, { title: string; body: React.ReactNode }> = {
     title: "Materials we install",
     body: <>James Hardie fiber cement (ASTM C1186), premium vinyl (ASTM D3679), insulated vinyl (ASTM D7793), LP SmartSide engineered wood and Western Red Cedar — always over a continuous weather-resistant barrier with flashing at every opening.</>,
   },
+  "siding-replacement": {
+    title: "What can go back on the wall",
+    body: <>Fiber cement (ASTM C1186), vinyl (ASTM D3679), insulated vinyl (ASTM D7793), LP SmartSide engineered wood or Western Red Cedar. <Link href="/services/siding" className="text-ink font-semibold underline underline-offset-2">Compare the materials</Link> before you ask for the estimate.</>,
+  },
   "hardie-plank-siding": {
     title: "James Hardie fiber cement",
     body: <>HardiePlank meets ASTM C1186 (Type A, Grade II) and is non-combustible. We install it over <a href="https://www.jameshardie.com/" target="_blank" rel="noopener noreferrer" className="text-ink font-semibold underline underline-offset-2">HardieWrap or an equivalent WRB</a> following James Hardie&apos;s installation instructions, which is what keeps the 30-year non-prorated limited product warranty valid.</>,
@@ -121,7 +125,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
 
       {/* ===== HERO: foto em tela cheia ===== */}
       <section className="relative min-h-[82dvh] flex flex-col">
-        <Image src={service.heroImage} alt={`${service.name} completed by Alfa Construction in Massachusetts`} fill sizes="100vw" className="object-cover" priority quality={85} />
+        <Image src={service.heroImage} alt={`${service.name} completed by Alfa Construction in ${service.photos ? "Carlisle, MA" : "Massachusetts"}`} fill sizes="100vw" className="object-cover" priority quality={85} />
         <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent" aria-hidden="true" />
         <div className="absolute inset-0 bg-gradient-to-r from-black/45 via-black/10 to-transparent" aria-hidden="true" />
         <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-black/30 to-transparent" aria-hidden="true" />
@@ -138,8 +142,8 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 <li aria-current="page" className="text-white">{service.shortName}</li>
               </ol>
             </nav>
-            <h1 className="font-display text-white text-5xl sm:text-6xl lg:text-[4rem] max-w-4xl">{service.name} in Massachusetts</h1>
-            <p className="mt-5 text-white/85 text-lg md:text-xl max-w-2xl leading-relaxed">{local ? <>Full exterior re-sides by Alfa Construction. Licensed MA HIC {company.license}, insured, in business since {company.foundedYear}.</> : <>{summary} Full exterior re-sides only. Licensed MA HIC {company.license}, insured, in business since {company.foundedYear}.</>}</p>
+            <h1 className="font-display text-white text-5xl sm:text-6xl lg:text-[4rem] max-w-4xl">{service.heading ?? `${service.name} in Massachusetts`}</h1>
+            <p className="mt-5 text-white/85 text-lg md:text-xl max-w-2xl leading-relaxed">{service.intro ? <>{service.intro} Licensed MA HIC {company.license}, insured, in business since {company.foundedYear}.</> : local ? <>Full exterior re-sides by Alfa Construction. Licensed MA HIC {company.license}, insured, in business since {company.foundedYear}.</> : <>{summary} Full exterior re-sides only. Licensed MA HIC {company.license}, insured, in business since {company.foundedYear}.</>}</p>
             {/* No celular a bolha flutuante ja liga; aqui o botao so aparece de sm pra cima. */}
             <div className="mt-8 hidden sm:flex gap-3">
               <a href={company.phoneTel} className="hidden sm:inline-flex items-center justify-center rounded-full bg-white/15 backdrop-blur hover:bg-white/25 text-white font-semibold px-7 py-4 text-lg transition-colors">
@@ -188,6 +192,31 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               </aside>
             </div>
           </section>
+
+          {service.photos && (
+            <section className="pt-16 md:pt-24 bg-paper">
+              <div className="max-w-7xl mx-auto px-4">
+                <ul className="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                  {service.photos.map((p) => (
+                    <li key={p.src}>
+                      <figure>
+                        <div className="relative aspect-[4/3] rounded-[1.75rem] overflow-hidden bg-line">
+                          <Image src={p.src} alt={p.alt} fill sizes="(max-width: 640px) 100vw, 33vw" className="object-cover" quality={65} />
+                        </div>
+                        <figcaption className="mt-3 font-semibold text-ink">{p.caption}</figcaption>
+                      </figure>
+                    </li>
+                  ))}
+                </ul>
+                {service.photosNote && (
+                  <p className="mt-6 text-ink-soft">
+                    {service.photosNote.text}{" "}
+                    <Link href={service.photosNote.href} className="font-semibold text-ink underline underline-offset-2 decoration-alfa-gold decoration-2">{service.photosNote.label}</Link>
+                  </p>
+                )}
+              </div>
+            </section>
+          )}
 
           <section className="py-16 md:py-24 bg-paper">
             <div className="max-w-3xl mx-auto px-4">
@@ -317,7 +346,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-12">
           <div>
             <h2 className="text-2xl md:text-3xl font-bold text-ink mb-3">Where we install</h2>
-            <p className="text-ink-soft mb-5">We install {service.shortName.toLowerCase()} across MetroWest, Worcester County and Norfolk County.</p>
+            <p className="text-ink-soft mb-5">{service.place ? "We replace siding" : `We install ${service.shortName.toLowerCase()}`} across MetroWest, Worcester County and Norfolk County.</p>
             <Link href="/massachusetts" className="font-bold text-ink underline underline-offset-4 decoration-alfa-gold decoration-2">See the full service area</Link>
             {pairCities.length > 0 && (
               <nav aria-label={`${service.shortName} by town`} className="mt-6">

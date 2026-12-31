@@ -13,7 +13,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ficha  # noqa
 
 SERVICES = ["siding", "hardie-plank-siding", "vinyl-siding", "cedar-shake-siding", "clapboard-siding",
-            "board-and-batten-siding", "insulated-siding", "engineered-wood-siding", "commercial-siding"]
+            "board-and-batten-siding", "insulated-siding", "engineered-wood-siding", "commercial-siding",
+            "siding-replacement"]
 
 
 def service_text(slug):

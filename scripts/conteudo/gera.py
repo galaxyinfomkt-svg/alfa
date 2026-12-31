@@ -17,7 +17,8 @@ MEAS = json.load(open(ficha.MEAS, encoding="utf-8"))
 SLUGS = ficha.slugs()
 NAMES = {s: ficha.city_entry(s)["name"] for s in SLUGS}
 SERVICES = ["siding", "hardie-plank-siding", "vinyl-siding", "cedar-shake-siding", "clapboard-siding",
-            "board-and-batten-siding", "insulated-siding", "engineered-wood-siding", "commercial-siding"]
+            "board-and-batten-siding", "insulated-siding", "engineered-wood-siding", "commercial-siding",
+            "siding-replacement"]
 PROJECTS = [p[0] for p in ficha.projects()]
 BLOG = re.findall(r'slug:\s*"([^"]+)"', open(os.path.join(R, "data/blog.ts"), encoding="utf-8").read())
 VALID = {"/", "/services", "/massachusetts", "/contact", "/about", "/projects", "/blog"}
