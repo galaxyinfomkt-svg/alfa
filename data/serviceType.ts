@@ -20,6 +20,7 @@ export interface Service {
   /** H1 e frase abaixo dele, quando nao seguem o padrao "<nome> in Massachusetts". */
   heading?: string;
   intro?: string;
+  heroAlt?: string;
   photos?: { src: string; alt: string; caption: string }[];
   photosNote?: { text: string; href: string; label: string };
   metaTitle: string;

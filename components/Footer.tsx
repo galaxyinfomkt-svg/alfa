@@ -9,7 +9,7 @@ const footerCities = getCoreCities();
 
 const serviceLinks = [
   { href: "/services/siding", label: "Siding Installation & Replacement" },
-  { href: "/services/siding-replacement", label: "Siding Replacement" },
+  { href: "/services/siding-window-installation", label: "Siding & Window Installation" },
   { href: "/services/hardie-plank-siding", label: "Hardie Plank Fiber Cement" },
   { href: "/services/vinyl-siding", label: "Vinyl Siding" },
   { href: "/services/cedar-shake-siding", label: "Cedar Shake Siding" },

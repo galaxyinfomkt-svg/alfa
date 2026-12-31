@@ -17,7 +17,7 @@ const navLinks = [
 // PIVOT SIDING-ONLY — Alfa vende exclusivamente siding installation/replacement.
 const serviceItems = [
   { slug: "siding", name: "Siding Installation & Replacement", desc: "Full-home re-sides across MA" },
-  { slug: "siding-replacement", name: "Siding Replacement", desc: "Tear-off, repair, wrap, new siding" },
+  { slug: "siding-window-installation", name: "Siding & Window Installation", desc: "Both in one project" },
   { slug: "hardie-plank-siding", name: "Hardie Plank Fiber Cement", desc: "30-year fiber cement warranty" },
   { slug: "vinyl-siding", name: "Vinyl Siding", desc: "Premium 25-year vinyl, 40+ colors" },
   { slug: "cedar-shake-siding", name: "Cedar Shake Siding", desc: "Authentic New England look" },

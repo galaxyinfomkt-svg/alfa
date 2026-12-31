@@ -1,7 +1,7 @@
 // PIVOT: city × service matrix (siding-only). The Service shape lives in
 // ./serviceType; each siding sub-service is authored in ./services/<slug>.ts.
 import type { Service } from "./serviceType";
-import sidingReplacement from "./services/siding-replacement";
+import sidingWindowInstallation from "./services/siding-window-installation";
 import hardiePlankSiding from "./services/hardie-plank-siding";
 import vinylSiding from "./services/vinyl-siding";
 import cedarShakeSiding from "./services/cedar-shake-siding";
@@ -128,7 +128,7 @@ const services: Service[] = [  // ───────────────�
   },
 
   // ─── Siding sub-services (city × service matrix) ───
-  sidingReplacement,
+  sidingWindowInstallation,
   hardiePlankSiding,
   vinylSiding,
   cedarShakeSiding,
@@ -146,7 +146,7 @@ export function getServiceBySlug(slug: string): Service | undefined {
 /** Uma linha por material, para cards (paginas de cidade, /services). */
 const cardSummaries: Record<string, string> = {
   siding: "Complete tear-off and re-side in the material that fits your home and budget.",
-  "siding-replacement": "Old siding off, wood checked and repaired, new wrap and flashing, then new siding.",
+  "siding-window-installation": "New windows flashed into the wall, then new siding and trim, in one project.",
   "hardie-plank-siding": "James Hardie fiber cement: non-combustible, rot-proof, 30-year limited warranty.",
   "vinyl-siding": "Premium vinyl in 40+ colors and profiles. The most budget-friendly full re-side.",
   "cedar-shake-siding": "Natural Western Red Cedar shakes and shingles for the classic New England look.",

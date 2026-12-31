@@ -18,8 +18,8 @@ export const metadata: Metadata = {
 // formam a grade: 8 cards em lg:4 colunas = 2 linhas cheias, sem card sozinho.
 const all = getAllServices();
 const main = all.find((s) => s.slug === "siding")!;
-const replacement = all.find((s) => s.slug === "siding-replacement")!;
-const materials = all.filter((s) => s.slug !== "siding" && s.slug !== replacement.slug);
+const combo = all.find((s) => s.slug === "siding-window-installation")!;
+const materials = all.filter((s) => s.slug !== "siding" && s.slug !== combo.slug);
 
 export default function ServicesPage() {
   return (
@@ -64,9 +64,9 @@ export default function ServicesPage() {
               </div>
             </div>
           </Link>
-          <Link href={`/services/${replacement.slug}`} className="group mt-6 flex flex-col md:flex-row md:items-center gap-4 md:gap-8 bg-card shadow-soft rounded-[2rem] p-6 md:px-10 md:py-8">
-            <h2 className="text-2xl md:text-3xl font-bold text-ink group-hover:text-gold-ink transition-colors shrink-0">{replacement.name}</h2>
-            <p className="text-ink-soft leading-relaxed flex-1">{replacement.cardSummary}</p>
+          <Link href={`/services/${combo.slug}`} className="group mt-6 flex flex-col md:flex-row md:items-center gap-4 md:gap-8 bg-card shadow-soft rounded-[2rem] p-6 md:px-10 md:py-8">
+            <h2 className="text-2xl md:text-3xl font-bold text-ink group-hover:text-gold-ink transition-colors shrink-0">{combo.name}</h2>
+            <p className="text-ink-soft leading-relaxed flex-1">{combo.cardSummary}</p>
             <span className="text-gold-ink font-semibold shrink-0">See what is included →</span>
           </Link>
         </div>

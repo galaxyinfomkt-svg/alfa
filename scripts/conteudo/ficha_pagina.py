@@ -14,7 +14,7 @@ import ficha  # noqa
 
 SERVICES = ["siding", "hardie-plank-siding", "vinyl-siding", "cedar-shake-siding", "clapboard-siding",
             "board-and-batten-siding", "insulated-siding", "engineered-wood-siding", "commercial-siding",
-            "siding-replacement"]
+            "siding-window-installation"]
 
 
 def service_text(slug):
