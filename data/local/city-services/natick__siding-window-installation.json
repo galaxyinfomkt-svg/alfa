@@ -1,0 +1,50 @@
+{
+ "meta": "Siding and window installation in Natick, MA: reading the window label, picking glass for sunny and shaded walls, and sealing it into the new wall.",
+ "answer": "Window stickers are full of numbers, and only two or three of them matter for a Natick house. The rest of the comfort comes from how the unit is sealed to the wall, which is easiest during a re-side. Alfa Construction does [siding and windows together](/services/siding-window-installation) when the entire house is being re-clad.",
+ "sections": [
+  {
+   "heading": "The numbers on the sticker",
+   "paragraphs": [
+    "U-factor tells you how fast heat leaks out. Lower is better, and in a cold state it comes first. Solar heat gain tells you how much sun warmth comes in, from none at zero to all of it at one. Air leakage tells you how tight the unit is when it is closed.",
+    "Visible light is the fourth. Coatings that hold back heat can also dim a room, so look through a sample at your own window on a gray day.",
+    "In Natick 24% of homes heat with electricity, where every unit of heat is bought at the full price of power. For those houses a low U-factor deserves the extra attention."
+   ]
+  },
+  {
+   "heading": "Different walls, different glass",
+   "paragraphs": [
+    "A south wall with no trees can gain useful warmth in winter if the glass lets some sun in. A west wall may overheat the same room in July. You are allowed to order different glass for different sides. Keep the pattern and frame alike and nobody will notice.",
+    "On a busy street, ask about panes of unequal thickness. They cut noise better than two equal ones."
+   ]
+  },
+  {
+   "heading": "The seal around it",
+   "paragraphs": [
+    "A good unit in a bad opening still leaks. The space between the frame and the studs should be filled with low-expansion foam or careful insulation, packed lightly so it does not bow the frame. On the outside the flashing laps into the wrap. On the inside a bead of sealant stops room air from reaching the cold edge.",
+    "With siding off, the crew sees all of it from both sides. That is the advantage over changing windows one by one from indoors."
+   ]
+  },
+  {
+   "heading": "Mansards and other odd shapes",
+   "paragraphs": [
+    "Natick's inventory has 31 Second Empire buildings. Their dormer windows may be arched, set into the steep roof and trimmed in metal or wood. Leave time for those, since they are ordered to a pattern. In the Henry Wilson or John Eliot districts, ask about review first. More on local styles is on the [Natick page](/massachusetts/natick)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is triple glass worth it here?",
+   "a": "It is warmer and quieter, and heavier too. It makes the most sense in a bedroom on a loud street or a room with a lot of glass on the north side."
+  },
+  {
+   "q": "Does the state energy code apply to replacement windows?",
+   "a": "New units have to meet a minimum rating. The building department can tell you which version applies to your permit."
+  },
+  {
+   "q": "Why did frost form on my last new windows?",
+   "a": "Humid indoor air meets the coldest surface. Check bath and kitchen fans, and check that the gap around the frame was sealed."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040); MHC MACRIS via MassGIS; 780 CMR",
+ "derived": {}
+}

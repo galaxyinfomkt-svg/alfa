@@ -1,0 +1,52 @@
+{
+ "meta": "Siding and window installation in Littleton, MA: how to read a window schedule, what each line should say, and how it ties in to the siding quote.",
+ "answer": "A good quote for siding and windows has a small table in it called a window schedule. It lists every opening in your Littleton house, one per row. Alfa Construction writes itemized estimates for [siding with new windows](/services/siding-window-installation), and knowing how to read that table protects you with any contractor.",
+ "sections": [
+  {
+   "heading": "The columns",
+   "paragraphs": [
+    "Location: the room and the side of the house. Size: the opening, in inches. Type: hung, slider, casement, awning or fixed. Action: replace, keep and flash, or change size. Glass: the coating, any safety glass, any frosted pane. Pattern: bars or none. Color: inside and outside, which can differ. Extras: screens, wider jambs, special locks.",
+    "Walk through the house with the page in your hand. Tick each row. People often discover the basement window, the one in the closet or the pair in the garage at this point. That is the right time to find them."
+   ]
+  },
+  {
+   "heading": "The words that matter",
+   "paragraphs": [
+    "Look at \"full frame\" and \"insert\". They are different jobs at different prices. With the siding off, full frame is usually the one that makes sense, as the flashing can reach the wrap.",
+    "\"Capping\" means bent metal over old wood trim. \"New casing\" means the wood is replaced. Both may be written as \"trim\" by someone in a hurry.",
+    "\"Interior by owner\" means that you will be painting."
+   ]
+  },
+  {
+   "heading": "Where the two halves meet",
+   "paragraphs": [
+    "Some items belong to both trades and vanish between them. Head caps, sill flashing, tape, foam, the blocks beside a window for a light, repair of a soft sill. Find each one on the siding side or the window side. If one appears on neither, ask for it by name.",
+    "Then ask for the price per window if you add or remove one later. You will probably change your mind about at least one. It also helps to see how trim and glass look together on a finished wall, so bring up [our Massachusetts siding and window project](/projects/siding-window-installation-massachusetts) and point to the details you like."
+   ]
+  },
+  {
+   "heading": "Littleton houses",
+   "paragraphs": [
+    "The town's homes come from many years: 16% from before 1940, another 16% from the 1950s, and 36% from the 1990s through the 2010s. A single schedule may hold wood sash in the old part and factory vinyl in an addition. On anything from before 1978, there should be a line for lead-safe work. Our [Littleton page](/massachusetts/littleton) describes these groups."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Should two bidders use the same schedule?",
+   "a": "Yes. Hand the same rows to each, and ask for changes in a separate note."
+  },
+  {
+   "q": "Is it normal that one window costs far more than the rest?",
+   "a": "A large, shaped or safety-glass unit can. Ask what drives it."
+  },
+  {
+   "q": "What should be attached to the signed contract?",
+   "a": "The final schedule, a drawing or photo with numbers, and the product sheet for each type of window."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); 780 CMR; EPA RRP rule",
+ "derived": {
+  "36": "11% built in the 1990s + 13% in the 2000s + 12% in the 2010s"
+ }
+}

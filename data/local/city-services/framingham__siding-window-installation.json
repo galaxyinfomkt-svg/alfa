@@ -1,0 +1,48 @@
+{
+ "meta": "Siding and window installation in Framingham, MA homes from the 1950s and 1960s: choosing sliders, awnings, casements or hung windows room by room.",
+ "answer": "Framingham built 37% of its homes in the 1950s and 1960s, and those houses often mix window types: a picture window in front, sliders in the bedrooms, a small awning over the tub. When the siding comes off you can rethink each one. Alfa Construction replaces the windows during [a complete re-side](/services/siding-window-installation).",
+ "sections": [
+  {
+   "heading": "Room by room",
+   "paragraphs": [
+    "Bedrooms. A slider suits a wide, short opening and has no sash to lift. Half of it opens. A casement in the same place opens fully, which matters if the window is a way out in a fire.",
+    "Kitchen. Over a sink, a crank handle beats a sash you must push up with wet hands. Check that an outward swing will not hit a walkway or a deck chair.",
+    "Bathroom. An awning unit hinged at the top can stay open in light rain. Frosted glass gives privacy, and glass close to a tub usually has to be the safety kind.",
+    "Living room. The wide center pane stays, but the narrow side windows can open for air.",
+    "Basement. The little steel units in the foundation are cold and rusty. They are set in concrete, below the siding, so list them separately if you want them done."
+   ]
+  },
+  {
+   "heading": "What each type asks of the wall",
+   "paragraphs": [
+    "Sliders have a track at the bottom that fills with water in a storm and drains through small slots. The siding and trim must not block those slots. Casements put weight on one side of the frame, so that side needs solid wood behind it. Awnings throw water clear when open and need room above for the head flashing.",
+    "Wide units on a long, low wall also move the joints in the siding. A good layout avoids a board seam right at the corner of a window, where the wall flexes."
+   ]
+  },
+  {
+   "heading": "Keep a family look",
+   "paragraphs": [
+    "Change types if you like, and keep the frame color, the casing width and the height of the heads the same. Then the front stays calm even with three kinds of window in it.",
+    "On homes built before 1978, test the old frames for lead. The Framingham Centre Common district and the Jonathan Maynard district have their own review of visible changes. Our [Framingham page](/massachusetts/framingham) covers mid-century siding, including cement shingles."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a wide slider be changed to two double-hungs?",
+   "a": "Yes. A post goes between them, and the header above stays if the width does not change."
+  },
+  {
+   "q": "Which type is the tightest?",
+   "a": "Units that press against a seal when locked, such as casements and awnings, usually leak less air than ones that slide."
+  },
+  {
+   "q": "Can an air conditioner go in a casement?",
+   "a": "A regular window unit will not fit. Plan a hung window for that room, or another way to cool it."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); MHC MACRIS via MassGIS; EPA RRP rule",
+ "derived": {
+  "37": "19% built in the 1950s + 18% in the 1960s"
+ }
+}

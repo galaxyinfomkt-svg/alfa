@@ -1,0 +1,49 @@
+{
+ "meta": "Siding and window installation in Worcester, MA three-deckers: a window count by floor, repeat sizes, tenants, lead dust and the rear porch doors.",
+ "answer": "A three-decker looks like one house and orders like three. Kitchens stack over kitchens, so the same window repeats on every floor. That makes a combined siding and window job easier to plan than owners expect. Alfa Construction does [both together](/services/siding-window-installation) when the full building is re-sided.",
+ "sections": [
+  {
+   "heading": "Make the count",
+   "paragraphs": [
+    "Draw the four sides on paper with three rows. Give each window a code: floor, side, number. Measure one stack from the inside and check whether the others match. They should, but floors sag and earlier owners swap things. One apartment may have a shorter window over a counter that the other two lack.",
+    "The city has 437 triple-deckers on the state inventory, and some have bays in front with smaller windows at the sides. Bays need three units that work as a set. If the center one is replaced alone, the angles seldom line up again.",
+    "Repeats save time on the order. They also let you keep one spare sash for all three floors."
+   ]
+  },
+  {
+   "heading": "Tenants and dust",
+   "paragraphs": [
+    "Windows get opened daily, and old paint in the track turns to powder. With 75% of the city's homes built before 1980, plan for lead in any prewar building. Where small children live, this is the strongest reason not to leave the old sash when the siding goes.",
+    "Work goes on inside each apartment, so give every household a date, ask for a clear strip in front of the windows and seal off the room. Lead-safe cleanup finishes before the family uses it again. Rental property has further lead duties under state law. Ask the health department or a lead inspector what applies to yours."
+   ]
+  },
+  {
+   "heading": "The back wall",
+   "paragraphs": [
+    "At the rear, windows and doors open onto stacked porches. The door sills are low, the porch floor is level with them, and snow blows in. Give those sills more care than any window on the building. If a kitchen window looks onto an enclosed porch, ask the building department if it still counts as an outside window before you change it."
+   ]
+  },
+  {
+   "heading": "One floor at a time, or one side?",
+   "paragraphs": [
+    "Go by side. The staging stands there, the siding is off there, and all three floors of windows on that side can be set from it. Going by floor would mean building the staging twice. The [Worcester page](/massachusetts/worcester) covers permits and districts such as Crown Hill."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can I leave the top floor's windows, since they are newer?",
+   "a": "Yes, if they are sound. They get new flashing and trim like the rest."
+  },
+  {
+   "q": "Do all three floors need the same style?",
+   "a": "From the street, yes. A building with three kinds of grids looks patched."
+  },
+  {
+   "q": "Who gets the keys to screens and locks?",
+   "a": "Make a labeled bag per apartment, and test every lock with the tenant present."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; Census ACS 2020-24 (B25034); EPA RRP rule",
+ "derived": {}
+}

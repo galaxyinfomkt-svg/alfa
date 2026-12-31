@@ -1,0 +1,51 @@
+{
+ "meta": "Siding and window installation in Somerville, MA on houses with bay windows: narrow panels, angled corners, bay roofs, and windows set as a group.",
+ "answer": "A bay window is a small building stuck to the front of your house, with its own roof, floor and corners. Somerville has blocks of them. Replacing their siding without the windows, or the other way around, means doing the fussy part twice. Alfa Construction takes on [siding and windows as one job](/services/siding-window-installation) for the full building.",
+ "sections": [
+  {
+   "heading": "Many edges, little wall",
+   "paragraphs": [
+    "On a two- or three-story bay, most of what you see is window and trim. The strips of siding between are narrow, sometimes less than a foot. Each strip has a cut at both ends. If the new window is even slightly wider than the old one, the strip may vanish, and it is better to finish it as a flat trim panel.",
+    "So the first decision is the look of the bay: panels or siding? Many Italianate and Second Empire houses had wood panels there to begin with. Between them those two styles count 305 buildings on the city's inventory."
+   ]
+  },
+  {
+   "heading": "Angles",
+   "paragraphs": [
+    "Bay corners are seldom square. Corner boards have to be beveled to the true angle, measured at each floor, because old bays twist as they settle. Flashing tape has to turn that corner without a wrinkle.",
+    "Windows are ordered for the bay as a group. Center them on each other from floor to floor, and drop a string from the top to check before fastening."
+   ]
+  },
+  {
+   "heading": "Top and bottom",
+   "paragraphs": [
+    "The little roof over the bay is often tin or rubber, and its edge drips onto the top window. If that roof is near its end, do it first. Under the lowest window there is a floor hanging over open air. It gets wet from below and is cold in winter. With the skin off it can be insulated and closed with a vented or sealed panel.",
+    "Check that the bay is not pulling away from the house. A gap that is wider at the top than at the bottom is a job for a carpenter before new siding goes near it."
+   ]
+  },
+  {
+   "heading": "City rules and old paint",
+   "paragraphs": [
+    "In Somerville 59% of homes predate 1940, so lead-safe work is the normal case, on the sidewalk side most of all, where people walk below. The city has many small local historic districts, and bays on the street front are just what they protect. Look up your address first. The [Somerville page](/massachusetts/somerville) goes into neighbors and staging."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can bay windows be replaced from inside?",
+   "a": "The units can, in some cases. The flashing that keeps the bay dry is outside, and that is the part worth reaching."
+  },
+  {
+   "q": "Can we take the bay off and make the wall flat?",
+   "a": "It is a structural change, and it alters the front of the house. Expect a permit, and a refusal is possible in a historic district."
+  },
+  {
+   "q": "Curved glass in our bay is cracked. Now what?",
+   "a": "Curved panes are special orders from a few glass shops. Protect the sound ones well before any siding work begins."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; Census ACS 2020-24 (B25034); EPA RRP rule",
+ "derived": {
+  "305": "150 Italianate + 155 Second Empire buildings"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "meta": "Siding and window installation in Hudson, MA on 1970s and 1980s walls: how wall depth, sheathing and jamb size decide which new windows fit the wall.",
+ "answer": "Before you order a window for a Hudson house, measure how thick the wall is going to be. New sheathing, foam or heavier siding moves the outside face, and the window has to match the finished wall, not the old one. Alfa Construction plans the two together on [complete re-sides with new windows](/services/siding-window-installation).",
+ "sections": [
+  {
+   "heading": "Thin walls from the panel years",
+   "paragraphs": [
+    "The 1970s and 1980s built 24% of Hudson's homes. Many houses of that period were clad in grooved plywood panels nailed straight to the studs, with the window fins caught underneath. There may be no separate sheathing at all.",
+    "If that wall gets a proper layer of sheathing, then wrap and new siding, it grows. An old window left in place ends up at the bottom of a box. A new one can be set at the right depth from the start, on solid wood instead of a panel edge."
+   ]
+  },
+  {
+   "heading": "What the jamb does",
+   "paragraphs": [
+    "The jamb is the wood or vinyl that lines the opening between glass and room. Windows are sold for common wall depths. When yours is not one of them, an extension strip is added on the inside. It is a small part, and leaving it out of the order holds everybody up.",
+    "Write the wall depth on the order after the sheathing decision is made. Then have a second person measure."
+   ]
+  },
+  {
+   "heading": "Swelling around the old openings",
+   "paragraphs": [
+    "Panel edges soak up water at the sill. Tap below each window with a screwdriver handle and listen for a dull note. If one corner is soft, the framing under it should be checked when the unit comes out. Two studs and a short sill plate are easy to replace at that moment.",
+    "Electric baseboard under a window is common in homes with electric heat, which is 22% of the town. Move curtains and furniture away and switch that circuit off while the opening is worked on."
+   ]
+  },
+  {
+   "heading": "Older streets near downtown",
+   "paragraphs": [
+    "Hudson's Queen Annes pose the opposite problem. Their walls are plank and plaster, deeper than standard, and the windows are tall and narrow. Stock sizes leave wide filler strips, which look wrong between carved casings. Order to the opening.",
+    "The Silas Felton district has its own review of changes seen from the street. Our [Hudson page](/massachusetts/hudson) describes both ends of town."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can the windows go in before the new sheathing?",
+   "a": "No. They should be fastened through the finished sheathing, so the fin lies flat and the tape has a surface to hold."
+  },
+  {
+   "q": "Will the inside sills need repainting?",
+   "a": "Expect to paint or replace them if the wall gets deeper."
+  },
+  {
+   "q": "What if I want foam under the siding later?",
+   "a": "Decide now. Foam added later leaves the windows set too far back, and their trim has to be redone."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040); MHC MACRIS via MassGIS; 780 CMR",
+ "derived": {
+  "24": "10% built in the 1970s + 14% in the 1980s"
+ }
+}

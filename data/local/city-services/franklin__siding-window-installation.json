@@ -1,0 +1,51 @@
+{
+ "meta": "Siding and window installation in Franklin, MA when some windows were already replaced: which ones to keep, how to spot inserts, and what to match.",
+ "answer": "Plenty of houses get new windows first and siding later, a few rooms at a time. By then the windows are of three different ages. If that is your Franklin house, a re-side is the time to sort them out. Alfa Construction does [siding with new windows](/services/siding-window-installation) for the entire house, and you do not have to replace the good ones.",
+ "sections": [
+  {
+   "heading": "Is it an insert?",
+   "paragraphs": [
+    "Many earlier replacements were inserts: a new unit slid into the old wooden frame. Signs are easy to see. The glass is smaller than in the windows next to it. There is a thick double frame at the sides. Outside, bent metal covers the old casing.",
+    "An insert can work well for years. The weak point is the old frame around it, which nobody looked at. When the siding and that metal come off, press a tool into the old sill. If it is hard and dry, keep the window and flash around it. If it gives, the new-looking window is sitting in rotten wood."
+   ]
+  },
+  {
+   "heading": "Three piles",
+   "paragraphs": [
+    "Go through the house with the estimator and sort. First pile: units that lock, slide and stay clear, in sound frames. Second pile: failed seals, loose sash, soft sills. Third pile: not sure.",
+    "Wait on the third pile until the wall is open. Have the price per window agreed beforehand, so the decision can be made on the spot. Remember that windows take time to arrive. If you suspect several will be needed, order them."
+   ]
+  },
+  {
+   "heading": "Matching new to not so new",
+   "paragraphs": [
+    "White is not one color. Neither is almond. Hold a new sample beside the ones you keep, outdoors. The width of the frame matters even more. If the match is poor, group the new units on one side of the house, so different frames are never seen together.",
+    "New trim ties them. The same casing around every window makes an old unit look like part of the set."
+   ]
+  },
+  {
+   "heading": "The age of the house",
+   "paragraphs": [
+    "In Franklin 37% of homes were built in the 1980s and 1990s, and some still have every original window. Around the Common the houses are older, and Victorian Eclectic is the style most often recorded in town. Expect lead paint and true wood frames there. More on both groups is on the [Franklin page](/massachusetts/franklin)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our windows are five years old. Will new siding hurt them?",
+   "a": "It should not. They are masked, re-flashed at the edges and trimmed again."
+  },
+  {
+   "q": "Do inserts have to go when the siding is replaced?",
+   "a": "No. The condition of the frame around them decides."
+  },
+  {
+   "q": "Will my older window papers still be valid?",
+   "a": "Read them, and ask the maker if new flashing or trim changes anything. Do it before the job starts."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); MHC MACRIS via MassGIS",
+ "derived": {
+  "37": "17% built in the 1980s + 20% in the 1990s"
+ }
+}
